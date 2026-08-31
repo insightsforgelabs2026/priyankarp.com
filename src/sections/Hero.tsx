@@ -1,7 +1,8 @@
 import { useEffect, useRef } from 'react'
+import { Link } from 'react-router'
 import gsap from 'gsap'
 import Stars from '@/sections/Cosmos'
-import { scrollToId } from '@/lib/scroll'
+import { mailto } from '@/lib/site'
 
 const stats = [
   { value: '20+', label: 'Years of UX practice' },
@@ -61,15 +62,15 @@ export default function Hero({ started }: { started: boolean }) {
         </p>
 
         <div className="hero-fade mt-10 flex flex-col items-center gap-4 opacity-0 sm:flex-row">
-          <a href="mailto:hello@priyankarp.com?subject=UX consultation" data-cursor="Book" className="btn-pill">
+          <a href={mailto('UX consultation')} data-cursor="Book" className="btn-pill">
             Schedule a UX consultation <span aria-hidden>→</span>
           </a>
-          <button
-            onClick={() => scrollToId('#work')}
+          <Link
+            to="/work"
             className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-6 py-3 text-sm font-light text-[var(--paper)] transition-colors hover:border-[var(--violet)] hover:text-white"
           >
             See client work
-          </button>
+          </Link>
         </div>
       </div>
 

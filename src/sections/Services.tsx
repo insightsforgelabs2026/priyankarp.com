@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
 
 const services = [
@@ -39,8 +40,9 @@ const services = [
   },
 ]
 
-export default function Services() {
+export default function Services({ preview = false }: { preview?: boolean }) {
   const [open, setOpen] = useState(0)
+  const list = preview ? services.slice(0, 3) : services
 
   return (
     <section id="services" className="bg-[var(--navy)] px-5 py-24 md:px-10 md:py-36">
@@ -57,7 +59,7 @@ export default function Services() {
 
         <Fade delay={0.1} className="mt-16">
           <div>
-            {services.map((s, i) => {
+            {list.map((s, i) => {
               const isOpen = open === i
               return (
                 <div key={s.n} className="border-t border-[var(--line)] last:border-b">
@@ -119,6 +121,18 @@ export default function Services() {
             })}
           </div>
         </Fade>
+
+        {preview && (
+          <Fade delay={0.15} className="mt-12 text-center">
+            <Link
+              to="/services"
+              data-cursor="All"
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-6 py-3 text-sm font-light text-[var(--paper)] transition-colors hover:border-[var(--violet)] hover:text-white"
+            >
+              Explore all services <span aria-hidden>→</span>
+            </Link>
+          </Fade>
+        )}
       </div>
     </section>
   )
