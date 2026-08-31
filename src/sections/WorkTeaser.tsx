@@ -1,27 +1,25 @@
 import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
-import Stars from '@/sections/Cosmos'
 import { projects } from '@/data/projects'
 
 export default function WorkTeaser() {
   return (
-    <section className="relative overflow-hidden bg-[var(--navy-soft)] px-5 py-24 md:px-10 md:py-36">
-      <Stars count={30} />
-      <div className="relative z-10 mx-auto max-w-6xl">
-        <Fade className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+    <section
+      className="bg-[var(--navy-soft)] px-5 py-24 md:px-10 md:py-32"
+      aria-labelledby="work-teaser-heading"
+    >
+      <div className="mx-auto max-w-6xl">
+        <Fade className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="font-mono2 text-[11px] uppercase tracking-[0.14em] text-[var(--violet)]">
-              Client work
-            </p>
-            <h2 className="mt-4 text-4xl font-extralight tracking-[-0.01em] text-white md:text-6xl">
-              Currently <span className="grad-text font-light">shipping.</span>
+            <p className="eyebrow accent-text">Selected work</p>
+            <h2
+              id="work-teaser-heading"
+              className="mt-5 text-4xl font-bold tracking-[-0.015em] text-white md:text-6xl"
+            >
+              Designed, built <span className="accent-text">and shipped.</span>
             </h2>
           </div>
-          <Link
-            to="/work"
-            data-cursor="All"
-            className="inline-flex w-fit items-center gap-2 rounded-full border border-[var(--line)] px-6 py-3 text-sm font-light text-[var(--paper)] transition-colors hover:border-[var(--violet)] hover:text-white"
-          >
+          <Link to="/work" className="btn-ghost w-fit">
             View all work <span aria-hidden>→</span>
           </Link>
         </Fade>
@@ -29,25 +27,32 @@ export default function WorkTeaser() {
         <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2">
           {projects.map((p, i) => (
             <Fade key={p.slug} delay={i * 0.1}>
-              <Link to={`/work/${p.slug}`} data-cursor="Case study" className="group block">
-                <article className="glass-card overflow-hidden rounded-2xl transition-transform duration-500 group-hover:-translate-y-1.5">
-                  <div className="overflow-hidden">
+              <Link
+                to={`/work/${p.slug}`}
+                className="group block h-full"
+                aria-label={`${p.name} case study`}
+              >
+                <article className="glass-card flex h-full flex-col overflow-hidden rounded-2xl transition-colors duration-300 group-hover:border-[var(--blue-soft)]">
+                  <div className="overflow-hidden border-b border-[var(--line)]">
                     <img
                       src={`/work/${p.shots[0]}.png`}
-                      alt={`${p.name} website`}
+                      alt={`${p.name} website — homepage`}
                       className="aspect-[16/10] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+                      loading="lazy"
                     />
                   </div>
-                  <div className="p-6 md:p-7">
-                    <div className="flex items-baseline justify-between">
-                      <h3 className="text-2xl font-light text-white">{p.name}</h3>
-                      <span className="font-mono2 text-[10px] uppercase tracking-[0.1em] text-[var(--paper-dim)]">
+                  <div className="flex flex-1 flex-col p-6 md:p-7">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <h3 className="text-2xl font-bold text-white">{p.name}</h3>
+                      <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--paper-faint)]">
                         {p.category}
                       </span>
                     </div>
-                    <p className="mt-2 text-sm font-light text-[var(--paper-dim)]">{p.tagline}</p>
-                    <p className="grad-text mt-4 font-mono2 text-[10px] uppercase tracking-[0.12em]">
-                      {p.result}
+                    <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
+                      {p.tagline}
+                    </p>
+                    <p className="accent-text mt-auto pt-5 text-[12px] font-bold">
+                      {p.result} <span aria-hidden>→</span>
                     </p>
                   </div>
                 </article>

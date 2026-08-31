@@ -1,94 +1,78 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
-import Stars from '@/sections/Cosmos'
-import { mailto } from '@/lib/site'
 
-const stats = [
-  { value: '20+', label: 'Years of UX practice' },
-  { value: '40+', label: 'Products shipped' },
-  { value: '02', label: 'Clients engaged now' },
-  { value: '01', label: 'Senior designer, always' },
-]
-
-export default function Hero({ started }: { started: boolean }) {
+export default function Hero({ started = true }: { started?: boolean }) {
   const ref = useRef<HTMLElement>(null)
 
   useEffect(() => {
     if (!started) return
     const ctx = gsap.context(() => {
-      const tl = gsap.timeline({ delay: 0.15 })
+      const tl = gsap.timeline({ delay: 0.1 })
       tl.to('.hero-line > span', {
         y: 0,
-        duration: 1.3,
+        duration: 1.1,
         ease: 'power4.out',
-        stagger: 0.14,
+        stagger: 0.12,
       }).fromTo(
         '.hero-fade',
-        { opacity: 0, y: 22 },
-        { opacity: 1, y: 0, duration: 1, ease: 'power3.out', stagger: 0.09 },
-        '-=0.75'
+        { opacity: 0, y: 18 },
+        { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
+        '-=0.65'
       )
     }, ref)
     return () => ctx.revert()
   }, [started])
 
   return (
-    <section ref={ref} id="top" className="cosmos relative overflow-hidden">
-      <Stars count={70} />
-      <div className="planet" aria-hidden />
-
-      <div className="relative z-10 flex min-h-svh flex-col items-center justify-center px-5 pb-40 pt-32 text-center md:pb-48">
-        <span className="hero-fade mb-8 inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[rgba(226,230,246,0.04)] px-4 py-1.5 font-mono2 text-[10px] uppercase tracking-[0.14em] text-[var(--paper-dim)] opacity-0 md:text-[11px]">
-          <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-[var(--violet)]" />
-          Independent UX Design Studio
-        </span>
-
-        <h1 className="max-w-5xl text-[11.5vw] font-extralight leading-[1.04] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl lg:text-[84px]">
+    <section ref={ref} className="relative overflow-hidden bg-[var(--navy)]">
+      <div className="relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
+        <p className="hero-fade eyebrow accent-text opacity-0">
+          Independent Website & UX Design Studio
+        </p>
+        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold leading-[1.08] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl">
+          <span className="hero-line mask-line">
+            <span>I design websites and digital</span>
+          </span>
           <span className="hero-line mask-line">
             <span>
-              Enterprise-grade <span className="grad-text font-light">UX,</span>
+              products that make complex
             </span>
           </span>
           <span className="hero-line mask-line">
-            <span>designed by one senior hand.</span>
+            <span>
+              things <span className="accent-text">simple.</span>
+            </span>
           </span>
         </h1>
-
-        <p className="hero-fade mt-8 max-w-xl text-base font-light leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-          Twenty years of design craft, focused on one thing: making complex
-          products feel simple. No juniors, no handoffs — just senior UX that
-          ships.
+        <p className="hero-fade mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
+          Independent design practice focused on website design, UX and digital
+          products — backed by 20 years across design and front-end
+          development.
         </p>
-
-        <div className="hero-fade mt-10 flex flex-col items-center gap-4 opacity-0 sm:flex-row">
-          <a href={mailto('UX consultation')} data-cursor="Book" className="btn-pill">
-            Schedule a UX consultation <span aria-hidden>→</span>
-          </a>
-          <Link
-            to="/work"
-            className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-6 py-3 text-sm font-light text-[var(--paper)] transition-colors hover:border-[var(--violet)] hover:text-white"
-          >
-            See client work
+        <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
+          <Link to="/contact" className="btn-pill justify-center">
+            Start a Project <span aria-hidden>→</span>
+          </Link>
+          <Link to="/work" className="btn-ghost justify-center">
+            View Work
           </Link>
         </div>
-      </div>
 
-      {/* stats strip */}
-      <div className="relative z-10 border-t border-[var(--line)] bg-[rgba(5,7,15,0.55)] backdrop-blur-sm">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 md:grid-cols-4">
-          {stats.map((s, i) => (
-            <div
-              key={i}
-              className="hero-fade flex flex-col items-center gap-1 border-r border-[var(--line)] px-4 py-7 opacity-0 last:border-r-0 md:py-9 [&:nth-child(2)]:border-r-0 md:[&:nth-child(2)]:border-r"
-            >
-              <span className="grad-text text-3xl font-light md:text-4xl">{s.value}</span>
-              <span className="font-mono2 text-[9px] uppercase tracking-[0.12em] text-[var(--paper-dim)] md:text-[10px]">
-                {s.label}
-              </span>
+        {/* credibility strip */}
+        <dl className="hero-fade mt-20 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3">
+          {[
+            ['20', 'years across digital design'],
+            ['10+', 'years — UX / Product Design'],
+            ['10+', 'years — Web Design / Front-end'],
+          ].map(([v, l]) => (
+            <div key={l} className="bg-[rgba(11,11,16,0.7)] px-6 py-6">
+              <dt className="sr-only">{l}</dt>
+              <dd className="text-3xl font-extrabold text-white">{v}</dd>
+              <dd className="mt-1 text-[13px] font-medium text-[var(--paper-dim)]">{l}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </div>
     </section>
   )

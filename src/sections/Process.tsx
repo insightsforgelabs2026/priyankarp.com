@@ -1,82 +1,46 @@
 import { Fade } from '@/components/anim'
-import Marquee from '@/sections/Marquee'
 
-const steps = [
-  {
-    n: '01',
-    name: 'Discover',
-    desc: 'Research, audits and stakeholder interviews. We learn your business before touching a pixel.',
-  },
-  {
-    n: '02',
-    name: 'Define',
-    desc: 'Journeys, information architecture and sharp problem framing. We agree on what "good" means.',
-  },
-  {
-    n: '03',
-    name: 'Design',
-    desc: 'Flows, wireframes, high-fidelity UI and prototypes — tested with real users, not opinions.',
-  },
-  {
-    n: '04',
-    name: 'Deliver',
-    desc: 'Developer-ready specs, systems and QA support. The studio stays until it ships right.',
-  },
+export const processSteps = [
+  { n: '01', name: 'Discover', desc: 'Understand the business, users and constraints before any design begins.' },
+  { n: '02', name: 'Define', desc: 'Clarify the problem, the priorities and what success looks like.' },
+  { n: '03', name: 'Structure', desc: 'Create the information architecture and user flows everything hangs on.' },
+  { n: '04', name: 'Design', desc: 'Create the UX, UI and interaction — in tight feedback loops with you.' },
+  { n: '05', name: 'Prototype', desc: 'Test the important ideas with realistic prototypes before committing.' },
+  { n: '06', name: 'Build', desc: 'Implement where appropriate — design and front-end from the same hand.' },
+  { n: '07', name: 'Refine', desc: 'Iterate, polish and ship. Then iterate again on what you learn.' },
 ]
 
-const tools = [
-  'Figma',
-  'FigJam',
-  'Maze',
-  'Framer',
-  'Principle',
-  'Notion',
-  'Storybook',
-  'Miro',
-]
-
-export default function Process() {
+export default function Process({ full = false }: { full?: boolean }) {
   return (
-    <section className="bg-[var(--navy)] px-5 py-24 md:px-10 md:py-36">
+    <section className="bg-[var(--lav)] px-5 py-24 text-[var(--ink)] md:px-10 md:py-32" aria-labelledby="process-heading">
       <div className="mx-auto max-w-6xl">
-        <Fade className="text-center">
-          <h2 className="text-4xl font-extralight tracking-[-0.01em] text-white md:text-6xl">
-            How we <span className="grad-text font-light">work</span>
+        <Fade className={full ? '' : 'text-center'}>
+          <p className="eyebrow accent-text-light">Process</p>
+          <h2 id="process-heading" className="mt-5 text-4xl font-bold tracking-[-0.015em] md:text-6xl">
+            A simple process. <span className="accent-text-light">Serious design thinking.</span>
           </h2>
-          <p className="mx-auto mt-5 max-w-lg text-sm font-light leading-relaxed text-[var(--paper-dim)] md:text-base">
-            Twenty years of practice, distilled into four moves.
+          <p className={`mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--lav-dim)] md:text-base ${full ? '' : 'mx-auto'}`}>
+            The stages stay constant; the depth adapts to your project's scope,
+            timeline and team.
           </p>
         </Fade>
 
-        <div className="mt-16 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] md:grid-cols-4">
-          {steps.map((s, i) => (
-            <Fade key={s.n} delay={i * 0.08} className="bg-[var(--navy)]">
-              <div className="flex h-full flex-col justify-between gap-12 p-7 md:p-8">
-                <span className="grad-text font-mono2 text-sm">{s.n}</span>
+        <ol className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--light-line)] bg-[var(--light-line)] sm:grid-cols-2 lg:grid-cols-4">
+          {processSteps.map((s, i) => (
+            <Fade key={s.n} delay={i * 0.05} className="bg-[var(--lav)]">
+              <li className="flex h-full flex-col gap-10 p-7 transition-colors hover:bg-white">
+                <span className="accent-text-light text-sm font-extrabold">{s.n}</span>
                 <div>
-                  <h3 className="text-2xl font-light text-white">{s.name}</h3>
-                  <p className="mt-3 text-sm font-light leading-relaxed text-[var(--paper-dim)]">
+                  <h3 className="text-xl font-bold">{s.name}</h3>
+                  <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
                     {s.desc}
                   </p>
                 </div>
-              </div>
+              </li>
             </Fade>
           ))}
-        </div>
-
-        <Fade delay={0.1} className="mt-20">
-          <p className="text-center font-mono2 text-[10px] uppercase tracking-[0.14em] text-[var(--paper-dim)]">
-            Modern UX tools used across the workflow
-          </p>
-        </Fade>
+        </ol>
       </div>
-      <Fade delay={0.15} className="mt-8">
-        <Marquee
-          items={tools}
-          duration={26}
-          className="border-y border-[var(--line)] py-5 font-mono2 text-sm uppercase tracking-[0.12em] text-[var(--paper-dim)]"
-        />
-      </Fade>
     </section>
   )
 }
