@@ -68,9 +68,9 @@ export default function Footer() {
       <div className="bg-[var(--bg-inverse)] text-[var(--on-dark)]">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 py-16 sm:grid-cols-2 md:grid-cols-4 md:px-10">
           <div>
-            <span className="flex items-center gap-3">
-              <img src="/logo-white.png" alt="" className="h-7 w-auto" />
-              <span className="text-[12px] font-extrabold uppercase tracking-[0.14em] text-[var(--on-dark)]">
+            <span className="flex items-center gap-3.5">
+              <img src="/logo-white.png" alt="" className="h-11 w-auto" />
+              <span className="text-sm font-extrabold uppercase tracking-[0.16em] text-[var(--on-dark)]">
                 Priyankar P
               </span>
             </span>

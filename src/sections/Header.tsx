@@ -21,10 +21,10 @@ export default function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-[var(--line)] bg-[rgba(255,255,255,0.88)] backdrop-blur-md">
-      <div className="flex items-center justify-between px-5 py-3.5 md:px-10">
-        <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
-          <img src="/logo-blue.png" alt="Priyankar P logo" className="h-8 w-auto md:h-9" />
-          <span className="hidden text-[13px] font-extrabold uppercase tracking-[0.14em] text-[var(--ink)] sm:block">
+      <div className="flex items-center justify-between px-5 py-4 md:px-10">
+        <Link to="/" className="flex items-center gap-3.5" aria-label="Priyankar P — home">
+          <img src="/logo-blue.png" alt="Priyankar P logo" className="h-11 w-auto md:h-14" />
+          <span className="hidden text-[15px] font-extrabold uppercase tracking-[0.16em] text-[var(--ink)] sm:block md:text-base">
             Priyankar P
           </span>
         </Link>
