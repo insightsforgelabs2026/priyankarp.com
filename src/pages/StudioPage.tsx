@@ -33,7 +33,7 @@ const timeline = [
   { year: '2006', event: 'Begins designing interfaces — the era of skeuomorphism and 960 grids' },
   { year: '2010s', event: 'Agency years — brand, web and product work across startups and studios' },
   { year: '2016', event: 'Moves deep into product UX — design systems, research ops, scale-ups' },
-  { year: '2025', event: 'Founds PRP® Design Studio — independent, senior-only, UX-focused' },
+  { year: '2025', event: 'Founds Priyankar P — Design Studio — independent, senior-only, UX-focused' },
   { year: '2026', event: 'Shipping brand, UX and websites for DawnPulse and Framework First' },
 ]
 
@@ -60,8 +60,8 @@ export default function StudioPage() {
                 <span className="grad-text font-light">pattern recognition.</span>
               </h1>
               <p className="mt-8 max-w-xl text-base font-light leading-relaxed text-[var(--paper-dim)] md:text-lg">
-                PRP® Design Studio is the independent practice of Priyanka RP —
-                a principal product & UX designer who has spent two decades
+                Priyankar P — Design Studio is the independent practice of its
+                founder, a principal product & UX designer who has spent two decades
                 turning ambiguous problems into interfaces that feel obvious in
                 hindsight.
               </p>
@@ -79,7 +79,7 @@ export default function StudioPage() {
                   <p className="font-mono2 text-[10px] uppercase tracking-[0.12em] text-[var(--lav-dim)]">
                     Founder & Principal Designer
                   </p>
-                  <p className="mt-2 text-2xl font-light">Priyanka RP</p>
+                  <p className="mt-2 text-2xl font-light">Priyankar P</p>
                   <p className="mt-1 text-sm font-light text-[var(--lav-dim)]">
                     Product & UX — 20 years
                   </p>

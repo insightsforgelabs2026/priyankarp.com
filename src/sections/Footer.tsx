@@ -54,7 +54,7 @@ export default function Footer() {
             <span className="flex items-center gap-3">
               <img src="/logo-white.png" alt="" className="h-7 w-auto" />
               <span className="font-mono2 text-[10px] uppercase tracking-[0.1em] text-white">
-                PRP® Design Studio
+                Priyankar P — Design Studio
               </span>
             </span>
             <p className="mt-4 text-xs font-light leading-relaxed text-[var(--paper-dim)]">
@@ -98,7 +98,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-[var(--line)] px-5 py-5 text-center font-mono2 text-[10px] uppercase tracking-[0.1em] text-[var(--paper-dim)] md:px-10">
-          © 2026 PRP® Design Studio — Independent UX Agency
+          © 2026 Priyankar P — Design Studio — Independent UX Agency
         </div>
       </div>
     </footer>

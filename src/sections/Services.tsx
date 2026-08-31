@@ -49,7 +49,7 @@ export default function Services({ preview = false }: { preview?: boolean }) {
       <div className="mx-auto max-w-6xl">
         <Fade className="text-center">
           <h2 className="text-4xl font-extralight tracking-[-0.01em] text-white md:text-6xl">
-            Core services at <span className="grad-text font-light">PRP®</span>
+            Core services at <span className="grad-text font-light">Priyankar P</span>
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-sm font-light leading-relaxed text-[var(--paper-dim)] md:text-base">
             UX-only by choice — deep instead of wide. Websites, brand and more

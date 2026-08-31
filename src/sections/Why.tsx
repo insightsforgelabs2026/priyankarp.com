@@ -39,7 +39,7 @@ export default function Why() {
       <div className="mx-auto max-w-6xl">
         <Fade className="text-center">
           <h2 className="text-4xl font-extralight tracking-[-0.01em] md:text-6xl">
-            Why product teams partner with <span className="grad-text font-light">PRP®</span>
+            Why product teams partner with <span className="grad-text font-light">Priyankar P</span>
           </h2>
           <p className="mx-auto mt-5 max-w-lg text-sm font-light leading-relaxed text-[var(--lav-dim)] md:text-base">
             The depth of an agency, the accountability of a principal designer.

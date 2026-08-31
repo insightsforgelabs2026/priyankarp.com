@@ -16,7 +16,7 @@ export default function Header() {
         <Link to="/" data-cursor="HOME" className="flex items-center gap-3">
           <img src="/logo-white.png" alt="PRP Design Studio" className="h-8 w-auto md:h-9" />
           <span className="hidden font-mono2 text-[10px] leading-tight text-white sm:block">
-            PRP®
+            Priyankar P
             <br />
             <span className="text-[var(--paper-dim)]">Design Studio</span>
           </span>

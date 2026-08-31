@@ -15,7 +15,7 @@ export default function StudioTeaser() {
               <span className="grad-text font-light">agency pedigree.</span>
             </h2>
             <p className="mt-8 max-w-xl text-base font-light leading-relaxed text-[var(--lav-dim)] md:text-lg">
-              PRP® Design Studio is the independent practice of a senior
+              Priyankar P — Design Studio is the independent practice of a senior
               product & UX designer with twenty years across startups, studios
               and scale-ups. The person you brief is the person who
               researches, designs, tests and delivers.
@@ -39,7 +39,7 @@ export default function StudioTeaser() {
                 <p className="font-mono2 text-[10px] uppercase tracking-[0.12em] text-[var(--lav-dim)]">
                   Founded & led by
                 </p>
-                <p className="mt-1 text-xl font-light">Priyanka RP</p>
+                <p className="mt-1 text-xl font-light">Priyankar P</p>
                 <p className="text-sm font-light text-[var(--lav-dim)]">
                   Principal Product & UX Designer
                 </p>

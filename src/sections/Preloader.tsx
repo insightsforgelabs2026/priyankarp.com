@@ -38,7 +38,7 @@ export default function Preloader({ onDone }: { onDone: () => void }) {
       className="cosmos fixed inset-0 z-[100] flex flex-col justify-between px-5 py-6 md:px-10 md:py-8"
     >
       <div className="flex justify-between font-mono2 text-[10px] text-[var(--paper-dim)] md:text-xs">
-        <span>PRP® Design Studio</span>
+        <span>Priyankar P — Design Studio</span>
         <span>Independent UX Agency — 2026</span>
       </div>
       <div className="flex items-end justify-between gap-6">
