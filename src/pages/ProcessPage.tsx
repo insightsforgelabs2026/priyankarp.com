@@ -22,7 +22,7 @@ export default function ProcessPage() {
             How the work <span className="accent-text">gets done.</span>
           </>
         }
-        lede="Seven stages, one accountable designer, and decisions you can see the reasoning behind. You'll always know what's happening, what's next and why."
+        lede="Seven stages, one accountable designer, decisions explained with their reasoning. You always know what's happening, what's next and why."
         variant="left"
       />
       <Process full />
@@ -38,10 +38,10 @@ export default function ProcessPage() {
           <Fade delay={0.1}>
             <ul className="space-y-5">
               {[
-                ['Direct communication', 'You talk to the person doing the work — always. Questions get answered by the decision-maker, not relayed.'],
-                ['Visible progress', 'Regular walkthroughs of real work-in-progress, not status decks. You see the design as it forms.'],
-                ['Decisions with reasons', 'Every significant choice comes with the thinking behind it, so your team can defend it after I’m gone.'],
-                ['Honest scope', 'If something is out of scope or a bad idea, you’ll hear it early — not in an invoice.'],
+                ['Direct communication', 'You talk to the person doing the work — always. Answers come from the decision-maker, not through a relay.'],
+                ['Visible progress', 'Regular walkthroughs of real work-in-progress, not status decks. You watch the design form.'],
+                ['Decisions with reasons', 'Every significant choice arrives with the thinking behind it, so your team can defend it long after I’m gone.'],
+                ['Honest scope', 'If something is out of scope — or simply a bad idea — you hear it early, not on an invoice.'],
               ].map(([t, d]) => (
                 <li key={t} className="border-t border-[var(--line)] pt-5">
                   <h3 className="text-lg font-bold text-[var(--ink)]">{t}</h3>
@@ -68,7 +68,7 @@ export default function ProcessPage() {
               to="/contact"
               className="inline-flex items-center gap-2 rounded-full border border-[var(--light-line)] px-7 py-3.5 text-sm font-semibold text-[var(--ink)] transition-colors hover:border-[var(--blue-ink)]"
             >
-              Start a Project
+              Send Enquiry
             </Link>
           </div>
         </Fade>

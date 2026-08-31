@@ -9,17 +9,17 @@ const reasons = [
   {
     n: '02',
     title: 'Design + technology',
-    desc: 'UX, visual design and front-end understanding in one person. Decisions are made knowing exactly how they will be built.',
+    desc: 'UX, visual design and front-end understanding in one person. Every decision is made knowing exactly how it will be built — and what it will cost to maintain.',
   },
   {
     n: '03',
     title: 'Direct collaboration',
-    desc: 'You work directly with the person doing the work. No account managers, no handoffs, no telephone game.',
+    desc: 'You work with the person doing the work. No account managers, no handoffs, no game of telephone between you and the design.',
   },
   {
     n: '04',
     title: 'End-to-end thinking',
-    desc: 'Strategy through UX and UI to implementation. The shipped product matches the design intent because the same hand carries it.',
+    desc: 'Strategy through UX and UI to implementation. The shipped product matches the design intent because the same hand carries it all the way.',
   },
 ]
 

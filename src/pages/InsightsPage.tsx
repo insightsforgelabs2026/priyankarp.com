@@ -9,7 +9,7 @@ const notes = [
   {
     tag: 'Website Design',
     title: 'A website is a product, not a poster',
-    body: 'Most marketing sites are designed like brochures — looked at once, judged on surface. The sites that convert are designed like products: a clear job for every page, a deliberate path from problem to enquiry, and copy that answers the question the visitor actually arrived with.',
+    body: 'Most marketing sites are designed like brochures — glanced at once, judged on surface. The sites that convert are designed like products: a clear job for every page, a deliberate path from problem to enquiry, and copy that answers the question the visitor actually arrived with.',
   },
   {
     tag: 'UX Design',

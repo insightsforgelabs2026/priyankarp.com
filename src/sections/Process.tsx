@@ -1,13 +1,13 @@
 import { Fade } from '@/components/anim'
 
 export const processSteps = [
-  { n: '01', name: 'Discover', desc: 'Understand the business, users and constraints before any design begins.' },
-  { n: '02', name: 'Define', desc: 'Clarify the problem, the priorities and what success looks like.' },
-  { n: '03', name: 'Structure', desc: 'Create the information architecture and user flows everything hangs on.' },
-  { n: '04', name: 'Design', desc: 'Create the UX, UI and interaction — in tight feedback loops with you.' },
-  { n: '05', name: 'Prototype', desc: 'Test the important ideas with realistic prototypes before committing.' },
-  { n: '06', name: 'Build', desc: 'Implement where appropriate — design and front-end from the same hand.' },
-  { n: '07', name: 'Refine', desc: 'Iterate, polish and ship. Then iterate again on what you learn.' },
+  { n: '01', name: 'Discover', desc: 'Understand the business, the users and the constraints before a single pixel moves.' },
+  { n: '02', name: 'Define', desc: 'Pin down the problem, the priorities and what success actually looks like.' },
+  { n: '03', name: 'Structure', desc: 'Build the information architecture and user flows everything else hangs on.' },
+  { n: '04', name: 'Design', desc: 'UX, UI and interaction — designed in tight feedback loops with you, not in a vacuum.' },
+  { n: '05', name: 'Prototype', desc: 'The risky ideas get tested with realistic prototypes before anyone commits to build.' },
+  { n: '06', name: 'Build', desc: 'Implementation where it helps — design and front-end from the same hand, with nothing lost in translation.' },
+  { n: '07', name: 'Refine', desc: 'Iterate, polish, ship — then iterate again on what real usage teaches.' },
 ]
 
 export default function Process({ full = false }: { full?: boolean }) {
@@ -17,7 +17,7 @@ export default function Process({ full = false }: { full?: boolean }) {
         <Fade className={full ? '' : 'text-center'}>
           <p className="eyebrow text-[var(--lav-dim)]">Process</p>
           <h2 id="process-heading" className="mt-5 text-4xl font-bold tracking-[-0.015em] md:text-6xl">
-            A simple process. <span className="accent-text-light">Serious design thinking.</span>
+            A simple process. <span className="accent-text-light">Taken seriously.</span>
           </h2>
           <p className={`mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--lav-dim)] md:text-base ${full ? '' : 'mx-auto'}`}>
             The stages stay constant; the depth adapts to your project's scope,

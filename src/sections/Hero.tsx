@@ -75,7 +75,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
       </div>
       <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
-          Independent UX & Website Design Studio
+          Independent Website & UX Design Studio — Hyderabad, working worldwide
         </p>
         <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
           <span className="hero-line mask-line">
@@ -86,18 +86,18 @@ export default function Hero({ started = true }: { started?: boolean }) {
           </span>
           <span className="hero-line mask-line">
             <span>
-              complex things <span className="accent-text draw-line">simple.</span>
+              complex things feel <span className="accent-text draw-line">simple.</span>
             </span>
           </span>
         </h1>
         <p className="hero-fade mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-          Independent design practice focused on website design, UX and digital
-          products — backed by 20 years across design and front-end
-          development.
+          Twenty years across UX, product and front-end — one senior designer
+          for your website or digital product, from first workshop to shipped
+          UI.
         </p>
         <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
           <Link to="/contact" className="btn-pill justify-center">
-            Start a Project <span aria-hidden>→</span>
+            Send Enquiry <span aria-hidden>→</span>
           </Link>
           <Link to="/work" className="btn-ghost justify-center">
             View Work
@@ -107,7 +107,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         {/* credibility strip — numbers count up when they enter view */}
         <dl className="hero-fade mt-20 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3">
           {[
-            { n: 20, suffix: '', label: 'years across digital design' },
+            { n: 20, suffix: '', label: 'years designing for the web & products' },
             { n: 10, suffix: '+', label: 'years — UX / Product Design' },
             { n: 10, suffix: '+', label: 'years — Web Design / Front-end' },
           ].map((s) => (

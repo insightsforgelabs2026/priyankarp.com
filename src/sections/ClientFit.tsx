@@ -4,11 +4,11 @@ import { Fade } from '@/components/anim'
 const goodFit = [
   {
     title: 'Founders & product teams',
-    desc: "You're building a website or digital product and want a senior designer who can own it end to end — from strategy to shipped UI.",
+    desc: "You're building a website or digital product and want one senior designer to own it end to end — strategy through shipped UI, no handoffs.",
   },
   {
     title: 'Complex, serious products',
-    desc: 'SaaS, AI tools, analytics, B2B platforms — products where clarity is the feature and sloppy UX is a business risk.',
+    desc: 'SaaS, AI tools, analytics, B2B platforms — products where clarity is the feature and careless UX is a business risk.',
   },
   {
     title: 'Teams that value directness',
@@ -19,7 +19,7 @@ const goodFit = [
 const notFit = [
   'You need the cheapest possible option — this is senior, hands-on work.',
   'You want a large agency with a big team and layered approvals.',
-  'You need someone to execute a fixed idea without questioning it.',
+  'You want a fixed idea executed without questions — I push back, respectfully, when it makes the product better.',
 ]
 
 export default function ClientFit() {

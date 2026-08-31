@@ -9,13 +9,13 @@ export default function Differentiator() {
         <Fade>
           <p className="eyebrow text-[var(--lav-dim)]">The differentiator</p>
           <h2 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] md:text-6xl">
-            Design thinking with implementation in mind.
+            Every decision made with the build in mind.
           </h2>
           <p className="mt-7 max-w-2xl text-base font-normal leading-relaxed text-[var(--lav-dim)] md:text-lg">
             Most designers hand off and hope. This practice spans UX, visual
-            design and front-end development — so every decision is made
-            knowing how it will actually be built, and the shipped product
-            matches the design intent.
+            design and front-end development — so spacing, states and edge
+            cases survive the journey to production intact. What ships is what
+            was designed.
           </p>
         </Fade>
         <Fade delay={0.12}>

@@ -239,7 +239,7 @@ export default function CaseStudy() {
           </Fade>
           <Fade delay={0.1}>
             <Link to="/contact" className="btn-pill">
-              Start a Project <span aria-hidden>→</span>
+              Send Enquiry <span aria-hidden>→</span>
             </Link>
           </Fade>
         </div>

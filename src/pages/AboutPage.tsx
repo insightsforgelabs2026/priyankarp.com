@@ -23,7 +23,7 @@ export default function AboutPage() {
             <span className="accent-text">and digital products.</span>
           </>
         }
-        lede="Priyankar P is an independent website & UX design studio — one founder, one senior designer, and two decades of experience across design and front-end development."
+        lede="An independent website & UX design studio — one founder, one senior designer, two decades across design and front-end development."
         variant="left"
       />
 
@@ -55,24 +55,24 @@ export default function AboutPage() {
           <Fade delay={0.1} className="md:col-span-6 md:col-start-7">
             <div className="space-y-6 text-base font-normal leading-relaxed text-[var(--lav-dim)] md:text-lg">
               <p>
-                I started on the web side — designing and building websites
-                when the craft meant understanding both the pixel and the code
-                behind it. The second decade went deep into UX and product
-                design: research, flows, systems and the discipline of making
-                complex software feel obvious.
+                I started on the web side, designing and building websites
+                when the craft meant understanding the pixel and the code
+                behind it alike. The second decade went deep into UX and
+                product design — research, flows, systems, and the discipline
+                of making complex software feel obvious.
               </p>
               <p>
                 This studio is where those two halves meet. Most designers can
                 tell you what a screen should do; fewer can tell you how it
-                will actually be built, what it will cost to maintain, and
-                where the design will break under real content. That
-                combination — design thinking with implementation in mind —
-                is the whole point of the practice.
+                will actually be built, what it costs to maintain, and where
+                it breaks under real content. That combination — design
+                thinking with the build in mind — is the whole point of the
+                practice.
               </p>
               <p>
-                I work independently by choice. Clients get the person they
-                hired, for the whole engagement — strategy, UX, UI, prototype
-                and, where it helps, the front-end itself.
+                I work independently by choice. You get the person you hired
+                for the entire engagement — strategy, UX, UI, prototype and,
+                where it helps, the front-end itself.
               </p>
             </div>
             <Link to="/contact" className="btn-pill mt-10">
@@ -100,16 +100,16 @@ export default function AboutPage() {
           <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] md:grid-cols-3">
             {[
               {
-                t: 'One designer, whole problem',
-                d: 'No handoffs between strategy, UX, UI and build. The context never gets lost because it never changes hands.',
+                t: 'One designer, the whole problem',
+                d: 'No handoffs between strategy, UX, UI and build. Context is never lost because it never changes hands.',
               },
               {
                 t: 'Fewer projects, more depth',
-                d: 'A limited number of engagements at a time, so every project gets senior attention — not the junior bench.',
+                d: 'A deliberately limited number of engagements at a time — every project gets senior attention, never the junior bench.',
               },
               {
                 t: 'Honest by default',
-                d: 'If I’m not the right fit for your project, I’ll tell you — and where I can, point you somewhere better.',
+                d: 'If I’m not the right designer for your project, I’ll say so — and where I can, point you to someone better.',
               },
             ].map((x, i) => (
               <Fade key={x.t} delay={i * 0.08} className="bg-[var(--navy)]">

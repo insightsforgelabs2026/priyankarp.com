@@ -18,11 +18,11 @@ export default function WorkPage() {
         eyebrow="Work — Case studies"
         title={
           <>
-            Behind every <span className="accent-text-light">good design</span>{' '}
-            is a clear decision.
+            Behind every <span className="accent-text-light">good result</span>{' '}
+            is a decision you can defend.
           </>
         }
-        lede="Brand, UX and website design for real products — each engagement documented from problem to shipped result."
+        lede="Real engagements, documented honestly — the problem, the decisions, the trade-offs and what shipped."
       />
 
       {/* project cards */}
@@ -98,7 +98,7 @@ export default function WorkPage() {
                   Tell me what you're building and the problem it solves.
                 </p>
                 <span className="btn-pill !py-2.5 !text-[13px]">
-                  Start a Project <span aria-hidden>→</span>
+                  Send Enquiry <span aria-hidden>→</span>
                 </span>
               </article>
             </Link>

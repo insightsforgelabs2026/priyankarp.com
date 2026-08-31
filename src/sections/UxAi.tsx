@@ -5,7 +5,7 @@ const points = [
   {
     n: '01',
     t: 'Explainable by default',
-    d: 'AI output designed so users can see what changed, why it matters and where it came from — no black-box numbers on a screen.',
+    d: 'AI output is designed so users can see what changed, why it matters and where it came from. No black-box numbers on a screen, ever.',
   },
   {
     n: '02',
@@ -28,14 +28,14 @@ export default function UxAi() {
             <p className="eyebrow text-[var(--paper-faint)]">Special focus</p>
             <h2 className="mt-5 text-4xl font-bold leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl">
               UX for AI products —{' '}
-              <span className="accent-text">humanizing the smart interactions.</span>
+              <span className="accent-text">making machine output trustworthy.</span>
             </h2>
             <p className="mt-6 max-w-md text-base font-normal leading-relaxed text-[var(--paper-dim)]">
-              Designing for AI goes beyond traditional UX. The interface has to
-              respond to behaviour, anticipate needs and — hardest of all —
-              earn trust in output a human didn't write. That means adaptive,
-              explainable experiences where people feel confident acting on
-              what the system tells them.
+              AI changes what an interface owes its user. It has to respond to
+              behaviour, anticipate needs and — hardest of all — earn trust in
+              output no human wrote. That calls for adaptive, explainable
+              experiences: people should feel confident acting on what the
+              system tells them.
             </p>
             <p className="mt-4 max-w-md text-base font-normal leading-relaxed text-[var(--paper-dim)]">
               This is the exact discipline behind{' '}

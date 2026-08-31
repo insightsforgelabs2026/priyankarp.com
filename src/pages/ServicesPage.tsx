@@ -23,11 +23,11 @@ export default function ServicesPage() {
             <span className="accent-text">Everything else follows.</span>
           </>
         }
-        lede="User experience is the core discipline — research, structure and flows — delivered through UI design, websites, digital products, design systems and design engineering. Every engagement is personal, from first workshop to shipped product."
+        lede="User experience is the core discipline — research, structure, flows — delivered through UI design, websites, digital products, design systems and design engineering. Every engagement is personal, from first workshop to shipped product."
       >
         <div className="mt-10">
               <Link to="/contact" className="btn-pill">
-                Start a Project <span aria-hidden>→</span>
+                Send Enquiry <span aria-hidden>→</span>
               </Link>
         </div>
       </PageHero>

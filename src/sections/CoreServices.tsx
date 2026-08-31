@@ -18,31 +18,31 @@ export const coreServices = [
   {
     title: 'UI Design',
     sub: 'Interfaces with hierarchy and restraint',
-    desc: 'Visual design where every screen is readable, every state is considered and nothing decorative exists without a job. Typography, spacing and colour systems applied with discipline across the whole product.',
+    desc: 'Visual design where every screen is readable, every state is considered and nothing decorative exists without a job. Typography, spacing and colour applied with discipline, product-wide.',
     points: ['Visual & interaction design', 'Responsive layouts', 'State & edge-case design', 'Accessibility (WCAG)'],
   },
   {
     title: 'Websites',
     sub: 'New websites and redesigns that convert',
-    desc: 'Strategy, UX, UI and responsive design carried through to implementation. Marketing sites and product sites that load fast, read clearly and turn visitors into enquiries.',
+    desc: 'Strategy, UX, UI and responsive design carried through to implementation. Sites that load fast, read clearly and turn visitors into enquiries.',
     points: ['Site strategy & structure', 'Conversion-focused UX', 'Responsive UI', 'Implementation'],
   },
   {
     title: 'Digital Products',
     sub: 'SaaS, AI and enterprise products',
-    desc: 'End-to-end product experience for data-dense, role-heavy software — dashboards, AI tools and B2B platforms designed so users trust what the system tells them.',
+    desc: 'End-to-end experience for data-dense, role-heavy software — dashboards, AI tools and B2B platforms designed so users trust what the system tells them.',
     points: ['Product UX & flows', 'Dashboards & data UI', 'Onboarding design', 'Role-based experiences'],
   },
   {
     title: 'Design Systems',
     sub: 'Consistency that scales with the team',
-    desc: 'Components, patterns, tokens and documentation that keep growing teams shipping consistently — and cut design-to-development time on every release after.',
+    desc: 'Components, patterns, tokens and documentation that keep growing teams shipping consistently — and shorten design-to-development on every release after.',
     points: ['Component libraries', 'Design tokens', 'Documentation', 'Adoption support'],
   },
   {
     title: 'Design Engineering',
     sub: 'Designed and built by the same hand',
-    desc: 'High-fidelity prototyping and front-end implementation in React and modern CSS. The person who designs the interaction can build it — no translation layer, no fidelity lost in handoff.',
+    desc: 'High-fidelity prototyping and front-end implementation in React and modern CSS. The person who designs the interaction builds it — no translation layer, no fidelity lost in handoff.',
     points: ['High-fidelity prototypes', 'Front-end implementation', 'Motion & interaction', 'Production-ready UI'],
   },
 ]
@@ -66,16 +66,16 @@ export default function CoreServices({ preview = false }: { preview?: boolean })
             className="mt-5 text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
           >
             UX at the core.{' '}
-            <span className="accent-text">Full-stack design around it.</span>
+            <span className="accent-text">Everything a product needs around it.</span>
           </h2>
           <p
             className={`mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base ${
               preview ? '' : 'mx-auto'
             }`}
           >
-            Every engagement starts with user experience — the research,
-            structure and flows — then carries through UI, systems and
-            implementation. One senior designer, end to end.
+            Every engagement starts with user experience — research,
+            structure, flows — then carries through UI, systems and
+            implementation. One senior designer, accountable end to end.
           </p>
         </Fade>
 

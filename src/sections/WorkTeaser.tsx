@@ -17,6 +17,7 @@ export default function WorkTeaser() {
               className="mt-5 text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
             >
               Designed, built <span className="accent-text">and shipped.</span>
+
             </h2>
           </div>
           <Link to="/work" className="btn-ghost w-fit">

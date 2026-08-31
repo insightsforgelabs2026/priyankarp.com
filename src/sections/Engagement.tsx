@@ -5,25 +5,25 @@ export const engagementModels = [
   {
     n: '01',
     title: 'Project-based',
-    desc: 'A defined scope with a clear start, end and deliverables — a new website, a redesign, a product flow. Fixed outcomes, agreed upfront.',
+    desc: 'A defined scope with a clear start, finish and deliverables — a new website, a redesign, a critical product flow. Outcomes agreed before work begins.',
     best: 'Best for: new websites, redesigns, defined product work.',
   },
   {
     n: '02',
     title: 'Design sprint',
-    desc: 'A short, intensive engagement to solve one hard problem — an audit, a critical flow, a prototype to test with users or investors.',
+    desc: 'A short, intensive burst to crack one hard problem — an audit, a failing flow, a prototype to put in front of users or investors.',
     best: 'Best for: audits, validation, unblocking a stuck decision.',
   },
   {
     n: '03',
     title: 'Embedded designer',
-    desc: 'Ongoing design capacity inside your team — a senior designer across UX, UI and front-end, without hiring one full-time.',
+    desc: 'Ongoing senior design capacity inside your team — UX, UI and front-end covered, without the cost and risk of a full-time hire.',
     best: 'Best for: growing product teams without an in-house designer.',
   },
   {
     n: '04',
     title: 'Advisory',
-    desc: 'Senior design judgment on call — reviews of your product, your designs or your hiring, with honest, actionable feedback.',
+    desc: 'Senior design judgment on call — reviews of your product, your designs or your design hires. Honest, specific, actionable.',
     best: 'Best for: teams with designers who want a senior second pair of eyes.',
   },
 ]
@@ -44,8 +44,8 @@ export default function Engagement() {
             Ways to work together.
           </h2>
           <p className="mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
-            Every engagement is scoped around your project — timeline,
-            deliverables and commercials are agreed before work begins.
+            Every engagement is scoped around your project. Timeline,
+            deliverables and commercials are agreed in writing before work begins.
           </p>
         </Fade>
 

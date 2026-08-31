@@ -69,19 +69,19 @@ export default function Footer() {
       <div className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 text-center md:px-10 md:py-32">
         <Planes className="pointer-events-none absolute inset-0 h-full w-full opacity-60" />
         <Fade>
-          <p className="eyebrow relative text-[var(--paper-faint)]">Start a project</p>
+          <p className="eyebrow relative text-[var(--paper-faint)]">Send an enquiry</p>
           <h2 className="relative mx-auto mt-6 max-w-3xl text-5xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--ink)] md:text-7xl">
             Have something <span className="accent-text">worth designing?</span>
           </h2>
           <p className="relative mx-auto mt-6 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)]">
-            Tell me what you're building and the problem it solves. You'll get
-            a considered reply — not a sales script.
+            Tell me what you're building and the problem it solves. You'll
+            hear back personally — a considered reply, not a sales script.
           </p>
         </Fade>
         <Fade delay={0.12}>
           <div className="relative mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link to="/contact" className="btn-pill justify-center">
-              Start a Project <span aria-hidden>→</span>
+              Send Enquiry <span aria-hidden>→</span>
             </Link>
             <button
               onClick={copy}
@@ -106,7 +106,7 @@ export default function Footer() {
             </span>
             <p className="mt-4 text-[13px] font-normal leading-relaxed text-[var(--on-dark-dim)]">
               Independent website & UX design studio. One senior designer,
-              twenty years of experience, end-to-end accountability.
+              twenty years of experience, end-to-end accountability for the work.
             </p>
           </div>
           <nav aria-label="Footer">
