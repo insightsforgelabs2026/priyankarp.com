@@ -10,6 +10,8 @@ import InsightsPage from '@/pages/InsightsPage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
+import TermsPage from '@/pages/TermsPage'
+import SitemapPage from '@/pages/SitemapPage'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 const titles: Record<string, string> = {
@@ -22,6 +24,8 @@ const titles: Record<string, string> = {
   '/faq': 'FAQ — Priyankar P',
   '/contact': 'Contact — Priyankar P',
   '/privacy': 'Privacy Policy — Priyankar P',
+  '/terms': 'Terms & Conditions — Priyankar P',
+  '/sitemap': 'Site Map — Priyankar P',
 }
 
 function ScrollManager() {
@@ -53,6 +57,8 @@ export default function App() {
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
+        <Route path="/terms" element={<TermsPage />} />
+        <Route path="/sitemap" element={<SitemapPage />} />
         <Route path="*" element={<Home />} />
       </Routes>
     </>

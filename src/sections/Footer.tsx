@@ -114,17 +114,27 @@ export default function Footer() {
               <li>www.priyankarp.com</li>
               <li className="pt-2">
                 <Link
-                  to="/privacy"
+                  to="/sitemap"
                   className="text-[13px] transition-colors hover:text-white"
                 >
-                  Privacy Policy
+                  Site Map
                 </Link>
               </li>
             </ul>
           </div>
         </div>
-        <div className="border-t border-[var(--on-dark-line)] px-5 py-5 text-center text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] md:px-10">
-          © 2026 Priyankar P — Website & UX Design Studio
+        <div className="border-t border-[var(--on-dark-line)] px-5 py-5 md:px-10">
+          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] sm:flex-row">
+            <span>© 2026 Priyankar P — Website & UX Design Studio</span>
+            <span className="flex items-center gap-5">
+              <Link to="/privacy" className="transition-colors hover:text-white">
+                Privacy Policy
+              </Link>
+              <Link to="/terms" className="transition-colors hover:text-white">
+                Terms &amp; Conditions
+              </Link>
+            </span>
+          </div>
         </div>
       </div>
     </footer>
