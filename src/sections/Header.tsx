@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 
 const links = [
@@ -13,14 +13,28 @@ const links = [
 export default function Header() {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   const navCls = (to: string) =>
-    `text-[13px] font-bold uppercase tracking-[0.08em] transition-colors hover:text-[var(--blue)] ${
+    `nav-link text-[13px] font-bold uppercase tracking-[0.08em] transition-colors hover:text-[var(--blue)] ${
       pathname.startsWith(to) ? 'text-[var(--blue)]' : 'text-[var(--ink)]'
     }`
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-[var(--line)] bg-[rgba(255,255,255,0.88)] backdrop-blur-md">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(255,255,255,0.88)] backdrop-blur-md transition-[border-color,box-shadow] duration-300 ${
+        scrolled
+          ? 'border-[var(--border)] shadow-[0_1px_24px_rgba(16,16,24,0.07)]'
+          : 'border-[var(--line)] shadow-none'
+      }`}
+    >
       <div className="flex items-center justify-between px-5 py-4 md:px-10">
         <Link to="/" className="flex items-center gap-3.5" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-11 w-auto md:h-14" />

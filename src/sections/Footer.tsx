@@ -37,19 +37,23 @@ export default function Footer() {
   return (
     <footer>
       {/* CTA block — light */}
-      <div className="border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 text-center md:px-10 md:py-32">
+      <div className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 text-center md:px-10 md:py-32">
+        <div
+          aria-hidden
+          className="dot-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_70%_80%_at_50%_50%,black_20%,transparent_75%)]"
+        />
         <Fade>
-          <p className="eyebrow text-[var(--paper-faint)]">Start a project</p>
-          <h2 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
+          <p className="eyebrow relative text-[var(--paper-faint)]">Start a project</p>
+          <h2 className="relative mx-auto mt-6 max-w-3xl text-5xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--ink)] md:text-7xl">
             Have something <span className="accent-text">worth designing?</span>
           </h2>
-          <p className="mx-auto mt-6 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)]">
+          <p className="relative mx-auto mt-6 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)]">
             Tell me what you're building and the problem it solves. You'll get
             a considered reply — not a sales script.
           </p>
         </Fade>
         <Fade delay={0.12}>
-          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <div className="relative mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link to="/contact" className="btn-pill justify-center">
               Start a Project <span aria-hidden>→</span>
             </Link>

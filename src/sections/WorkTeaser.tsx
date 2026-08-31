@@ -52,7 +52,13 @@ export default function WorkTeaser() {
                       {p.tagline}
                     </p>
                     <p className="accent-text mt-auto pt-5 text-[12px] font-bold">
-                      {p.result} <span aria-hidden>→</span>
+                      {p.result}{' '}
+                      <span
+                        aria-hidden
+                        className="inline-block transition-transform duration-300 group-hover:translate-x-1"
+                      >
+                        →
+                      </span>
                     </p>
                   </div>
                 </article>

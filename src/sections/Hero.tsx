@@ -1,12 +1,16 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
+gsap.registerPlugin(ScrollTrigger)
 
 export default function Hero({ started = true }: { started?: boolean }) {
   const ref = useRef<HTMLElement>(null)
 
   useEffect(() => {
     if (!started) return
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ delay: 0.1 })
       tl.to('.hero-line > span', {
@@ -20,13 +24,41 @@ export default function Hero({ started = true }: { started?: boolean }) {
         { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
         '-=0.65'
       )
+      if (!reduced) {
+        gsap.to('.hero-drift', {
+          yPercent: -14,
+          opacity: 0.25,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: ref.current,
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.6,
+          },
+        })
+        gsap.to('.hero-grid', {
+          yPercent: 18,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: ref.current,
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.6,
+          },
+        })
+      }
     }, ref)
     return () => ctx.revert()
   }, [started])
 
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--navy)]">
-      <div className="relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
+      {/* monochrome dot texture — drifts slower than content for depth */}
+      <div
+        aria-hidden
+        className="hero-grid dot-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_38%,black_30%,transparent_78%)]"
+      />
+      <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
           Independent UX & Website Design Studio
         </p>
@@ -64,13 +96,26 @@ export default function Hero({ started = true }: { started?: boolean }) {
             ['10+', 'years — UX / Product Design'],
             ['10+', 'years — Web Design / Front-end'],
           ].map(([v, l]) => (
-            <div key={l} className="bg-white px-6 py-6">
+            <div key={l} className="bg-white px-6 py-7">
               <dt className="sr-only">{l}</dt>
-              <dd className="text-3xl font-extrabold text-[var(--ink)]">{v}</dd>
-              <dd className="mt-1 text-[13px] font-medium text-[var(--paper-dim)]">{l}</dd>
+              <dd className="text-5xl font-extrabold leading-none tracking-[-0.03em] text-[var(--ink)] md:text-6xl">
+                {v}
+              </dd>
+              <dd className="mt-3 text-[13px] font-medium text-[var(--paper-dim)]">{l}</dd>
             </div>
           ))}
         </dl>
+      </div>
+
+      {/* scroll cue */}
+      <div
+        aria-hidden
+        className="hero-fade absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 opacity-0"
+      >
+        <span className="text-[10px] font-bold uppercase tracking-[0.28em] text-[var(--paper-faint)]">
+          Scroll
+        </span>
+        <span className="scroll-cue block h-9 w-px bg-[var(--border-strong)]" />
       </div>
     </section>
   )

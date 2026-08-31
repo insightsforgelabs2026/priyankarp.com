@@ -196,4 +196,60 @@
     letter-spacing: 0.14em;
     text-transform: uppercase;
   }
+
+  /* Subtle dot-grid texture — monochrome, no blue decoration */
+  .dot-grid {
+    background-image: radial-gradient(rgba(16, 16, 24, 0.09) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+  .dot-grid-dark {
+    background-image: radial-gradient(rgba(240, 240, 236, 0.08) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+
+  /* Animated nav underline — slides in from left, stays when active */
+  .nav-link {
+    position: relative;
+    padding-bottom: 4px;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background: var(--blue);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .nav-link:hover::after,
+  .nav-link[aria-current='page']::after {
+    transform: scaleX(1);
+  }
+
+  /* Buttons & links — arrow nudge on hover */
+  .btn-pill > span[aria-hidden],
+  .btn-ghost > span[aria-hidden],
+  .link-tertiary > span[aria-hidden] {
+    display: inline-block;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .btn-pill:hover > span[aria-hidden],
+  .btn-ghost:hover > span[aria-hidden],
+  .link-tertiary:hover > span[aria-hidden] {
+    transform: translateX(4px);
+  }
+
+  /* Hero scroll cue */
+  @keyframes cue-drop {
+    0% { transform: scaleY(0); transform-origin: top; }
+    45% { transform: scaleY(1); transform-origin: top; }
+    55% { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+  }
+  .scroll-cue {
+    animation: cue-drop 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  }
 }
