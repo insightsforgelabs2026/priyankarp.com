@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
+import PageHero from '@/sections/PageHero'
 import Why from '@/sections/Why'
 import ClientFit from '@/sections/ClientFit'
 import { Fade } from '@/components/anim'
@@ -14,22 +15,17 @@ export default function AboutPage() {
   return (
     <Layout>
       {/* intro */}
-      <section className="bg-[var(--navy)] px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-28">
-        <div className="mx-auto max-w-6xl">
-          <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">About the studio</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
-              20 years designing for the web{' '}
-              <span className="accent-text">and digital products.</span>
-            </h1>
-            <p className="mt-8 max-w-2xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
-              Priyankar P is an independent website & UX design studio — one
-              founder, one senior designer, and two decades of experience
-              across design and front-end development.
-            </p>
-          </Fade>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="About the studio"
+        title={
+          <>
+            20 years designing for the web{' '}
+            <span className="accent-text">and digital products.</span>
+          </>
+        }
+        lede="Priyankar P is an independent website & UX design studio — one founder, one senior designer, and two decades of experience across design and front-end development."
+        variant="left"
+      />
 
       {/* founder */}
       <section className="bg-[var(--lav)] px-5 py-20 text-[var(--ink)] md:px-10 md:py-28">

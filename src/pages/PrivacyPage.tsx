@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
+import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 import { DISPLAY_EMAIL, mailto } from '@/lib/site'
 
@@ -46,21 +47,11 @@ export default function PrivacyPage() {
 
   return (
     <Layout>
-      <section className="bg-[var(--navy)] px-5 pb-14 pt-20 md:px-10 md:pb-16 md:pt-28">
-        <div className="mx-auto max-w-4xl">
-          <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">Legal</p>
-            <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
-              Privacy Policy
-            </h1>
-            <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
-              Plain-language, like everything else here. The short version:
-              your information is used to talk about your project — nothing
-              else.
-            </p>
-          </Fade>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Legal"
+        title="Privacy Policy"
+        lede="Plain-language, like everything else here. The short version: your information is used to talk about your project — nothing else."
+      />
 
       <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
         <div className="mx-auto max-w-4xl">

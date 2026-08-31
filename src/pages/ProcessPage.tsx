@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
+import PageHero from '@/sections/PageHero'
 import Process from '@/sections/Process'
 import Differentiator from '@/sections/Differentiator'
 import Engagement from '@/sections/Engagement'
@@ -14,21 +15,16 @@ export default function ProcessPage() {
 
   return (
     <Layout>
-      <section className="bg-[var(--navy)] px-5 pb-20 pt-20 md:px-10 md:pb-24 md:pt-28">
-        <div className="mx-auto max-w-6xl">
-          <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">Process</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
-              How the work <span className="accent-text">gets done.</span>
-            </h1>
-            <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
-              Seven stages, one accountable designer, and decisions you can
-              see the reasoning behind. You'll always know what's happening,
-              what's next and why.
-            </p>
-          </Fade>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Process"
+        title={
+          <>
+            How the work <span className="accent-text">gets done.</span>
+          </>
+        }
+        lede="Seven stages, one accountable designer, and decisions you can see the reasoning behind. You'll always know what's happening, what's next and why."
+        variant="left"
+      />
       <Process full />
       <Differentiator />
       <section className="bg-[var(--navy-soft)] px-5 py-20 md:px-10 md:py-28">

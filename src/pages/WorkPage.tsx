@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
+import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 import { projects } from '@/data/projects'
 
@@ -13,21 +14,16 @@ export default function WorkPage() {
   return (
     <Layout>
       {/* header */}
-      <section className="bg-[var(--lav)] px-5 pb-20 pt-20 text-[var(--ink)] md:px-10 md:pb-28 md:pt-28">
-        <div className="mx-auto max-w-6xl">
-          <Fade>
-            <p className="eyebrow text-[var(--lav-dim)]">Work — Case studies</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] md:text-7xl">
-              Behind every <span className="accent-text-light">good design</span>{' '}
-              is a clear decision.
-            </h1>
-            <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--lav-dim)] md:text-lg">
-              Brand, UX and website design for real products — each engagement
-              documented from problem to shipped result.
-            </p>
-          </Fade>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Work — Case studies"
+        title={
+          <>
+            Behind every <span className="accent-text-light">good design</span>{' '}
+            is a clear decision.
+          </>
+        }
+        lede="Brand, UX and website design for real products — each engagement documented from problem to shipped result."
+      />
 
       {/* project cards */}
       <section className="bg-[var(--lav)] px-5 pb-24 md:px-10 md:pb-36">

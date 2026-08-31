@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
+import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 
 const notes = [
@@ -44,20 +45,15 @@ export default function InsightsPage() {
 
   return (
     <Layout>
-      <section className="bg-[var(--navy)] px-5 pb-16 pt-20 md:px-10 md:pb-20 md:pt-28">
-        <div className="mx-auto max-w-6xl">
-          <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">Insights</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
-              Notes from <span className="accent-text">20 years of practice.</span>
-            </h1>
-            <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
-              Short, opinionated perspectives on websites, UX and digital
-              products — from real engagements, not content marketing.
-            </p>
-          </Fade>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Insights"
+        title={
+          <>
+            Notes from <span className="accent-text">20 years of practice.</span>
+          </>
+        }
+        lede="Short, opinionated perspectives on websites, UX and digital products — from real engagements, not content marketing."
+      />
 
       <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-2">

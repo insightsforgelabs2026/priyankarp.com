@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
+import Planes from '@/sections/Planes'
 import { Fade } from '@/components/anim'
 import { CONTACT_EMAIL, DISPLAY_EMAIL, mailto } from '@/lib/site'
 
@@ -103,12 +104,15 @@ export default function ContactPage() {
 
   return (
     <Layout>
-      <section className="bg-[var(--navy)] px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-28">
-        <div className="mx-auto max-w-6xl">
+      <section className="relative overflow-hidden bg-[var(--lav)] px-5 pb-20 pt-16 text-[var(--ink)] md:px-10 md:pb-28 md:pt-24">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <Planes accent className="h-full w-full opacity-45 md:opacity-70" />
+        </div>
+        <div className="relative mx-auto max-w-6xl">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             {/* left — intro */}
             <Fade className="lg:col-span-5">
-              <p className="eyebrow text-[var(--paper-faint)]">Contact</p>
+              <p className="eyebrow text-[var(--lav-dim)]">Contact</p>
               <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
                 Have something <span className="accent-text">worth designing?</span>
               </h1>

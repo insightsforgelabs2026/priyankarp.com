@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
+import Planes from '@/sections/Planes'
 
 /**
  * Service architecture (UX-led):
@@ -51,10 +52,13 @@ export default function CoreServices({ preview = false }: { preview?: boolean })
 
   return (
     <section
-      className="bg-[var(--navy)] px-5 py-24 md:px-10 md:py-32"
+      className="relative overflow-hidden bg-[var(--navy)] px-5 py-24 md:px-10 md:py-32"
       aria-labelledby="services-heading"
     >
-      <div className="mx-auto max-w-6xl">
+      <div aria-hidden className="pointer-events-none absolute inset-0 -scale-x-100">
+        <Planes className="h-full w-full opacity-35" />
+      </div>
+      <div className="relative mx-auto max-w-6xl">
         <Fade className={preview ? '' : 'text-center'}>
           <p className="eyebrow text-[var(--paper-faint)]">Core services</p>
           <h2

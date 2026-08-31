@@ -94,6 +94,35 @@
 }
 
 @layer utilities {
+  /* attention: line grows out from under the accent phrase */
+  .draw-line {
+    position: relative;
+    white-space: nowrap;
+  }
+  .draw-line::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -0.08em;
+    height: 3px;
+    width: 100%;
+    background: var(--brand);
+    transform: scaleX(0);
+    transform-origin: left center;
+    animation: draw-x 0.7s cubic-bezier(0.22, 1, 0.36, 1) 1.5s forwards;
+  }
+  @keyframes draw-x {
+    to {
+      transform: scaleX(1);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .draw-line::after {
+      animation: none;
+      transform: scaleX(1);
+    }
+  }
+
   .skip-link {
     position: fixed;
     top: 12px;

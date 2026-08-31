@@ -26,6 +26,21 @@ export default function Hero({ started = true }: { started?: boolean }) {
           { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
           '-=0.65'
         )
+        // stat count-up
+        ref.current?.querySelectorAll<HTMLElement>('.stat-num').forEach((el) => {
+          const target = Number(el.dataset.n || '0')
+          const suffix = el.dataset.suffix || ''
+          const obj = { v: 0 }
+          gsap.to(obj, {
+            v: target,
+            duration: 1.4,
+            delay: 0.9,
+            ease: 'power2.out',
+            onUpdate: () => {
+              el.textContent = `${Math.round(obj.v)}${suffix}`
+            },
+          })
+        })
         gsap.to('.hero-drift', {
           yPercent: -14,
           opacity: 0.25,
@@ -71,7 +86,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
           </span>
           <span className="hero-line mask-line">
             <span>
-              complex things <span className="accent-text">simple.</span>
+              complex things <span className="accent-text draw-line">simple.</span>
             </span>
           </span>
         </h1>
@@ -89,19 +104,21 @@ export default function Hero({ started = true }: { started?: boolean }) {
           </Link>
         </div>
 
-        {/* credibility strip */}
+        {/* credibility strip — numbers count up when they enter view */}
         <dl className="hero-fade mt-20 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3">
           {[
-            ['20', 'years across digital design'],
-            ['10+', 'years — UX / Product Design'],
-            ['10+', 'years — Web Design / Front-end'],
-          ].map(([v, l]) => (
-            <div key={l} className="bg-white px-6 py-7">
-              <dt className="sr-only">{l}</dt>
+            { n: 20, suffix: '', label: 'years across digital design' },
+            { n: 10, suffix: '+', label: 'years — UX / Product Design' },
+            { n: 10, suffix: '+', label: 'years — Web Design / Front-end' },
+          ].map((s) => (
+            <div key={s.label} className="bg-white px-6 py-7">
+              <dt className="sr-only">{s.label}</dt>
               <dd className="text-5xl font-extrabold leading-none tracking-[-0.03em] text-[var(--ink)] md:text-6xl">
-                {v}
+                <span className="stat-num" data-n={s.n} data-suffix={s.suffix}>
+                  0{s.suffix}
+                </span>
               </dd>
-              <dd className="mt-3 text-[13px] font-medium text-[var(--paper-dim)]">{l}</dd>
+              <dd className="mt-3 text-[13px] font-medium text-[var(--paper-dim)]">{s.label}</dd>
             </div>
           ))}
         </dl>

@@ -23,7 +23,8 @@ export default function CaseStudy() {
       <section
         className={`${project.theme.card} relative overflow-hidden px-5 pb-16 pt-20 md:px-10 md:pb-24 md:pt-28`}
       >
-        <div className="mx-auto max-w-6xl">
+        <div aria-hidden className="dot-grid pointer-events-none absolute inset-0 opacity-70 [mask-image:radial-gradient(ellipse_70%_80%_at_70%_20%,black_20%,transparent_75%)]" />
+        <div className="relative mx-auto max-w-6xl">
           <Fade>
             <div className="flex flex-wrap items-center justify-between gap-4">
               <Link
