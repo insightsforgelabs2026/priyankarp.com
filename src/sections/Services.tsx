@@ -1,85 +1,125 @@
-import { MaskText, Fade } from '@/components/anim'
+import { useState } from 'react'
+import { Fade } from '@/components/anim'
 
 const services = [
   {
-    n: '001',
-    name: 'UX Audit & Research',
-    desc: 'Heuristic evaluation, usability testing, journey mapping — finding where your product quietly loses people.',
-    tags: 'Audits / Testing / Insights',
+    n: '01',
+    title: 'UX Audit & Research',
+    sub: 'Finding where products quietly lose people',
+    desc: 'Heuristic evaluation, usability testing, journey mapping and workflow analysis. The studio uncovers friction across multi-step flows so design decisions start from evidence, not opinion.',
+    tags: ['Heuristic audits', 'Usability testing', 'Journey mapping'],
   },
   {
-    n: '002',
-    name: 'Product UX Design',
-    desc: 'End-to-end flows from first wireframe to high-fidelity UI. Screens that engineers can build and users instantly get.',
-    tags: 'Flows / Wireframes / UI',
+    n: '02',
+    title: 'Product UX Design',
+    sub: 'End-to-end experience design',
+    desc: 'From first wireframe to high-fidelity UI — flows, screens and states that engineers can build and users instantly understand. Complex, data-dense interfaces made to feel obvious.',
+    tags: ['User flows', 'Wireframes', 'High-fidelity UI'],
   },
   {
-    n: '003',
-    name: 'Design Systems',
-    desc: 'Tokens, components and documentation that keep growing teams shipping consistently at speed.',
-    tags: 'Tokens / Components / Docs',
+    n: '03',
+    title: 'Design Systems',
+    sub: 'Consistency that scales with your team',
+    desc: 'Reusable components, tokens and documentation that keep growing product teams shipping consistently — and cut design-to-development time on every release after.',
+    tags: ['UI components', 'Design tokens', 'Documentation'],
   },
   {
-    n: '004',
-    name: 'Interaction & Prototyping',
-    desc: 'Motion, micro-interactions and realistic prototypes that de-risk decisions before a line of code ships.',
-    tags: 'Motion / Prototypes',
+    n: '04',
+    title: 'Interaction & Prototyping',
+    sub: 'De-risk decisions before code ships',
+    desc: 'Motion, micro-interactions and realistic prototypes that let stakeholders and users experience the product early — so the big calls get made before engineering invests.',
+    tags: ['Motion design', 'Micro-interactions', 'Prototypes'],
   },
   {
-    n: '005',
-    name: 'UX Strategy',
-    desc: 'Product framing, roadmaps and success metrics — senior UX thinking embedded with your team.',
-    tags: 'Vision / Roadmap / Metrics',
+    n: '05',
+    title: 'UX Strategy',
+    sub: 'Senior thinking, embedded with your team',
+    desc: 'Product framing, roadmaps and success metrics. Twenty years of pattern recognition applied to your hardest product decisions — as an ongoing partner, not a one-off deck.',
+    tags: ['Product vision', 'Roadmapping', 'UX metrics'],
   },
 ]
 
 export default function Services() {
+  const [open, setOpen] = useState(0)
+
   return (
-    <section id="services" className="px-5 py-24 md:px-10 md:py-36">
-      <div className="mb-14 flex items-end justify-between">
-        <MaskText
-          className="font-display text-[11vw] md:text-[6.5vw]"
-          lines={[
-            <span key="s">
-              What we <span className="text-[var(--signal)]">do</span>
-            </span>,
-          ]}
-        />
-        <p className="mb-2 hidden font-mono2 text-[11px] text-[var(--paper-dim)] md:block">
-          Services — UX focused
-        </p>
-      </div>
+    <section id="services" className="bg-[var(--navy)] px-5 py-24 md:px-10 md:py-36">
+      <div className="mx-auto max-w-6xl">
+        <Fade className="text-center">
+          <h2 className="text-4xl font-extralight tracking-[-0.01em] text-white md:text-6xl">
+            Core services at <span className="grad-text font-light">PRP®</span>
+          </h2>
+          <p className="mx-auto mt-5 max-w-xl text-sm font-light leading-relaxed text-[var(--paper-dim)] md:text-base">
+            UX-only by choice — deep instead of wide. Websites, brand and more
+            unlock as the studio grows.
+          </p>
+        </Fade>
 
-      <div>
-        {services.map((s, i) => (
-          <Fade key={s.n} delay={i * 0.05}>
-            <div
-              data-cursor="More"
-              className="group grid grid-cols-12 items-baseline gap-3 border-t border-[var(--line)] py-7 transition-colors duration-300 hover:bg-[var(--ink-soft)] md:py-9"
-            >
-              <span className="col-span-2 font-mono2 text-[11px] text-[var(--signal)] md:col-span-1">
-                /{s.n}
-              </span>
-              <h3 className="col-span-10 font-display text-3xl uppercase leading-none transition-transform duration-300 group-hover:translate-x-2 md:col-span-4 md:text-5xl">
-                {s.name}
-              </h3>
-              <p className="col-span-10 col-start-3 mt-2 max-w-md text-sm font-light leading-relaxed text-[var(--paper-dim)] md:col-span-5 md:col-start-6 md:mt-0 md:text-base">
-                {s.desc}
-              </p>
-              <span className="col-span-10 col-start-3 mt-2 font-mono2 text-[10px] text-[var(--paper-dim)] md:col-span-2 md:col-start-11 md:mt-0 md:text-right">
-                {s.tags}
-              </span>
-            </div>
-          </Fade>
-        ))}
-        <div className="border-t border-[var(--line)]" />
+        <Fade delay={0.1} className="mt-16">
+          <div>
+            {services.map((s, i) => {
+              const isOpen = open === i
+              return (
+                <div key={s.n} className="border-t border-[var(--line)] last:border-b">
+                  <button
+                    onClick={() => setOpen(isOpen ? -1 : i)}
+                    data-cursor={isOpen ? 'Close' : 'Open'}
+                    className="flex w-full items-center justify-between gap-6 py-7 text-left md:py-9"
+                  >
+                    <div className="flex items-baseline gap-5 md:gap-10">
+                      <span className="grad-text font-mono2 text-xs">{s.n}</span>
+                      <div>
+                        <h3
+                          className={`text-2xl font-light tracking-[-0.01em] transition-colors md:text-4xl ${
+                            isOpen ? 'grad-text' : 'text-white'
+                          }`}
+                        >
+                          {s.title}
+                        </h3>
+                        <p className="mt-1 text-xs font-light text-[var(--paper-dim)] md:text-sm">
+                          {s.sub}
+                        </p>
+                      </div>
+                    </div>
+                    <span
+                      className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border text-lg font-extralight transition-all duration-300 ${
+                        isOpen
+                          ? 'rotate-45 border-[var(--violet)] text-[var(--violet)]'
+                          : 'border-[var(--line)] text-[var(--paper-dim)]'
+                      }`}
+                      aria-hidden
+                    >
+                      +
+                    </span>
+                  </button>
+                  <div
+                    className="grid transition-[grid-template-rows] duration-500 ease-out"
+                    style={{ gridTemplateRows: isOpen ? '1fr' : '0fr' }}
+                  >
+                    <div className="overflow-hidden">
+                      <div className="grid grid-cols-1 gap-6 pb-9 pl-9 md:grid-cols-2 md:pl-24">
+                        <p className="max-w-md text-sm font-light leading-relaxed text-[var(--paper-dim)] md:text-base">
+                          {s.desc}
+                        </p>
+                        <div className="flex flex-wrap content-start gap-2">
+                          {s.tags.map((t) => (
+                            <span
+                              key={t}
+                              className="rounded-full border border-[var(--line)] px-3.5 py-1.5 font-mono2 text-[10px] uppercase tracking-[0.1em] text-[var(--paper-dim)]"
+                            >
+                              {t}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        </Fade>
       </div>
-
-      <Fade delay={0.1}>
-        <p className="mt-10 font-mono2 text-[10px] leading-relaxed text-[var(--paper-dim)] md:text-xs">
-          + Websites, brand & more — new services unlocking soon. Right now, the studio is UX-only by choice.
-        </p>
-      </Fade>
     </section>
   )
 }

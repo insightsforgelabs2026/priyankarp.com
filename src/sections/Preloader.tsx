@@ -35,20 +35,23 @@ export default function Preloader({ onDone }: { onDone: () => void }) {
   return (
     <div
       ref={ref}
-      className="fixed inset-0 z-[100] flex flex-col justify-between bg-[var(--ink)] px-5 py-6 md:px-10 md:py-8"
+      className="cosmos fixed inset-0 z-[100] flex flex-col justify-between px-5 py-6 md:px-10 md:py-8"
     >
       <div className="flex justify-between font-mono2 text-[10px] text-[var(--paper-dim)] md:text-xs">
         <span>PRP® Design Studio</span>
         <span>Independent UX Agency — 2026</span>
       </div>
       <div className="flex items-end justify-between gap-6">
-        <img src="/logo-white.png" alt="PRP" className="h-[26vw] w-auto md:h-[16vw]" />
+        <img src="/logo-white.png" alt="PRP" className="h-[24vw] w-auto opacity-95 md:h-[15vw]" />
         <span ref={numRef} className="font-mono2 text-sm text-[var(--paper-dim)] md:text-base">
           000%
         </span>
       </div>
       <div className="h-px w-full bg-[var(--line)]">
-        <div ref={barRef} className="h-px origin-left scale-x-0 bg-[var(--signal)]" />
+        <div
+          ref={barRef}
+          className="h-px origin-left scale-x-0 bg-gradient-to-r from-[var(--blue)] to-[var(--violet)]"
+        />
       </div>
     </div>
   )

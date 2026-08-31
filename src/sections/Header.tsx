@@ -1,15 +1,16 @@
 import { scrollToId } from '@/lib/scroll'
 
 const links = [
-  { label: 'Work', hash: '#work' },
-  { label: 'Studio', hash: '#about' },
   { label: 'Services', hash: '#services' },
+  { label: 'Work', hash: '#work' },
+  { label: 'Studio', hash: '#studio' },
+  { label: 'Why PRP', hash: '#why' },
   { label: 'Contact', hash: '#contact' },
 ]
 
 export default function Header() {
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-[var(--light-line)] bg-white/95 backdrop-blur-sm">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-[var(--line)] bg-[rgba(5,7,15,0.72)] backdrop-blur-md">
       <div className="flex items-center justify-between px-5 py-3.5 md:px-10">
         <a
           href="#top"
@@ -20,15 +21,15 @@ export default function Header() {
           }}
           className="flex items-center gap-3"
         >
-          <img src="/logo-blue.png" alt="PRP Design Studio" className="h-8 w-auto md:h-9" />
-          <span className="hidden font-mono2 text-[10px] leading-tight text-[var(--ink)] sm:block">
+          <img src="/logo-white.png" alt="PRP Design Studio" className="h-8 w-auto md:h-9" />
+          <span className="hidden font-mono2 text-[10px] leading-tight text-white sm:block">
             PRP®
             <br />
-            <span className="text-[var(--light-dim)]">Design Studio</span>
+            <span className="text-[var(--paper-dim)]">Design Studio</span>
           </span>
         </a>
         <nav className="hidden items-center gap-8 md:flex">
-          {links.map((l, i) => (
+          {links.map((l) => (
             <a
               key={l.hash}
               href={l.hash}
@@ -36,20 +37,20 @@ export default function Header() {
                 e.preventDefault()
                 scrollToId(l.hash)
               }}
-              className="group font-mono2 text-[11px] text-[var(--ink)]"
+              className="text-sm font-light text-[var(--paper-dim)] transition-colors hover:text-white"
             >
-              <span className="mr-1 text-[var(--signal)]">0{i + 1}</span>
-              <span className="underline-offset-4 group-hover:underline">{l.label}</span>
+              {l.label}
             </a>
           ))}
         </nav>
-        <button
-          onClick={() => scrollToId('#contact')}
-          className="flex items-center gap-2 font-mono2 text-[11px] text-[var(--ink)]"
+        <a
+          href={`mailto:hello@priyankarp.com?subject=Project enquiry`}
+          data-cursor="Send"
+          className="btn-pill !py-2.5 !text-[13px]"
         >
-          <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-[var(--signal)]" />
-          Open for projects
-        </button>
+          Send Enquiry
+          <span aria-hidden>→</span>
+        </a>
       </div>
     </header>
   )

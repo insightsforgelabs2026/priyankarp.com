@@ -1,4 +1,5 @@
-import { MaskText, Fade } from '@/components/anim'
+import { Fade } from '@/components/anim'
+import Marquee from '@/sections/Marquee'
 
 const steps = [
   {
@@ -23,38 +24,59 @@ const steps = [
   },
 ]
 
+const tools = [
+  'Figma',
+  'FigJam',
+  'Maze',
+  'Framer',
+  'Principle',
+  'Notion',
+  'Storybook',
+  'Miro',
+]
+
 export default function Process() {
   return (
-    <section className="px-5 py-24 md:px-10 md:py-36">
-      <div className="mb-14 flex items-end justify-between">
-        <MaskText
-          className="font-display text-[11vw] md:text-[6.5vw]"
-          lines={[
-            <span key="p">
-              How we <span className="text-outline">work</span>
-            </span>,
-          ]}
-        />
-        <p className="mb-2 hidden font-mono2 text-[11px] text-[var(--paper-dim)] md:block">
-          Process — 20 years, distilled
-        </p>
-      </div>
+    <section className="bg-[var(--navy)] px-5 py-24 md:px-10 md:py-36">
+      <div className="mx-auto max-w-6xl">
+        <Fade className="text-center">
+          <h2 className="text-4xl font-extralight tracking-[-0.01em] text-white md:text-6xl">
+            How we <span className="grad-text font-light">work</span>
+          </h2>
+          <p className="mx-auto mt-5 max-w-lg text-sm font-light leading-relaxed text-[var(--paper-dim)] md:text-base">
+            Twenty years of practice, distilled into four moves.
+          </p>
+        </Fade>
 
-      <div className="grid grid-cols-1 gap-px bg-[var(--line)] md:grid-cols-4">
-        {steps.map((s, i) => (
-          <Fade key={s.n} delay={i * 0.08} className="bg-[var(--ink)]">
-            <div className="flex h-full flex-col justify-between gap-10 p-6 md:p-8">
-              <span className="font-display text-6xl text-outline md:text-7xl">{s.n}</span>
-              <div>
-                <h3 className="font-display text-2xl uppercase md:text-3xl">{s.name}</h3>
-                <p className="mt-3 text-sm font-light leading-relaxed text-[var(--paper-dim)]">
-                  {s.desc}
-                </p>
+        <div className="mt-16 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] md:grid-cols-4">
+          {steps.map((s, i) => (
+            <Fade key={s.n} delay={i * 0.08} className="bg-[var(--navy)]">
+              <div className="flex h-full flex-col justify-between gap-12 p-7 md:p-8">
+                <span className="grad-text font-mono2 text-sm">{s.n}</span>
+                <div>
+                  <h3 className="text-2xl font-light text-white">{s.name}</h3>
+                  <p className="mt-3 text-sm font-light leading-relaxed text-[var(--paper-dim)]">
+                    {s.desc}
+                  </p>
+                </div>
               </div>
-            </div>
-          </Fade>
-        ))}
+            </Fade>
+          ))}
+        </div>
+
+        <Fade delay={0.1} className="mt-20">
+          <p className="text-center font-mono2 text-[10px] uppercase tracking-[0.14em] text-[var(--paper-dim)]">
+            Modern UX tools used across the workflow
+          </p>
+        </Fade>
       </div>
+      <Fade delay={0.15} className="mt-8">
+        <Marquee
+          items={tools}
+          duration={26}
+          className="border-y border-[var(--line)] py-5 font-mono2 text-sm uppercase tracking-[0.12em] text-[var(--paper-dim)]"
+        />
+      </Fade>
     </section>
   )
 }

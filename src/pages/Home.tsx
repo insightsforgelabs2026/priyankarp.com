@@ -6,10 +6,10 @@ import Preloader from '@/sections/Preloader'
 import Header from '@/sections/Header'
 import Hero from '@/sections/Hero'
 import Marquee from '@/sections/Marquee'
-import About from '@/sections/About'
-import Work from '@/sections/Work'
+import Studio from '@/sections/Studio'
 import Services from '@/sections/Services'
-import Kinetic from '@/sections/Kinetic'
+import Work from '@/sections/Work'
+import Why from '@/sections/Why'
 import Process from '@/sections/Process'
 import Footer from '@/sections/Footer'
 
@@ -25,7 +25,7 @@ export default function Home() {
   }, [])
 
   return (
-    <div className="bg-[var(--ink)] text-[var(--paper)]">
+    <div className="bg-[var(--navy)] text-[var(--paper)]">
       <Cursor />
       {!loaded && <Preloader onDone={handleDone} />}
       <Header />
@@ -40,20 +40,14 @@ export default function Home() {
             'Interaction Design',
             'Prototyping',
           ]}
-          className="font-display text-2xl uppercase md:text-4xl"
-          duration={36}
+          className="border-y border-[var(--line)] bg-[var(--navy)] py-4 font-mono2 text-xs uppercase tracking-[0.16em] text-[var(--paper-dim)]"
+          duration={34}
         />
-        <About />
-        <Work />
+        <Studio />
         <Services />
-        <Kinetic />
+        <Work />
+        <Why />
         <Process />
-        <Marquee
-          items={['DawnPulse', 'FrameworkFirst', 'Your product next?']}
-          className="font-mono2 text-xs text-[var(--paper-dim)]"
-          duration={24}
-          reverse
-        />
         <Footer />
       </main>
     </div>

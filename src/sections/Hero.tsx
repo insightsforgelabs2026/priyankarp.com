@@ -1,5 +1,14 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
+import Stars from '@/sections/Cosmos'
+import { scrollToId } from '@/lib/scroll'
+
+const stats = [
+  { value: '20+', label: 'Years of UX practice' },
+  { value: '40+', label: 'Products shipped' },
+  { value: '02', label: 'Clients engaged now' },
+  { value: '01', label: 'Senior designer, always' },
+]
 
 export default function Hero({ started }: { started: boolean }) {
   const ref = useRef<HTMLElement>(null)
@@ -12,67 +21,72 @@ export default function Hero({ started }: { started: boolean }) {
         y: 0,
         duration: 1.3,
         ease: 'power4.out',
-        stagger: 0.12,
+        stagger: 0.14,
       }).fromTo(
-        '.hero-meta',
-        { opacity: 0, y: 18 },
-        { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
-        '-=0.7'
+        '.hero-fade',
+        { opacity: 0, y: 22 },
+        { opacity: 1, y: 0, duration: 1, ease: 'power3.out', stagger: 0.09 },
+        '-=0.75'
       )
     }, ref)
     return () => ctx.revert()
   }, [started])
 
   return (
-    <section
-      ref={ref}
-      id="top"
-      className="relative flex min-h-svh flex-col justify-between px-5 pb-6 pt-28 md:px-10 md:pt-36"
-    >
-      {/* meta row */}
-      <div className="flex items-start justify-between font-mono2 text-[10px] text-[var(--paper-dim)] md:text-xs">
-        <p className="hero-meta opacity-0">
-          Independent UX design studio
-          <br />
-          One senior designer. Zero handoffs.
-        </p>
-        <p className="hero-meta text-right opacity-0">
-          20 years of craft
-          <br />
-          Est. 2006 — Present
-        </p>
-      </div>
+    <section ref={ref} id="top" className="cosmos relative overflow-hidden">
+      <Stars count={70} />
+      <div className="planet" aria-hidden />
 
-      {/* giant statement */}
-      <div className="select-none">
-        <h1 className="font-display text-[13vw] leading-[0.86] tracking-[-0.01em] md:text-[11vw]">
-          <span className="hero-line mask-line">
-            <span className="flex items-center gap-[2vw]">
-              <img src="/logo-blue.png" alt="" className="h-[10vw] w-auto md:h-[8vw]" />
-              <span>Design that</span>
-            </span>
-          </span>
-          <span className="hero-line mask-line">
-            <span className="text-outline">works as hard</span>
-          </span>
+      <div className="relative z-10 flex min-h-svh flex-col items-center justify-center px-5 pb-40 pt-32 text-center md:pb-48">
+        <span className="hero-fade mb-8 inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[rgba(226,230,246,0.04)] px-4 py-1.5 font-mono2 text-[10px] uppercase tracking-[0.14em] text-[var(--paper-dim)] opacity-0 md:text-[11px]">
+          <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-[var(--violet)]" />
+          Independent UX Design Studio
+        </span>
+
+        <h1 className="max-w-5xl text-[11.5vw] font-extralight leading-[1.04] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl lg:text-[84px]">
           <span className="hero-line mask-line">
             <span>
-              as you <span className="text-[var(--signal)]">do.</span>
+              Enterprise-grade <span className="grad-text font-light">UX,</span>
             </span>
           </span>
+          <span className="hero-line mask-line">
+            <span>designed by one senior hand.</span>
+          </span>
         </h1>
+
+        <p className="hero-fade mt-8 max-w-xl text-base font-light leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
+          Twenty years of design craft, focused on one thing: making complex
+          products feel simple. No juniors, no handoffs — just senior UX that
+          ships.
+        </p>
+
+        <div className="hero-fade mt-10 flex flex-col items-center gap-4 opacity-0 sm:flex-row">
+          <a href="mailto:hello@priyankarp.com?subject=UX consultation" data-cursor="Book" className="btn-pill">
+            Schedule a UX consultation <span aria-hidden>→</span>
+          </a>
+          <button
+            onClick={() => scrollToId('#work')}
+            className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-6 py-3 text-sm font-light text-[var(--paper)] transition-colors hover:border-[var(--violet)] hover:text-white"
+          >
+            See client work
+          </button>
+        </div>
       </div>
 
-      {/* bottom row */}
-      <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-        <p className="hero-meta max-w-md text-base font-light leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-          PRP® is an independent design studio for UX. Twenty years of agency
-          and product experience, working directly with founders and product
-          teams — no account managers, no juniors, no handoffs.
-        </p>
-        <div className="hero-meta flex items-center gap-3 font-mono2 text-[10px] text-[var(--paper-dim)] opacity-0 md:text-xs">
-          <span>Scroll to explore</span>
-          <span className="inline-block animate-bounce">↓</span>
+      {/* stats strip */}
+      <div className="relative z-10 border-t border-[var(--line)] bg-[rgba(5,7,15,0.55)] backdrop-blur-sm">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 md:grid-cols-4">
+          {stats.map((s, i) => (
+            <div
+              key={i}
+              className="hero-fade flex flex-col items-center gap-1 border-r border-[var(--line)] px-4 py-7 opacity-0 last:border-r-0 md:py-9 [&:nth-child(2)]:border-r-0 md:[&:nth-child(2)]:border-r"
+            >
+              <span className="grad-text text-3xl font-light md:text-4xl">{s.value}</span>
+              <span className="font-mono2 text-[9px] uppercase tracking-[0.12em] text-[var(--paper-dim)] md:text-[10px]">
+                {s.label}
+              </span>
+            </div>
+          ))}
         </div>
       </div>
     </section>
