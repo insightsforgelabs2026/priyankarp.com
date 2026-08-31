@@ -51,7 +51,7 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-3">
           <Link to="/contact" className="btn-pill !px-5 !py-2.5 !text-[13px] uppercase tracking-[0.06em]">
-            Start a Project
+            Send Enquiry
           </Link>
           <button
             className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
