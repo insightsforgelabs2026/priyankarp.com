@@ -28,7 +28,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
     <section ref={ref} className="relative overflow-hidden bg-[var(--navy)]">
       <div className="relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
-          Independent Website & UX Design Studio
+          Independent UX & Website Design Studio
         </p>
         <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
           <span className="hero-line mask-line">

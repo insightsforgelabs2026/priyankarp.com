@@ -2,7 +2,8 @@ import Layout from '@/sections/Layout'
 import Hero from '@/sections/Hero'
 import WorkTeaser from '@/sections/WorkTeaser'
 import Why from '@/sections/Why'
-import Services from '@/sections/Services'
+import CoreServices from '@/sections/CoreServices'
+import UxAi from '@/sections/UxAi'
 import Differentiator from '@/sections/Differentiator'
 import Process from '@/sections/Process'
 import ClientFit from '@/sections/ClientFit'
@@ -16,8 +17,10 @@ export default function Home() {
       <WorkTeaser />
       {/* Why Priyankar */}
       <Why />
-      {/* Capabilities */}
-      <Services preview />
+      {/* Core services — UX-led */}
+      <CoreServices preview />
+      {/* UX for AI */}
+      <UxAi />
       {/* Design + Implementation */}
       <Differentiator />
       {/* Process */}

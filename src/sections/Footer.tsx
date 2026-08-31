@@ -13,10 +13,10 @@ const sitemap = [
 ]
 
 const serviceLinks = [
+  'UX Design',
+  'UI Design',
   'Websites',
   'Digital Products',
-  'UX',
-  'UI',
   'Design Systems',
   'Design Engineering',
 ]

@@ -2,7 +2,9 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
-import Services from '@/sections/Services'
+import CoreServices from '@/sections/CoreServices'
+import UxAi from '@/sections/UxAi'
+import Industries from '@/sections/Industries'
 import Engagement from '@/sections/Engagement'
 import { Fade } from '@/components/anim'
 
@@ -18,13 +20,14 @@ export default function ServicesPage() {
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">Services</p>
             <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
-              Websites and digital products,{' '}
-              <span className="accent-text">designed end to end.</span>
+              UX design first.{' '}
+              <span className="accent-text">Everything else follows.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
-              Two primary offerings, delivered through four capabilities —
-              UX, UI, design systems and design engineering. Every engagement
-              is personal, from first workshop to shipped product.
+              User experience is the core discipline — research, structure and
+              flows — delivered through UI design, websites, digital products,
+              design systems and design engineering. Every engagement is
+              personal, from first workshop to shipped product.
             </p>
             <div className="mt-10">
               <Link to="/contact" className="btn-pill">
@@ -34,7 +37,9 @@ export default function ServicesPage() {
           </Fade>
         </div>
       </section>
-      <Services />
+      <CoreServices />
+      <UxAi />
+      <Industries />
       <Engagement />
     </Layout>
   )
