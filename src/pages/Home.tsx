@@ -7,6 +7,7 @@ import UxAi from '@/sections/UxAi'
 import Differentiator from '@/sections/Differentiator'
 import Process from '@/sections/Process'
 import ClientFit from '@/sections/ClientFit'
+import FaqTeaser from '@/sections/FaqTeaser'
 
 export default function Home() {
   return (
@@ -27,6 +28,8 @@ export default function Home() {
       <Process />
       {/* Client Fit */}
       <ClientFit />
+      {/* FAQ */}
+      <FaqTeaser />
     </Layout>
   )
 }
