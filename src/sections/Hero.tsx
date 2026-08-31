@@ -30,18 +30,16 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
           Independent Website & UX Design Studio
         </p>
-        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold leading-[1.08] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl">
+        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
           <span className="hero-line mask-line">
-            <span>I design websites and digital</span>
+            <span>I design websites and</span>
+          </span>
+          <span className="hero-line mask-line">
+            <span>digital products that make</span>
           </span>
           <span className="hero-line mask-line">
             <span>
-              products that make complex
-            </span>
-          </span>
-          <span className="hero-line mask-line">
-            <span>
-              things <span className="accent-text">simple.</span>
+              complex things <span className="accent-text">simple.</span>
             </span>
           </span>
         </h1>
@@ -66,9 +64,9 @@ export default function Hero({ started = true }: { started?: boolean }) {
             ['10+', 'years — UX / Product Design'],
             ['10+', 'years — Web Design / Front-end'],
           ].map(([v, l]) => (
-            <div key={l} className="bg-[rgba(11,11,16,0.7)] px-6 py-6">
+            <div key={l} className="bg-white px-6 py-6">
               <dt className="sr-only">{l}</dt>
-              <dd className="text-3xl font-extrabold text-white">{v}</dd>
+              <dd className="text-3xl font-extrabold text-[var(--ink)]">{v}</dd>
               <dd className="mt-1 text-[13px] font-medium text-[var(--paper-dim)]">{l}</dd>
             </div>
           ))}

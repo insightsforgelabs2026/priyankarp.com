@@ -35,12 +35,12 @@ export default function Footer() {
   }
 
   return (
-    <footer className="bg-[var(--navy)]">
-      {/* CTA block */}
-      <div className="border-t border-[var(--line)] px-5 py-24 text-center md:px-10 md:py-32">
+    <footer>
+      {/* CTA block — light */}
+      <div className="border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 text-center md:px-10 md:py-32">
         <Fade>
           <p className="eyebrow text-[var(--paper-faint)]">Start a project</p>
-          <h2 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] tracking-[-0.015em] text-white md:text-6xl">
+          <h2 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
             Have something <span className="accent-text">worth designing?</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)]">
@@ -64,24 +64,24 @@ export default function Footer() {
         </Fade>
       </div>
 
-      {/* Link grid */}
-      <div className="border-t border-[var(--line)]">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-4 md:px-10">
+      {/* Link grid — dark navy */}
+      <div className="bg-[var(--bg-inverse)] text-[var(--on-dark)]">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 py-16 sm:grid-cols-2 md:grid-cols-4 md:px-10">
           <div>
             <span className="flex items-center gap-3">
               <img src="/logo-white.png" alt="" className="h-7 w-auto" />
-              <span className="text-[12px] font-bold uppercase tracking-[0.12em] text-white">
+              <span className="text-[12px] font-extrabold uppercase tracking-[0.14em] text-[var(--on-dark)]">
                 Priyankar P
               </span>
             </span>
-            <p className="mt-4 text-[13px] font-normal leading-relaxed text-[var(--paper-dim)]">
+            <p className="mt-4 text-[13px] font-normal leading-relaxed text-[var(--on-dark-dim)]">
               Independent website & UX design studio. One senior designer,
               twenty years of experience, end-to-end accountability.
             </p>
           </div>
           <nav aria-label="Footer">
-            <p className="eyebrow text-[var(--paper-faint)]">Studio</p>
-            <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--paper-dim)]">
+            <p className="eyebrow text-[var(--on-dark-faint)]">Studio</p>
+            <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--on-dark-dim)]">
               {sitemap.map((l) => (
                 <li key={l.to}>
                   <Link to={l.to} className="transition-colors hover:text-white">
@@ -92,8 +92,8 @@ export default function Footer() {
             </ul>
           </nav>
           <div>
-            <p className="eyebrow text-[var(--paper-faint)]">Services</p>
-            <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--paper-dim)]">
+            <p className="eyebrow text-[var(--on-dark-faint)]">Services</p>
+            <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--on-dark-dim)]">
               {serviceLinks.map((s) => (
                 <li key={s}>
                   <Link to="/services" className="transition-colors hover:text-white">
@@ -104,8 +104,8 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <p className="eyebrow text-[var(--paper-faint)]">Contact</p>
-            <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--paper-dim)]">
+            <p className="eyebrow text-[var(--on-dark-faint)]">Contact</p>
+            <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--on-dark-dim)]">
               <li>
                 <a href={mailto()} className="transition-colors hover:text-white">
                   {DISPLAY_EMAIL}
@@ -123,7 +123,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-[var(--line)] px-5 py-5 text-center text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--paper-faint)] md:px-10">
+        <div className="border-t border-[var(--on-dark-line)] px-5 py-5 text-center text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] md:px-10">
           © 2026 Priyankar P — Website & UX Design Studio
         </div>
       </div>

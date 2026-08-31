@@ -139,7 +139,7 @@ export default function CaseStudy() {
               <Fade key={a.title} delay={i * 0.08} className="bg-[var(--navy)]">
                 <div className="h-full p-7 md:p-8">
                   <span className="text-[var(--paper-faint)] text-[12px] font-extrabold">0{i + 1}</span>
-                  <h3 className="mt-4 text-xl font-bold text-white">{a.title}</h3>
+                  <h3 className="mt-4 text-xl font-bold text-[var(--ink)]">{a.title}</h3>
                   <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                     {a.desc}
                   </p>

@@ -18,7 +18,7 @@ export default function ProcessPage() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">Process</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
+            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
               How the work <span className="accent-text">gets done.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
@@ -35,7 +35,7 @@ export default function ProcessPage() {
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 md:grid-cols-2">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">What you can expect</p>
-            <h2 className="mt-5 text-3xl font-bold tracking-[-0.01em] text-white md:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
               No black box. No surprises.
             </h2>
           </Fade>
@@ -48,7 +48,7 @@ export default function ProcessPage() {
                 ['Honest scope', 'If something is out of scope or a bad idea, you’ll hear it early — not in an invoice.'],
               ].map(([t, d]) => (
                 <li key={t} className="border-t border-[var(--line)] pt-5">
-                  <h3 className="text-lg font-bold text-white">{t}</h3>
+                  <h3 className="text-lg font-bold text-[var(--ink)]">{t}</h3>
                   <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                     {d}
                   </p>

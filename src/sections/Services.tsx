@@ -56,7 +56,7 @@ export default function Services({ preview = false }: { preview?: boolean }) {
           <p className="eyebrow text-[var(--paper-faint)]">Services</p>
           <h2
             id="services-heading"
-            className="mt-5 text-4xl font-bold tracking-[-0.015em] text-white md:text-6xl"
+            className="mt-5 text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
           >
             {preview ? (
               <>What you can hire me for.</>
@@ -82,7 +82,7 @@ export default function Services({ preview = false }: { preview?: boolean }) {
             <Fade key={s.n} delay={i * 0.08}>
               <div className="glass-card flex h-full flex-col rounded-2xl p-7 transition-colors duration-300 hover:border-[var(--border-strong)] md:p-9">
                 <div className="flex items-baseline justify-between gap-4">
-                  <h3 className="text-3xl font-bold tracking-[-0.01em] text-white md:text-4xl">
+                  <h3 className="text-3xl font-bold tracking-[-0.01em] text-[var(--ink)] md:text-4xl">
                     {s.title}
                   </h3>
                   <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--paper-faint)]">
@@ -116,7 +116,7 @@ export default function Services({ preview = false }: { preview?: boolean }) {
           {caps.map((c, i) => (
             <Fade key={c.title} delay={i * 0.05} className="bg-[var(--navy)]">
               <div className="flex h-full flex-col gap-3 p-7">
-                <h3 className="text-xl font-bold text-white">{c.title}</h3>
+                <h3 className="text-xl font-bold text-[var(--ink)]">{c.title}</h3>
                 <p className="text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                   {c.desc}
                 </p>

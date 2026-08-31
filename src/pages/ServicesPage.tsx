@@ -17,7 +17,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">Services</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
+            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
               Websites and digital products,{' '}
               <span className="accent-text">designed end to end.</span>
             </h1>

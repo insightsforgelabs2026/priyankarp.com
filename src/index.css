@@ -8,25 +8,26 @@
        Blue communicates action + interaction + emphasis only. */
     --brand: #1717e8;
     --brand-hover: #1212b8;
-    --brand-subtle: rgba(23, 23, 232, 0.12);
+    --brand-subtle: rgba(23, 23, 232, 0.08);
 
-    --text-primary: #f5f5f2; /* on dark */
-    --text-secondary: rgba(240, 240, 236, 0.66);
-    --text-muted: rgba(240, 240, 236, 0.45);
+    /* Light-first: white surfaces, deep navy ink */
+    --text-primary: #101018;
+    --text-secondary: rgba(16, 16, 24, 0.68);
+    --text-muted: rgba(16, 16, 24, 0.48);
 
-    --bg-primary: #0b0b10;
-    --bg-secondary: #111118;
-    --bg-inverse: #f2f2ef; /* light sections */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f1;
+    --bg-inverse: #101024; /* dark navy — footer / contrast sections */
 
-    --surface: rgba(240, 240, 236, 0.03);
-    --border: rgba(240, 240, 236, 0.14);
-    --border-strong: rgba(240, 240, 236, 0.32);
+    --surface: rgba(16, 16, 24, 0.03);
+    --border: rgba(16, 16, 24, 0.12);
+    --border-strong: rgba(16, 16, 24, 0.3);
 
-    --focus: #4d4df5;
-    --success: #2fbf71;
-    --error: #ff9d9d;
+    --focus: #1717e8;
+    --success: #1e8f56;
+    --error: #c81e1e;
 
-    /* ── Aliases (light-section + legacy) ────────────────── */
+    /* ── Aliases (legacy names, light-first values) ──────── */
     --navy: var(--bg-primary);
     --navy-soft: var(--bg-secondary);
     --paper: var(--text-primary);
@@ -34,12 +35,16 @@
     --paper-faint: var(--text-muted);
     --blue: var(--brand);
     --blue-ink: var(--brand-hover);
-    --blue-soft: var(--focus);
-    --lav: var(--bg-inverse);
+    --blue-soft: var(--brand);
+    --lav: var(--bg-secondary);
     --lav-dim: rgba(17, 17, 24, 0.64);
     --line: var(--border);
     --light-line: rgba(17, 17, 24, 0.12);
-    --ink: #111118;
+    --ink: #101018;
+    --on-dark: #f5f5f2;
+    --on-dark-dim: rgba(240, 240, 236, 0.66);
+    --on-dark-faint: rgba(240, 240, 236, 0.45);
+    --on-dark-line: rgba(240, 240, 236, 0.16);
   }
 
   html.lenis,
@@ -51,8 +56,8 @@
   }
 
   body {
-    background: var(--navy);
-    color: var(--paper);
+    background: var(--bg-primary);
+    color: var(--text-primary);
     font-family: 'Manrope', sans-serif;
     -webkit-font-smoothing: antialiased;
     overflow-x: clip;
@@ -122,16 +127,16 @@
     align-items: center;
     gap: 0.6rem;
     border-radius: 9999px;
-    border: 1px solid var(--line);
-    color: var(--paper);
-    font-weight: 500;
+    border: 1px solid var(--border-strong);
+    color: var(--ink);
+    font-weight: 600;
     padding: 0.85rem 1.7rem;
     font-size: 0.9rem;
     transition: border-color 0.25s ease, color 0.25s ease;
   }
   .btn-ghost:hover {
-    border-color: var(--blue-soft);
-    color: #fff;
+    border-color: var(--blue);
+    color: var(--blue-ink);
   }
 
   .glass-card {
@@ -144,7 +149,7 @@
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    color: var(--focus);
+    color: var(--blue);
     font-weight: 700;
     font-size: 0.9rem;
     text-decoration: underline;

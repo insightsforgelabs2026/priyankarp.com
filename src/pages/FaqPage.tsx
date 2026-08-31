@@ -98,7 +98,7 @@ function Item({ q, a }: QA) {
         aria-expanded={open}
         className="flex w-full items-center justify-between gap-6 py-6 text-left"
       >
-        <span className="text-base font-bold text-white md:text-lg">{q}</span>
+        <span className="text-base font-bold text-[var(--ink)] md:text-lg">{q}</span>
         <span
           className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border text-lg transition-all duration-300 ${
             open
@@ -135,7 +135,7 @@ export default function FaqPage() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">FAQ</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
+            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
               Questions, <span className="accent-text">answered honestly.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
@@ -143,7 +143,7 @@ export default function FaqPage() {
               here, email{' '}
               <a
                 href={mailto('Question')}
-                className="font-semibold text-white underline underline-offset-4"
+                className="font-semibold text-[var(--ink)] underline underline-offset-4"
               >
                 {DISPLAY_EMAIL}
               </a>{' '}
@@ -167,7 +167,7 @@ export default function FaqPage() {
           ))}
 
           <Fade delay={0.1} className="mt-16 text-center">
-            <p className="text-lg font-bold text-white">Still deciding?</p>
+            <p className="text-lg font-bold text-[var(--ink)]">Still deciding?</p>
             <Link to="/contact" className="btn-pill mt-6">
               Start a Project <span aria-hidden>→</span>
             </Link>

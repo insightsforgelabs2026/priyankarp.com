@@ -14,7 +14,7 @@ export default function WorkTeaser() {
             <p className="eyebrow text-[var(--paper-faint)]">Selected work</p>
             <h2
               id="work-teaser-heading"
-              className="mt-5 text-4xl font-bold tracking-[-0.015em] text-white md:text-6xl"
+              className="mt-5 text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
             >
               Designed, built <span className="accent-text">and shipped.</span>
             </h2>
@@ -43,7 +43,7 @@ export default function WorkTeaser() {
                   </div>
                   <div className="flex flex-1 flex-col p-6 md:p-7">
                     <div className="flex items-baseline justify-between gap-4">
-                      <h3 className="text-2xl font-bold text-white">{p.name}</h3>
+                      <h3 className="text-2xl font-bold text-[var(--ink)]">{p.name}</h3>
                       <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--paper-faint)]">
                         {p.category}
                       </span>

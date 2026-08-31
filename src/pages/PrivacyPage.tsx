@@ -50,7 +50,7 @@ export default function PrivacyPage() {
         <div className="mx-auto max-w-4xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">Legal</p>
-            <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-6xl">
+            <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
               Privacy Policy
             </h1>
             <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
@@ -67,7 +67,7 @@ export default function PrivacyPage() {
           {sections.map((s, i) => (
             <Fade key={s.title} delay={i * 0.03}>
               <div className="border-t border-[var(--line)] py-8 last:border-b">
-                <h2 className="text-xl font-bold text-white">
+                <h2 className="text-xl font-bold text-[var(--ink)]">
                   <span className="accent-text mr-3 text-sm font-extrabold">
                     0{i + 1}
                   </span>

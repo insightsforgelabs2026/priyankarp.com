@@ -48,8 +48,8 @@ const initial: FormState = {
 }
 
 const inputCls =
-  'w-full rounded-xl border border-[var(--line)] bg-[rgba(240,240,236,0.03)] px-4 py-3.5 text-[15px] font-normal text-white placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--blue-soft)] focus:outline-none'
-const labelCls = 'mb-2 block text-sm font-bold text-white'
+  'w-full rounded-xl border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--blue-soft)] focus:outline-none'
+const labelCls = 'mb-2 block text-sm font-bold text-[var(--ink)]'
 const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
 export default function ContactPage() {
@@ -109,7 +109,7 @@ export default function ContactPage() {
             {/* left — intro */}
             <Fade className="lg:col-span-5">
               <p className="eyebrow text-[var(--paper-faint)]">Contact</p>
-              <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-6xl">
+              <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
                 Have something <span className="accent-text">worth designing?</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
@@ -123,7 +123,7 @@ export default function ContactPage() {
                   <p className="eyebrow text-[var(--paper-faint)]">Email</p>
                   <a
                     href={mailto('Project enquiry')}
-                    className="mt-2 inline-block text-lg font-bold text-white underline-offset-4 transition-colors hover:text-[var(--blue-soft)] hover:underline"
+                    className="mt-2 inline-block text-lg font-bold text-[var(--ink)] underline-offset-4 transition-colors hover:text-[var(--blue-soft)] hover:underline"
                   >
                     {DISPLAY_EMAIL}
                   </a>
@@ -132,11 +132,11 @@ export default function ContactPage() {
                   <p className="eyebrow text-[var(--paper-faint)]">Prefer to look first?</p>
                   <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                     The{' '}
-                    <Link to="/work" className="font-semibold text-white underline underline-offset-4">
+                    <Link to="/work" className="font-semibold text-[var(--ink)] underline underline-offset-4">
                       work
                     </Link>{' '}
                     and{' '}
-                    <Link to="/process" className="font-semibold text-white underline underline-offset-4">
+                    <Link to="/process" className="font-semibold text-[var(--ink)] underline underline-offset-4">
                       process
                     </Link>{' '}
                     pages show exactly how engagements run.
@@ -323,7 +323,7 @@ export default function ContactPage() {
                 {sent && (
                   <p
                     role="status"
-                    className="mt-5 rounded-xl border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-white"
+                    className="mt-5 rounded-xl border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
                   >
                     Your email app should now be open with the enquiry ready to
                     send. If it didn't open, email {DISPLAY_EMAIL} directly.

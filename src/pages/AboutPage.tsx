@@ -18,7 +18,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">About the studio</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
+            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
               20 years designing for the web{' '}
               <span className="accent-text">and digital products.</span>
             </h1>
@@ -93,7 +93,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">How the studio works</p>
-            <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.01em] text-white md:text-5xl">
+            <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
               Small by design. Senior by default.
             </h2>
             <p className="mt-5 max-w-2xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
@@ -119,7 +119,7 @@ export default function AboutPage() {
               <Fade key={x.t} delay={i * 0.08} className="bg-[var(--navy)]">
                 <div className="h-full p-7 md:p-9">
                   <span className="text-[var(--paper-faint)] text-sm font-extrabold">0{i + 1}</span>
-                  <h3 className="mt-4 text-xl font-bold text-white">{x.t}</h3>
+                  <h3 className="mt-4 text-xl font-bold text-[var(--ink)]">{x.t}</h3>
                   <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                     {x.d}
                   </p>

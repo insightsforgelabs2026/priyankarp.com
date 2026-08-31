@@ -48,7 +48,7 @@ export default function InsightsPage() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">Insights</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
+            <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-7xl">
               Notes from <span className="accent-text">20 years of practice.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
@@ -67,7 +67,7 @@ export default function InsightsPage() {
                 <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em]">
                   {n.tag}
                 </span>
-                <h2 className="mt-4 text-2xl font-bold leading-snug tracking-[-0.01em] text-white">
+                <h2 className="mt-4 text-2xl font-bold leading-snug tracking-[-0.01em] text-[var(--ink)]">
                   {n.title}
                 </h2>
                 <p className="mt-4 text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
