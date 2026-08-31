@@ -54,9 +54,10 @@ export default function Header() {
             Start a Project
           </Link>
           <button
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
+            aria-controls="mobile-nav"
             aria-label={open ? 'Close menu' : 'Open menu'}
           >
             {open ? '✕' : '☰'}
@@ -64,7 +65,7 @@ export default function Header() {
         </div>
       </div>
       {open && (
-        <nav className="border-t border-[var(--line)] bg-white px-5 py-4 lg:hidden" aria-label="Mobile">
+        <nav id="mobile-nav" className="border-t border-[var(--line)] bg-white px-5 py-4 lg:hidden" aria-label="Mobile">
           <ul className="space-y-1">
             {links.map((l) => (
               <li key={l.to}>

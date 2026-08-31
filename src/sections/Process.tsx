@@ -27,16 +27,19 @@ export default function Process({ full = false }: { full?: boolean }) {
 
         <ol className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--light-line)] bg-[var(--light-line)] sm:grid-cols-2 lg:grid-cols-4">
           {processSteps.map((s, i) => (
-            <Fade key={s.n} delay={i * 0.05} className="bg-[var(--lav)]">
-              <li className="flex h-full flex-col gap-10 p-7 transition-colors hover:bg-white">
-                <span className="text-[var(--lav-dim)] text-sm font-extrabold">{s.n}</span>
-                <div>
-                  <h3 className="text-xl font-bold">{s.name}</h3>
-                  <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
-                    {s.desc}
-                  </p>
-                </div>
-              </li>
+            <Fade
+              as="li"
+              key={s.n}
+              delay={i * 0.05}
+              className="flex h-full flex-col gap-10 bg-[var(--lav)] p-7 transition-colors hover:bg-white"
+            >
+              <span className="text-[var(--lav-dim)] text-sm font-extrabold">{s.n}</span>
+              <div>
+                <h3 className="text-xl font-bold">{s.name}</h3>
+                <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
+                  {s.desc}
+                </p>
+              </div>
             </Fade>
           ))}
         </ol>

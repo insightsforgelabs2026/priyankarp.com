@@ -167,7 +167,7 @@ export const projects: Project[] = [
       card: 'bg-[#f7f9ff]',
       ink: 'text-[#101c3d]',
       sub: 'text-[#5a6a95]',
-      accent: 'text-[#2f6bff]',
+      accent: 'text-[#1f4fd6]',
       chip: 'border-[#c9d6f7] text-[#3d52a6]',
     },
   },

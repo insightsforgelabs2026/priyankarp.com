@@ -129,7 +129,7 @@ export default function CaseStudy() {
       <section className="bg-[var(--navy)] px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">Problem &amp; design challenge</p>
+            <h2 className="eyebrow text-[var(--paper-faint)]">Problem &amp; design challenge</h2>
             <p className="mt-7 max-w-3xl text-xl font-normal leading-relaxed text-[var(--paper)] md:text-2xl">
               {project.challenge}
             </p>

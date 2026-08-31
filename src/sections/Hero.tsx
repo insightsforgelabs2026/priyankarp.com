@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import Planes from '@/sections/Planes'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -12,19 +13,19 @@ export default function Hero({ started = true }: { started?: boolean }) {
     if (!started) return
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const ctx = gsap.context(() => {
-      const tl = gsap.timeline({ delay: 0.1 })
-      tl.to('.hero-line > span', {
-        y: 0,
-        duration: 1.1,
-        ease: 'power4.out',
-        stagger: 0.12,
-      }).fromTo(
-        '.hero-fade',
-        { opacity: 0, y: 18 },
-        { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
-        '-=0.65'
-      )
       if (!reduced) {
+        const tl = gsap.timeline({ delay: 0.1 })
+        tl.to('.hero-line > span', {
+          y: 0,
+          duration: 1.1,
+          ease: 'power4.out',
+          stagger: 0.12,
+        }).fromTo(
+          '.hero-fade',
+          { opacity: 0, y: 18 },
+          { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
+          '-=0.65'
+        )
         gsap.to('.hero-drift', {
           yPercent: -14,
           opacity: 0.25,
@@ -53,11 +54,10 @@ export default function Hero({ started = true }: { started?: boolean }) {
 
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--navy)]">
-      {/* monochrome dot texture — drifts slower than content for depth */}
-      <div
-        aria-hidden
-        className="hero-grid dot-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_38%,black_30%,transparent_78%)]"
-      />
+      {/* geometric banner — drifts slower than content for depth */}
+      <div aria-hidden className="hero-grid pointer-events-none absolute inset-0">
+        <Planes accent className="h-full w-full opacity-50 md:opacity-100" />
+      </div>
       <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
           Independent UX & Website Design Studio

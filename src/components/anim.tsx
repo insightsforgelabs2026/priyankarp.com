@@ -4,6 +4,10 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
+const prefersReduced = () =>
+  typeof window !== 'undefined' &&
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
 /** Lines slide up out of an overflow mask when scrolled into view. */
 export function MaskText({
   lines,
@@ -18,6 +22,7 @@ export function MaskText({
 }) {
   const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
+    if (prefersReduced()) return
     const ctx = gsap.context(() => {
       gsap.to('.mask-line > span', {
         y: 0,
@@ -41,20 +46,23 @@ export function MaskText({
   )
 }
 
-/** Simple fade-up on scroll. */
+/** Simple fade-up on scroll. `as` lets it render as a semantic element (e.g. li). */
 export function Fade({
   children,
   className = '',
   delay = 0,
   y = 32,
+  as: Tag = 'div',
 }: {
   children: ReactNode
   className?: string
   delay?: number
   y?: number
+  as?: 'div' | 'li' | 'span'
 }) {
-  const ref = useRef<HTMLDivElement>(null)
+  const ref = useRef<HTMLElement>(null)
   useEffect(() => {
+    if (prefersReduced()) return
     const ctx = gsap.context(() => {
       gsap.fromTo(
         ref.current,
@@ -72,8 +80,12 @@ export function Fade({
     return () => ctx.revert()
   }, [delay, y])
   return (
-    <div ref={ref} className={className} style={{ opacity: 0 }}>
+    <Tag
+      ref={ref as never}
+      className={className}
+      style={prefersReduced() ? undefined : { opacity: 0 }}
+    >
       {children}
-    </div>
+    </Tag>
   )
 }
