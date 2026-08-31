@@ -17,7 +17,7 @@ export default function AboutPage() {
       <section className="bg-[var(--navy)] px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow accent-text">About the studio</p>
+            <p className="eyebrow text-[var(--paper-faint)]">About the studio</p>
             <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
               20 years designing for the web{' '}
               <span className="accent-text">and digital products.</span>
@@ -35,7 +35,7 @@ export default function AboutPage() {
       <section className="bg-[var(--lav)] px-5 py-20 text-[var(--ink)] md:px-10 md:py-28">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-12">
           <Fade className="md:col-span-5">
-            <p className="eyebrow accent-text-light">The founder</p>
+            <p className="eyebrow text-[var(--lav-dim)]">The founder</p>
             <h2 className="mt-5 text-3xl font-bold tracking-[-0.01em] md:text-5xl">
               Priyankar P
             </h2>
@@ -92,10 +92,14 @@ export default function AboutPage() {
       <section className="bg-[var(--navy)] px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow accent-text">How the studio works</p>
+            <p className="eyebrow text-[var(--paper-faint)]">How the studio works</p>
             <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.01em] text-white md:text-5xl">
-              Deliberately small. Accountable by design.
+              Small by design. Senior by default.
             </h2>
+            <p className="mt-5 max-w-2xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+              You work directly with the designer responsible for the work.
+              Founder-led is not a limitation here — it's the operating model.
+            </p>
           </Fade>
           <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] md:grid-cols-3">
             {[
@@ -114,7 +118,7 @@ export default function AboutPage() {
             ].map((x, i) => (
               <Fade key={x.t} delay={i * 0.08} className="bg-[var(--navy)]">
                 <div className="h-full p-7 md:p-9">
-                  <span className="accent-text text-sm font-extrabold">0{i + 1}</span>
+                  <span className="text-[var(--paper-faint)] text-sm font-extrabold">0{i + 1}</span>
                   <h3 className="mt-4 text-xl font-bold text-white">{x.t}</h3>
                   <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                     {x.d}

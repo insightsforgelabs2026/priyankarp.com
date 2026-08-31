@@ -4,17 +4,40 @@
 
 @layer base {
   :root {
-    --navy: #0b0b10;
-    --navy-soft: #111118;
-    --paper: #f5f5f2;
-    --paper-dim: rgba(240, 240, 236, 0.66);
-    --paper-faint: rgba(240, 240, 236, 0.45);
-    --blue: #1717e8;
-    --blue-ink: #1212b8;
-    --blue-soft: #4d4df5;
-    --lav: #f2f2ef;
+    /* ── Semantic design tokens ─────────────────────────────
+       Blue communicates action + interaction + emphasis only. */
+    --brand: #1717e8;
+    --brand-hover: #1212b8;
+    --brand-subtle: rgba(23, 23, 232, 0.12);
+
+    --text-primary: #f5f5f2; /* on dark */
+    --text-secondary: rgba(240, 240, 236, 0.66);
+    --text-muted: rgba(240, 240, 236, 0.45);
+
+    --bg-primary: #0b0b10;
+    --bg-secondary: #111118;
+    --bg-inverse: #f2f2ef; /* light sections */
+
+    --surface: rgba(240, 240, 236, 0.03);
+    --border: rgba(240, 240, 236, 0.14);
+    --border-strong: rgba(240, 240, 236, 0.32);
+
+    --focus: #4d4df5;
+    --success: #2fbf71;
+    --error: #ff9d9d;
+
+    /* ── Aliases (light-section + legacy) ────────────────── */
+    --navy: var(--bg-primary);
+    --navy-soft: var(--bg-secondary);
+    --paper: var(--text-primary);
+    --paper-dim: var(--text-secondary);
+    --paper-faint: var(--text-muted);
+    --blue: var(--brand);
+    --blue-ink: var(--brand-hover);
+    --blue-soft: var(--focus);
+    --lav: var(--bg-inverse);
     --lav-dim: rgba(17, 17, 24, 0.64);
-    --line: rgba(240, 240, 236, 0.14);
+    --line: var(--border);
     --light-line: rgba(17, 17, 24, 0.12);
     --ink: #111118;
   }
@@ -79,8 +102,19 @@
     transition: background 0.25s ease, transform 0.25s ease;
   }
   .btn-pill:hover {
-    background: var(--blue-ink);
+    background: var(--brand-hover);
     transform: translateY(-1px);
+  }
+  .btn-pill:active {
+    transform: translateY(0);
+  }
+  .btn-pill:disabled,
+  .btn-pill[aria-disabled='true'] {
+    background: var(--surface);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    cursor: not-allowed;
+    transform: none;
   }
 
   .btn-ghost {
@@ -101,8 +135,25 @@
   }
 
   .glass-card {
-    background: rgba(240, 240, 236, 0.03);
-    border: 1px solid var(--line);
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+
+  /* Tertiary — text link */
+  .link-tertiary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--focus);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: transparent;
+    transition: text-decoration-color 0.25s ease, color 0.25s ease;
+  }
+  .link-tertiary:hover {
+    text-decoration-color: var(--focus);
   }
 
   .mask-line {

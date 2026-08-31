@@ -15,7 +15,7 @@ export default function Process({ full = false }: { full?: boolean }) {
     <section className="bg-[var(--lav)] px-5 py-24 text-[var(--ink)] md:px-10 md:py-32" aria-labelledby="process-heading">
       <div className="mx-auto max-w-6xl">
         <Fade className={full ? '' : 'text-center'}>
-          <p className="eyebrow accent-text-light">Process</p>
+          <p className="eyebrow text-[var(--lav-dim)]">Process</p>
           <h2 id="process-heading" className="mt-5 text-4xl font-bold tracking-[-0.015em] md:text-6xl">
             A simple process. <span className="accent-text-light">Serious design thinking.</span>
           </h2>
@@ -29,7 +29,7 @@ export default function Process({ full = false }: { full?: boolean }) {
           {processSteps.map((s, i) => (
             <Fade key={s.n} delay={i * 0.05} className="bg-[var(--lav)]">
               <li className="flex h-full flex-col gap-10 p-7 transition-colors hover:bg-white">
-                <span className="accent-text-light text-sm font-extrabold">{s.n}</span>
+                <span className="text-[var(--lav-dim)] text-sm font-extrabold">{s.n}</span>
                 <div>
                   <h3 className="text-xl font-bold">{s.name}</h3>
                   <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">

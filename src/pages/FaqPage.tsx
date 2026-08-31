@@ -134,7 +134,7 @@ export default function FaqPage() {
       <section className="bg-[var(--navy)] px-5 pb-14 pt-20 md:px-10 md:pb-16 md:pt-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow accent-text">FAQ</p>
+            <p className="eyebrow text-[var(--paper-faint)]">FAQ</p>
             <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
               Questions, <span className="accent-text">answered honestly.</span>
             </h1>
@@ -157,7 +157,7 @@ export default function FaqPage() {
         <div className="mx-auto max-w-6xl">
           {groups.map((g, gi) => (
             <Fade key={g.name} delay={gi * 0.05} className="mt-14 first:mt-0">
-              <h2 className="eyebrow accent-text">{g.name}</h2>
+              <h2 className="eyebrow text-[var(--paper-faint)]">{g.name}</h2>
               <div className="mt-5">
                 {g.items.map((item) => (
                   <Item key={item.q} {...item} />

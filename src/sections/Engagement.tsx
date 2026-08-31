@@ -36,7 +36,7 @@ export default function Engagement() {
     >
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow accent-text">Engagement models</p>
+          <p className="eyebrow text-[var(--paper-faint)]">Engagement models</p>
           <h2
             id="engagement-heading"
             className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] text-white md:text-6xl"
@@ -53,7 +53,7 @@ export default function Engagement() {
           {engagementModels.map((m, i) => (
             <Fade key={m.n} delay={i * 0.06}>
               <div className="flex h-full flex-col bg-[var(--navy)] p-7 md:p-9">
-                <span className="accent-text text-sm font-extrabold">{m.n}</span>
+                <span className="text-[var(--paper-faint)] text-sm font-extrabold">{m.n}</span>
                 <h3 className="mt-4 text-2xl font-bold tracking-[-0.01em] text-white">
                   {m.title}
                 </h3>

@@ -11,7 +11,7 @@ export default function WorkTeaser() {
       <div className="mx-auto max-w-6xl">
         <Fade className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="eyebrow accent-text">Selected work</p>
+            <p className="eyebrow text-[var(--paper-faint)]">Selected work</p>
             <h2
               id="work-teaser-heading"
               className="mt-5 text-4xl font-bold tracking-[-0.015em] text-white md:text-6xl"

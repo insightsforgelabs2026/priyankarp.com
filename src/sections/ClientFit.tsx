@@ -30,7 +30,7 @@ export default function ClientFit() {
     >
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow accent-text-light">Who this is for</p>
+          <p className="eyebrow text-[var(--lav-dim)]">Who this is for</p>
           <h2
             id="fit-heading"
             className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] md:text-6xl"
@@ -43,7 +43,7 @@ export default function ClientFit() {
           {goodFit.map((g, i) => (
             <Fade key={g.title} delay={i * 0.08}>
               <div className="h-full rounded-2xl border border-[var(--light-line)] bg-white/70 p-7 md:p-8">
-                <span className="accent-text-light text-sm font-extrabold">
+                <span className="text-[var(--lav-dim)] text-sm font-extrabold">
                   0{i + 1}
                 </span>
                 <h3 className="mt-4 text-xl font-bold tracking-[-0.01em]">

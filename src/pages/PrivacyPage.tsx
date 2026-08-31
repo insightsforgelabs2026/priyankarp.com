@@ -49,7 +49,7 @@ export default function PrivacyPage() {
       <section className="bg-[var(--navy)] px-5 pb-14 pt-20 md:px-10 md:pb-16 md:pt-28">
         <div className="mx-auto max-w-4xl">
           <Fade>
-            <p className="eyebrow accent-text">Legal</p>
+            <p className="eyebrow text-[var(--paper-faint)]">Legal</p>
             <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-6xl">
               Privacy Policy
             </h1>

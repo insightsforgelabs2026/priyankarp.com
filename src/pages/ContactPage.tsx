@@ -50,7 +50,7 @@ const initial: FormState = {
 const inputCls =
   'w-full rounded-xl border border-[var(--line)] bg-[rgba(240,240,236,0.03)] px-4 py-3.5 text-[15px] font-normal text-white placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--blue-soft)] focus:outline-none'
 const labelCls = 'mb-2 block text-sm font-bold text-white'
-const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[#ff9d9d]'
+const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
 export default function ContactPage() {
   const [form, setForm] = useState<FormState>(initial)
@@ -108,7 +108,7 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             {/* left — intro */}
             <Fade className="lg:col-span-5">
-              <p className="eyebrow accent-text">Contact</p>
+              <p className="eyebrow text-[var(--paper-faint)]">Contact</p>
               <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-6xl">
                 Have something <span className="accent-text">worth designing?</span>
               </h1>

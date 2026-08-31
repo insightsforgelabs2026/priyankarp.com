@@ -16,7 +16,7 @@ export default function WorkPage() {
       <section className="bg-[var(--lav)] px-5 pb-20 pt-20 text-[var(--ink)] md:px-10 md:pb-28 md:pt-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow accent-text-light">Work — Case studies</p>
+            <p className="eyebrow text-[var(--lav-dim)]">Work — Case studies</p>
             <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] md:text-7xl">
               Behind every <span className="accent-text-light">good design</span>{' '}
               is a clear decision.

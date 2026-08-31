@@ -7,7 +7,7 @@ export default function Differentiator() {
     <section className="bg-[var(--lav)] px-5 py-24 text-[var(--ink)] md:px-10 md:py-32">
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow accent-text-light">The differentiator</p>
+          <p className="eyebrow text-[var(--lav-dim)]">The differentiator</p>
           <h2 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] md:text-6xl">
             Design thinking with implementation in mind.
           </h2>

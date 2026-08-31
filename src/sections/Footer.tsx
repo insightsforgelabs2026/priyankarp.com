@@ -13,9 +13,10 @@ const sitemap = [
 ]
 
 const serviceLinks = [
-  'Website Design',
-  'UX Design',
-  'Product Design',
+  'Websites',
+  'Digital Products',
+  'UX',
+  'UI',
   'Design Systems',
   'Design Engineering',
 ]
@@ -38,7 +39,7 @@ export default function Footer() {
       {/* CTA block */}
       <div className="border-t border-[var(--line)] px-5 py-24 text-center md:px-10 md:py-32">
         <Fade>
-          <p className="eyebrow accent-text">Start a project</p>
+          <p className="eyebrow text-[var(--paper-faint)]">Start a project</p>
           <h2 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] tracking-[-0.015em] text-white md:text-6xl">
             Have something <span className="accent-text">worth designing?</span>
           </h2>

@@ -17,7 +17,7 @@ export default function ProcessPage() {
       <section className="bg-[var(--navy)] px-5 pb-20 pt-20 md:px-10 md:pb-24 md:pt-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow accent-text">Process</p>
+            <p className="eyebrow text-[var(--paper-faint)]">Process</p>
             <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-white md:text-7xl">
               How the work <span className="accent-text">gets done.</span>
             </h1>
@@ -34,7 +34,7 @@ export default function ProcessPage() {
       <section className="bg-[var(--navy-soft)] px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 md:grid-cols-2">
           <Fade>
-            <p className="eyebrow accent-text">What you can expect</p>
+            <p className="eyebrow text-[var(--paper-faint)]">What you can expect</p>
             <h2 className="mt-5 text-3xl font-bold tracking-[-0.01em] text-white md:text-5xl">
               No black box. No surprises.
             </h2>

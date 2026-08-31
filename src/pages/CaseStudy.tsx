@@ -77,7 +77,7 @@ export default function CaseStudy() {
       <section className="bg-[var(--lav)] px-5 py-20 text-[var(--ink)] md:px-10 md:py-28">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-12">
           <Fade className="md:col-span-4">
-            <p className="eyebrow accent-text-light">Project overview</p>
+            <p className="eyebrow text-[var(--lav-dim)]">Context</p>
             <dl className="mt-8 space-y-6">
               {[
                 ['Client', project.name],
@@ -129,7 +129,7 @@ export default function CaseStudy() {
       <section className="bg-[var(--navy)] px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow accent-text">The challenge</p>
+            <p className="eyebrow text-[var(--paper-faint)]">Problem &amp; design challenge</p>
             <p className="mt-7 max-w-3xl text-xl font-normal leading-relaxed text-[var(--paper)] md:text-2xl">
               {project.challenge}
             </p>
@@ -138,7 +138,7 @@ export default function CaseStudy() {
             {project.approach.map((a, i) => (
               <Fade key={a.title} delay={i * 0.08} className="bg-[var(--navy)]">
                 <div className="h-full p-7 md:p-8">
-                  <span className="accent-text text-[12px] font-extrabold">0{i + 1}</span>
+                  <span className="text-[var(--paper-faint)] text-[12px] font-extrabold">0{i + 1}</span>
                   <h3 className="mt-4 text-xl font-bold text-white">{a.title}</h3>
                   <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
                     {a.desc}
@@ -170,7 +170,7 @@ export default function CaseStudy() {
       <section className="bg-[var(--lav)] px-5 py-20 text-[var(--ink)] md:px-10 md:py-28">
         <div className="mx-auto max-w-6xl">
           <Fade className="text-center">
-            <p className="eyebrow accent-text-light">How it was designed</p>
+            <p className="eyebrow text-[var(--lav-dim)]">UX &amp; design process</p>
             <h2 className="mt-5 text-4xl font-bold tracking-[-0.01em] md:text-6xl">
               The design <span className="accent-text-light">process</span>
             </h2>
@@ -203,7 +203,7 @@ export default function CaseStudy() {
       <section className="bg-[var(--navy)] px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-6xl">
           <Fade className="text-center">
-            <p className="eyebrow accent-text">The outcome</p>
+            <p className="eyebrow text-[var(--paper-faint)]">Outcome</p>
           </Fade>
           <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
             {project.outcomes.map((o, i) => (
@@ -226,7 +226,7 @@ export default function CaseStudy() {
       <section className="bg-[var(--lav)] px-5 py-20 text-[var(--ink)] md:px-10 md:py-28">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <Fade>
-            <p className="eyebrow accent-text-light">Next case study</p>
+            <p className="eyebrow text-[var(--lav-dim)]">Next case study</p>
             <Link to={`/work/${next.slug}`} className="group mt-4 block">
               <span className="text-4xl font-bold tracking-[-0.01em] transition-colors group-hover:text-[var(--blue-ink)] md:text-6xl">
                 {next.name}{' '}
