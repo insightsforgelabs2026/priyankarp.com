@@ -82,9 +82,9 @@ export default function HeroMock({ className = '' }: { className?: string }) {
             </svg>
           </span>
           <span>
-            <span className="block text-[12px] font-bold text-[var(--ink)]">New enquiry</span>
+            <span className="block text-[12px] font-bold text-[var(--ink)]">New project</span>
             <span className="block text-[11px] font-medium text-[var(--paper-dim)]">
-              Website design project
+              Product design engagement
             </span>
           </span>
         </div>

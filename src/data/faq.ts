@@ -56,7 +56,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'What does working together look like?',
-        a: 'A seven-stage process — Discover, Define, Structure, Design, Prototype, Build, Refine — adapted to your scope. Expect regular walkthroughs of real work-in-progress, direct communication with the person doing the work, and every significant decision explained with its reasoning.',
+        a: 'A six-stage approach — Discover, Define, Explore, Design, Validate, Deliver — with an understand → explore → test → refine loop inside every stage. Expect regular walkthroughs of real work-in-progress, direct communication with the person doing the work, and every significant decision explained with its reasoning.',
       },
       {
         q: 'How long does a typical project take?',

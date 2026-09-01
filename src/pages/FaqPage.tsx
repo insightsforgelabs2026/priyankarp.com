@@ -88,7 +88,7 @@ export default function FaqPage() {
           <Fade delay={0.1} className="mt-16 text-center">
             <p className="text-lg font-bold text-[var(--ink)]">Still deciding?</p>
             <Link to="/contact" className="btn-pill mt-6">
-              Send Enquiry <span aria-hidden>→</span>
+              Start a Project <span aria-hidden>→</span>
             </Link>
           </Fade>
         </div>

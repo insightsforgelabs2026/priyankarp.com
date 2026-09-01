@@ -1,38 +1,46 @@
 import Layout from '@/sections/Layout'
 import Hero from '@/sections/Hero'
-import WorkTeaser from '@/sections/WorkTeaser'
-import Why from '@/sections/Why'
-import CoreServices from '@/sections/CoreServices'
-import CapabilitiesGrid from '@/sections/CapabilitiesGrid'
-import UxAi from '@/sections/UxAi'
-import Differentiator from '@/sections/Differentiator'
-import Process from '@/sections/Process'
-import ClientFit from '@/sections/ClientFit'
-import FaqTeaser from '@/sections/FaqTeaser'
+import Pov from '@/sections/home/Pov'
+import Problems from '@/sections/home/Problems'
+import SelectedWork from '@/sections/home/SelectedWork'
+import WhatWeDo from '@/sections/home/WhatWeDo'
+import ApproachStrip from '@/sections/home/ApproachStrip'
+import WhyUs from '@/sections/home/WhyUs'
+import WhoWeHelp from '@/sections/home/WhoWeHelp'
+import Proof from '@/sections/home/Proof'
+import StudioTeaser from '@/sections/home/StudioTeaser'
+import InsightsTeaser from '@/sections/home/InsightsTeaser'
 
+/**
+ * Homepage — the commercial story:
+ * CLIENT PROBLEM → OUR EXPERTISE → PROOF → HOW WE WORK → WHY US → START A PROJECT
+ */
 export default function Home() {
   return (
     <Layout>
-      {/* Positioning */}
+      {/* 01 — Hero: what we solve */}
       <Hero />
-      {/* Proof — real work comes early */}
-      <WorkTeaser />
-      {/* Why Priyankar */}
-      <Why />
-      {/* Capabilities — modular grid (non-linear exploration) */}
-      <CapabilitiesGrid />
-      {/* Core services — UX-led */}
-      <CoreServices preview />
-      {/* UX for AI — dark product section */}
-      <UxAi />
-      {/* Design + Implementation */}
-      <Differentiator />
-      {/* Process */}
-      <Process />
-      {/* Client Fit */}
-      <ClientFit />
-      {/* FAQ */}
-      <FaqTeaser />
+      {/* 02 — Point of view: we start with the problem */}
+      <Pov />
+      {/* 03 — Problems we solve */}
+      <Problems />
+      {/* 04 — Selected work */}
+      <SelectedWork />
+      {/* 05 — What we do */}
+      <WhatWeDo />
+      {/* 06 — Approach: from uncertainty to clarity */}
+      <ApproachStrip />
+      {/* 07 — Why us */}
+      <WhyUs />
+      {/* 08 — Who we help */}
+      <WhoWeHelp />
+      {/* 09 — Proof: evidence, not adjectives */}
+      <Proof />
+      {/* 10 — Studio */}
+      <StudioTeaser />
+      {/* 11 — Insights */}
+      <InsightsTeaser />
+      {/* 12 — Final CTA lives in the footer: "Have a difficult product problem?" */}
     </Layout>
   )
 }

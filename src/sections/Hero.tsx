@@ -78,37 +78,32 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
         <p className="hero-fade eyebrow accent-text opacity-0">
-          Independent Website & UX Design Studio
+          Independent UX &amp; Product Design Studio
         </p>
         <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.15] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl lg:text-[3.55rem] xl:text-[4rem]">
           <span className="hero-line mask-line">
-            <span>I design websites</span>
+            <span>We solve complex</span>
           </span>
           <span className="hero-line mask-line">
-            <span>and digital products</span>
-          </span>
-          <span className="hero-line mask-line">
-            <span>
-              that make complex
-            </span>
+            <span>digital product</span>
           </span>
           <span className="hero-line mask-line">
             <span>
-              things <span className="accent-text draw-line">simple.</span>
+              <span className="accent-text draw-line">problems.</span>
             </span>
           </span>
         </h1>
         <p className="hero-fade mt-8 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-          Independent design practice focused on website design, UX and digital
-          products — backed by 20 years across design and front-end
-          development.
+          We help ambitious teams simplify complex workflows, improve
+          usability and turn product challenges into clear, scalable digital
+          experiences.
         </p>
         <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
           <Link to="/contact" className="btn-pill justify-center">
-            Send Enquiry <span aria-hidden>→</span>
+            Start a Project <span aria-hidden>→</span>
           </Link>
           <Link to="/work" className="btn-ghost justify-center">
-            View Work
+            View our work <span aria-hidden>→</span>
           </Link>
         </div>
           </div>

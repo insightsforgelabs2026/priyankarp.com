@@ -1,11 +1,11 @@
-import { Routes, Route, useLocation } from 'react-router'
+import { Routes, Route, Navigate, useLocation } from 'react-router'
 import { useEffect } from 'react'
 import Home from '@/pages/Home'
 import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
-import ProcessPage from '@/pages/ProcessPage'
-import AboutPage from '@/pages/AboutPage'
+import ApproachPage from '@/pages/ApproachPage'
+import StudioPage from '@/pages/StudioPage'
 import InsightsPage from '@/pages/InsightsPage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
@@ -25,44 +25,44 @@ interface RouteMeta {
 
 const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Priyankar P — Website & UX Design Studio',
+    title: 'Priyankar P — UX & Product Design Studio',
     description:
-      'Independent Website & UX Design Studio designing websites, digital products and user experiences for startups and technology companies.',
+      'A senior-led UX & product design studio solving complex digital product problems — UX research, product strategy, product design, design systems and digital experiences.',
   },
   '/work': {
-    title: 'Work — Priyankar P',
+    title: 'Selected Work — Priyankar P',
     description:
-      'Case studies in website design, UX and digital products — real engagements documented from problem to shipped result.',
+      'Case studies from a senior-led UX & product design studio — products and experiences where complexity gets in the way, documented from problem to shipped result.',
   },
   '/services': {
-    title: 'Services — Priyankar P',
+    title: 'Services — UX Research, Product Design, Design Systems — Priyankar P',
     description:
-      'UX design, UI design, websites, digital products, design systems and design engineering — one senior designer, end to end.',
+      'Design expertise for difficult digital problems: UX research, UX strategy, product design, UX/UI design, design systems and website & digital experience design.',
   },
-  '/process': {
-    title: 'Process — Priyankar P',
+  '/approach': {
+    title: 'Approach — Priyankar P',
     description:
-      'Discover, Define, Structure, Design, Prototype, Build, Refine — a clear seven-stage design process with one accountable designer.',
+      'We don’t start with screens. Discover, define, explore, design, validate, deliver — a senior-led process that takes products from uncertainty to clarity.',
   },
-  '/about': {
-    title: 'About — Priyankar P',
+  '/studio': {
+    title: 'Studio — Priyankar P',
     description:
-      '20 years designing for the web and digital products. An independent studio: one founder, one senior designer, direct collaboration.',
+      'A senior-led design studio built around difficult problems. Small by design, senior by default — 20 years across UX, product design and front-end.',
   },
   '/insights': {
     title: 'Insights — Priyankar P',
     description:
-      'Opinionated notes on website UX, product design, SaaS and AI interfaces, design systems and design engineering.',
+      'Short, opinionated notes on product UX, complex SaaS, AI interfaces, design systems and website UX — from real engagements, not content marketing.',
   },
   '/faq': {
     title: 'FAQ — Priyankar P',
     description:
-      'Honest answers about working with an independent website & UX design studio — services, process, timelines and commercials.',
+      'Honest answers about working with a senior-led UX & product design studio — services, process, timelines and commercials.',
   },
   '/contact': {
-    title: 'Contact — Priyankar P',
+    title: 'Start a Project — Priyankar P',
     description:
-      'Have something worth designing? Tell me what you are building, what is not working, and what you want to achieve.',
+      'Tell us what you’re trying to solve — what you’re building, what’s not working, or where your users are struggling.',
   },
   '/privacy': {
     title: 'Privacy Policy — Priyankar P',
@@ -136,8 +136,11 @@ export default function App() {
         <Route path="/work" element={<WorkPage />} />
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/services" element={<ServicesPage />} />
-        <Route path="/process" element={<ProcessPage />} />
-        <Route path="/about" element={<AboutPage />} />
+        <Route path="/approach" element={<ApproachPage />} />
+        <Route path="/studio" element={<StudioPage />} />
+        {/* legacy URLs — preserved as permanent redirects */}
+        <Route path="/process" element={<Navigate to="/approach" replace />} />
+        <Route path="/about" element={<Navigate to="/studio" replace />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />

@@ -4,10 +4,8 @@ import { Link, NavLink, useLocation } from 'react-router'
 const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
-  { label: 'Process', to: '/process' },
-  { label: 'About', to: '/about' },
-  { label: 'Insights', to: '/insights' },
-  { label: 'FAQ', to: '/faq' },
+  { label: 'Approach', to: '/approach' },
+  { label: 'Studio', to: '/studio' },
 ]
 
 export default function Header() {
@@ -45,7 +43,7 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-3">
           <Link to="/contact" className="btn-pill !px-5 !py-2.5 !text-[13px] uppercase tracking-[0.06em]">
-            Send Enquiry
+            Start a Project
           </Link>
           <button
             className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
@@ -74,6 +72,15 @@ export default function Header() {
                 </NavLink>
               </li>
             ))}
+            <li className="pt-2">
+              <NavLink
+                to="/contact"
+                onClick={() => setOpen(false)}
+                className="btn-pill w-full justify-center !text-[13px] uppercase tracking-[0.06em]"
+              >
+                Start a Project
+              </NavLink>
+            </li>
           </ul>
         </nav>
       )}

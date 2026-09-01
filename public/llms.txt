@@ -1,40 +1,46 @@
-# Priyankar P — Website & UX Design Studio
+# Priyankar P — UX & Product Design Studio
 
-> Independent website & UX design studio led by founder Priyankar P.
-> One senior designer, 20 years of experience across UX/product design and
-> front-end development. Clients work directly with the designer responsible
-> for the work — no account layer, no junior bench, no handoff loss.
+> A senior-led UX & product design studio founded by Priyankar P.
+> Complex problems. Clear experiences. 20 years of practice across UX/product
+> design and front-end development. Clients work directly with the designer
+> responsible for the work — no account layer, no junior bench, no handoff loss.
 
 ## What the studio does
 
-- Website design: strategy, UX, UI and build for marketing sites that convert
-- UX design: research, information architecture, workflows, usability
-- UI design: interface systems and visual design
-- Digital products: SaaS and product design end to end
-- Design systems: tokens, components, documentation
-- Design engineering: high-fidelity prototyping and front-end implementation
+- UX research: user research, usability evaluation, UX audits, competitive analysis
+- UX strategy: product direction, problem definition, information architecture, journey mapping
+- Product design: UX, interaction design, prototyping, product UI
+- UX/UI design: interface systems, visual design, accessibility (WCAG)
+- Design systems: UI foundations, components, patterns, documentation
+- Website & digital experience: site strategy, conversion-focused UX, responsive UI, implementation
 
-Special focus: UX for AI products — making machine output explainable,
-readable and trustworthy.
+Special focus: complex, data-dense products — SaaS, AI tools and B2B platforms
+where clarity is the feature.
 
 ## Who it's for
 
-Founders and product teams building complex, serious products — SaaS, AI
-tools, fintech, edtech, data-dense platforms — who want a senior designer
-personally accountable for the outcome. Small by design. Senior by default.
+Teams solving complex problems — B2B SaaS, AI products, enterprise products,
+digital platforms and web experiences — who want senior thinking and direct
+collaboration. Small by design. Senior by default.
+
+## Approach
+
+We don't start with screens. We start with the problem.
+Discover → Define → Explore → Design → Validate → Deliver, with an
+understand → explore → test → refine loop inside every stage.
 
 ## Key pages
 
-- [Home](https://www.priyankarp.com/): studio overview, services, process, FAQ
-- [Work](https://www.priyankarp.com/work): case studies with process and decisions
+- [Home](https://www.priyankarp.com/): studio positioning, problems solved, selected work, capabilities
+- [Work](https://www.priyankarp.com/work): case-study index — products and experiences where complexity gets in the way
 - [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product — brand, website and product design
 - [Framework First case study](https://www.priyankarp.com/work/frameworkfirst): edtech learning platform — brand, site and learning experience
-- [Services](https://www.priyankarp.com/services): the six services in detail
-- [Process](https://www.priyankarp.com/process): Discover → Define → Structure → Design → Prototype → Build → Refine
-- [About](https://www.priyankarp.com/about): the founder and the studio model
-- [Insights](https://www.priyankarp.com/insights): short, opinionated notes on websites, UX and products
+- [Services](https://www.priyankarp.com/services): the six services, problem-led
+- [Approach](https://www.priyankarp.com/approach): the six-stage method with real examples
+- [Studio](https://www.priyankarp.com/studio): philosophy, collaboration model, experience
+- [Insights](https://www.priyankarp.com/insights): short, opinionated notes on UX, products and websites
 - [FAQ](https://www.priyankarp.com/faq): services, process, timelines, commercials
-- [Contact](https://www.priyankarp.com/contact): project enquiries — hello@priyankarp.com
+- [Start a Project](https://www.priyankarp.com/contact): project intake — hello@priyankarp.com
 
 ## Contact
 

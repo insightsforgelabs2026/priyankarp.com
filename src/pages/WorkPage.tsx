@@ -6,6 +6,10 @@ import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 import { projects } from '@/data/projects'
 
+/**
+ * Work — a professional case-study index.
+ * Large editorial presentations, one project at a time. No thumbnail grid.
+ */
 export default function WorkPage() {
   useEffect(() => {
     initLenis()
@@ -13,97 +17,113 @@ export default function WorkPage() {
 
   return (
     <Layout>
-      {/* header */}
       <PageHero
-        eyebrow="Work — Case studies"
+        eyebrow="Selected work"
         title={
           <>
-            Behind every <span className="accent-text-light">good result</span>{' '}
-            is a decision you can defend.
+            We work on products and experiences where{' '}
+            <span className="accent-text">complexity gets in the way.</span>
           </>
         }
-        lede="Real engagements, documented honestly — the problem, the decisions, the trade-offs and what shipped."
+        lede="Two engagements, documented honestly — the problem, the decisions, the trade-offs and what shipped."
       />
 
-      {/* project cards */}
-      <section className="bg-[var(--lav)] px-5 pb-24 md:px-10 md:pb-36">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 md:grid-cols-2">
-          {projects.map((p, i) => (
-            <Fade key={p.slug} delay={i * 0.1} className={i % 2 === 1 ? 'md:mt-16' : ''}>
-              <Link
-                to={`/work/${p.slug}`}
-                className="group block"
-                aria-label={`${p.name} case study`}
+      {projects.map((p, i) => (
+        <section
+          key={p.slug}
+          className={`px-5 py-20 md:px-10 md:py-28 ${i % 2 === 1 ? 'bg-[var(--bg-secondary)]' : 'bg-white'}`}
+          aria-labelledby={`work-${p.slug}`}
+        >
+          <div className="mx-auto max-w-6xl">
+            <Fade>
+              <div className="flex flex-wrap items-baseline justify-between gap-4">
+                <div className="flex items-baseline gap-5">
+                  <span className="text-sm font-extrabold text-[var(--paper-faint)]">0{i + 1}</span>
+                  <span className="text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--paper-dim)]">
+                    {p.category}
+                  </span>
+                </div>
+                <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--paper-faint)]">
+                  {p.year}
+                </span>
+              </div>
+              <h2
+                id={`work-${p.slug}`}
+                className="mt-6 max-w-4xl text-4xl font-bold !leading-[1.05] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
               >
-                <article className="overflow-hidden rounded-2xl border border-[var(--light-line)] bg-white shadow-[0_20px_60px_-30px_rgba(14,17,40,0.25)] transition-all duration-500 group-hover:-translate-y-1.5">
-                  <div className={`${p.theme.card} px-7 py-8 md:px-9 md:py-10`}>
-                    <div className="flex items-center justify-between">
-                      <span
-                        className={`text-[11px] font-bold uppercase tracking-[0.12em] ${p.theme.accent}`}
-                      >
-                        {p.category}
-                      </span>
-                      <span
-                        className={`text-[11px] font-semibold uppercase tracking-[0.08em] ${p.theme.sub}`}
-                      >
-                        {p.year}
-                      </span>
-                    </div>
-                    <h2
-                      className={`mt-5 text-3xl font-bold !leading-[1.15] md:text-4xl ${p.theme.ink}`}
-                    >
-                      {p.tagline}
-                    </h2>
-                    <p className={`mt-4 text-sm font-normal ${p.theme.sub}`}>{p.result}</p>
-                  </div>
-                  <div className="overflow-hidden">
+                {p.name}
+              </h2>
+              <p className="mt-5 max-w-2xl text-xl font-medium !leading-relaxed text-[var(--ink)] md:text-2xl">
+                {p.result}
+              </p>
+            </Fade>
+
+            <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-12">
+              {/* large visual */}
+              <Fade className="lg:col-span-8">
+                <Link
+                  to={`/work/${p.slug}`}
+                  className="group block"
+                  aria-label={`${p.name} case study`}
+                >
+                  <div className={`${p.theme.card} overflow-hidden rounded-2xl p-3 transition-transform duration-500 group-hover:-translate-y-1.5 md:p-5`}>
                     <img
                       src={`/work/${p.shots[0]}.png`}
-                      alt={`${p.name} website design`}
-                      className="aspect-[16/10] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
-                      loading="lazy"
+                      alt={`${p.name} — ${p.tagline}`}
+                      className="aspect-[16/10] w-full rounded-xl object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+                      loading={i === 0 ? 'eager' : 'lazy'}
                     />
                   </div>
-                  <div className="flex items-center justify-between border-t border-[var(--light-line)] px-7 py-5 md:px-9">
-                    <div className="flex flex-wrap gap-2">
-                      {p.scope.slice(0, 3).map((s) => (
-                        <span
+                </Link>
+              </Fade>
+
+              {/* context + capabilities */}
+              <Fade delay={0.1} className="lg:col-span-4">
+                <div className="flex h-full flex-col">
+                  <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+                    {p.tagline}. {p.scope.includes('Product UX') ? 'Brand, site and product experience designed end to end.' : 'Brand, architecture and digital experience designed end to end.'}
+                  </p>
+                  <div className="mt-8 border-t border-[var(--line)] pt-6">
+                    <p className="eyebrow text-[var(--paper-faint)]">Capabilities</p>
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {p.scope.map((s) => (
+                        <li
                           key={s}
-                          className="rounded-full border border-[var(--light-line)] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-[var(--lav-dim)]"
+                          className="rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--paper-dim)]"
                         >
                           {s}
-                        </span>
+                        </li>
                       ))}
-                    </div>
-                    <span className="shrink-0 text-[var(--blue)] transition-transform duration-300 group-hover:translate-x-1.5">
-                      →
-                    </span>
+                    </ul>
                   </div>
-                </article>
-              </Link>
-            </Fade>
-          ))}
+                  <div className="mt-auto pt-8">
+                    <Link to={`/work/${p.slug}`} className="link-tertiary">
+                      View case study <span aria-hidden>→</span>
+                    </Link>
+                  </div>
+                </div>
+              </Fade>
+            </div>
+          </div>
+        </section>
+      ))}
 
-          {/* your project card */}
-          <Fade delay={0.2} className="md:mt-16">
-            <Link to="/contact" className="group block h-full">
-              <article className="flex h-full min-h-[320px] flex-col items-center justify-center gap-5 rounded-2xl border-2 border-dashed border-[var(--light-line)] px-8 text-center transition-colors duration-300 hover:border-[var(--blue)]">
-                <span className="accent-text-light text-4xl font-bold" aria-hidden>
-                  +
-                </span>
-                <h2 className="text-2xl font-bold !leading-[1.2] text-[var(--ink)] md:text-3xl">
-                  Your product could be next
-                </h2>
-                <p className="max-w-xs text-sm font-normal !leading-relaxed text-[var(--lav-dim)]">
-                  Tell me what you're building and the problem it solves.
-                </p>
-                <span className="btn-pill !py-2.5 !text-[13px]">
-                  Send Enquiry <span aria-hidden>→</span>
-                </span>
-              </article>
-            </Link>
-          </Fade>
-        </div>
+      {/* your project */}
+      <section className="border-t border-[var(--line)] bg-white px-5 py-20 md:px-10 md:py-28">
+        <Fade className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+          <div>
+            <p className="eyebrow text-[var(--paper-faint)]">Next</p>
+            <h2 className="mt-4 max-w-xl text-3xl font-bold !leading-[1.1] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+              Your project could be the third case study.
+            </h2>
+            <p className="mt-4 max-w-md text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+              Tell us what you’re building and the problem it solves.
+            </p>
+          </div>
+          <Link to="/contact" className="btn-pill shrink-0">
+            Start a Project <span aria-hidden>→</span>
+          </Link>
+        </Fade>
       </section>
     </Layout>
   )

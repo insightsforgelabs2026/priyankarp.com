@@ -4,6 +4,22 @@ export interface CaseStep {
   desc: string
 }
 
+/**
+ * Case-study storytelling sections. Each project defines its own sequence —
+ * DawnPulse follows a 12-part product-design structure, FrameworkFirst a
+ * 15-part digital-experience structure. Every section's content is drawn
+ * from the project's real engagement data; nothing is invented.
+ */
+export type StorySection =
+  | { kind: 'context'; n: string; label: string }
+  | { kind: 'statement'; n: string; label: string; text: string; dark?: boolean }
+  | { kind: 'text'; n: string; label: string; title: string; body: string[] }
+  | { kind: 'points'; n: string; label: string; title: string; intro?: string; items: { title: string; desc: string }[]; dark?: boolean }
+  | { kind: 'decisions'; n: string; label: string; title: string; intro: string }
+  | { kind: 'image'; n: string; label: string; shot: number; alt: string; caption: string }
+  | { kind: 'outcomes'; n: string; label: string }
+  | { kind: 'next'; n: string; label: string; title: string; body: string }
+
 export interface Project {
   slug: string
   name: string
@@ -21,6 +37,7 @@ export interface Project {
   process: CaseStep[]
   outcomes: { value: string; label: string }[]
   shots: string[]
+  story: StorySection[]
   theme: {
     card: string
     ink: string
@@ -93,6 +110,65 @@ export const projects: Project[] = [
       { value: '01', label: 'Paragraph — the whole interface' },
     ],
     shots: ['dawnpulse-hero', 'dawnpulse-1', 'dawnpulse-2'],
+    story: [
+      { kind: 'context', n: '01', label: 'Context' },
+      { kind: 'statement', n: '02', label: 'The challenge', text: 'Marketing operators drown in dashboards they never asked for. The insight exists in their data, but it is buried behind configuration, filters and chart-junk. DawnPulse needed a brand and product experience that felt like the antithesis of enterprise BI — calm, opinionated and readable in sixty seconds. The design challenge: make an analytics product that people with no analytics background trust at first glance.' },
+      {
+        kind: 'points', n: '03', label: 'Understanding the problem', title: 'The insight exists. The attention does not.',
+        intro: 'Before any screen was drawn, the existing experience was taken apart — the tools operators actually use, and where those tools spend their users’ patience.',
+        items: [
+          { title: 'Configuration before answers', desc: 'Incumbent analytics tools ask for setup, filters and chart choices before they give anything back. The user does the analyst’s job first.' },
+          { title: 'Chart-junk over clarity', desc: 'Dashboards optimized for looking complete, not for being read. The morning question — “what happened and what do I do?” — goes unanswered.' },
+          { title: 'Analyst-shaped tools, non-analyst users', desc: 'The people who need the insight most — founders, operators, marketing leads — are exactly the people enterprise BI was never designed for.' },
+        ],
+      },
+      {
+        kind: 'points', n: '04', label: 'Discovery', title: 'Validate the pain before designing the cure',
+        items: [
+          { title: 'Incumbent audit', desc: 'Audited the analytics tools operators already use to confirm where the friction lives — configuration, filters and chart-junk, not the data itself.' },
+          { title: 'Operator interviews', desc: 'Interviewed operators to validate the core pain: the insight exists in their data, the attention to extract it does not.' },
+          { title: 'Routine validation', desc: 'Tested the plain-English briefing format against real morning routines — it had to earn its place in the first minutes of the day.' },
+        ],
+      },
+      {
+        kind: 'points', n: '05', label: 'Key insights', title: 'Three findings shaped everything after',
+        dark: true,
+        items: [
+          { title: 'Attention is the scarce resource', desc: 'The data was never the problem. The product wins by giving the morning back, not by adding another dashboard to check.' },
+          { title: 'Three events matter', desc: 'Connect a source, receive the first briefing, act on an insight. Every design decision was measured against these critical events.' },
+          { title: 'One product, three readers', desc: 'Founders, operators and marketing leads read the same briefing with different jobs-to-be-done — defined separately, served by one format.' },
+        ],
+      },
+      {
+        kind: 'points', n: '06', label: 'Define', title: 'One artifact at the center of everything',
+        intro: 'The problem definition became a constraint the whole product could be designed against.',
+        items: [
+          { title: 'Problem definition', desc: 'Deliver the day’s marketing insight as one plain-English briefing, readable in sixty seconds — no configuration, no analyst required.' },
+          { title: 'Information architecture', desc: 'Every screen either delivers the morning briefing or sets it up. That single rule shaped the IA of both the site and the product.' },
+          { title: 'User flows', desc: 'Three ingestion paths — connect by API, forward an email, upload a CSV — each ending at the same first briefing.' },
+          { title: 'Prioritization', desc: 'The critical events outrank everything: connect, first briefing, first action. Secondary features wait their turn.' },
+        ],
+      },
+      {
+        kind: 'text', n: '07', label: 'Explore', title: 'The messy middle, on purpose',
+        body: [
+          'Low-fidelity concepts came first: briefing layouts, ingestion flows and the site narrative were sketched, compared and thrown away in volume. Nothing was precious at this stage — the goal was to surface the wrong answers early.',
+          'The hardest trade-off was density versus readability. More data per glance always looked impressive and always broke the sixty-second read. Concepts were iterated until the briefing held up on a phone screen, in one scroll, without a chart in sight.',
+        ],
+      },
+      { kind: 'decisions', n: '08', label: 'Key design decisions', title: 'Three decisions carry the product', intro: 'Problem → decision → reasoning → design response. These are the calls the experience stands on.' },
+      { kind: 'image', n: '09', label: 'Final experience', shot: 1, alt: 'DawnPulse — the morning briefing experience', caption: 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.' },
+      {
+        kind: 'text', n: '10', label: 'Validation', title: 'Tested with the people who would use it',
+        body: [
+          'High-fidelity prototypes were reviewed with the founding team and pilot users. The question was never “do you like it” but “can you parse this unaided, first time, in the morning.”',
+          'Metric cards, forecasting language and empty states were refined until first-time readers understood them without explanation. Anything that needed a tour was redesigned, not documented.',
+        ],
+      },
+      { kind: 'outcomes', n: '11', label: 'Outcome' },
+      { kind: 'image', n: '12', label: 'Final product', shot: 2, alt: 'DawnPulse — product and brand detail', caption: 'Brand, marketing site and product experience shipped as one system — complex data, delivered calmly.' },
+      { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
+    ],
     theme: {
       card: 'bg-[#0b0906]',
       ink: 'text-[#f5efe6]',
@@ -163,6 +239,82 @@ export const projects: Project[] = [
       { value: '02', label: 'Audiences, one experience' },
     ],
     shots: ['frameworkfirst-hero', 'frameworkfirst-1', 'frameworkfirst-2'],
+    story: [
+      { kind: 'context', n: '01', label: 'Context' },
+      { kind: 'statement', n: '02', label: 'The challenge', text: 'Online learning is a sea of interchangeable course grids. Framework First’s real differentiator — sequencing judgment, not just content — is abstract and hard to communicate in a hero section. The design had to make “a problem enters, delivered value exits” tangible: a system you can see, not a claim you have to believe.' },
+      {
+        kind: 'points', n: '03', label: 'Understanding the experience', title: 'Why course platforms all feel the same',
+        intro: 'The existing experience was studied as a user would meet it: search, land, scroll, compare, leave.',
+        items: [
+          { title: 'Content is commoditized', desc: 'Every platform presents the same grid of courses with the same promises. Nothing in the experience explains why one is different from the next.' },
+          { title: 'Judgment is invisible', desc: 'The academy’s actual value — knowing when to use each framework — lives in the founder’s head, not in the interface.' },
+          { title: 'A system you can’t see is a claim', desc: 'Without a visible structure, “we teach judgment” reads as marketing. The experience itself had to carry the proof.' },
+        ],
+      },
+      {
+        kind: 'points', n: '04', label: 'Discovery', title: 'Find the gap before filling it',
+        items: [
+          { title: 'Competitive review', desc: 'Reviewed competing academies and course platforms. The gap was consistent across all of them: content everywhere, judgment nowhere.' },
+          { title: 'Founder sessions', desc: 'Worked with the founding team to externalize the four-stage model they taught from — Diagnose, Automate, Manage, Deliver.' },
+          { title: 'Framing validation', desc: 'Validated the four-stage framing with the founding team as the organizing idea before any design work began.' },
+        ],
+      },
+      {
+        kind: 'points', n: '05', label: 'Key insights', title: 'Two audiences, one system',
+        dark: true,
+        items: [
+          { title: 'Content everywhere, judgment nowhere', desc: 'The market gap and the product’s strength are the same thing — the experience had to make judgment visible and navigable.' },
+          { title: 'The learner journey mirrors real work', desc: 'From “a problem lands on your desk” to “delivered value” — the four stages are not a course taxonomy, they are the shape of the work itself.' },
+          { title: 'Two entry points', desc: 'The student and the senior operator arrive with different questions. Each needed a different door into the same system.' },
+        ],
+      },
+      {
+        kind: 'text', n: '06', label: 'Information architecture', title: 'The four stages became the site',
+        body: [
+          'The four-stage model became the organizing principle of the entire IA — homepage, course catalog and curriculum pages all mirror Diagnose → Automate → Manage → Deliver.',
+          'Thirty courses found their place in a single coherent structure. A visitor can navigate by the problem they have, not by a catalog someone else organized.',
+        ],
+      },
+      {
+        kind: 'text', n: '07', label: 'User journeys', title: 'From problem on desk to delivered value',
+        body: [
+          'The learner journey was mapped from “problem lands on desk” to “delivered value”, and the two core personas — the student and the senior operator — were identified, each needing a different entry point.',
+          'Every stage speaks to both audiences simultaneously: content blocks pair “learning your first framework” with “the skill senior job descriptions ask for first.”',
+        ],
+      },
+      {
+        kind: 'text', n: '08', label: 'Wireframes', title: 'Structure before style',
+        body: [
+          'Stage-based navigation, course detail patterns and the decision-map lead magnet were wireframed and iterated at low fidelity — the goal was to prove the four-stage structure carried real browsing behavior before any visual design began.',
+        ],
+      },
+      {
+        kind: 'text', n: '09', label: 'Content & structure exploration', title: 'Making an abstract system tangible',
+        body: [
+          'Content structures were explored to make the dual-audience model work on every page — pairing the student’s question with the operator’s, block by block.',
+          'Typographic systems were explored in parallel, looking for a voice that carries both editorial warmth and technical precision.',
+        ],
+      },
+      {
+        kind: 'text', n: '10', label: 'Visual direction', title: 'A practitioner’s reference, not a marketplace',
+        body: [
+          'A blueprint-inspired visual language — precision grid, serif italics, engineered blue — positions the academy as a practitioner’s reference, not another course marketplace.',
+          'The visual system does the positioning work: precise where the subject is precise, warm where the reader needs encouragement.',
+        ],
+      },
+      { kind: 'decisions', n: '11', label: 'Key design decisions', title: 'Three decisions carry the experience', intro: 'Problem → decision → reasoning → design response. These are the calls the experience stands on.' },
+      { kind: 'image', n: '12', label: 'Final experience', shot: 1, alt: 'Framework First — the four-stage learning experience', caption: 'The system is the design: Diagnose → Automate → Manage → Deliver, visible in every page of the experience.' },
+      { kind: 'image', n: '13', label: 'Responsive experience', shot: 2, alt: 'Framework First — course and curriculum detail', caption: 'Course cards, stage navigation and curriculum templates shipped as one component library — consistent from mobile to desktop.' },
+      {
+        kind: 'text', n: '14', label: 'Validation & refinement', title: 'Thirty seconds to the right stage',
+        body: [
+          'The catalog was prototype-tested with target users against one measure: could they find the right stage for a real problem in under thirty seconds?',
+          'Stage labeling and course cards were iterated until they could. The test was the deliverable’s quality bar, not a formality.',
+        ],
+      },
+      { kind: 'outcomes', n: '15', label: 'Outcome' },
+      { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
+    ],
     theme: {
       card: 'bg-[#f7f9ff]',
       ink: 'text-[#101c3d]',

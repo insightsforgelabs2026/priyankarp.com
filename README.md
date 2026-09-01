@@ -142,7 +142,7 @@ from your GA property in the same place.
 - **Titles/descriptions/canonicals:** per-route, managed in `src/App.tsx` (`meta` map + `routeMeta()`).
 - **Open Graph / Twitter cards:** `index.html`, image at `public/og-image.png` (1200×630, brand-drawn).
 - **Structured data:** JSON-LD `ProfessionalService` in `index.html`.
-- **`public/sitemap.xml`:** all 14 URLs. Update it when you add a page.
+- **`public/sitemap.xml`:** all 13 canonical URLs. Update it when you add a page.
 - **`public/robots.txt`:** allow all + sitemap reference.
 - **`public/llms.txt`:** a plain-language studio summary for AI assistants and
   LLM crawlers (ChatGPT, Perplexity, Claude) — helps the studio surface
@@ -151,24 +151,27 @@ from your GA property in the same place.
 ## 13. Route inventory
 
 ```
-/                      Home
-/work                  Case study index
+/                      Home — studio positioning & selected work
+/work                  Case-study index (editorial)
 /work/dawnpulse        DawnPulse — Marketing Analytics case study
 /work/frameworkfirst   Framework First — EdTech case study
-/services              Services
-/process               Process
-/about                 About the founder
+/services              Services (problem-led)
+/approach              Approach — the six-stage method
+/studio                Studio — philosophy, model, founder
 /insights              Notes & essays
 /faq                   FAQ
-/contact               Contact / enquiry form
+/contact               Start a Project — intake form
 /privacy               Privacy Policy
 /terms                 Terms & Conditions
 /sitemap               HTML site map
 *                      Branded 404 ("This page doesn't exist.")
 ```
 
-No URL has changed in this production pass — no redirects needed. Unknown case-study
-slugs redirect to `/work`; all other unknown paths render the branded 404.
+**Legacy URLs:** `/process` → `/approach` and `/about` → `/studio` are permanent
+redirects — client-side (`Navigate` in `src/App.tsx`) plus server-level rules in
+`public/_redirects` (Netlify), `public/.htaccess` (Apache) and `vercel.json` (Vercel).
+Unknown case-study slugs redirect to `/work`; all other unknown paths render the
+branded 404.
 
 ## 14. Image handling
 
@@ -198,7 +201,7 @@ npm run build      # outputs dist/
 
 ## 17. Quality gates already passed on this build
 
-- axe-core WCAG 2.2 AA: **0 violations across all 14 routes** (tested after animations settle)
+- axe-core WCAG 2.2 AA: **0 violations across all routes** (tested after animations settle)
 - No horizontal overflow at 1440 / 1024 / 768 / 390 / 360 px
 - No broken internal links; no failed asset requests; no console errors
 - Keyboard: skip link, focus-visible styles, accessible tablist, mobile menu `aria-controls`

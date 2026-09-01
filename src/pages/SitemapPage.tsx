@@ -5,7 +5,7 @@ import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 import { projects } from '@/data/projects'
-import { coreServices } from '@/sections/CoreServices'
+import { services } from '@/data/services'
 
 const groups = [
   {
@@ -14,11 +14,11 @@ const groups = [
       { label: 'Home', to: '/' },
       { label: 'Work', to: '/work' },
       { label: 'Services', to: '/services' },
-      { label: 'Process', to: '/process' },
-      { label: 'About', to: '/about' },
+      { label: 'Approach', to: '/approach' },
+      { label: 'Studio', to: '/studio' },
       { label: 'Insights', to: '/insights' },
       { label: 'FAQ', to: '/faq' },
-      { label: 'Contact', to: '/contact' },
+      { label: 'Start a Project', to: '/contact' },
     ],
   },
 ]
@@ -77,7 +77,7 @@ export default function SitemapPage() {
           <Fade delay={0.1}>
             <h2 className="eyebrow text-[var(--paper-faint)]">Services</h2>
             <ul className="mt-5 space-y-1">
-              {coreServices.map((s) => (
+              {services.map((s) => (
                 <li key={s.title}>
                   <Link
                     to="/services"
