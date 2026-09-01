@@ -150,6 +150,10 @@
   .accent-text-light {
     color: var(--blue-ink);
   }
+  /* brand blue lifted for dark surfaces — 7.6:1 on --bg-inverse */
+  .accent-text-on-dark {
+    color: #8f8ff8;
+  }
 
   .btn-pill {
     display: inline-flex;
@@ -300,6 +304,26 @@
   .btn-ghost:hover > span[aria-hidden],
   .link-tertiary:hover > span[aria-hidden] {
     transform: translateX(4px);
+  }
+
+  /* Floating pill header (Stripe-style) */
+  .site-header {
+    position: fixed;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 50;
+    width: min(72rem, calc(100% - 2rem));
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .site-header[data-scrolled='true'] {
+    border-color: var(--border);
+    box-shadow: 0 10px 34px -12px rgba(16, 16, 24, 0.22);
   }
 
   /* Hero scroll cue */

@@ -28,14 +28,8 @@ export default function Header() {
     }`
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(255,255,255,0.88)] backdrop-blur-md transition-[border-color,box-shadow] duration-300 ${
-        scrolled
-          ? 'border-[var(--border)] shadow-[0_1px_24px_rgba(16,16,24,0.07)]'
-          : 'border-[var(--line)] shadow-none'
-      }`}
-    >
-      <div className="flex items-center justify-between px-5 py-4 md:px-10">
+    <header className="site-header" data-scrolled={scrolled}>
+      <div className="flex items-center justify-between px-5 py-3 md:px-7">
         <Link to="/" className="flex items-center gap-3.5" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-11 w-auto md:h-14" />
           <span className="hidden text-[15px] font-extrabold uppercase tracking-[0.16em] text-[var(--ink)] sm:block md:text-base">

@@ -7,7 +7,7 @@ export default function FaqTeaser() {
   const [open, setOpen] = useState(0)
 
   return (
-    <section className="border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 md:px-10 md:py-32" aria-labelledby="faq-heading">
+    <section className="bg-white px-5 py-24 md:px-10 md:py-32" aria-labelledby="faq-heading">
       <div className="mx-auto max-w-6xl">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-4">

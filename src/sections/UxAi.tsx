@@ -21,27 +21,27 @@ const points = [
 
 export default function UxAi() {
   return (
-    <section className="border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 md:px-10 md:py-32">
+    <section className="bg-[var(--bg-inverse)] px-5 py-24 md:px-10 md:py-32">
       <div className="mx-auto max-w-6xl">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-5">
-            <p className="eyebrow text-[var(--paper-faint)]">Special focus</p>
-            <h2 className="mt-5 text-4xl font-bold !leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl">
+            <p className="eyebrow text-[var(--on-dark-faint)]">Special focus</p>
+            <h2 className="mt-5 text-4xl font-bold !leading-[1.1] tracking-[-0.015em] text-[var(--on-dark)] md:text-5xl">
               UX for AI products —{' '}
-              <span className="accent-text">making machine output trustworthy.</span>
+              <span className="accent-text-on-dark">making machine output trustworthy.</span>
             </h2>
-            <p className="mt-6 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
+            <p className="mt-6 max-w-md text-base font-normal !leading-relaxed text-[var(--on-dark-dim)]">
               AI changes what an interface owes its user. It has to respond to
               behaviour, anticipate needs and — hardest of all — earn trust in
               output no human wrote. That calls for adaptive, explainable
               experiences: people should feel confident acting on what the
               system tells them.
             </p>
-            <p className="mt-4 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
+            <p className="mt-4 max-w-md text-base font-normal !leading-relaxed text-[var(--on-dark-dim)]">
               This is the exact discipline behind{' '}
               <Link
                 to="/work/dawnpulse"
-                className="font-semibold text-[var(--blue)] underline-offset-4 hover:underline"
+                className="font-semibold text-[#8f8ff8] underline-offset-4 hover:underline"
               >
                 DawnPulse
               </Link>
@@ -52,11 +52,11 @@ export default function UxAi() {
           <div className="md:col-span-6 md:col-start-7">
             {points.map((p, i) => (
               <Fade key={p.n} delay={i * 0.08}>
-                <div className={`flex gap-6 py-7 ${i > 0 ? 'border-t border-[var(--line)]' : ''} ${i === 0 ? 'pt-0 md:pt-2' : ''}`}>
-                  <span className="text-[12px] font-extrabold text-[var(--paper-faint)]">{p.n}</span>
+                <div className={`flex gap-6 py-7 ${i > 0 ? 'border-t border-[var(--on-dark-line)]' : ''} ${i === 0 ? 'pt-0 md:pt-2' : ''}`}>
+                  <span className="text-[12px] font-extrabold text-[var(--on-dark-faint)]">{p.n}</span>
                   <div>
-                    <h3 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">{p.t}</h3>
-                    <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+                    <h3 className="text-xl font-bold !leading-[1.3] text-[var(--on-dark)]">{p.t}</h3>
+                    <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)]">
                       {p.d}
                     </p>
                   </div>

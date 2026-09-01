@@ -77,8 +77,8 @@ export default function Hero({ started = true }: { started?: boolean }) {
       <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-        <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
-          Independent Website & UX Design Studio — Hyderabad, working worldwide
+        <p className="hero-fade eyebrow accent-text opacity-0">
+          Independent Website & UX Design Studio
         </p>
         <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.15] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl lg:text-[3.55rem] xl:text-[4rem]">
           <span className="hero-line mask-line">
@@ -120,7 +120,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         </div>
 
         {/* credibility strip — numbers count up when they enter view */}
-        <dl className="hero-fade mt-16 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3 lg:mt-10">
+        <dl className="hero-fade mt-14 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3 lg:mt-8">
           {[
             { n: 20, suffix: '', label: 'years designing for the web & products' },
             { n: 10, suffix: '+', label: 'years — UX / Product Design' },

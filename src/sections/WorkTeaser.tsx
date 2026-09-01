@@ -5,7 +5,7 @@ import { projects } from '@/data/projects'
 export default function WorkTeaser() {
   return (
     <section
-      className="bg-[var(--navy-soft)] px-5 py-24 md:px-10 md:py-32"
+      className="bg-white px-5 py-24 md:px-10 md:py-32"
       aria-labelledby="work-teaser-heading"
     >
       <div className="mx-auto max-w-6xl">
