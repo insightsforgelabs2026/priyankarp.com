@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
-import Planes from '@/sections/Planes'
+import GradientPlanes from '@/sections/GradientPlanes'
 import { Fade } from '@/components/anim'
 import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINT, mailto } from '@/lib/site'
 
@@ -148,7 +148,7 @@ export default function ContactPage() {
     <Layout>
       <section className="relative overflow-hidden bg-[var(--lav)] px-5 pb-20 pt-16 text-[var(--ink)] md:px-10 md:pb-28 md:pt-24">
         <div aria-hidden className="pointer-events-none absolute inset-0">
-          <Planes accent className="h-full w-full opacity-45 md:opacity-70" />
+          <GradientPlanes accent intensity={0.6} className="h-full w-full opacity-50 md:opacity-75" />
         </div>
         <div className="relative mx-auto max-w-6xl">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">

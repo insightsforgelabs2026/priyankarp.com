@@ -312,4 +312,43 @@
   .scroll-cue {
     animation: cue-drop 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
   }
+
+  /* ── GradientPlanes: slow band drift (Stripe rhythm) ─────── */
+  @keyframes gp-drift-a {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(-34px); }
+  }
+  @keyframes gp-drift-b {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(26px); }
+  }
+  .gp-b1 { animation: gp-drift-a 14s ease-in-out infinite; }
+  .gp-b3 { animation: gp-drift-b 18s ease-in-out infinite; }
+  .gp-bA { animation: gp-drift-a 11s ease-in-out infinite reverse; }
+  .gp-b4 { animation: gp-drift-b 16s ease-in-out infinite reverse; }
+  .gp-b5 { animation: gp-drift-a 20s ease-in-out infinite; }
+
+  /* ── HeroMock: gentle float, layered depth ───────────────── */
+  @keyframes hm-float-a {
+    0%, 100% { transform: translateY(0) rotate(-1deg); }
+    50% { transform: translateY(-12px) rotate(-1deg); }
+  }
+  @keyframes hm-float-b {
+    0%, 100% { transform: translateY(0) rotate(1.5deg); }
+    50% { transform: translateY(-9px) rotate(1.5deg); }
+  }
+  @keyframes hm-float-c {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+  }
+  .hm-main { animation: hm-float-a 7s ease-in-out infinite; }
+  .hm-code { animation: hm-float-b 8.5s ease-in-out infinite; }
+  .hm-note { animation: hm-float-c 6s ease-in-out infinite; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gp-b1, .gp-b3, .gp-bA, .gp-b4, .gp-b5,
+    .hm-main, .hm-code, .hm-note {
+      animation: none !important;
+    }
+  }
 }

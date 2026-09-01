@@ -2,7 +2,8 @@ import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import Planes from '@/sections/Planes'
+import GradientPlanes from '@/sections/GradientPlanes'
+import HeroMock from '@/sections/HeroMock'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -71,22 +72,29 @@ export default function Hero({ started = true }: { started?: boolean }) {
     <section ref={ref} className="relative overflow-hidden bg-[var(--navy)]">
       {/* geometric banner — drifts slower than content for depth */}
       <div aria-hidden className="hero-grid pointer-events-none absolute inset-0">
-        <Planes accent className="h-full w-full opacity-50 md:opacity-100" />
+        <GradientPlanes accent className="h-full w-full opacity-60 md:opacity-100" />
       </div>
       <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-7">
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
           Independent Website & UX Design Studio — Hyderabad, working worldwide
         </p>
-        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.15] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
+        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.15] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl lg:text-[3.55rem] xl:text-[4rem]">
           <span className="hero-line mask-line">
-            <span>I design websites and</span>
+            <span>I design websites</span>
           </span>
           <span className="hero-line mask-line">
-            <span>digital products that make</span>
+            <span>and digital products</span>
           </span>
           <span className="hero-line mask-line">
             <span>
-              complex things <span className="accent-text draw-line">simple.</span>
+              that make complex
+            </span>
+          </span>
+          <span className="hero-line mask-line">
+            <span>
+              things <span className="accent-text draw-line">simple.</span>
             </span>
           </span>
         </h1>
@@ -103,9 +111,16 @@ export default function Hero({ started = true }: { started?: boolean }) {
             View Work
           </Link>
         </div>
+          </div>
+
+          {/* floating product mockups — Stripe-style depth (desktop only) */}
+          <div className="hero-fade relative hidden h-[420px] opacity-0 lg:col-span-5 lg:block">
+            <HeroMock className="absolute inset-0" />
+          </div>
+        </div>
 
         {/* credibility strip — numbers count up when they enter view */}
-        <dl className="hero-fade mt-20 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3">
+        <dl className="hero-fade mt-16 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3 lg:mt-10">
           {[
             { n: 20, suffix: '', label: 'years designing for the web & products' },
             { n: 10, suffix: '+', label: 'years — UX / Product Design' },

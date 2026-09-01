@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import Planes from '@/sections/Planes'
+import GradientPlanes from '@/sections/GradientPlanes'
 
 /**
  * Shared page banner — the studio's geometric plane motif on every page.
@@ -32,7 +32,7 @@ export default function PageHero({
       className={`relative overflow-hidden ${bg} px-5 pb-16 pt-16 ${ink} md:px-10 md:pb-24 md:pt-24 ${className}`}
     >
       <div aria-hidden className={`pointer-events-none absolute inset-0 ${flip}`}>
-        <Planes accent className="h-full w-full opacity-45 md:opacity-70" />
+        <GradientPlanes accent intensity={0.6} className="h-full w-full opacity-50 md:opacity-75" />
       </div>
       <div className="relative mx-auto max-w-6xl">
         <p className={`eyebrow ${dim}`}>{eyebrow}</p>

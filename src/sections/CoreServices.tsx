@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
-import Planes from '@/sections/Planes'
+import GradientPlanes from '@/sections/GradientPlanes'
 
 /**
  * Service architecture (UX-led):
@@ -56,7 +56,7 @@ export default function CoreServices({ preview = false }: { preview?: boolean })
       aria-labelledby="services-heading"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 -scale-x-100">
-        <Planes className="h-full w-full opacity-35" />
+        <GradientPlanes accent={false} intensity={0.6} className="h-full w-full opacity-40" />
       </div>
       <div className="relative mx-auto max-w-6xl">
         <Fade className={preview ? '' : 'text-center'}>

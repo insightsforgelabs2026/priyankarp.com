@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
-import Planes from '@/sections/Planes'
+import GradientPlanes from '@/sections/GradientPlanes'
 
 export default function NotFoundPage() {
   useEffect(() => {
@@ -13,7 +13,7 @@ export default function NotFoundPage() {
     <Layout>
       <section className="relative overflow-hidden bg-[var(--lav)] px-5 py-28 text-[var(--ink)] md:px-10 md:py-40">
         <div aria-hidden className="pointer-events-none absolute inset-0">
-          <Planes accent className="h-full w-full opacity-45 md:opacity-70" />
+          <GradientPlanes accent intensity={0.6} className="h-full w-full opacity-50 md:opacity-75" />
         </div>
         <div className="relative mx-auto max-w-6xl">
           <p className="eyebrow text-[var(--lav-dim)]">Error 404</p>

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
 import { DISPLAY_EMAIL, mailto } from '@/lib/site'
-import Planes from '@/sections/Planes'
+import GradientPlanes from '@/sections/GradientPlanes'
 
 const sitemap = [
   { label: 'Work', to: '/work' },
@@ -67,7 +67,7 @@ export default function Footer() {
     <footer>
       {/* CTA block — light */}
       <div className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 text-center md:px-10 md:py-32">
-        <Planes className="pointer-events-none absolute inset-0 h-full w-full opacity-60" />
+        <GradientPlanes accent={false} intensity={0.6} className="pointer-events-none absolute inset-0 h-full w-full opacity-70" />
         <Fade>
           <p className="eyebrow relative text-[var(--paper-faint)]">Send an enquiry</p>
           <h2 className="relative mx-auto mt-6 max-w-3xl text-5xl font-bold !leading-[1.06] tracking-[-0.02em] text-[var(--ink)] md:text-7xl">
