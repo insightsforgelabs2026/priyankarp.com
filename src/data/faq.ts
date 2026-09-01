@@ -24,6 +24,10 @@ export const faqGroups: FaqGroup[] = [
         q: 'Where are you based, and do you work remotely?',
         a: 'The studio is remote-first and collaborates across time zones. Working sessions are scheduled to overlap with your team’s day; the specifics are agreed when we scope the engagement.',
       },
+      {
+        q: 'Do you use AI in your design process?',
+        a: 'Openly, yes — for exploration: generating variations, pressure-testing copy, summarising research. AI accelerates the wide part of the funnel. Every decision that shapes your product — structure, flows, hierarchy, what ships — is made and owned by a designer with 20 years of judgment, and every deliverable is checked by hand. You get the speed without the genericness.',
+      },
     ],
   },
   {
@@ -65,6 +69,10 @@ export const faqGroups: FaqGroup[] = [
       {
         q: 'What do you need from us to start?',
         a: 'Three things: what you’re building, the problem it solves, and access to whoever understands your users best. Everything else — analytics, brand assets, existing research — helps, but none of it is a prerequisite.',
+      },
+      {
+        q: 'What happens if something goes wrong mid-project?',
+        a: 'The structure is designed so a problem can never compound silently. Work is delivered in weekly milestones you can inspect as it happens — not revealed at the end. You own every file from day one, so nothing is ever held hostage. And either side can pause or stop at a milestone boundary: you only ever pay for work already delivered and approved. If I’m ever unable to continue, you keep everything — designs, code, documentation — in a state another senior designer can pick up.',
       },
     ],
   },

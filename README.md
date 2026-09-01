@@ -103,10 +103,24 @@ Do not invent values — copy them from your hosting dashboard after adding the 
 
 ## 10. Contact form
 
-**How it works today:** the form (`/contact`) validates client-side (required
-fields, email format) and then opens the visitor's own email application via a
-`mailto:` draft addressed to the studio inbox — there is **no backend endpoint,
-no spam vector, nothing to configure, and no personal data touches the server**.
+The form (`/contact`) validates client-side (required fields, email format),
+has a hidden honeypot spam trap, and supports **two delivery modes**:
+
+**Mode A — mailto (default, works with zero configuration).** Submitting opens
+the visitor's email app with the enquiry pre-filled, addressed to the studio
+inbox. No backend, nothing to configure, no personal data touches the server.
+
+**Mode B — direct endpoint (recommended for production).** Create a free form
+on Formspree (or Basin / Netlify Forms), then set `FORM_ENDPOINT` in
+`src/lib/site.ts`:
+
+```ts
+export const FORM_ENDPOINT = 'https://formspree.io/f/your-id'
+```
+
+The form then POSTs directly with loading, success and error states — no
+email-app dependency, nothing lost on mobile. Spam protection comes from the
+honeypot plus the provider's built-in filtering. No backend code required.
 
 - Displayed everywhere: **hello@priyankarp.com**
 - `mailto:` delivery address: the founder's real inbox (set in `src/lib/site.ts` as
@@ -115,17 +129,13 @@ no spam vector, nothing to configure, and no personal data touches the server**.
   Google Workspace / your registrar's forwarding) to the real inbox — that is a
   DNS/mail-provider task, not code.
 
-**To upgrade to a serverless form later:** swap the submit handler in
-`src/pages/ContactPage.tsx` for a POST to Formspree/Basin/Netlify Forms — the
-form markup already has everything those services need.
-
 ## 11. Analytics
 
-**None installed** (deliberate — nothing tracks visitors today). To add one,
-paste your provider's snippet before `</head>` in `index.html`:
-
-- Plausible: `<script defer data-domain="priyankarp.com" src="https://plausible.io/js/script.js"></script>`
-- GA4: the `gtag.js` snippet from your GA property.
+**None installed** (deliberate — nothing tracks visitors today). To enable
+Plausible (privacy-friendly, no cookie banner needed): create a site for
+`priyankarp.com` at plausible.io, then uncomment the marked snippet in the
+`<head>` of `index.html` and rebuild. For GA4, paste the `gtag.js` snippet
+from your GA property in the same place.
 
 ## 12. SEO
 
@@ -134,6 +144,9 @@ paste your provider's snippet before `</head>` in `index.html`:
 - **Structured data:** JSON-LD `ProfessionalService` in `index.html`.
 - **`public/sitemap.xml`:** all 14 URLs. Update it when you add a page.
 - **`public/robots.txt`:** allow all + sitemap reference.
+- **`public/llms.txt`:** a plain-language studio summary for AI assistants and
+  LLM crawlers (ChatGPT, Perplexity, Claude) — helps the studio surface
+  correctly in AI-driven search. Update it when services or focus change.
 
 ## 13. Route inventory
 

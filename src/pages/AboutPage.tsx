@@ -74,6 +74,14 @@ export default function AboutPage() {
                 for the entire engagement — strategy, UX, UI, prototype and,
                 where it helps, the front-end itself.
               </p>
+              <p>
+                On AI, plainly: I use it where it speeds up exploration —
+                generating variations, pressure-testing copy, summarising
+                research. Every decision that shapes your product is made and
+                owned by a human with twenty years of judgment, and every
+                deliverable is checked by hand. You get the acceleration
+                without the genericness.
+              </p>
             </div>
             <Link to="/contact" className="btn-pill mt-10">
               Work with me <span aria-hidden>→</span>

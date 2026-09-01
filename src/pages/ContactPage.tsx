@@ -4,7 +4,7 @@ import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import Planes from '@/sections/Planes'
 import { Fade } from '@/components/anim'
-import { CONTACT_EMAIL, DISPLAY_EMAIL, mailto } from '@/lib/site'
+import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINT, mailto } from '@/lib/site'
 
 const projectTypes = [
   'Website Design',
@@ -57,6 +57,9 @@ export default function ContactPage() {
   const [form, setForm] = useState<FormState>(initial)
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({})
   const [sent, setSent] = useState(false)
+  const [sending, setSending] = useState(false)
+  const [sendError, setSendError] = useState(false)
+  const [honey, setHoney] = useState('') // spam trap — invisible to humans
 
   useEffect(() => {
     initLenis()
@@ -67,7 +70,7 @@ export default function ContactPage() {
     setErrors((e) => ({ ...e, [k]: undefined }))
   }
 
-  const submit = (ev: FormEvent) => {
+  const submit = async (ev: FormEvent) => {
     ev.preventDefault()
     const next: Partial<Record<keyof FormState, string>> = {}
     if (!form.name.trim()) next.name = 'Please tell me your name.'
@@ -94,6 +97,45 @@ export default function ContactPage() {
     ]
       .filter((l) => l !== '' && l != null)
       .join('\n')
+
+    // Spam trap filled -> silently pretend success, send nothing.
+    if (honey) {
+      setSent(true)
+      return
+    }
+
+    // Direct delivery when an endpoint is configured; otherwise fall back
+    // to opening the visitor's email app with everything pre-filled.
+    if (FORM_ENDPOINT) {
+      setSending(true)
+      setSendError(false)
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            name: form.name,
+            email: form.email,
+            company: form.company,
+            website: form.website,
+            projectType: form.projectType,
+            building: form.building,
+            problem: form.problem,
+            timeline: form.timeline,
+            budget: form.budget,
+            extra: form.extra,
+            _subject: `Project enquiry — ${form.name}`,
+          }),
+        })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        setSent(true)
+      } catch {
+        setSendError(true)
+      } finally {
+        setSending(false)
+      }
+      return
+    }
 
     const href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
       `Project enquiry — ${form.name}`
@@ -155,7 +197,7 @@ export default function ContactPage() {
               <form
                 onSubmit={submit}
                 noValidate
-                className="glass-card rounded-2xl p-6 md:p-10"
+                className="glass-card relative rounded-2xl p-6 md:p-10"
                 aria-label="Project enquiry form"
               >
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -322,22 +364,50 @@ export default function ContactPage() {
                   </div>
                 </div>
 
+                {/* honeypot — hidden from humans and assistive tech */}
+                <div aria-hidden="true" className="absolute -left-[9999px] top-auto h-px w-px overflow-hidden">
+                  <label htmlFor="f-nickname">Nickname</label>
+                  <input
+                    id="f-nickname"
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={honey}
+                    onChange={(e) => setHoney(e.target.value)}
+                  />
+                </div>
+
                 <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                  <button type="submit" className="btn-pill shrink-0 justify-center whitespace-nowrap">
-                    Send enquiry <span aria-hidden>→</span>
+                  <button
+                    type="submit"
+                    disabled={sending}
+                    className="btn-pill shrink-0 justify-center whitespace-nowrap disabled:cursor-wait disabled:opacity-70"
+                  >
+                    {sending ? 'Sending…' : 'Send enquiry'} <span aria-hidden>→</span>
                   </button>
                   <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
-                    Opens your email app with everything pre-filled — your
-                    details go nowhere else.
+                    {FORM_ENDPOINT
+                      ? 'Sent directly to the studio — your details go nowhere else.'
+                      : 'Opens your email app with everything pre-filled — your details go nowhere else.'}
                   </p>
                 </div>
+                {sendError && (
+                  <p
+                    role="alert"
+                    className="mt-5 rounded-xl border border-[var(--error)] px-4 py-3 text-sm font-semibold text-[var(--error)]"
+                  >
+                    Something went wrong sending the enquiry. Please email{' '}
+                    {DISPLAY_EMAIL} directly — apologies for the friction.
+                  </p>
+                )}
                 {sent && (
                   <p
                     role="status"
                     className="mt-5 rounded-xl border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
                   >
-                    Your email app should now be open with the enquiry ready to
-                    send. If it didn't open, email {DISPLAY_EMAIL} directly.
+                    {FORM_ENDPOINT
+                      ? `Enquiry sent — thank you. You'll hear back personally, usually within a couple of working days.`
+                      : `Your email app should now be open with the enquiry ready to send. If it didn't open, email ${DISPLAY_EMAIL} directly.`}
                   </p>
                 )}
               </form>

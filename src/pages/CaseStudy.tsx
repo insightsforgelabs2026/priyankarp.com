@@ -222,6 +222,11 @@ export default function CaseStudy() {
               </Fade>
             ))}
           </div>
+          <Fade delay={0.15}>
+            <p className="mt-8 text-center text-sm font-normal !leading-relaxed text-[var(--paper-faint)]">
+              Client names and direct references available on request — with the client's permission.
+            </p>
+          </Fade>
         </div>
       </section>
 
