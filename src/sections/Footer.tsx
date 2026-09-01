@@ -180,8 +180,22 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-[var(--on-dark-line)] px-5 py-5 text-center text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] md:px-10">
-          © 2026 Priyankar P
+        <div className="flex flex-col items-center justify-between gap-3 border-t border-[var(--on-dark-line)] px-5 py-5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] sm:flex-row md:px-10">
+          <p>© 2026 Priyankar P</p>
+          <nav aria-label="Legal">
+            <ul className="flex items-center gap-6">
+              <li>
+                <Link to="/privacy" className="transition-colors hover:text-white">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/terms" className="transition-colors hover:text-white">
+                  Terms &amp; Conditions
+                </Link>
+              </li>
+            </ul>
+          </nav>
         </div>
       </div>
     </footer>
