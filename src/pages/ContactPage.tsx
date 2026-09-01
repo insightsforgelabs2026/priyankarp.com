@@ -117,9 +117,10 @@ export default function ContactPage() {
                 Have something <span className="accent-text">worth designing?</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
-                Tell me what you're building and the problem it solves. The
-                more honest the brief, the more useful the reply — you'll hear
-                back personally, usually within a couple of working days.
+                Tell me what you're building, what's not working, and what you
+                want to achieve. The more honest the brief, the more useful the
+                reply — you'll hear back personally, usually within a couple of
+                working days.
               </p>
 
               <div className="mt-12 space-y-6">
@@ -201,7 +202,8 @@ export default function ContactPage() {
                     )}
                   </div>
                   <div>
-                    <label htmlFor="f-company" className={labelCls}>Company</label>
+                    <label htmlFor="f-company" className={labelCls}>Company{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
                     <input
                       id="f-company"
                       type="text"
@@ -212,7 +214,8 @@ export default function ContactPage() {
                     />
                   </div>
                   <div>
-                    <label htmlFor="f-website" className={labelCls}>Website</label>
+                    <label htmlFor="f-website" className={labelCls}>Website{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
                     <input
                       id="f-website"
                       type="url"
@@ -240,7 +243,8 @@ export default function ContactPage() {
                     </select>
                   </div>
                   <div>
-                    <label htmlFor="f-timeline" className={labelCls}>Timeline</label>
+                    <label htmlFor="f-timeline" className={labelCls}>Timeline{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
                     <select
                       id="f-timeline"
                       className={inputCls}
@@ -278,7 +282,8 @@ export default function ContactPage() {
                   </div>
                   <div className="sm:col-span-2">
                     <label htmlFor="f-problem" className={labelCls}>
-                      What problem are you solving?
+                      What problem are you solving?{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span>
                     </label>
                     <textarea
                       id="f-problem"
@@ -290,7 +295,8 @@ export default function ContactPage() {
                     />
                   </div>
                   <div className="sm:col-span-2">
-                    <label htmlFor="f-budget" className={labelCls}>Budget</label>
+                    <label htmlFor="f-budget" className={labelCls}>Budget{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
                     <input
                       id="f-budget"
                       type="text"
@@ -302,7 +308,8 @@ export default function ContactPage() {
                   </div>
                   <div className="sm:col-span-2">
                     <label htmlFor="f-extra" className={labelCls}>
-                      Additional information
+                      Additional information{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span>
                     </label>
                     <textarea
                       id="f-extra"

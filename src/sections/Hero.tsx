@@ -86,14 +86,14 @@ export default function Hero({ started = true }: { started?: boolean }) {
           </span>
           <span className="hero-line mask-line">
             <span>
-              complex things feel <span className="accent-text draw-line">simple.</span>
+              complex things <span className="accent-text draw-line">simple.</span>
             </span>
           </span>
         </h1>
         <p className="hero-fade mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-          Twenty years across UX, product and front-end — one senior designer
-          for your website or digital product, from first workshop to shipped
-          UI.
+          Independent design practice focused on website design, UX and digital
+          products — backed by 20 years across design and front-end
+          development.
         </p>
         <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
           <Link to="/contact" className="btn-pill justify-center">

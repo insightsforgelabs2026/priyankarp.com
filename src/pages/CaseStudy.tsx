@@ -70,6 +70,8 @@ export default function CaseStudy() {
             src={`/work/${project.shots[0]}.png`}
             alt={`${project.name} homepage`}
             className="w-full rounded-2xl border border-white/10 shadow-2xl"
+            fetchPriority="high"
+            loading="eager"
           />
         </Fade>
       </section>
