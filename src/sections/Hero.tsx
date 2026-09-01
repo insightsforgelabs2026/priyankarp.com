@@ -77,7 +77,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
           Independent Website & UX Design Studio — Hyderabad, working worldwide
         </p>
-        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
+        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.15] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
           <span className="hero-line mask-line">
             <span>I design websites and</span>
           </span>

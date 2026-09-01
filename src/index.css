@@ -221,10 +221,12 @@
   .mask-line {
     display: block;
     overflow: hidden;
+    padding-block: 0.07em; /* room for descenders inside the reveal mask */
+    margin-block: -0.07em; /* keeps overall line rhythm unchanged */
   }
   .mask-line > span {
     display: block;
-    transform: translateY(115%);
+    transform: translateY(118%);
     will-change: transform;
   }
 
