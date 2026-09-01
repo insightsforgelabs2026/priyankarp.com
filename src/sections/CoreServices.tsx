@@ -63,13 +63,13 @@ export default function CoreServices({ preview = false }: { preview?: boolean })
           <p className="eyebrow text-[var(--paper-faint)]">Core services</p>
           <h2
             id="services-heading"
-            className="mt-5 text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
+            className="mt-5 text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
           >
             UX at the core.{' '}
             <span className="accent-text">Everything a product needs around it.</span>
           </h2>
           <p
-            className={`mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base ${
+            className={`mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base ${
               preview ? '' : 'mx-auto'
             }`}
           >
@@ -116,7 +116,7 @@ export default function CoreServices({ preview = false }: { preview?: boolean })
                       className="border-t border-[var(--line)] bg-[var(--bg-secondary)] px-6 py-7 md:px-9 md:py-9"
                     >
                       <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-                        <p className="max-w-xl text-[15px] font-normal leading-relaxed text-[var(--paper-dim)]">
+                        <p className="max-w-xl text-[15px] font-normal !leading-relaxed text-[var(--paper-dim)]">
                           {s.desc}
                         </p>
                         <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">

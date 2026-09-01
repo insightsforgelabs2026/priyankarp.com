@@ -16,10 +16,10 @@ export default function Process({ full = false }: { full?: boolean }) {
       <div className="mx-auto max-w-6xl">
         <Fade className={full ? '' : 'text-center'}>
           <p className="eyebrow text-[var(--lav-dim)]">Process</p>
-          <h2 id="process-heading" className="mt-5 text-4xl font-bold tracking-[-0.015em] md:text-6xl">
+          <h2 id="process-heading" className="mt-5 text-4xl font-bold !leading-[1.08] tracking-[-0.015em] md:text-6xl">
             A simple process. <span className="accent-text-light">Taken seriously.</span>
           </h2>
-          <p className={`mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--lav-dim)] md:text-base ${full ? '' : 'mx-auto'}`}>
+          <p className={`mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--lav-dim)] md:text-base ${full ? '' : 'mx-auto'}`}>
             The stages stay constant; the depth adapts to your project's scope,
             timeline and team.
           </p>
@@ -35,8 +35,8 @@ export default function Process({ full = false }: { full?: boolean }) {
             >
               <span className="text-[var(--lav-dim)] text-sm font-extrabold">{s.n}</span>
               <div>
-                <h3 className="text-xl font-bold">{s.name}</h3>
-                <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
+                <h3 className="text-xl font-bold !leading-[1.3]">{s.name}</h3>
+                <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--lav-dim)]">
                   {s.desc}
                 </p>
               </div>

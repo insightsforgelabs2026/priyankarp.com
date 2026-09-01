@@ -63,10 +63,10 @@ export default function InsightsPage() {
                 <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em]">
                   {n.tag}
                 </span>
-                <h2 className="mt-4 text-2xl font-bold leading-snug tracking-[-0.01em] text-[var(--ink)]">
+                <h2 className="mt-4 text-2xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)]">
                   {n.title}
                 </h2>
-                <p className="mt-4 text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
+                <p className="mt-4 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
                   {n.body}
                 </p>
               </article>

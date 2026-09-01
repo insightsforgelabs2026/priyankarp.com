@@ -29,10 +29,10 @@ export default function Why() {
       <div className="mx-auto max-w-6xl">
         <Fade>
           <p className="eyebrow text-[var(--paper-faint)]">Why Priyankar</p>
-          <h2 id="why-heading" className="mt-5 max-w-3xl text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
+          <h2 id="why-heading" className="mt-5 max-w-3xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
             Small by design. <span className="accent-text">Senior by default.</span>
           </h2>
-          <p className="mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+          <p className="mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
             You work directly with the designer responsible for the work —
             one senior practitioner across the whole experience.
           </p>
@@ -42,8 +42,8 @@ export default function Why() {
             <Fade key={r.n} delay={i * 0.06} className="bg-[var(--navy-soft)]">
               <div className="flex h-full flex-col gap-4 p-7 md:p-8">
                 <span className="text-[var(--paper-faint)] text-sm font-extrabold">/{r.n}</span>
-                <h3 className="text-xl font-bold text-[var(--ink)]">{r.title}</h3>
-                <p className="text-sm font-normal leading-relaxed text-[var(--paper-dim)]">{r.desc}</p>
+                <h3 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">{r.title}</h3>
+                <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">{r.desc}</p>
               </div>
             </Fade>
           ))}

@@ -14,11 +14,11 @@ export default function FaqTeaser() {
             <p className="eyebrow text-[var(--paper-faint)]">FAQ</p>
             <h2
               id="faq-heading"
-              className="mt-5 text-4xl font-bold leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl"
+              className="mt-5 text-4xl font-bold !leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl"
             >
               Questions, <span className="accent-text">answered honestly.</span>
             </h2>
-            <p className="mt-5 max-w-sm text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+            <p className="mt-5 max-w-sm text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
               The things clients actually ask before starting — no sales
               answers, no hedging.
             </p>
@@ -59,7 +59,7 @@ export default function FaqTeaser() {
                       style={{ gridTemplateRows: isOpen ? '1fr' : '0fr' }}
                     >
                       <div className="overflow-hidden">
-                        <p className="max-w-3xl px-6 pb-6 text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:px-8 md:text-base">
+                        <p className="max-w-3xl px-6 pb-6 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:px-8 md:text-base">
                           {item.a}
                         </p>
                       </div>

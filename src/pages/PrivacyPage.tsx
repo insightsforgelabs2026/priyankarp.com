@@ -58,13 +58,13 @@ export default function PrivacyPage() {
           {sections.map((s, i) => (
             <Fade key={s.title} delay={i * 0.03}>
               <div className="border-t border-[var(--line)] py-8 last:border-b">
-                <h2 className="text-xl font-bold text-[var(--ink)]">
+                <h2 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">
                   <span className="accent-text mr-3 text-sm font-extrabold">
                     0{i + 1}
                   </span>
                   {s.title}
                 </h2>
-                <p className="mt-4 max-w-3xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+                <p className="mt-4 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
                   {s.body}
                 </p>
                 {s.title === 'Contact' && (

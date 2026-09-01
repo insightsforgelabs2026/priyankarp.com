@@ -17,10 +17,10 @@ export default function NotFoundPage() {
         </div>
         <div className="relative mx-auto max-w-6xl">
           <p className="eyebrow text-[var(--lav-dim)]">Error 404</p>
-          <h1 className="mt-6 max-w-3xl text-5xl font-bold leading-[1.06] tracking-[-0.02em] md:text-7xl">
+          <h1 className="mt-6 max-w-3xl text-5xl font-bold !leading-[1.06] tracking-[-0.02em] md:text-7xl">
             This page <span className="accent-text">doesn't exist.</span>
           </h1>
-          <p className="mt-7 max-w-xl text-base font-normal leading-relaxed text-[var(--lav-dim)] md:text-lg">
+          <p className="mt-7 max-w-xl text-base font-normal !leading-relaxed text-[var(--lav-dim)] md:text-lg">
             The link may be old, or the address may be mistyped. Everything
             that matters is one click away.
           </p>

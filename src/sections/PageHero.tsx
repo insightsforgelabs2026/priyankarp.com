@@ -36,11 +36,11 @@ export default function PageHero({
       </div>
       <div className="relative mx-auto max-w-6xl">
         <p className={`eyebrow ${dim}`}>{eyebrow}</p>
-        <h1 className="mt-6 max-w-4xl text-4xl font-bold leading-[1.08] tracking-[-0.015em] sm:text-5xl md:text-6xl">
+        <h1 className="mt-6 max-w-4xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] sm:text-5xl md:text-6xl">
           {title}
         </h1>
         {lede && (
-          <p className={`mt-7 max-w-xl text-base font-normal leading-relaxed ${dim} md:text-lg`}>
+          <p className={`mt-7 max-w-xl text-base font-normal !leading-relaxed ${dim} md:text-lg`}>
             {lede}
           </p>
         )}

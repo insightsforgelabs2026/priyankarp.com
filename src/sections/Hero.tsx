@@ -77,7 +77,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <p className="hero-fade eyebrow text-[var(--paper-faint)] opacity-0">
           Independent Website & UX Design Studio — Hyderabad, working worldwide
         </p>
-        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
+        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl md:text-7xl">
           <span className="hero-line mask-line">
             <span>I design websites and</span>
           </span>
@@ -90,7 +90,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
             </span>
           </span>
         </h1>
-        <p className="hero-fade mt-8 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
+        <p className="hero-fade mt-8 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
           Independent design practice focused on website design, UX and digital
           products — backed by 20 years across design and front-end
           development.
@@ -113,7 +113,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
           ].map((s) => (
             <div key={s.label} className="bg-white px-6 py-7">
               <dt className="sr-only">{s.label}</dt>
-              <dd className="text-5xl font-extrabold leading-none tracking-[-0.03em] text-[var(--ink)] md:text-6xl">
+              <dd className="text-5xl font-extrabold !leading-none tracking-[-0.03em] text-[var(--ink)] md:text-6xl">
                 <span className="stat-num" data-n={s.n} data-suffix={s.suffix}>
                   0{s.suffix}
                 </span>

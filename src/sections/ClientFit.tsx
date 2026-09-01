@@ -33,7 +33,7 @@ export default function ClientFit() {
           <p className="eyebrow text-[var(--lav-dim)]">Who this is for</p>
           <h2
             id="fit-heading"
-            className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] md:text-6xl"
+            className="mt-5 max-w-3xl text-4xl font-bold !leading-[1.12] tracking-[-0.015em] md:text-6xl"
           >
             For teams building something worth using.
           </h2>
@@ -46,10 +46,10 @@ export default function ClientFit() {
                 <span className="text-[var(--lav-dim)] text-sm font-extrabold">
                   0{i + 1}
                 </span>
-                <h3 className="mt-4 text-xl font-bold tracking-[-0.01em]">
+                <h3 className="mt-4 text-xl font-bold !leading-[1.3] tracking-[-0.01em]">
                   {g.title}
                 </h3>
-                <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
+                <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--lav-dim)]">
                   {g.desc}
                 </p>
               </div>
@@ -59,14 +59,14 @@ export default function ClientFit() {
 
         <Fade delay={0.15}>
           <div className="mt-6 rounded-2xl border border-[var(--light-line)] p-7 md:p-8">
-            <h3 className="text-lg font-bold tracking-[-0.01em]">
+            <h3 className="text-lg font-bold !leading-[1.35] tracking-[-0.01em]">
               Honestly — this is probably not the right fit if:
             </h3>
             <ul className="mt-4 space-y-3">
               {notFit.map((n) => (
                 <li
                   key={n}
-                  className="flex items-start gap-3 text-sm font-normal leading-relaxed text-[var(--lav-dim)]"
+                  className="flex items-start gap-3 text-sm font-normal !leading-relaxed text-[var(--lav-dim)]"
                 >
                   <span className="accent-text-light mt-0.5 font-bold" aria-hidden>
                     —
@@ -75,7 +75,7 @@ export default function ClientFit() {
                 </li>
               ))}
             </ul>
-            <p className="mt-6 text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
+            <p className="mt-6 text-sm font-normal !leading-relaxed text-[var(--lav-dim)]">
               Not sure?{' '}
               <Link
                 to="/contact"

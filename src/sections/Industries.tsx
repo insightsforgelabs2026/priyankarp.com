@@ -36,11 +36,11 @@ export default function Industries() {
           <p className="eyebrow text-[var(--paper-faint)]">Experience across</p>
           <h2
             id="industries-heading"
-            className="mt-5 max-w-3xl text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] md:text-5xl"
+            className="mt-5 max-w-3xl text-4xl font-bold !leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl"
           >
             Sectors where this work has <span className="accent-text">shipped.</span>
           </h2>
-          <p className="mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+          <p className="mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
             Not a logo wall — the sectors below are backed by case studies you
             can read in full, from problem to shipped result.
           </p>
@@ -49,8 +49,8 @@ export default function Industries() {
           {sectors.map((s, i) => (
             <Fade key={s.t} delay={i * 0.06} className="bg-white">
               <Link to={s.to} className="group flex h-full flex-col gap-3 p-7 transition-colors hover:bg-[var(--bg-secondary)]">
-                <h3 className="text-xl font-bold text-[var(--ink)]">{s.t}</h3>
-                <p className="text-sm font-normal leading-relaxed text-[var(--paper-dim)]">{s.d}</p>
+                <h3 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">{s.t}</h3>
+                <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">{s.d}</p>
                 <span className="mt-auto pt-4 text-[12px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] transition-colors group-hover:text-[var(--blue)]">
                   {s.proof} <span aria-hidden>→</span>
                 </span>

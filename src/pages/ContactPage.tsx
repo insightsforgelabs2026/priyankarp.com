@@ -113,10 +113,10 @@ export default function ContactPage() {
             {/* left — intro */}
             <Fade className="lg:col-span-5">
               <p className="eyebrow text-[var(--lav-dim)]">Contact</p>
-              <h1 className="mt-6 text-5xl font-bold leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
+              <h1 className="mt-6 text-5xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
                 Have something <span className="accent-text">worth designing?</span>
               </h1>
-              <p className="mt-8 max-w-md text-base font-normal leading-relaxed text-[var(--paper-dim)] md:text-lg">
+              <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
                 Tell me what you're building, what's not working, and what you
                 want to achieve. The more honest the brief, the more useful the
                 reply — you'll hear back personally, usually within a couple of
@@ -135,7 +135,7 @@ export default function ContactPage() {
                 </div>
                 <div className="border-t border-[var(--line)] pt-6">
                   <p className="eyebrow text-[var(--paper-faint)]">Prefer to look first?</p>
-                  <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
+                  <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
                     The{' '}
                     <Link to="/work" className="font-semibold text-[var(--ink)] underline underline-offset-4">
                       work
@@ -326,7 +326,7 @@ export default function ContactPage() {
                   <button type="submit" className="btn-pill shrink-0 justify-center whitespace-nowrap">
                     Send enquiry <span aria-hidden>→</span>
                   </button>
-                  <p className="text-[12px] font-normal leading-relaxed text-[var(--paper-faint)]">
+                  <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
                     Opens your email app with everything pre-filled — your
                     details go nowhere else.
                   </p>

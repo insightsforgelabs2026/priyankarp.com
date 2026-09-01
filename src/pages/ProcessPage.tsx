@@ -31,7 +31,7 @@ export default function ProcessPage() {
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 md:grid-cols-2">
           <Fade>
             <p className="eyebrow text-[var(--paper-faint)]">What you can expect</p>
-            <h2 className="mt-5 text-3xl font-bold tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold !leading-[1.1] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
               No black box. No surprises.
             </h2>
           </Fade>
@@ -44,8 +44,8 @@ export default function ProcessPage() {
                 ['Honest scope', 'If something is out of scope — or simply a bad idea — you hear it early, not on an invoice.'],
               ].map(([t, d]) => (
                 <li key={t} className="border-t border-[var(--line)] pt-5">
-                  <h3 className="text-lg font-bold text-[var(--ink)]">{t}</h3>
-                  <p className="mt-2 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
+                  <h3 className="text-lg font-bold !leading-[1.35] text-[var(--ink)]">{t}</h3>
+                  <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
                     {d}
                   </p>
                 </li>
@@ -57,7 +57,7 @@ export default function ProcessPage() {
       <Engagement />
       <section className="bg-[var(--lav)] px-5 py-20 text-center text-[var(--ink)] md:px-10 md:py-28">
         <Fade>
-          <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-[-0.01em] md:text-5xl">
+          <h2 className="mx-auto max-w-2xl text-3xl font-bold !leading-[1.1] tracking-[-0.01em] md:text-5xl">
             See the process applied to real work.
           </h2>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">

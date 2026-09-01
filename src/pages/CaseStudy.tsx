@@ -40,12 +40,12 @@ export default function CaseStudy() {
               </span>
             </div>
             <h1
-              className={`mt-10 max-w-4xl text-5xl font-bold leading-[1.05] tracking-[-0.015em] md:text-8xl ${project.theme.ink}`}
+              className={`mt-10 max-w-4xl text-5xl font-bold !leading-[1.05] tracking-[-0.015em] md:text-8xl ${project.theme.ink}`}
             >
               {project.name}
             </h1>
             <p
-              className={`mt-6 max-w-2xl text-xl font-normal leading-relaxed md:text-2xl ${project.theme.sub}`}
+              className={`mt-6 max-w-2xl text-xl font-normal !leading-relaxed md:text-2xl ${project.theme.sub}`}
             >
               {project.tagline}
             </p>
@@ -113,7 +113,7 @@ export default function CaseStudy() {
             </dl>
           </Fade>
           <Fade delay={0.1} className="md:col-span-7 md:col-start-6">
-            <p className="text-2xl font-medium leading-relaxed md:text-3xl">
+            <p className="text-2xl font-medium !leading-relaxed md:text-3xl">
               {project.overview}
             </p>
             <a
@@ -133,7 +133,7 @@ export default function CaseStudy() {
         <div className="mx-auto max-w-6xl">
           <Fade>
             <h2 className="eyebrow text-[var(--paper-faint)]">Problem &amp; design challenge</h2>
-            <p className="mt-7 max-w-3xl text-xl font-normal leading-relaxed text-[var(--paper)] md:text-2xl">
+            <p className="mt-7 max-w-3xl text-xl font-normal !leading-relaxed text-[var(--paper)] md:text-2xl">
               {project.challenge}
             </p>
           </Fade>
@@ -142,8 +142,8 @@ export default function CaseStudy() {
               <Fade key={a.title} delay={i * 0.08} className="bg-[var(--navy)]">
                 <div className="h-full p-7 md:p-8">
                   <span className="text-[var(--paper-faint)] text-[12px] font-extrabold">0{i + 1}</span>
-                  <h3 className="mt-4 text-xl font-bold text-[var(--ink)]">{a.title}</h3>
-                  <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
+                  <h3 className="mt-4 text-xl font-bold !leading-[1.3] text-[var(--ink)]">{a.title}</h3>
+                  <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
                     {a.desc}
                   </p>
                 </div>
@@ -174,10 +174,10 @@ export default function CaseStudy() {
         <div className="mx-auto max-w-6xl">
           <Fade className="text-center">
             <p className="eyebrow text-[var(--lav-dim)]">UX &amp; design process</p>
-            <h2 className="mt-5 text-4xl font-bold tracking-[-0.01em] md:text-6xl">
+            <h2 className="mt-5 text-4xl font-bold !leading-[1.08] tracking-[-0.01em] md:text-6xl">
               The design <span className="accent-text-light">process</span>
             </h2>
-            <p className="mx-auto mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--lav-dim)] md:text-base">
+            <p className="mx-auto mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--lav-dim)] md:text-base">
               The same discipline behind every engagement — intentional
               decisions, validated options, no guesswork shipped.
             </p>
@@ -189,10 +189,10 @@ export default function CaseStudy() {
                   <span className="accent-text-light col-span-3 text-sm font-extrabold md:col-span-1">
                     {step.n}
                   </span>
-                  <h3 className="col-span-9 text-2xl font-bold md:col-span-3 md:text-4xl">
+                  <h3 className="col-span-9 text-2xl font-bold !leading-[1.2] md:col-span-3 md:text-4xl">
                     {step.name}
                   </h3>
-                  <p className="col-span-9 col-start-4 mt-2 max-w-2xl text-sm font-normal leading-relaxed text-[var(--lav-dim)] md:col-span-7 md:col-start-6 md:mt-0 md:text-base">
+                  <p className="col-span-9 col-start-4 mt-2 max-w-2xl text-sm font-normal !leading-relaxed text-[var(--lav-dim)] md:col-span-7 md:col-start-6 md:mt-0 md:text-base">
                     {step.desc}
                   </p>
                 </div>

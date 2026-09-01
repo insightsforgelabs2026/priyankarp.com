@@ -70,10 +70,10 @@ export default function Footer() {
         <Planes className="pointer-events-none absolute inset-0 h-full w-full opacity-60" />
         <Fade>
           <p className="eyebrow relative text-[var(--paper-faint)]">Send an enquiry</p>
-          <h2 className="relative mx-auto mt-6 max-w-3xl text-5xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--ink)] md:text-7xl">
+          <h2 className="relative mx-auto mt-6 max-w-3xl text-5xl font-bold !leading-[1.06] tracking-[-0.02em] text-[var(--ink)] md:text-7xl">
             Have something <span className="accent-text">worth designing?</span>
           </h2>
-          <p className="relative mx-auto mt-6 max-w-xl text-base font-normal leading-relaxed text-[var(--paper-dim)]">
+          <p className="relative mx-auto mt-6 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
             Tell me what you're building and the problem it solves. You'll
             hear back personally — a considered reply, not a sales script.
           </p>
@@ -104,7 +104,7 @@ export default function Footer() {
                 Priyankar P
               </span>
             </span>
-            <p className="mt-4 text-[13px] font-normal leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-4 text-[13px] font-normal !leading-relaxed text-[var(--on-dark-dim)]">
               Independent website & UX design studio. One senior designer,
               twenty years of experience, end-to-end accountability for the work.
             </p>

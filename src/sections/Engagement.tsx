@@ -39,11 +39,11 @@ export default function Engagement() {
           <p className="eyebrow text-[var(--paper-faint)]">Engagement models</p>
           <h2
             id="engagement-heading"
-            className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
+            className="mt-5 max-w-3xl text-4xl font-bold !leading-[1.12] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
           >
             Ways to work together.
           </h2>
-          <p className="mt-5 max-w-xl text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+          <p className="mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
             Every engagement is scoped around your project. Timeline,
             deliverables and commercials are agreed in writing before work begins.
           </p>
@@ -54,10 +54,10 @@ export default function Engagement() {
             <Fade key={m.n} delay={i * 0.06}>
               <div className="flex h-full flex-col bg-[var(--navy)] p-7 md:p-9">
                 <span className="text-[var(--paper-faint)] text-sm font-extrabold">{m.n}</span>
-                <h3 className="mt-4 text-2xl font-bold tracking-[-0.01em] text-[var(--ink)]">
+                <h3 className="mt-4 text-2xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)]">
                   {m.title}
                 </h3>
-                <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--paper-dim)]">
+                <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
                   {m.desc}
                 </p>
                 <p className="mt-auto pt-5 text-[12px] font-semibold text-[var(--paper-faint)]">

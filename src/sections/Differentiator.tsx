@@ -59,10 +59,10 @@ export default function Differentiator() {
       <div className="mx-auto max-w-6xl">
         <Fade>
           <p className="eyebrow text-[var(--lav-dim)]">The differentiator</p>
-          <h2 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.12] tracking-[-0.015em] md:text-6xl">
+          <h2 className="mt-5 max-w-3xl text-4xl font-bold !leading-[1.12] tracking-[-0.015em] md:text-6xl">
             Every decision made with the build in mind.
           </h2>
-          <p className="mt-7 max-w-2xl text-base font-normal leading-relaxed text-[var(--lav-dim)] md:text-lg">
+          <p className="mt-7 max-w-2xl text-base font-normal !leading-relaxed text-[var(--lav-dim)] md:text-lg">
             Most designers hand off and hope. This practice spans UX, visual
             design and front-end development — so spacing, states and edge
             cases survive the journey to production intact. What ships is what
@@ -116,13 +116,13 @@ export default function Differentiator() {
             >
               <div className="bg-white p-7">
                 <p className="eyebrow text-[var(--lav-dim)]">{stage} — how it shows up</p>
-                <p className="mt-4 max-w-md text-base font-normal leading-relaxed text-[var(--ink)]">
+                <p className="mt-4 max-w-md text-base font-normal !leading-relaxed text-[var(--ink)]">
                   {stages[stage].note}
                 </p>
               </div>
               <div className="bg-[var(--bg-inverse)] p-7">
                 <p className="eyebrow text-[var(--on-dark-faint)]">In the artifact</p>
-                <pre className="mt-4 overflow-x-auto text-[13px] font-medium leading-relaxed text-[var(--on-dark)]">
+                <pre className="mt-4 overflow-x-auto text-[13px] font-medium !leading-relaxed text-[var(--on-dark)]">
                   <code>{stages[stage].code}</code>
                 </pre>
               </div>

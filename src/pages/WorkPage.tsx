@@ -50,7 +50,7 @@ export default function WorkPage() {
                       </span>
                     </div>
                     <h2
-                      className={`mt-5 text-3xl font-bold leading-tight md:text-4xl ${p.theme.ink}`}
+                      className={`mt-5 text-3xl font-bold !leading-[1.15] md:text-4xl ${p.theme.ink}`}
                     >
                       {p.tagline}
                     </h2>
@@ -91,10 +91,10 @@ export default function WorkPage() {
                 <span className="accent-text-light text-4xl font-bold" aria-hidden>
                   +
                 </span>
-                <h2 className="text-2xl font-bold text-[var(--ink)] md:text-3xl">
+                <h2 className="text-2xl font-bold !leading-[1.2] text-[var(--ink)] md:text-3xl">
                   Your product could be next
                 </h2>
-                <p className="max-w-xs text-sm font-normal leading-relaxed text-[var(--lav-dim)]">
+                <p className="max-w-xs text-sm font-normal !leading-relaxed text-[var(--lav-dim)]">
                   Tell me what you're building and the problem it solves.
                 </p>
                 <span className="btn-pill !py-2.5 !text-[13px]">

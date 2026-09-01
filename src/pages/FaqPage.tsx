@@ -33,7 +33,7 @@ function Item({ q, a }: QA) {
         style={{ gridTemplateRows: open ? '1fr' : '0fr' }}
       >
         <div className="overflow-hidden">
-          <p className="max-w-3xl pb-7 text-sm font-normal leading-relaxed text-[var(--paper-dim)] md:text-base">
+          <p className="max-w-3xl pb-7 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
             {a}
           </p>
         </div>
