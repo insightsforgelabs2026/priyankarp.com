@@ -1,11 +1,11 @@
-export const CONTACT_EMAIL = 'priyankar.potladurthi@gmail.com'
+export const CONTACT_EMAIL = 'hello@priyankarp.com'
 export const DISPLAY_EMAIL = 'hello@priyankarp.com'
 
 export const mailto = (subject?: string) =>
   `mailto:${CONTACT_EMAIL}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`
 
-// Optional form endpoint (Formspree / Basin / Netlify Forms / any service
-// that accepts a POST and forwards email). Leave empty to keep the
-// mailto-based flow. Set this after creating the form on your provider —
-// e.g. 'https://formspree.io/f/your-id'. Never put credentials here.
+// Form delivery endpoint (Web3Forms / Formspree / any service that accepts
+// a JSON POST and forwards email). Leave empty to keep the mailto fallback.
+// e.g. 'https://api.web3forms.com/submit' with access_key field added in
+// ContactPage, or 'https://formspree.io/f/your-id'.
 export const FORM_ENDPOINT = ''
