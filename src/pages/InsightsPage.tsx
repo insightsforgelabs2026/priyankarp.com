@@ -24,17 +24,17 @@ export default function InsightsPage() {
       />
 
       <section className="bg-white px-5 pb-24 md:px-10 md:pb-32">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="rule-list mx-auto max-w-6xl border-b border-[var(--border)]">
           {notes.map((n, i) => (
             <Fade key={n.title} delay={(i % 2) * 0.08}>
-              <article className="glass-card flex h-full flex-col rounded-2xl p-7 md:p-9">
-                <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em]">
+              <article className="grid grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-10 md:py-11">
+                <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em] md:col-span-2">
                   {n.tag}
                 </span>
-                <h2 className="mt-4 text-2xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)]">
+                <h2 className="text-2xl font-extrabold !leading-[1.2] tracking-[-0.015em] text-[var(--ink)] md:col-span-4 md:text-3xl">
                   {n.title}
                 </h2>
-                <p className="mt-4 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
+                <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:col-span-6 md:text-[15px]">
                   {n.body}
                 </p>
               </article>
@@ -42,7 +42,7 @@ export default function InsightsPage() {
           ))}
         </div>
 
-        <Fade delay={0.1} className="mt-16 text-center">
+        <Fade delay={0.1} className="mx-auto mt-16 max-w-6xl">
           <p className="text-sm font-normal text-[var(--paper-dim)]">
             Longer case-study writing lives with the work itself.
           </p>

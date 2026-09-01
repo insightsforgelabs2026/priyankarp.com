@@ -19,7 +19,7 @@ export default function Proof() {
     >
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow text-[var(--paper-faint)]">Proof</p>
+          <p className="sec-marker text-[var(--paper-faint)]">Proof</p>
           <h2
             id="proof-heading"
             className="mt-6 max-w-3xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
@@ -28,18 +28,22 @@ export default function Proof() {
           </h2>
         </Fade>
 
-        <dl className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
+        <dl className="mt-14 grid grid-cols-1 gap-y-10 border-t border-[var(--border-strong)] pt-10 sm:grid-cols-3 sm:gap-y-0">
           {facts.map((f, i) => (
             <Fade
               key={f.l}
               delay={i * 0.08}
-              className="flex h-full flex-col gap-3 bg-white px-7 py-10 md:px-9 md:py-12"
+              className={
+                i > 0
+                  ? 'sm:border-l sm:border-[var(--border)] sm:pl-9'
+                  : 'sm:pr-9'
+              }
             >
               <dt className="sr-only">{f.l}</dt>
-              <dd className="text-5xl font-extrabold !leading-none tracking-[-0.03em] text-[var(--ink)] md:text-6xl">
+              <dd className="index-num text-6xl text-[var(--ink)] md:text-7xl" aria-hidden>
                 {f.v}
               </dd>
-              <dd className="text-[13px] font-medium !leading-relaxed text-[var(--paper-dim)]">
+              <dd className="mt-4 text-[13px] font-medium !leading-relaxed text-[var(--paper-dim)]">
                 {f.l}
               </dd>
             </Fade>

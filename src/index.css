@@ -71,7 +71,6 @@
   :focus-visible {
     outline: 2px solid var(--blue-soft);
     outline-offset: 3px;
-    border-radius: 2px;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -155,24 +154,21 @@
     color: #8f8ff8;
   }
 
+  /* Primary action — a flat blue field, square edges. No pill, no lift. */
   .btn-pill {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
-    border-radius: 9999px;
+    gap: 0.75rem;
     background: var(--blue);
     color: #fff;
-    font-weight: 600;
-    padding: 0.85rem 1.7rem;
+    font-weight: 700;
+    padding: 1rem 1.6rem;
     font-size: 0.9rem;
-    transition: background 0.25s ease, transform 0.25s ease;
+    letter-spacing: 0.01em;
+    transition: background 0.18s ease;
   }
   .btn-pill:hover {
     background: var(--brand-hover);
-    transform: translateY(-1px);
-  }
-  .btn-pill:active {
-    transform: translateY(0);
   }
   .btn-pill:disabled,
   .btn-pill[aria-disabled='true'] {
@@ -183,21 +179,23 @@
     transform: none;
   }
 
+  /* Secondary action — square outline, fills blue on hover */
   .btn-ghost {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
-    border-radius: 9999px;
+    gap: 0.75rem;
     border: 1px solid var(--border-strong);
     color: var(--ink);
-    font-weight: 600;
-    padding: 0.85rem 1.7rem;
+    font-weight: 700;
+    padding: 1rem 1.6rem;
     font-size: 0.9rem;
-    transition: border-color 0.25s ease, color 0.25s ease;
+    letter-spacing: 0.01em;
+    transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
   }
   .btn-ghost:hover {
+    background: var(--blue);
     border-color: var(--blue);
-    color: var(--blue-ink);
+    color: #fff;
   }
 
   .glass-card {
@@ -261,6 +259,62 @@
     text-transform: uppercase;
   }
 
+  /* ── Document/index system ──────────────────────────────
+     Sections read like a numbered document: a small marker with
+     a square bullet, ruled rows instead of boxed cards. */
+  .sec-marker {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-weight: 700;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .sec-marker::before {
+    content: '';
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--blue);
+    flex-shrink: 0;
+    transform: translateY(0.05em);
+  }
+  .sec-marker-on-dark::before {
+    background: #8f8ff8;
+  }
+
+  /* Ruled index rows — direct children separated by hairlines */
+  .rule-list > * + * {
+    border-top: 1px solid var(--border);
+  }
+  .rule-list-dark > * + * {
+    border-top: 1px solid var(--on-dark-line);
+  }
+
+  /* Oversized index numerals — tabular, tightly tracked */
+  .index-num {
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 0.85;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Row hover — a flat blue field shift, not a transform */
+  .row-hover {
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+  .row-hover:hover {
+    background: var(--blue);
+    color: #fff;
+  }
+  .row-hover:hover .row-hover-dim {
+    color: rgba(255, 255, 255, 0.75);
+  }
+  .row-hover:hover .row-hover-accent {
+    color: #fff;
+  }
+
   /* Subtle dot-grid texture — monochrome, no blue decoration */
   .dot-grid {
     background-image: radial-gradient(rgba(16, 16, 24, 0.09) 1px, transparent 1px);
@@ -306,24 +360,21 @@
     transform: translateX(4px);
   }
 
-  /* Floating pill header (Stripe-style) */
+  /* Fixed hairline header bar — full width, square, no float */
   .site-header {
     position: fixed;
-    top: 14px;
-    left: 50%;
-    transform: translateX(-50%);
+    top: 0;
+    left: 0;
+    right: 0;
     z-index: 50;
-    width: min(72rem, calc(100% - 2rem));
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.86);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    border-bottom: 1px solid transparent;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color 0.3s ease;
   }
   .site-header[data-scrolled='true'] {
-    border-color: var(--border);
-    box-shadow: 0 10px 34px -12px rgba(16, 16, 24, 0.22);
+    border-bottom-color: var(--border);
   }
 
   /* Hero scroll cue */
@@ -352,26 +403,8 @@
   .gp-b4 { animation: gp-drift-b 16s ease-in-out infinite reverse; }
   .gp-b5 { animation: gp-drift-a 20s ease-in-out infinite; }
 
-  /* ── HeroMock: gentle float, layered depth ───────────────── */
-  @keyframes hm-float-a {
-    0%, 100% { transform: translateY(0) rotate(-1deg); }
-    50% { transform: translateY(-12px) rotate(-1deg); }
-  }
-  @keyframes hm-float-b {
-    0%, 100% { transform: translateY(0) rotate(1.5deg); }
-    50% { transform: translateY(-9px) rotate(1.5deg); }
-  }
-  @keyframes hm-float-c {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-7px); }
-  }
-  .hm-main { animation: hm-float-a 7s ease-in-out infinite; }
-  .hm-code { animation: hm-float-b 8.5s ease-in-out infinite; }
-  .hm-note { animation: hm-float-c 6s ease-in-out infinite; }
-
   @media (prefers-reduced-motion: reduce) {
-    .gp-b1, .gp-b3, .gp-bA, .gp-b4, .gp-b5,
-    .hm-main, .hm-code, .hm-note {
+    .gp-b1, .gp-b3, .gp-bA, .gp-b4, .gp-b5 {
       animation: none !important;
     }
   }

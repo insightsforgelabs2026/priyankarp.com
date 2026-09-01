@@ -24,10 +24,10 @@ export default function ApproachStrip() {
       <div className="mx-auto max-w-6xl">
         <Fade className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <div>
-            <p className="eyebrow text-[var(--paper-faint)]">Our approach</p>
+            <p className="sec-marker text-[var(--paper-faint)]">Our approach</p>
             <h2
               id="approach-heading"
-              className="mt-6 max-w-2xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
+              className="mt-6 max-w-2xl text-4xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-6xl"
             >
               From uncertainty <span className="accent-text">to clarity.</span>
             </h2>
@@ -37,17 +37,19 @@ export default function ApproachStrip() {
           </Link>
         </Fade>
 
-        <ol className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2 lg:grid-cols-3">
+        <ol className="rule-list mt-14 border-b border-[var(--border)]">
           {stages.map((s, i) => (
-            <Fade as="li" key={s.n} delay={i * 0.05} className="bg-white">
-              <div className="flex h-full flex-col gap-10 p-7 transition-colors hover:bg-[var(--bg-secondary)] md:p-8">
-                <span className="text-sm font-extrabold text-[var(--paper-faint)]">{s.n}</span>
-                <div>
-                  <h3 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">{s.t}</h3>
-                  <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-                    {s.d}
-                  </p>
-                </div>
+            <Fade as="li" key={s.n} delay={i * 0.05}>
+              <div className="flex flex-col gap-2 py-6 md:flex-row md:items-baseline md:gap-10 md:py-7">
+                <span className="index-num w-12 shrink-0 text-2xl text-[var(--paper-faint)] md:text-3xl">
+                  {s.n}
+                </span>
+                <h3 className="w-44 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] md:text-2xl">
+                  {s.t}
+                </h3>
+                <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
+                  {s.d}
+                </p>
               </div>
             </Fade>
           ))}
@@ -55,23 +57,13 @@ export default function ApproachStrip() {
 
         {/* the loop — what makes it iterative rather than linear */}
         <Fade delay={0.1}>
-          <div className="mt-6 flex flex-col items-start gap-4 rounded-2xl border border-[var(--line)] bg-white p-7 sm:flex-row sm:items-center md:p-8">
-            <span
-              aria-hidden
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[var(--brand-subtle)]"
-            >
-              <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" stroke="var(--blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M21 12a9 9 0 1 1-2.64-6.36" />
-                <path d="M21 3v6h-6" />
-              </svg>
-            </span>
-            <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
-              <span className="font-bold text-[var(--ink)]">The loop that makes it work:</span>{' '}
-              understand → explore → test → refine — repeated inside every
-              stage until the answer holds up. Progress is visible weekly, not
-              saved for a big reveal.
-            </p>
-          </div>
+          <p className="mt-8 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
+            <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 bg-[var(--blue)]" />
+            <span className="font-bold text-[var(--ink)]">The loop that makes it work:</span>{' '}
+            understand → explore → test → refine — repeated inside every
+            stage until the answer holds up. Progress is visible weekly, not
+            saved for a big reveal.
+          </p>
         </Fade>
       </div>
     </section>

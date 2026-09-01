@@ -47,7 +47,7 @@ const initial: FormState = {
 }
 
 const inputCls =
-  'w-full rounded-xl border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--blue-soft)] focus:outline-none'
+  'w-full border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--blue-soft)] focus:outline-none'
 const labelCls = 'mb-2 block text-sm font-bold text-[var(--ink)]'
 const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
@@ -151,7 +151,7 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             {/* left — intro */}
             <Fade className="lg:col-span-5">
-              <p className="eyebrow text-[var(--paper-faint)]">Start a project</p>
+              <p className="sec-marker text-[var(--paper-faint)]">Start a project</p>
               <h1 className="mt-6 text-5xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
                 Tell us what you’re <span className="accent-text">trying to solve.</span>
               </h1>
@@ -194,7 +194,7 @@ export default function ContactPage() {
               <form
                 onSubmit={submit}
                 noValidate
-                className="glass-card relative rounded-2xl bg-white p-6 md:p-10"
+                className="relative border border-[var(--line)] bg-white p-6 md:p-10"
                 aria-label="Start a project — intake form"
               >
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -279,7 +279,7 @@ export default function ContactPage() {
                         return (
                           <label
                             key={t}
-                            className={`cursor-pointer rounded-full border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
+                            className={`cursor-pointer border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
                               active
                                 ? 'border-[var(--blue)] bg-[var(--blue)] text-white'
                                 : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--blue-soft)]'
@@ -393,7 +393,7 @@ export default function ContactPage() {
                 {sendError && (
                   <p
                     role="alert"
-                    className="mt-5 rounded-xl border border-[var(--error)] px-4 py-3 text-sm font-semibold text-[var(--error)]"
+                    className="mt-5 border border-[var(--error)] px-4 py-3 text-sm font-semibold text-[var(--error)]"
                   >
                     Something went wrong sending the enquiry. Please email{' '}
                     {DISPLAY_EMAIL} directly — apologies for the friction.
@@ -402,7 +402,7 @@ export default function ContactPage() {
                 {sent && (
                   <p
                     role="status"
-                    className="mt-5 rounded-xl border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
+                    className="mt-5 border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
                   >
                     {FORM_ENDPOINT
                       ? `Enquiry sent — thank you. You'll hear back personally, usually within a couple of working days.`

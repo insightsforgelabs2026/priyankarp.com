@@ -39,7 +39,7 @@ export default function Problems() {
     <section className="bg-white px-5 py-24 md:px-10 md:py-32" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow text-[var(--paper-faint)]">Problems we solve</p>
+          <p className="sec-marker text-[var(--paper-faint)]">Problems we solve</p>
           <h2
             id="problems-heading"
             className="mt-6 max-w-3xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
@@ -53,20 +53,20 @@ export default function Problems() {
             <Fade key={p.n} delay={i * 0.04}>
               <Link
                 to="/services"
-                className="group block border-t border-[var(--line)] py-7 transition-colors last:border-b hover:bg-[var(--bg-secondary)] md:py-8"
+                className="row-hover group block border-t border-[var(--line)] py-7 last:border-b md:py-8"
                 aria-label={`${p.t} — ${p.d}`}
               >
                 <div className="flex items-baseline gap-5 px-2 md:gap-10 md:px-4">
-                  <span className="shrink-0 text-sm font-extrabold text-[var(--paper-faint)] transition-colors group-hover:text-[var(--blue)]">
+                  <span className="index-num shrink-0 text-xl text-[var(--paper-faint)] group-hover:text-white md:text-2xl">
                     {p.n}
                   </span>
                   <span className="flex-1">
-                    <span className="block text-2xl font-bold !leading-[1.2] tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--blue-ink)] md:text-4xl">
+                    <span className="block text-2xl font-bold !leading-[1.2] tracking-[-0.01em] text-[var(--ink)] group-hover:text-white md:text-4xl">
                       {p.t}
                     </span>
                     <span className="grid grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-out md:grid-rows-[0fr] md:group-hover:grid-rows-[1fr]">
                       <span className="overflow-hidden">
-                        <span className="block pt-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
+                        <span className="row-hover-dim block pt-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
                           {p.d}
                         </span>
                       </span>
@@ -74,7 +74,7 @@ export default function Problems() {
                   </span>
                   <span
                     aria-hidden
-                    className="hidden shrink-0 text-2xl text-[var(--blue)] opacity-0 transition-all duration-300 group-hover:translate-x-1.5 group-hover:opacity-100 md:block"
+                    className="hidden shrink-0 text-2xl font-bold text-[var(--blue)] group-hover:text-white md:block"
                   >
                     →
                   </span>

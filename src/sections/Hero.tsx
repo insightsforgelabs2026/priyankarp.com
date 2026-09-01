@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import GradientPlanes from '@/sections/GradientPlanes'
-import HeroMock from '@/sections/HeroMock'
+import { projects } from '@/data/projects'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -74,56 +74,105 @@ export default function Hero({ started = true }: { started?: boolean }) {
       <div aria-hidden className="hero-grid pointer-events-none absolute inset-0">
         <GradientPlanes accent className="h-full w-full opacity-60 md:opacity-100" />
       </div>
-      <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-20 md:px-10">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-        <p className="hero-fade eyebrow accent-text opacity-0">
-          Independent UX &amp; Product Design Studio
-        </p>
-        <h1 className="mt-7 max-w-4xl text-[2.65rem] font-bold !leading-[1.15] tracking-[-0.02em] text-[var(--ink)] sm:text-6xl lg:text-[3.55rem] xl:text-[4rem]">
-          <span className="hero-line mask-line">
-            <span>We solve complex</span>
-          </span>
-          <span className="hero-line mask-line">
-            <span>digital product</span>
-          </span>
-          <span className="hero-line mask-line">
-            <span>
-              <span className="accent-text draw-line">problems.</span>
-            </span>
-          </span>
-        </h1>
-        <p className="hero-fade mt-8 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-          We help ambitious teams simplify complex workflows, improve
-          usability and turn product challenges into clear, scalable digital
-          experiences.
-        </p>
-        <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
-          <Link to="/contact" className="btn-pill justify-center">
-            Start a Project <span aria-hidden>→</span>
-          </Link>
-          <Link to="/work" className="btn-ghost justify-center">
-            View our work <span aria-hidden>→</span>
-          </Link>
-        </div>
+      <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-7xl flex-col justify-center px-5 pb-16 pt-16 md:px-10">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-8">
+            <p className="hero-fade sec-marker accent-text opacity-0">
+              Independent UX &amp; Product Design Studio
+            </p>
+            <h1 className="mt-8 text-[2.9rem] font-extrabold !leading-[1.04] tracking-[-0.03em] text-[var(--ink)] sm:text-7xl lg:text-[4.6rem] xl:text-[5.2rem]">
+              <span className="hero-line mask-line">
+                <span>We solve complex</span>
+              </span>
+              <span className="hero-line mask-line">
+                <span>digital product</span>
+              </span>
+              <span className="hero-line mask-line">
+                <span>
+                  <span className="accent-text draw-line">problems.</span>
+                </span>
+              </span>
+            </h1>
+            <p className="hero-fade mt-9 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
+              We help ambitious teams simplify complex workflows, improve
+              usability and turn product challenges into clear, scalable
+              digital experiences.
+            </p>
+            <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
+              <Link to="/contact" className="btn-pill justify-center">
+                Start a Project <span aria-hidden>→</span>
+              </Link>
+              <Link to="/work" className="btn-ghost justify-center">
+                View our work <span aria-hidden>→</span>
+              </Link>
+            </div>
           </div>
 
-          {/* floating product mockups — Stripe-style depth (desktop only) */}
-          <div className="hero-fade relative hidden h-[420px] opacity-0 lg:col-span-5 lg:block">
-            <HeroMock className="absolute inset-0" />
+          {/* work index — the proof, right on the front door */}
+          <div className="hero-fade opacity-0 lg:col-span-4 lg:pt-14">
+            <p className="eyebrow text-[var(--paper-faint)]">Selected work</p>
+            <ul className="rule-list mt-5 border-b border-[var(--border)]">
+              {projects.map((p, i) => (
+                <li key={p.slug}>
+                  <Link
+                    to={`/work/${p.slug}`}
+                    className="row-hover group -mx-3 flex items-baseline gap-5 px-3 py-5"
+                  >
+                    <span className="index-num text-3xl text-[var(--ink)] group-hover:text-white md:text-4xl">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <span className="flex-1">
+                      <span className="block text-[15px] font-extrabold tracking-[-0.01em]">
+                        {p.name}
+                      </span>
+                      <span className="row-hover-dim mt-1 block text-[12.5px] font-medium text-[var(--paper-dim)]">
+                        {p.category}
+                      </span>
+                    </span>
+                    <span aria-hidden className="text-lg font-bold text-[var(--blue)] group-hover:text-white">
+                      →
+                    </span>
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  to="/contact"
+                  className="row-hover group -mx-3 flex items-baseline gap-5 px-3 py-5"
+                >
+                  <span className="index-num text-3xl text-[var(--border-strong)] group-hover:text-white md:text-4xl">
+                    03
+                  </span>
+                  <span className="flex-1">
+                    <span className="block text-[15px] font-extrabold tracking-[-0.01em]">
+                      Your project
+                    </span>
+                    <span className="row-hover-dim mt-1 block text-[12.5px] font-medium text-[var(--paper-dim)]">
+                      The third case study
+                    </span>
+                  </span>
+                  <span aria-hidden className="text-lg font-bold text-[var(--blue)] group-hover:text-white">
+                    →
+                  </span>
+                </Link>
+              </li>
+            </ul>
           </div>
         </div>
 
-        {/* credibility strip — numbers count up when they enter view */}
-        <dl className="hero-fade mt-14 grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] opacity-0 sm:grid-cols-3 lg:mt-8">
+        {/* credibility strip — ruled columns, no boxes */}
+        <dl className="hero-fade mt-16 grid max-w-3xl grid-cols-1 gap-y-8 border-t border-[var(--border)] pt-8 opacity-0 sm:grid-cols-3 sm:gap-y-0 lg:mt-14">
           {[
             { n: 20, suffix: '', label: 'years designing for the web & products' },
             { n: 10, suffix: '+', label: 'years — UX / Product Design' },
             { n: 10, suffix: '+', label: 'years — Web Design / Front-end' },
-          ].map((s) => (
-            <div key={s.label} className="bg-white px-6 py-7">
+          ].map((s, i) => (
+            <div
+              key={s.label}
+              className={i > 0 ? 'sm:border-l sm:border-[var(--border)] sm:pl-8' : 'sm:pr-8'}
+            >
               <dt className="sr-only">{s.label}</dt>
-              <dd className="text-5xl font-extrabold !leading-none tracking-[-0.03em] text-[var(--ink)] md:text-6xl">
+              <dd className="text-4xl font-extrabold !leading-none tracking-[-0.03em] text-[var(--ink)] md:text-5xl">
                 <span className="stat-num" data-n={s.n} data-suffix={s.suffix}>
                   0{s.suffix}
                 </span>
@@ -134,16 +183,6 @@ export default function Hero({ started = true }: { started?: boolean }) {
         </dl>
       </div>
 
-      {/* scroll cue */}
-      <div
-        aria-hidden
-        className="hero-fade absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 opacity-0"
-      >
-        <span className="text-[10px] font-bold uppercase tracking-[0.28em] text-[var(--paper-faint)]">
-          Scroll
-        </span>
-        <span className="scroll-cue block h-9 w-px bg-[var(--border-strong)]" />
-      </div>
     </section>
   )
 }

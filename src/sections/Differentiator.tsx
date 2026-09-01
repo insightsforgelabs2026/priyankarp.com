@@ -90,7 +90,7 @@ export default function Differentiator() {
                       aria-controls={`${baseId}-panel`}
                       tabIndex={selected ? 0 : -1}
                       onClick={() => setStage(c)}
-                      className={`flex flex-1 items-center justify-center rounded-xl border px-4 py-5 text-sm font-bold tracking-wide transition-colors ${
+                      className={`flex flex-1 items-center justify-center border px-4 py-5 text-sm font-bold tracking-wide transition-colors ${
                         selected
                           ? 'border-[var(--blue)] bg-[var(--blue)] text-white'
                           : 'border-[var(--light-line)] bg-white/70 text-[var(--ink)] hover:border-[var(--blue-ink)]'
@@ -112,7 +112,7 @@ export default function Differentiator() {
               role="tabpanel"
               id={`${baseId}-panel`}
               aria-labelledby={`${baseId}-tab-${stage}`}
-              className="mt-4 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--light-line)] bg-[var(--light-line)] md:grid-cols-2"
+              className="mt-4 grid grid-cols-1 gap-px border border-[var(--light-line)] bg-[var(--light-line)] md:grid-cols-2"
             >
               <div className="bg-white p-7">
                 <p className="eyebrow text-[var(--lav-dim)]">{stage} — how it shows up</p>

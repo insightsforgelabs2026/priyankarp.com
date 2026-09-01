@@ -36,20 +36,22 @@ export default function WorkPage() {
         >
           <div className="mx-auto max-w-6xl">
             <Fade>
-              <div className="flex flex-wrap items-baseline justify-between gap-4">
-                <div className="flex items-baseline gap-5">
-                  <span className="text-sm font-extrabold text-[var(--paper-faint)]">0{i + 1}</span>
-                  <span className="text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--paper-dim)]">
+              <div className="flex flex-wrap items-end justify-between gap-4 border-t border-[var(--border-strong)] pt-8">
+                <div className="flex items-end gap-6 md:gap-8">
+                  <span className="index-num text-6xl text-[var(--ink)] md:text-8xl" aria-hidden>
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  <span className="pb-2 text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--paper-dim)] md:pb-3">
                     {p.category}
                   </span>
                 </div>
-                <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--paper-faint)]">
+                <span className="pb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--paper-faint)] md:pb-3">
                   {p.year}
                 </span>
               </div>
               <h2
                 id={`work-${p.slug}`}
-                className="mt-6 max-w-4xl text-4xl font-bold !leading-[1.05] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
+                className="mt-6 max-w-4xl text-4xl font-extrabold !leading-[1.05] tracking-[-0.02em] text-[var(--ink)] md:text-6xl"
               >
                 {p.name}
               </h2>
@@ -66,11 +68,11 @@ export default function WorkPage() {
                   className="group block"
                   aria-label={`${p.name} case study`}
                 >
-                  <div className={`${p.theme.card} overflow-hidden rounded-2xl p-3 transition-transform duration-500 group-hover:-translate-y-1.5 md:p-5`}>
+                  <div className={`${p.theme.card} p-3 md:p-5`}>
                     <img
                       src={`/work/${p.shots[0]}.png`}
                       alt={`${p.name} — ${p.tagline}`}
-                      className="aspect-[16/10] w-full rounded-xl object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+                      className="aspect-[16/10] w-full object-cover object-top"
                       loading={i === 0 ? 'eager' : 'lazy'}
                     />
                   </div>
@@ -85,16 +87,9 @@ export default function WorkPage() {
                   </p>
                   <div className="mt-8 border-t border-[var(--line)] pt-6">
                     <p className="eyebrow text-[var(--paper-faint)]">Capabilities</p>
-                    <ul className="mt-4 flex flex-wrap gap-2">
-                      {p.scope.map((s) => (
-                        <li
-                          key={s}
-                          className="rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--paper-dim)]"
-                        >
-                          {s}
-                        </li>
-                      ))}
-                    </ul>
+                    <p className="mt-4 text-[12px] font-bold uppercase tracking-[0.1em] !leading-loose text-[var(--paper-dim)]">
+                      {p.scope.join('  ·  ')}
+                    </p>
                   </div>
                   <div className="mt-auto pt-8">
                     <Link to={`/work/${p.slug}`} className="link-tertiary">

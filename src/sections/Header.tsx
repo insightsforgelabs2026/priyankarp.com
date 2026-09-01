@@ -46,7 +46,7 @@ export default function Header() {
             Start a Project
           </Link>
           <button
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
+            className="flex h-11 w-11 items-center justify-center border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-nav"
@@ -64,8 +64,8 @@ export default function Header() {
                 <NavLink
                   to={l.to}
                   onClick={() => setOpen(false)}
-                  className={`block rounded-lg px-3 py-3 text-base font-bold uppercase tracking-[0.06em] ${
-                    pathname.startsWith(l.to) ? 'bg-[var(--brand-subtle)] text-[var(--blue)]' : 'text-[var(--ink)]'
+                  className={`block border-b border-[var(--line)] px-1 py-3.5 text-base font-bold uppercase tracking-[0.06em] ${
+                    pathname.startsWith(l.to) ? 'text-[var(--blue)]' : 'text-[var(--ink)]'
                   }`}
                 >
                   {l.label}

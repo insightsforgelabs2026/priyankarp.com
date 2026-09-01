@@ -14,7 +14,7 @@ export default function StudioTeaser() {
     <section className="bg-white px-5 py-24 md:px-10 md:py-32" aria-labelledby="studio-teaser-heading">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 lg:grid-cols-12">
         <Fade className="lg:col-span-7">
-          <p className="eyebrow text-[var(--paper-faint)]">The studio</p>
+          <p className="sec-marker text-[var(--paper-faint)]">The studio</p>
           <h2
             id="studio-teaser-heading"
             className="mt-6 text-4xl font-bold !leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl"

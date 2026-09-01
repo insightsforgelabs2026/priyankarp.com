@@ -42,7 +42,7 @@ function ContextSection({ project, s }: { project: Project; s: Extract<StorySect
                 {project.deliverables.map((d) => (
                   <span
                     key={d}
-                    className="rounded-full border border-[var(--line)] bg-white px-3 py-1 text-[11px] font-medium text-[var(--paper-dim)]"
+                    className="border border-[var(--line)] bg-white px-3 py-1 text-[11px] font-medium text-[var(--paper-dim)]"
                   >
                     {d}
                   </span>
@@ -141,7 +141,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
               )}
             </Fade>
             <div
-              className={`mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border md:grid-cols-3 ${
+              className={`mt-12 grid grid-cols-1 gap-px border md:grid-cols-3 ${
                 dark
                   ? 'border-[var(--on-dark-line)] bg-[var(--on-dark-line)]'
                   : 'border-[var(--line)] bg-[var(--line)]'
@@ -184,7 +184,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
             <div className="mt-12 space-y-6">
               {project.approach.map((a, i) => (
                 <Fade key={a.title} delay={i * 0.06}>
-                  <div className="grid grid-cols-1 gap-6 rounded-2xl border border-[var(--line)] bg-white p-7 md:grid-cols-12 md:p-10">
+                  <div className="grid grid-cols-1 gap-6 border border-[var(--line)] bg-white p-7 md:grid-cols-12 md:p-10">
                     <div className="md:col-span-4">
                       <span className="text-[12px] font-extrabold text-[var(--paper-faint)]">
                         Decision 0{i + 1}
@@ -216,11 +216,11 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
             <Fade>
               <SectionHead n={s.n} label={s.label} />
               <figure className="mt-8">
-                <div className={`${project.theme.card} overflow-hidden rounded-2xl p-3 md:p-5`}>
+                <div className={`${project.theme.card} p-3 md:p-5`}>
                   <img
                     src={`/work/${project.shots[s.shot]}.png`}
                     alt={s.alt}
-                    className="w-full rounded-xl"
+                    className="w-full"
                     loading="lazy"
                   />
                 </div>
@@ -243,7 +243,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
                 What the design <span className="accent-text">holds itself to.</span>
               </h2>
             </Fade>
-            <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
+            <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
               {project.outcomes.map((o, i) => (
                 <Fade key={o.label} delay={i * 0.08} className="bg-white">
                   <div className="flex h-full flex-col items-center gap-3 px-6 py-12 text-center">
@@ -341,7 +341,7 @@ export default function CaseStudy() {
               {project.scope.map((s) => (
                 <span
                   key={s}
-                  className={`rounded-full border px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] ${project.theme.chip}`}
+                  className={`border px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] ${project.theme.chip}`}
                 >
                   {s}
                 </span>
@@ -357,7 +357,7 @@ export default function CaseStudy() {
           <img
             src={`/work/${project.shots[0]}.png`}
             alt={`${project.name} — ${project.tagline}`}
-            className="w-full rounded-2xl border border-white/10 shadow-2xl"
+            className="w-full border border-white/10"
             fetchPriority="high"
             loading="eager"
           />

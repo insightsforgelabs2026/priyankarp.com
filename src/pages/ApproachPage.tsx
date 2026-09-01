@@ -127,7 +127,7 @@ export default function ApproachPage() {
                   </p>
                 </div>
                 <div className="md:col-span-7">
-                  <div className="h-full rounded-2xl border border-[var(--line)] bg-[var(--bg-secondary)] p-7 md:p-8">
+                  <div className="h-full border-l-2 border-[var(--blue)] bg-[var(--bg-secondary)] p-7 md:p-8">
                     <p className="eyebrow text-[var(--paper-faint)]">In practice</p>
                     <p className="mt-4 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
                       {s.example.text}

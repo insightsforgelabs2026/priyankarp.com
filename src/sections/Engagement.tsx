@@ -36,10 +36,10 @@ export default function Engagement() {
     >
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow text-[var(--paper-faint)]">Engagement models</p>
+          <p className="sec-marker text-[var(--paper-faint)]">Engagement models</p>
           <h2
             id="engagement-heading"
-            className="mt-5 max-w-3xl text-4xl font-bold !leading-[1.12] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
+            className="mt-6 max-w-3xl text-4xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-6xl"
           >
             Ways to work together.
           </h2>
@@ -49,19 +49,23 @@ export default function Engagement() {
           </p>
         </Fade>
 
-        <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2">
+        <div className="rule-list mt-14 border-b border-[var(--border)]">
           {engagementModels.map((m, i) => (
             <Fade key={m.n} delay={i * 0.06}>
-              <div className="flex h-full flex-col bg-[var(--navy)] p-7 md:p-9">
-                <span className="text-[var(--paper-faint)] text-sm font-extrabold">{m.n}</span>
-                <h3 className="mt-4 text-2xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)]">
-                  {m.title}
-                </h3>
-                <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+              <div className="flex flex-col gap-3 py-7 md:flex-row md:items-baseline md:gap-10 md:py-9">
+                <span className="index-num w-12 shrink-0 text-2xl text-[var(--paper-faint)] md:text-3xl">
+                  {m.n}
+                </span>
+                <div className="md:w-64 md:shrink-0">
+                  <h3 className="text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] md:text-2xl">
+                    {m.title}
+                  </h3>
+                  <p className="mt-2 text-[12px] font-semibold text-[var(--paper-faint)]">
+                    {m.best}
+                  </p>
+                </div>
+                <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
                   {m.desc}
-                </p>
-                <p className="mt-auto pt-5 text-[12px] font-semibold text-[var(--paper-faint)]">
-                  {m.best}
                 </p>
               </div>
             </Fade>

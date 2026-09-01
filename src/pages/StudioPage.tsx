@@ -71,18 +71,18 @@ export default function StudioPage() {
       <section className="bg-white px-5 py-20 md:px-10 md:py-28" aria-labelledby="philosophy-heading">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">Philosophy</p>
-            <h2 id="philosophy-heading" className="mt-6 max-w-3xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+            <p className="sec-marker text-[var(--paper-faint)]">Philosophy</p>
+            <h2 id="philosophy-heading" className="mt-6 max-w-3xl text-3xl font-extrabold !leading-[1.1] tracking-[-0.02em] text-[var(--ink)] md:text-5xl">
               What the studio <span className="accent-text">believes.</span>
             </h2>
           </Fade>
-          <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2">
+          <div className="rule-list mt-14 border-b border-[var(--border)]">
             {beliefs.map((b, i) => (
-              <Fade key={b.n} delay={i * 0.06} className="bg-white">
-                <div className="flex h-full flex-col gap-4 p-7 md:p-9">
-                  <span className="text-sm font-extrabold text-[var(--paper-faint)]">{b.n}</span>
-                  <h3 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">{b.t}</h3>
-                  <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">{b.d}</p>
+              <Fade key={b.n} delay={i * 0.06}>
+                <div className="flex flex-col gap-2 py-7 md:flex-row md:items-baseline md:gap-10">
+                  <span className="index-num w-12 shrink-0 text-2xl text-[var(--paper-faint)] md:text-3xl">{b.n}</span>
+                  <h3 className="w-72 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] md:text-2xl">{b.t}</h3>
+                  <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">{b.d}</p>
                 </div>
               </Fade>
             ))}
@@ -94,8 +94,8 @@ export default function StudioPage() {
       <section className="bg-[var(--bg-inverse)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="model-heading">
         <div className="mx-auto max-w-6xl">
           <Fade>
-            <p className="eyebrow text-[var(--on-dark-faint)]">Collaboration model</p>
-            <h2 id="model-heading" className="mt-6 max-w-3xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] md:text-5xl">
+            <p className="sec-marker sec-marker-on-dark text-[var(--on-dark-faint)]">Collaboration model</p>
+            <h2 id="model-heading" className="mt-6 max-w-3xl text-3xl font-extrabold !leading-[1.1] tracking-[-0.02em] md:text-5xl">
               Small by design.{' '}
               <span className="accent-text-on-dark">Senior by default.</span>
             </h2>
@@ -105,13 +105,13 @@ export default function StudioPage() {
               and delivers.
             </p>
           </Fade>
-          <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--on-dark-line)] bg-[var(--on-dark-line)] md:grid-cols-3">
+          <div className="rule-list-dark mt-14 border-b border-[var(--on-dark-line)]">
             {model.map((x, i) => (
-              <Fade key={x.t} delay={i * 0.08} className="bg-[var(--bg-inverse)]">
-                <div className="h-full p-7 md:p-9">
-                  <span className="text-sm font-extrabold text-[var(--on-dark-faint)]">0{i + 1}</span>
-                  <h3 className="mt-4 text-xl font-bold !leading-[1.3] text-[var(--on-dark)]">{x.t}</h3>
-                  <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)]">
+              <Fade key={x.t} delay={i * 0.08}>
+                <div className="flex flex-col gap-2 py-7 md:flex-row md:items-baseline md:gap-10">
+                  <span className="index-num w-12 shrink-0 text-2xl text-[var(--on-dark-faint)] md:text-3xl">0{i + 1}</span>
+                  <h3 className="w-72 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--on-dark)] md:text-2xl">{x.t}</h3>
+                  <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-[15px]">
                     {x.d}
                   </p>
                 </div>
@@ -135,16 +135,16 @@ export default function StudioPage() {
             <p className="mt-3 text-sm font-semibold uppercase tracking-[0.08em] text-[var(--paper-dim)]">
               Founder &amp; Principal Designer
             </p>
-            <dl className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3 md:grid-cols-1 lg:grid-cols-3">
+            <dl className="rule-list mt-10 border-b border-[var(--border)]">
               {[
                 ['20', 'years across digital design'],
                 ['10+', 'years UX & product design'],
                 ['10+', 'years web design & front-end'],
               ].map(([v, l]) => (
-                <div key={l} className="bg-white px-5 py-5">
+                <div key={l} className="flex items-baseline gap-6 py-5">
                   <dt className="sr-only">{l}</dt>
-                  <dd className="text-2xl font-extrabold text-[var(--ink)]">{v}</dd>
-                  <dd className="mt-1 text-[12px] font-medium text-[var(--paper-dim)]">{l}</dd>
+                  <dd className="index-num w-20 shrink-0 text-3xl text-[var(--ink)]">{v}</dd>
+                  <dd className="text-[13px] font-medium text-[var(--paper-dim)]">{l}</dd>
                 </div>
               ))}
             </dl>

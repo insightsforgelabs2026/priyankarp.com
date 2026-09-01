@@ -20,10 +20,10 @@ export default function Pov() {
     >
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 lg:grid-cols-12">
         <Fade className="lg:col-span-5">
-          <p className="eyebrow text-[var(--on-dark-faint)]">Our point of view</p>
+          <p className="sec-marker sec-marker-on-dark text-[var(--on-dark-faint)]">Our point of view</p>
           <h2
             id="pov-heading"
-            className="mt-6 text-4xl font-bold !leading-[1.12] tracking-[-0.015em] md:text-5xl"
+            className="mt-6 text-4xl font-extrabold !leading-[1.08] tracking-[-0.02em] md:text-5xl"
           >
             We don’t start with screens.{' '}
             <span className="accent-text-on-dark">We start with the problem.</span>
@@ -35,13 +35,17 @@ export default function Pov() {
           </p>
         </Fade>
         <div className="lg:col-span-7">
-          <ol className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--on-dark-line)] bg-[var(--on-dark-line)] sm:grid-cols-2">
+          <ol className="rule-list-dark border-b border-[var(--on-dark-line)]">
             {steps.map((s, i) => (
-              <Fade as="li" key={s.n} delay={i * 0.05} className="bg-[var(--bg-inverse)]">
-                <div className="h-full p-6 md:p-7">
-                  <span className="text-[12px] font-extrabold text-[var(--on-dark-faint)]">{s.n}</span>
-                  <h3 className="mt-3 text-lg font-bold !leading-[1.3] text-[var(--on-dark)]">{s.t}</h3>
-                  <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)]">
+              <Fade as="li" key={s.n} delay={i * 0.05}>
+                <div className="flex flex-col gap-1.5 py-5 md:flex-row md:items-baseline md:gap-10">
+                  <span className="index-num shrink-0 text-xl text-[var(--on-dark-faint)] md:w-10 md:text-2xl">
+                    {s.n}
+                  </span>
+                  <h3 className="shrink-0 text-base font-bold !leading-[1.3] text-[var(--on-dark)] md:w-52 md:text-lg">
+                    {s.t}
+                  </h3>
+                  <p className="text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)]">
                     {s.d}
                   </p>
                 </div>

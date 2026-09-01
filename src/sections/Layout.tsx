@@ -9,7 +9,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         Skip to content
       </a>
       <Header />
-      <main id="main-content" tabIndex={-1} className="pt-[92px] focus:outline-none md:pt-[104px]">
+      <main id="main-content" tabIndex={-1} className="pt-[68px] focus:outline-none md:pt-[76px]">
         {children}
       </main>
       <Footer />

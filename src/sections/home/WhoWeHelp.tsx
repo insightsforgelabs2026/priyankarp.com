@@ -43,10 +43,10 @@ export default function WhoWeHelp() {
     <section className="bg-white px-5 py-24 md:px-10 md:py-32" aria-labelledby="whowehelp-heading">
       <div className="mx-auto max-w-6xl">
         <Fade>
-          <p className="eyebrow text-[var(--paper-faint)]">Who we help</p>
+          <p className="sec-marker text-[var(--paper-faint)]">Who we help</p>
           <h2
             id="whowehelp-heading"
-            className="mt-6 max-w-3xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
+            className="mt-6 max-w-3xl text-4xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-6xl"
           >
             Built for teams <span className="accent-text">solving complex problems.</span>
           </h2>
@@ -56,33 +56,35 @@ export default function WhoWeHelp() {
           </p>
         </Fade>
 
-        <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2 lg:grid-cols-3">
+        <div className="rule-list mt-14 border-b border-[var(--border)]">
           {categories.map((c, i) => (
-            <Fade key={c.t} delay={i * 0.06} className="bg-white">
+            <Fade key={c.t} delay={i * 0.06}>
               <Link
                 to={c.to}
-                className="group flex h-full flex-col gap-3 p-7 transition-colors hover:bg-[var(--bg-secondary)] md:p-8"
+                className="row-hover group -mx-3 flex flex-col gap-2 px-3 py-6 md:flex-row md:items-baseline md:gap-10 md:py-7"
               >
-                <h3 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">{c.t}</h3>
-                <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">{c.d}</p>
-                <span className="mt-auto pt-5 text-[12px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] transition-colors group-hover:text-[var(--blue)]">
+                <h3 className="w-56 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] group-hover:text-white md:text-2xl">
+                  {c.t}
+                </h3>
+                <p className="row-hover-dim max-w-md text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
+                  {c.d}
+                </p>
+                <span className="row-hover-dim text-[12px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] md:ml-auto md:text-right">
                   {c.proof} <span aria-hidden>→</span>
                 </span>
               </Link>
             </Fade>
           ))}
-          <Fade delay={0.3} className="bg-white">
-            <div className="flex h-full flex-col justify-between gap-8 p-7 md:p-8">
-              <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-                Working in another sector with a genuinely hard problem? The
-                approach travels — the problem matters more than the industry.
-              </p>
-              <Link to="/contact" className="link-tertiary">
-                Tell us about it <span aria-hidden>→</span>
-              </Link>
-            </div>
-          </Fade>
         </div>
+        <Fade delay={0.2}>
+          <p className="mt-8 max-w-2xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+            Working in another sector with a genuinely hard problem? The
+            approach travels — the problem matters more than the industry.{' '}
+            <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--blue-ink)]">
+              Tell us about it
+            </Link>
+          </p>
+        </Fade>
       </div>
     </section>
   )

@@ -73,7 +73,7 @@ export default function ServicesPage() {
                       <ul className="mt-4 space-y-2">
                         {s.deliverables.map((d) => (
                           <li key={d} className="flex items-center gap-2.5 text-sm font-medium text-[var(--ink)]">
-                            <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--blue)]" />
+                            <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--blue)]" />
                             {d}
                           </li>
                         ))}

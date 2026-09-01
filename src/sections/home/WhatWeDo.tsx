@@ -36,7 +36,7 @@ export default function WhatWeDo() {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 lg:grid-cols-12">
         <Fade className="lg:col-span-4">
           <div className="lg:sticky lg:top-32">
-            <p className="eyebrow text-[var(--paper-faint)]">What we do</p>
+            <p className="sec-marker text-[var(--paper-faint)]">What we do</p>
             <h2
               id="whatwedo-heading"
               className="mt-6 text-4xl font-bold !leading-[1.1] tracking-[-0.015em] text-[var(--ink)] md:text-5xl"
@@ -66,7 +66,7 @@ export default function WhatWeDo() {
                 <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 md:col-span-8">
                   {c.items.map((it) => (
                     <li key={it} className="flex items-center gap-2.5 text-sm font-medium text-[var(--paper-dim)]">
-                      <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--blue)]" />
+                      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--blue)]" />
                       {it}
                     </li>
                   ))}

@@ -18,7 +18,7 @@ function Item({ q, a }: QA) {
       >
         <span className="text-base font-bold text-[var(--ink)] md:text-lg">{q}</span>
         <span
-          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border text-lg transition-all duration-300 ${
+          className={`flex h-9 w-9 shrink-0 items-center justify-center border text-lg transition-all duration-300 ${
             open
               ? 'rotate-45 border-[var(--blue-soft)] text-[var(--blue-soft)]'
               : 'border-[var(--line)] text-[var(--paper-dim)]'

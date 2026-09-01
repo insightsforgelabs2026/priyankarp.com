@@ -65,34 +65,38 @@ export default function Footer() {
 
   return (
     <footer>
-      {/* CTA block — light */}
-      <div className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 text-center md:px-10 md:py-32">
+      {/* CTA block — left-aligned editorial statement */}
+      <div className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 md:px-10 md:py-32">
         <GradientPlanes accent={false} intensity={0.6} className="pointer-events-none absolute inset-0 h-full w-full opacity-70" />
-        <Fade>
-          <p className="eyebrow relative text-[var(--paper-faint)]">Start a project</p>
-          <h2 className="relative mx-auto mt-6 max-w-3xl text-5xl font-bold !leading-[1.06] tracking-[-0.02em] text-[var(--ink)] md:text-7xl">
-            Have a difficult <span className="accent-text">product problem?</span>
-          </h2>
-          <p className="relative mx-auto mt-6 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
-            Tell us what you're building, what's not working, or where your
-            users are struggling. You'll hear back personally — a considered
-            reply, not a sales script.
-          </p>
-        </Fade>
-        <Fade delay={0.12}>
-          <div className="relative mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Link to="/contact" className="btn-pill justify-center">
-              Start a Project <span aria-hidden>→</span>
-            </Link>
-            <button
-              onClick={copy}
-              className="btn-ghost justify-center"
-              aria-live="polite"
-            >
-              {copied ? 'Copied to clipboard ✓' : DISPLAY_EMAIL}
-            </button>
-          </div>
-        </Fade>
+        <div className="relative mx-auto max-w-6xl">
+          <Fade>
+            <p className="sec-marker text-[var(--paper-faint)]">Start a project</p>
+            <h2 className="mt-8 max-w-4xl text-5xl font-extrabold !leading-[1.04] tracking-[-0.025em] text-[var(--ink)] md:text-7xl">
+              Have a difficult <span className="accent-text">product problem?</span>
+            </h2>
+          </Fade>
+          <Fade delay={0.1}>
+            <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
+              <p className="max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
+                Tell us what you're building, what's not working, or where your
+                users are struggling. You'll hear back personally — a considered
+                reply, not a sales script.
+              </p>
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+                <Link to="/contact" className="btn-pill justify-center">
+                  Start a Project <span aria-hidden>→</span>
+                </Link>
+                <button
+                  onClick={copy}
+                  className="btn-ghost justify-center"
+                  aria-live="polite"
+                >
+                  {copied ? 'Copied to clipboard ✓' : DISPLAY_EMAIL}
+                </button>
+              </div>
+            </div>
+          </Fade>
+        </div>
       </div>
 
       {/* Link grid — dark navy */}
@@ -166,7 +170,7 @@ export default function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${s.label} — Priyankar P (opens in new tab)`}
-                    className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--on-dark-line)] text-[var(--on-dark-dim)] transition-colors hover:border-white hover:text-white"
+                    className="flex h-10 w-10 items-center justify-center border border-[var(--on-dark-line)] text-[var(--on-dark-dim)] transition-colors hover:border-white hover:text-white"
                   >
                     <svg
                       viewBox="0 0 24 24"
