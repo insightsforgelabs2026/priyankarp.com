@@ -15,7 +15,7 @@ export default function InsightsTeaser() {
             <p className="rail-label text-[var(--text-muted)]">Insights</p>
             <WordReveal
               as="h2"
-              text="Notes from practice."
+              text="Ideas worth exploring."
               className="display-sec mt-8 max-w-2xl !normal-case text-[var(--ink)]"
               stagger={0.05}
             />
@@ -25,19 +25,25 @@ export default function InsightsTeaser() {
           </Link>
         </Fade>
 
-        <div className="mt-14 border-b border-[var(--border)]">
+        <div className="mt-14 grid gap-5 md:grid-cols-3 md:gap-6">
           {notes.slice(0, 3).map((n, i) => (
             <Fade key={n.title} delay={i * 0.06}>
-              <Link to="/insights" className="ed-row group grid grid-cols-1 gap-3 py-7 md:grid-cols-12 md:items-baseline md:gap-8 md:py-8">
-                <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em] md:col-span-2">
+              <Link
+                to="/insights"
+                className="group flex h-full flex-col rounded-2xl border border-[var(--border)] bg-[var(--bg-primary)] p-7 transition-colors hover:border-[var(--brand)] md:p-8"
+              >
+                <span className="accent-text text-[11px] font-bold uppercase tracking-[0.14em]">
                   {n.tag}
                 </span>
-                <h3 className="text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] md:col-span-4 md:text-2xl">
+                <h3 className="mt-4 text-xl font-bold !leading-[1.3] tracking-[-0.01em] text-[var(--ink)] md:text-[1.35rem]">
                   {n.title}
                 </h3>
-                <p className="line-clamp-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:col-span-6">
+                <p className="mt-3 line-clamp-3 text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">
                   {n.body}
                 </p>
+                <span className="mt-auto pt-6 text-sm font-semibold text-[var(--brand)]">
+                  Read <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+                </span>
               </Link>
             </Fade>
           ))}

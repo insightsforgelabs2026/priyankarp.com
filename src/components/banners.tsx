@@ -53,7 +53,7 @@ export function ComplexityClarity() {
       {boards.map((b, bi) => (
         <div key={b.label} className="contents">
           <figure className="flex min-w-0 flex-col gap-2">
-            <div className={`relative aspect-[5/4] w-full border bg-white ${b.final ? 'border-[var(--brand)]' : 'border-[var(--border)]'}`}>
+            <div className={`relative aspect-[5/4] w-full bg-white ${b.final ? 'border-2 border-[var(--brand)]' : 'border border-[var(--border)]'}`}>
               {b.frags.map((f, i) => (
                 <span key={i} className={`absolute block ${f.cls}`}
                   style={{ left: `${f.x}%`, top: `${f.y}%`, width: `${f.w}%`, height: `${f.h}%`, transform: `rotate(${f.r}deg)` }} />

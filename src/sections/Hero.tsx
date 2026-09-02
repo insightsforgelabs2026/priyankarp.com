@@ -79,7 +79,12 @@ export default function Hero({ started = true }: { started?: boolean }) {
 
           {/* signature visual — Complexity → Structure → Clarity */}
           <div className="hero-fade lg:col-span-5 opacity-0">
-            <ComplexityClarity />
+            <div className="rounded-2xl border border-[var(--border)] bg-white p-5 shadow-[0_1px_0_rgba(17,17,17,0.04)] md:p-7">
+              <ComplexityClarity />
+              <p className="mt-5 border-t border-[var(--border)] pt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                The same idea — <span className="text-[var(--brand)]">made clear</span>
+              </p>
+            </div>
           </div>
         </div>
       </div>

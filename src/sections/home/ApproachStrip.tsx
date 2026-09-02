@@ -40,17 +40,21 @@ export default function ApproachStrip() {
           </Fade>
         </div>
 
-        <ol className="mt-16 border-b border-[var(--border)] md:mt-20">
+        <ol className="mt-16 grid gap-8 md:mt-20 md:grid-cols-7 md:gap-0">
           {stages.map((s, i) => (
-            <Fade as="li" key={s.n} delay={i * 0.04}>
-              <div className="ed-row flex flex-col gap-2 py-5 md:flex-row md:items-baseline md:gap-14 md:py-7">
-                <span className="index-num w-14 shrink-0 text-2xl text-[var(--text-muted)] md:text-3xl">
+            <Fade as="li" key={s.n} delay={i * 0.04} className="md:pr-6">
+              <div className="relative border-t-2 border-[var(--border)] pt-5">
+                <span
+                  aria-hidden
+                  className={`absolute -top-[5px] left-0 h-2 w-2 rounded-full ${i === 0 ? 'bg-[var(--brand)]' : 'bg-[var(--border-strong)]'}`}
+                />
+                <span className="index-num block text-sm font-bold text-[var(--text-muted)]">
                   {s.n}
                 </span>
-                <h3 className="w-52 shrink-0 text-2xl font-extrabold !leading-[1.1] tracking-[-0.02em] text-[var(--ink)] md:text-3xl">
+                <h3 className="mt-2 text-lg font-bold !leading-[1.15] tracking-[-0.01em] text-[var(--ink)]">
                   {s.t}
                 </h3>
-                <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-[15.5px]">
+                <p className="mt-2 text-[13px] font-normal !leading-relaxed text-[var(--text-secondary)]">
                   {s.d}
                 </p>
               </div>
