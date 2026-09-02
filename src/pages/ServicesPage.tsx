@@ -35,22 +35,22 @@ export default function ServicesPage() {
         </div>
       </PageHero>
 
-      <section className="bg-white px-5 py-20 md:px-10 md:py-28" aria-label="Service list">
-        <div className="mx-auto max-w-6xl">
+      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="Service list">
+        <div className="mx-auto max-w-[1400px]">
           {services.map((s, i) => (
             <Fade key={s.n}>
               <article
                 className={`grid grid-cols-1 gap-10 py-14 md:grid-cols-12 md:py-16 ${
-                  i > 0 ? 'border-t border-[var(--line)]' : ''
+                  i > 0 ? 'border-t-2 border-[var(--ink)]' : 'border-t-2 border-[var(--ink)]'
                 }`}
                 aria-labelledby={`service-${s.n}`}
               >
                 {/* the problem */}
                 <div className="md:col-span-4">
-                  <span className="text-sm font-extrabold text-[var(--paper-faint)]">{s.n}</span>
+                  <span className="sec-index text-6xl md:text-7xl" aria-hidden>{s.n}</span>
                   <h2
                     id={`service-${s.n}`}
-                    className="mt-3 text-3xl font-bold !leading-[1.15] tracking-[-0.01em] text-[var(--ink)] md:text-4xl"
+                    className="mt-6 text-3xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-5xl"
                   >
                     {s.title}
                   </h2>

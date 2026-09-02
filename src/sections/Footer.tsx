@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
 import { DISPLAY_EMAIL, mailto } from '@/lib/site'
-import GradientPlanes from '@/sections/GradientPlanes'
 
 const sitemap = [
   { label: 'Work', to: '/work' },
@@ -65,13 +64,12 @@ export default function Footer() {
 
   return (
     <footer>
-      {/* CTA block — left-aligned editorial statement */}
-      <div className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--bg-secondary)] px-5 py-24 md:px-10 md:py-32">
-        <GradientPlanes accent={false} intensity={0.6} className="pointer-events-none absolute inset-0 h-full w-full opacity-70" />
-        <div className="relative mx-auto max-w-6xl">
+      {/* CTA block — left-aligned oversized editorial statement */}
+      <div className="relative overflow-hidden border-t-2 border-[var(--ink)] bg-white px-5 py-24 md:px-12 md:py-36">
+        <div className="relative mx-auto max-w-[1400px]">
           <Fade>
-            <p className="sec-marker text-[var(--paper-faint)]">Start a project</p>
-            <h2 className="mt-8 max-w-4xl text-5xl font-extrabold !leading-[1.04] tracking-[-0.025em] text-[var(--ink)] md:text-7xl">
+            <p className="rail-label text-[var(--text-muted)]">Start a project</p>
+            <h2 className="display-hero mt-10 max-w-5xl text-[var(--ink)]">
               Have a difficult <span className="accent-text">product problem?</span>
             </h2>
           </Fade>

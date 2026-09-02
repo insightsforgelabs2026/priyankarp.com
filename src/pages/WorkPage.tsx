@@ -31,27 +31,27 @@ export default function WorkPage() {
       {projects.map((p, i) => (
         <section
           key={p.slug}
-          className={`px-5 py-20 md:px-10 md:py-28 ${i % 2 === 1 ? 'bg-[var(--bg-secondary)]' : 'bg-white'}`}
+          className={`px-5 py-20 md:px-12 md:py-32 ${i % 2 === 1 ? 'bg-[var(--bg-secondary)]' : 'bg-white'}`}
           aria-labelledby={`work-${p.slug}`}
         >
-          <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <div className="flex flex-wrap items-end justify-between gap-4 border-t border-[var(--border-strong)] pt-8">
-                <div className="flex items-end gap-6 md:gap-8">
-                  <span className="index-num text-6xl text-[var(--ink)] md:text-8xl" aria-hidden>
+              <div className="flex flex-wrap items-end justify-between gap-4 border-t-2 border-[var(--ink)] pt-8">
+                <div className="flex items-end gap-6 md:gap-10">
+                  <span className="sec-index text-[6rem] md:text-[9rem]" aria-hidden>
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <span className="pb-2 text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--paper-dim)] md:pb-3">
+                  <span className="pb-3 rail-label text-[var(--text-muted)] md:pb-5">
                     {p.category}
                   </span>
                 </div>
-                <span className="pb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--paper-faint)] md:pb-3">
+                <span className="pb-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)] md:pb-5">
                   {p.year}
                 </span>
               </div>
               <h2
                 id={`work-${p.slug}`}
-                className="mt-6 max-w-4xl text-4xl font-extrabold !leading-[1.05] tracking-[-0.02em] text-[var(--ink)] md:text-6xl"
+                className="display-sec mt-8 max-w-4xl !normal-case text-[var(--ink)]"
               >
                 {p.name}
               </h2>
@@ -104,11 +104,11 @@ export default function WorkPage() {
       ))}
 
       {/* your project */}
-      <section className="border-t border-[var(--line)] bg-white px-5 py-20 md:px-10 md:py-28">
-        <Fade className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+      <section className="border-t-2 border-[var(--ink)] bg-white px-5 py-20 md:px-12 md:py-32">
+        <Fade className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <div>
-            <p className="eyebrow text-[var(--paper-faint)]">Next</p>
-            <h2 className="mt-4 max-w-xl text-3xl font-bold !leading-[1.1] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+            <p className="rail-label text-[var(--text-muted)]">Next</p>
+            <h2 className="display-sec mt-8 max-w-2xl !normal-case text-[var(--ink)]">
               Your project could be the third case study.
             </h2>
             <p className="mt-4 max-w-md text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">

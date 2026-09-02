@@ -2,7 +2,6 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
-import GradientPlanes from '@/sections/GradientPlanes'
 import { Fade } from '@/components/anim'
 import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINT, mailto } from '@/lib/site'
 
@@ -143,16 +142,13 @@ export default function ContactPage() {
 
   return (
     <Layout>
-      <section className="relative overflow-hidden bg-[var(--bg-secondary)] px-5 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24">
-        <div aria-hidden className="pointer-events-none absolute inset-0">
-          <GradientPlanes accent intensity={0.6} className="h-full w-full opacity-50 md:opacity-75" />
-        </div>
-        <div className="relative mx-auto max-w-6xl">
+      <section className="px-5 pb-24 pt-16 md:px-12 md:pb-32 md:pt-24">
+        <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             {/* left — intro */}
             <Fade className="lg:col-span-5">
-              <p className="sec-marker text-[var(--paper-faint)]">Start a project</p>
-              <h1 className="mt-6 text-5xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl">
+              <p className="rail-label">Start a project</p>
+              <h1 className="display-page mt-10">
                 Tell us what you’re <span className="accent-text">trying to solve.</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">

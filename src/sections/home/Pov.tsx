@@ -1,4 +1,4 @@
-import { Fade } from '@/components/anim'
+import { Fade, WordReveal } from '@/components/anim'
 
 const steps = [
   { n: '01', t: 'Understand the business', d: 'Goals, constraints and what success actually looks like.' },
@@ -11,38 +11,41 @@ const steps = [
   { n: '08', t: 'Refine', d: 'Iterate until the answer holds up. Then ship it.' },
 ]
 
-/** Section 02 — studio point of view (dark anchor near the top of the page). */
+/** Point of view — dark editorial anchor with oversized statement. */
 export default function Pov() {
   return (
     <section
-      className="bg-[var(--bg-inverse)] px-5 py-24 text-[var(--on-dark)] md:px-10 md:py-32"
+      className="bg-[var(--bg-inverse)] px-5 py-24 text-[var(--on-dark)] md:px-12 md:py-36"
       aria-labelledby="pov-heading"
     >
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 lg:grid-cols-12">
-        <Fade className="lg:col-span-5">
-          <p className="sec-marker sec-marker-on-dark text-[var(--on-dark-faint)]">Our point of view</p>
-          <h2
-            id="pov-heading"
-            className="mt-6 text-4xl font-extrabold !leading-[1.08] tracking-[-0.02em] md:text-5xl"
-          >
-            We don’t start with screens.{' '}
-            <span className="accent-text-on-dark">We start with the problem.</span>
-          </h2>
-          <p className="mt-7 max-w-md text-base font-normal !leading-relaxed text-[var(--on-dark-dim)]">
-            Most design work fails before it begins — a solution in search of
-            a problem. Our work starts earlier and ends later: understand,
-            define, then design.
+      <div className="mx-auto max-w-[1400px]">
+        <Fade>
+          <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">Point of view</p>
+        </Fade>
+        <WordReveal
+          as="h2"
+          text="Complex products don’t need complicated experiences."
+          className="display-sec mt-8 max-w-5xl !normal-case text-[var(--on-dark)] md:mt-12"
+          stagger={0.05}
+        />
+        <Fade className="mt-8 max-w-xl">
+          <p className="text-base font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-lg">
+            Clarity is not a style — it’s a structure. The work is to find the
+            shortest path between a complex system and a person who just wants
+            the answer. That means understanding before designing, and defining
+            the problem before solving it.
           </p>
         </Fade>
-        <div className="lg:col-span-7">
-          <ol className="rule-list-dark border-b border-[var(--on-dark-line)]">
+
+        <div className="mt-16 md:mt-20">
+          <ol className="border-b border-[var(--on-dark-line)]">
             {steps.map((s, i) => (
-              <Fade as="li" key={s.n} delay={i * 0.05}>
-                <div className="flex flex-col gap-1.5 py-5 md:flex-row md:items-baseline md:gap-10">
-                  <span className="index-num shrink-0 text-xl text-[var(--on-dark-faint)] md:w-10 md:text-2xl">
+              <Fade as="li" key={s.n} delay={i * 0.04}>
+                <div className="ed-row ed-row-dark flex flex-col gap-1.5 py-5 pl-5 md:flex-row md:items-baseline md:gap-12 md:py-6">
+                  <span className="index-num shrink-0 text-lg text-[var(--on-dark-faint)] md:w-12 md:text-xl">
                     {s.n}
                   </span>
-                  <h3 className="shrink-0 text-base font-bold !leading-[1.3] text-[var(--on-dark)] md:w-52 md:text-lg">
+                  <h3 className="shrink-0 text-lg font-bold !leading-[1.25] text-[var(--on-dark)] md:w-64 md:text-xl">
                     {s.t}
                   </h3>
                   <p className="text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)]">

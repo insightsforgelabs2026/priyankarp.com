@@ -64,22 +64,21 @@ export default function StudioPage() {
           </>
         }
         lede="Complex problems. Clear experiences. An independent UX & product design studio — small by design, senior by default."
-        variant="left"
       />
 
       {/* philosophy */}
-      <section className="bg-white px-5 py-20 md:px-10 md:py-28" aria-labelledby="philosophy-heading">
-        <div className="mx-auto max-w-6xl">
+      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-labelledby="philosophy-heading">
+        <div className="mx-auto max-w-[1400px]">
           <Fade>
-            <p className="sec-marker text-[var(--paper-faint)]">Philosophy</p>
-            <h2 id="philosophy-heading" className="mt-6 max-w-3xl text-3xl font-extrabold !leading-[1.1] tracking-[-0.02em] text-[var(--ink)] md:text-5xl">
+            <p className="rail-label">Philosophy</p>
+            <h2 id="philosophy-heading" className="display-sec mt-10 max-w-3xl">
               What the studio <span className="accent-text">believes.</span>
             </h2>
           </Fade>
-          <div className="rule-list mt-14 border-b border-[var(--border)]">
+          <div className="mt-14 border-b border-[var(--border)]">
             {beliefs.map((b, i) => (
               <Fade key={b.n} delay={i * 0.06}>
-                <div className="flex flex-col gap-2 py-7 md:flex-row md:items-baseline md:gap-10">
+                <div className="ed-row flex flex-col gap-2 py-7 md:flex-row md:items-baseline md:gap-10">
                   <span className="index-num w-12 shrink-0 text-2xl text-[var(--paper-faint)] md:text-3xl">{b.n}</span>
                   <h3 className="w-72 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] md:text-2xl">{b.t}</h3>
                   <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">{b.d}</p>
@@ -92,10 +91,10 @@ export default function StudioPage() {
 
       {/* collaboration model */}
       <section className="bg-[var(--bg-inverse)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="model-heading">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-[1400px]">
           <Fade>
-            <p className="sec-marker sec-marker-on-dark text-[var(--on-dark-faint)]">Collaboration model</p>
-            <h2 id="model-heading" className="mt-6 max-w-3xl text-3xl font-extrabold !leading-[1.1] tracking-[-0.02em] md:text-5xl">
+            <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">Collaboration model</p>
+            <h2 id="model-heading" className="display-sec mt-10 max-w-3xl">
               Small by design.{' '}
               <span className="accent-text-on-dark">Senior by default.</span>
             </h2>
@@ -105,10 +104,10 @@ export default function StudioPage() {
               and delivers.
             </p>
           </Fade>
-          <div className="rule-list-dark mt-14 border-b border-[var(--on-dark-line)]">
+          <div className="mt-14 border-b border-[var(--on-dark-line)]">
             {model.map((x, i) => (
               <Fade key={x.t} delay={i * 0.08}>
-                <div className="flex flex-col gap-2 py-7 md:flex-row md:items-baseline md:gap-10">
+                <div className="ed-row ed-row-dark flex flex-col gap-2 py-7 md:flex-row md:items-baseline md:gap-10">
                   <span className="index-num w-12 shrink-0 text-2xl text-[var(--on-dark-faint)] md:text-3xl">0{i + 1}</span>
                   <h3 className="w-72 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--on-dark)] md:text-2xl">{x.t}</h3>
                   <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-[15px]">
@@ -125,17 +124,17 @@ export default function StudioPage() {
       <Differentiator />
 
       {/* the founder — deliberately secondary */}
-      <section className="bg-[var(--bg-secondary)] px-5 py-20 md:px-10 md:py-28" aria-labelledby="founder-heading">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-12">
+      <section className="bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32" aria-labelledby="founder-heading">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-14 md:grid-cols-12">
           <Fade className="md:col-span-5">
-            <p className="eyebrow text-[var(--paper-faint)]">Behind the studio</p>
-            <h2 id="founder-heading" className="mt-5 text-3xl font-bold !leading-[1.1] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+            <p className="rail-label">Behind the studio</p>
+            <h2 id="founder-heading" className="display-sec mt-10">
               Priyankar P
             </h2>
             <p className="mt-3 text-sm font-semibold uppercase tracking-[0.08em] text-[var(--paper-dim)]">
               Founder &amp; Principal Designer
             </p>
-            <dl className="rule-list mt-10 border-b border-[var(--border)]">
+            <dl className="mt-10 border-b border-[var(--border)]">
               {[
                 ['20', 'years across digital design'],
                 ['10+', 'years UX & product design'],

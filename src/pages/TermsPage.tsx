@@ -67,7 +67,6 @@ export default function TermsPage() {
         eyebrow="Legal"
         title={<>Terms &amp; Conditions</>}
         lede="The plain-language basis for using this website and working with the studio. Your signed proposal always comes first."
-        variant="left"
       />
 
       <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">

@@ -46,6 +46,58 @@ export function MaskText({
   )
 }
 
+/** Word-staggered reveal — splits children text into per-word spans that
+ *  rise into place on scroll. Words keep natural wrapping (inline-block). */
+export function WordReveal({
+  text,
+  className = '',
+  as: Tag = 'h1',
+  stagger = 0.045,
+}: {
+  text: string
+  className?: string
+  as?: 'h1' | 'h2' | 'p' | 'span'
+  stagger?: number
+}) {
+  const ref = useRef<HTMLElement>(null)
+  const words = text.split(' ')
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const spans = el.querySelectorAll('.w')
+    spans.forEach((s, i) => {
+      ;(s as HTMLElement).style.transitionDelay = `${i * stagger}s`
+    })
+    if (prefersReduced()) {
+      el.classList.add('in')
+      return
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            el.classList.add('in')
+            io.disconnect()
+          }
+        })
+      },
+      { threshold: 0.2 }
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [text, stagger])
+  return (
+    <Tag ref={ref as never} className={`wreveal ${className}`} aria-label={text}>
+      {words.map((w, i) => (
+        <span key={i} className="w" aria-hidden>
+          {w}
+          {i < words.length - 1 ? ' ' : ''}
+        </span>
+      ))}
+    </Tag>
+  )
+}
+
 /** Simple fade-up on scroll. `as` lets it render as a semantic element (e.g. li). */
 export function Fade({
   children,

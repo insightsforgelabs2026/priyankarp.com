@@ -69,14 +69,13 @@ export default function FaqPage() {
             — you'll get a straight answer.
           </>
         }
-        variant="left"
       />
 
       <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-[1400px]">
           {groups.map((g, gi) => (
             <Fade key={g.name} delay={gi * 0.05} className="mt-14 first:mt-0">
-              <h2 className="eyebrow text-[var(--paper-faint)]">{g.name}</h2>
+              <h2 className="rail-label">{g.name}</h2>
               <div className="mt-5">
                 {g.items.map((item) => (
                   <Item key={item.q} {...item} />

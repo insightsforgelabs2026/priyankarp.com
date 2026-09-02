@@ -101,22 +101,21 @@ export default function ApproachPage() {
           </>
         }
         lede="We start with the problem — and nothing moves to design until the problem is understood well enough to build against. Six stages, one loop, no black box."
-        variant="left"
       />
 
       {/* the six stages, with real examples */}
-      <section className="bg-white px-5 py-20 md:px-10 md:py-28" aria-label="The six stages">
-        <div className="mx-auto max-w-6xl">
-          {stages.map((s, i) => (
+      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="The six stages">
+        <div className="mx-auto max-w-[1400px]">
+          {stages.map((s) => (
             <Fade key={s.n}>
               <div
                 className={`grid grid-cols-1 gap-10 py-14 md:grid-cols-12 md:py-16 ${
-                  i > 0 ? 'border-t border-[var(--line)]' : ''
+                  'border-t-2 border-[var(--ink)]'
                 }`}
               >
                 <div className="md:col-span-5">
-                  <span className="text-sm font-extrabold text-[var(--paper-faint)]">{s.n}</span>
-                  <h2 className="mt-3 text-3xl font-bold !leading-[1.15] tracking-[-0.01em] text-[var(--ink)] md:text-4xl">
+                  <span className="sec-index text-6xl md:text-7xl" aria-hidden>{s.n}</span>
+                  <h2 className="mt-6 text-3xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-5xl">
                     {s.name}
                   </h2>
                   <p className="mt-4 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
@@ -128,7 +127,7 @@ export default function ApproachPage() {
                 </div>
                 <div className="md:col-span-7">
                   <div className="h-full border-l-2 border-[var(--blue)] bg-[var(--bg-secondary)] p-7 md:p-8">
-                    <p className="eyebrow text-[var(--paper-faint)]">In practice</p>
+                    <p className="rail-label">In practice</p>
                     <p className="mt-4 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
                       {s.example.text}
                     </p>
@@ -144,11 +143,11 @@ export default function ApproachPage() {
       </section>
 
       {/* the loop */}
-      <section className="bg-[var(--bg-inverse)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="loop-heading">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 md:grid-cols-12">
+      <section className="bg-[var(--bg-inverse)] px-5 py-24 text-[var(--on-dark)] md:px-12 md:py-32" aria-labelledby="loop-heading">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-12 md:grid-cols-12">
           <Fade className="md:col-span-7">
-            <p className="eyebrow text-[var(--on-dark-faint)]">Why it works</p>
-            <h2 id="loop-heading" className="mt-6 max-w-xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] md:text-5xl">
+            <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">Why it works</p>
+            <h2 id="loop-heading" className="display-sec mt-10 max-w-xl">
               Iterative by design —{' '}
               <span className="accent-text-on-dark">not a straight line.</span>
             </h2>
@@ -174,11 +173,11 @@ export default function ApproachPage() {
       </section>
 
       {/* what you can expect */}
-      <section className="bg-[var(--bg-secondary)] px-5 py-20 md:px-10 md:py-28" aria-labelledby="expect-heading">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 md:grid-cols-2">
+      <section className="bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32" aria-labelledby="expect-heading">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-2">
           <Fade>
-            <p className="eyebrow text-[var(--paper-faint)]">What you can expect</p>
-            <h2 id="expect-heading" className="mt-5 text-3xl font-bold !leading-[1.1] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+            <p className="rail-label">What you can expect</p>
+            <h2 id="expect-heading" className="display-sec mt-10">
               No black box. No surprises.
             </h2>
             <Link to="/contact" className="btn-pill mt-9">

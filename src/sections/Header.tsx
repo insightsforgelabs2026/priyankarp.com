@@ -28,10 +28,10 @@ export default function Header() {
   return (
     <header className="site-header" data-scrolled={scrolled}>
       <div className="flex items-center justify-between px-5 py-3 md:px-7">
-        <Link to="/" className="flex items-center gap-3.5" aria-label="Priyankar P — home">
-          <img src="/logo-blue.png" alt="Priyankar P logo" className="h-11 w-auto md:h-14" />
-          <span className="hidden text-[15px] font-extrabold uppercase tracking-[0.16em] text-[var(--ink)] sm:block md:text-base">
-            Priyankar P
+        <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
+          <img src="/logo-blue.png" alt="Priyankar P logo" className="h-9 w-auto md:h-11" />
+          <span className="hidden text-[15px] font-extrabold tracking-[-0.01em] text-[var(--ink)] sm:block">
+            Priyankar P<span className="text-[var(--blue)]">.</span>
           </span>
         </Link>
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">

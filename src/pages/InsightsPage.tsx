@@ -23,11 +23,11 @@ export default function InsightsPage() {
         lede="Short, opinionated perspectives on product UX, complex SaaS, AI interfaces, design systems and website UX — from real engagements, not content marketing."
       />
 
-      <section className="bg-white px-5 pb-24 md:px-10 md:pb-32">
-        <div className="rule-list mx-auto max-w-6xl border-b border-[var(--border)]">
+      <section className="bg-white px-5 pb-24 md:px-12 md:pb-32">
+        <div className="mx-auto max-w-[1400px] border-b border-[var(--border)]">
           {notes.map((n, i) => (
             <Fade key={n.title} delay={(i % 2) * 0.08}>
-              <article className="grid grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-10 md:py-11">
+              <article className="ed-row grid grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-10 md:py-11">
                 <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em] md:col-span-2">
                   {n.tag}
                 </span>
@@ -42,7 +42,7 @@ export default function InsightsPage() {
           ))}
         </div>
 
-        <Fade delay={0.1} className="mx-auto mt-16 max-w-6xl">
+        <Fade delay={0.1} className="mx-auto mt-16 max-w-[1400px]">
           <p className="text-sm font-normal text-[var(--paper-dim)]">
             Longer case-study writing lives with the work itself.
           </p>

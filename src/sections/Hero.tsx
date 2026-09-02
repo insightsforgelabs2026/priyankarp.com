@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import GradientPlanes from '@/sections/GradientPlanes'
 import { projects } from '@/data/projects'
+import { WordReveal } from '@/components/anim'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -15,17 +15,10 @@ export default function Hero({ started = true }: { started?: boolean }) {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const ctx = gsap.context(() => {
       if (!reduced) {
-        const tl = gsap.timeline({ delay: 0.1 })
-        tl.to('.hero-line > span', {
-          y: 0,
-          duration: 1.1,
-          ease: 'power4.out',
-          stagger: 0.12,
-        }).fromTo(
+        gsap.fromTo(
           '.hero-fade',
-          { opacity: 0, y: 18 },
-          { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08 },
-          '-=0.65'
+          { opacity: 0, y: 22 },
+          { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1, delay: 0.5 }
         )
         // stat count-up
         ref.current?.querySelectorAll<HTMLElement>('.stat-num').forEach((el) => {
@@ -35,33 +28,12 @@ export default function Hero({ started = true }: { started?: boolean }) {
           gsap.to(obj, {
             v: target,
             duration: 1.4,
-            delay: 0.9,
+            delay: 1.0,
             ease: 'power2.out',
             onUpdate: () => {
               el.textContent = `${Math.round(obj.v)}${suffix}`
             },
           })
-        })
-        gsap.to('.hero-drift', {
-          yPercent: -14,
-          opacity: 0.25,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: ref.current,
-            start: 'top top',
-            end: 'bottom top',
-            scrub: 0.6,
-          },
-        })
-        gsap.to('.hero-grid', {
-          yPercent: 18,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: ref.current,
-            start: 'top top',
-            end: 'bottom top',
-            scrub: 0.6,
-          },
         })
       }
     }, ref)
@@ -69,95 +41,103 @@ export default function Hero({ started = true }: { started?: boolean }) {
   }, [started])
 
   return (
-    <section ref={ref} className="relative overflow-hidden bg-[var(--navy)]">
-      {/* geometric banner — drifts slower than content for depth */}
-      <div aria-hidden className="hero-grid pointer-events-none absolute inset-0">
-        <GradientPlanes accent className="h-full w-full opacity-60 md:opacity-100" />
-      </div>
-      <div className="hero-drift relative z-10 mx-auto flex min-h-[92svh] max-w-7xl flex-col justify-center px-5 pb-16 pt-16 md:px-10">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-8">
-          <div className="lg:col-span-8">
-            <p className="hero-fade sec-marker accent-text opacity-0">
-              Independent UX &amp; Product Design Studio
-            </p>
-            <h1 className="mt-8 text-[2.9rem] font-extrabold !leading-[1.04] tracking-[-0.03em] text-[var(--ink)] sm:text-7xl lg:text-[4.6rem] xl:text-[5.2rem]">
-              <span className="hero-line mask-line">
-                <span>Complex products.</span>
-              </span>
-              <span className="hero-line mask-line">
-                <span>
-                  <span className="accent-text draw-line">Clear experiences.</span>
-                </span>
-              </span>
-            </h1>
-            <p className="hero-fade mt-9 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-              Brand strategy, identity, website and product design for
-              ambitious teams building digital products.
-            </p>
-            <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
-              <Link to="/contact" className="btn-pill justify-center">
-                Start a Project <span aria-hidden>→</span>
-              </Link>
-              <Link to="/work" className="btn-ghost justify-center">
-                View our work <span aria-hidden>→</span>
-              </Link>
-            </div>
-          </div>
+    <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)]">
+      <div className="mx-auto max-w-[1400px] px-5 pb-14 pt-24 md:px-12 md:pt-28">
+        {/* rail label */}
+        <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
+          Independent UX &amp; Product Design Studio
+        </p>
 
-          {/* work index — the proof, right on the front door */}
-          <div className="hero-fade opacity-0 lg:col-span-4 lg:pt-14">
-            <p className="eyebrow text-[var(--paper-faint)]">Selected work</p>
-            <ul className="rule-list mt-5 border-b border-[var(--border)]">
-              {projects.map((p, i) => (
-                <li key={p.slug}>
-                  <Link
-                    to={`/work/${p.slug}`}
-                    className="row-hover group -mx-3 flex items-baseline gap-5 px-3 py-5"
-                  >
-                    <span className="index-num text-3xl text-[var(--ink)] group-hover:text-white md:text-4xl">
-                      {String(i + 1).padStart(2, '0')}
-                    </span>
-                    <span className="flex-1">
-                      <span className="block text-[15px] font-extrabold tracking-[-0.01em]">
-                        {p.name}
-                      </span>
-                      <span className="row-hover-dim mt-1 block text-[12.5px] font-medium text-[var(--paper-dim)]">
-                        {p.category}
-                      </span>
-                    </span>
-                    <span aria-hidden className="text-lg font-bold text-[var(--blue)] group-hover:text-white">
-                      →
-                    </span>
-                  </Link>
-                </li>
-              ))}
-              <li>
+        {/* oversized fluid statement — full width */}
+        <div className="mt-10 md:mt-14">
+          <WordReveal
+            as="h1"
+            text="Complex products."
+            className="display-hero text-[var(--ink)]"
+          />
+          <WordReveal
+            as="h1"
+            text="Clear experiences."
+            className="display-hero accent-text"
+            stagger={0.06}
+          />
+        </div>
+
+        {/* lede + CTAs — left-aligned editorial block */}
+        <div className="mt-12 grid grid-cols-1 gap-10 md:mt-16 md:grid-cols-12 md:gap-8">
+          <p className="hero-fade max-w-md text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-5 md:text-xl">
+            Brand strategy, identity, website and product design for ambitious
+            teams building digital products.
+          </p>
+          <div className="hero-fade flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center md:col-span-7 md:justify-end md:gap-4">
+            <Link to="/contact" className="btn-pill justify-center">
+              Start a Project <span aria-hidden>→</span>
+            </Link>
+            <Link to="/work" className="btn-ghost justify-center">
+              View selected work <span aria-hidden>→</span>
+            </Link>
+          </div>
+        </div>
+
+        {/* work index — full-width editorial rows with oversized numerals */}
+        <div className="hero-fade mt-20 opacity-0 md:mt-28">
+          <div className="flex items-baseline justify-between border-b border-[var(--border-strong)] pb-4">
+            <p className="rail-label text-[var(--text-secondary)]">Selected work</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
+              2023 — 2025
+            </p>
+          </div>
+          <ul>
+            {projects.map((p, i) => (
+              <li key={p.slug}>
                 <Link
-                  to="/contact"
-                  className="row-hover group -mx-3 flex items-baseline gap-5 px-3 py-5"
+                  to={`/work/${p.slug}`}
+                  className="ed-row group flex items-baseline gap-6 py-7 md:gap-12 md:py-9"
                 >
-                  <span className="index-num text-3xl text-[var(--border-strong)] group-hover:text-white md:text-4xl">
-                    03
+                  <span className="index-num text-5xl text-[var(--ink)] md:text-7xl">
+                    {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className="flex-1">
-                    <span className="block text-[15px] font-extrabold tracking-[-0.01em]">
-                      Your project
+                    <span className="block text-2xl font-extrabold tracking-[-0.02em] md:text-4xl">
+                      {p.name}
                     </span>
-                    <span className="row-hover-dim mt-1 block text-[12.5px] font-medium text-[var(--paper-dim)]">
-                      The third case study
+                    <span className="mt-2 block text-sm font-medium text-[var(--text-secondary)]">
+                      {p.category}
                     </span>
                   </span>
-                  <span aria-hidden className="text-lg font-bold text-[var(--blue)] group-hover:text-white">
+                  <span className="hidden max-w-[240px] text-sm font-medium !leading-snug text-[var(--text-muted)] lg:block">
+                    {p.tagline}
+                  </span>
+                  <span aria-hidden className="text-2xl font-bold text-[var(--blue)] md:text-3xl">
                     →
                   </span>
                 </Link>
               </li>
-            </ul>
-          </div>
+            ))}
+            <li>
+              <Link
+                to="/contact"
+                className="ed-row group flex items-baseline gap-6 py-7 md:gap-12 md:py-9"
+              >
+                <span className="sec-index text-5xl md:text-7xl">03</span>
+                <span className="flex-1">
+                  <span className="block text-2xl font-extrabold tracking-[-0.02em] text-[var(--text-secondary)] md:text-4xl">
+                    Your project
+                  </span>
+                  <span className="mt-2 block text-sm font-medium text-[var(--text-muted)]">
+                    The third case study
+                  </span>
+                </span>
+                <span aria-hidden className="text-2xl font-bold text-[var(--blue)] md:text-3xl">
+                  →
+                </span>
+              </Link>
+            </li>
+          </ul>
         </div>
 
-        {/* credibility strip — ruled columns, no boxes */}
-        <dl className="hero-fade mt-16 grid max-w-3xl grid-cols-1 gap-y-8 border-t border-[var(--border)] pt-8 opacity-0 sm:grid-cols-3 sm:gap-y-0 lg:mt-14">
+        {/* credibility strip — ruled columns */}
+        <dl className="hero-fade mt-20 grid max-w-4xl grid-cols-1 gap-y-10 border-t border-[var(--border-strong)] pt-10 opacity-0 sm:grid-cols-3 sm:gap-y-0 md:mt-24">
           {[
             { n: 20, suffix: '', label: 'years designing for the web & products' },
             { n: 10, suffix: '+', label: 'years — UX / Product Design' },
@@ -165,20 +145,21 @@ export default function Hero({ started = true }: { started?: boolean }) {
           ].map((s, i) => (
             <div
               key={s.label}
-              className={i > 0 ? 'sm:border-l sm:border-[var(--border)] sm:pl-8' : 'sm:pr-8'}
+              className={i > 0 ? 'sm:border-l sm:border-[var(--border)] sm:pl-10' : 'sm:pr-10'}
             >
               <dt className="sr-only">{s.label}</dt>
-              <dd className="text-4xl font-extrabold !leading-none tracking-[-0.03em] text-[var(--ink)] md:text-5xl">
+              <dd className="text-6xl font-extrabold !leading-none tracking-[-0.04em] text-[var(--ink)] md:text-7xl">
                 <span className="stat-num" data-n={s.n} data-suffix={s.suffix}>
                   0{s.suffix}
                 </span>
               </dd>
-              <dd className="mt-3 text-[13px] font-medium text-[var(--paper-dim)]">{s.label}</dd>
+              <dd className="mt-4 max-w-[200px] text-[13.5px] font-medium !leading-snug text-[var(--text-secondary)]">
+                {s.label}
+              </dd>
             </div>
           ))}
         </dl>
       </div>
-
     </section>
   )
 }

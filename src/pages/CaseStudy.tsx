@@ -8,16 +8,19 @@ import { getProject, projects, type Project, type StorySection } from '@/data/pr
 /** Numbered section label — the storytelling spine shared by both case studies. */
 function SectionHead({ n, label, dark = false }: { n: string; label: string; dark?: boolean }) {
   return (
-    <p className={`eyebrow ${dark ? 'text-[var(--on-dark-faint)]' : 'text-[var(--paper-faint)]'}`}>
-      {n} — {label}
-    </p>
+    <div className="flex items-baseline gap-6">
+      <span aria-hidden className={`sec-index text-7xl md:text-8xl ${dark ? 'sec-index-on-dark' : ''}`}>
+        {n}
+      </span>
+      <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : ''}`}>{label}</p>
+    </div>
   )
 }
 
 function ContextSection({ project, s }: { project: Project; s: Extract<StorySection, { kind: 'context' }> }) {
   return (
-    <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-20 md:px-10 md:py-28">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-12">
+    <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32">
+      <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-14 md:grid-cols-12">
         <Fade className="md:col-span-4">
           <SectionHead n={s.n} label={s.label} />
           <dl className="mt-8 space-y-6">
@@ -76,8 +79,8 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'statement':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto max-w-6xl">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-24 md:px-12 md:py-32">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
               <p className="mt-8 max-w-4xl text-2xl font-medium !leading-relaxed text-[var(--ink)] md:text-[2rem] md:!leading-[1.5]">
@@ -90,11 +93,11 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'text':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto max-w-6xl">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-24 md:px-12 md:py-32">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
-              <h2 className="mt-6 max-w-3xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+              <h2 className="display-sec mt-10 max-w-3xl">
                 {s.title}
               </h2>
             </Fade>
@@ -116,15 +119,15 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
       return (
         <section
           id={`s-${s.n}`}
-          className={`scroll-mt-28 px-5 py-20 md:px-10 md:py-28 ${
+          className={`scroll-mt-28 px-5 py-24 md:px-12 md:py-32 ${
             dark ? 'bg-[var(--bg-inverse)] text-[var(--on-dark)]' : 'bg-white'
           }`}
         >
-          <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} dark={dark} />
               <h2
-                className={`mt-6 max-w-3xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] md:text-5xl ${
+                className={`display-sec mt-10 max-w-3xl ${
                   dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'
                 }`}
               >
@@ -141,7 +144,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
               )}
             </Fade>
             <div
-              className={`mt-12 grid grid-cols-1 gap-px border md:grid-cols-3 ${
+              className={`mt-12 grid grid-cols-1 gap-px border ${s.items.length % 3 === 0 ? 'md:grid-cols-3' : 'md:grid-cols-2'} ${
                 dark
                   ? 'border-[var(--on-dark-line)] bg-[var(--on-dark-line)]'
                   : 'border-[var(--line)] bg-[var(--line)]'
@@ -170,11 +173,11 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'decisions':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto max-w-6xl">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
-              <h2 className="mt-6 max-w-3xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+              <h2 className="display-sec mt-10 max-w-3xl">
                 {s.title}
               </h2>
               <p className="mt-5 max-w-2xl text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
@@ -211,8 +214,8 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'image':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto max-w-6xl">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-24 md:px-12 md:py-32">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
               <figure className="mt-8">
@@ -235,11 +238,11 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'outcomes':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto max-w-6xl">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32">
+          <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
-              <h2 className="mt-6 max-w-3xl text-3xl font-bold !leading-[1.12] tracking-[-0.01em] text-[var(--ink)] md:text-5xl">
+              <h2 className="display-sec mt-10 max-w-3xl">
                 What the design <span className="accent-text">holds itself to.</span>
               </h2>
             </Fade>
@@ -247,7 +250,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
               {project.outcomes.map((o, i) => (
                 <Fade key={o.label} delay={i * 0.08} className="bg-white">
                   <div className="flex h-full flex-col items-center gap-3 px-6 py-12 text-center">
-                    <span className="accent-text text-5xl font-extrabold !leading-none md:text-6xl">
+                    <span className="accent-text text-6xl font-extrabold !leading-none md:text-7xl">
                       {o.value}
                     </span>
                     <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--paper-dim)]">
@@ -271,10 +274,10 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
     case 'next': {
       const next = projects.find((p) => p.slug !== project.slug)!
       return (
-        <section className="border-t border-[var(--line)] bg-white px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-10 md:flex-row md:items-center">
+        <section className="border-t border-[var(--line)] bg-white px-5 py-24 md:px-12 md:py-32">
+          <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 md:flex-row md:items-center">
             <Fade>
-              <p className="eyebrow text-[var(--paper-faint)]">{s.label}</p>
+              <p className="rail-label">{s.label}</p>
               <Link to={`/work/${next.slug}`} className="group mt-5 block">
                 <span className="text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] transition-colors group-hover:text-[var(--blue-ink)] md:text-6xl">
                   {next.name}{' '}
@@ -318,7 +321,7 @@ export default function CaseStudy() {
         className={`${project.theme.card} relative overflow-hidden px-5 pb-16 pt-20 md:px-10 md:pb-24 md:pt-28`}
       >
         <div aria-hidden className="dot-grid pointer-events-none absolute inset-0 opacity-70 [mask-image:radial-gradient(ellipse_70%_80%_at_70%_20%,black_20%,transparent_75%)]" />
-        <div className="relative mx-auto max-w-6xl">
+        <div className="relative mx-auto max-w-[1400px]">
           <Fade>
             <div className="flex flex-wrap items-center justify-between gap-4">
               <Link
@@ -331,7 +334,7 @@ export default function CaseStudy() {
                 {project.category}
               </span>
             </div>
-            <h1 className={`mt-10 max-w-4xl text-5xl font-bold !leading-[1.05] tracking-[-0.015em] md:text-8xl ${project.theme.ink}`}>
+            <h1 className={`display-page mt-10 max-w-5xl ${project.theme.ink}`}>
               {project.name}
             </h1>
             <p className={`mt-6 max-w-2xl text-xl font-normal !leading-relaxed md:text-2xl ${project.theme.sub}`}>
@@ -353,7 +356,7 @@ export default function CaseStudy() {
 
       {/* hero screenshot */}
       <section className={`${project.theme.card} px-5 pb-16 md:px-10 md:pb-20`}>
-        <Fade className="mx-auto max-w-6xl">
+        <Fade className="mx-auto max-w-[1400px]">
           <img
             src={`/work/${project.shots[0]}.png`}
             alt={`${project.name} — ${project.tagline}`}
@@ -366,7 +369,7 @@ export default function CaseStudy() {
 
       {/* story index — in-page navigation for long-form reading */}
       <nav aria-label="Case study sections" className="border-b border-[var(--line)] bg-white px-5 py-5 md:px-10">
-        <ul className="mx-auto flex max-w-6xl flex-wrap gap-x-5 gap-y-2">
+        <ul className="mx-auto flex max-w-[1400px] flex-wrap gap-x-5 gap-y-2">
           {index.map((s) => (
             <li key={s.n}>
               <a
