@@ -2,16 +2,107 @@ import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { projects } from '@/data/projects'
 import { WordReveal } from '@/components/anim'
 
 gsap.registerPlugin(ScrollTrigger)
 
 /**
- * Hero — the brief's primary direction:
- * "Designing brands, products and digital experiences."
- * with the Complexity → Clarity system carried in type, not decoration.
+ * Hero — "We design brands, products and digital experiences."
+ * with the studio's signature visual: Complexity → Structure → Clarity.
+ * Three boards show the same fragments scattering, aligning, resolving.
  */
+
+type Frag = { x: number; y: number; w: number; h: number; r: number; cls: string }
+
+const INK = 'border border-[var(--ink)]'
+const PALE = 'bg-[var(--pale-cobalt)] border border-[var(--brand)]/40'
+const COBALT = 'bg-[var(--brand)]'
+
+// the same nine elements in three states
+const complexity: Frag[] = [
+  { x: 8, y: 12, w: 30, h: 10, r: -14, cls: INK },
+  { x: 52, y: 6, w: 22, h: 22, r: 9, cls: PALE },
+  { x: 20, y: 38, w: 14, h: 14, r: 24, cls: INK },
+  { x: 58, y: 42, w: 34, h: 8, r: -7, cls: INK },
+  { x: 10, y: 62, w: 26, h: 12, r: 12, cls: PALE },
+  { x: 66, y: 66, w: 16, h: 16, r: -20, cls: INK },
+  { x: 34, y: 78, w: 38, h: 9, r: 5, cls: INK },
+  { x: 80, y: 26, w: 10, h: 10, r: 30, cls: COBALT },
+  { x: 44, y: 26, w: 8, h: 18, r: -32, cls: INK },
+]
+const structure: Frag[] = [
+  { x: 10, y: 12, w: 30, h: 10, r: -3, cls: INK },
+  { x: 52, y: 10, w: 22, h: 22, r: 2, cls: PALE },
+  { x: 12, y: 38, w: 14, h: 14, r: 3, cls: INK },
+  { x: 56, y: 44, w: 34, h: 8, r: -1, cls: INK },
+  { x: 10, y: 62, w: 26, h: 12, r: 2, cls: PALE },
+  { x: 66, y: 66, w: 16, h: 16, r: -2, cls: INK },
+  { x: 34, y: 80, w: 38, h: 9, r: 0, cls: INK },
+  { x: 80, y: 26, w: 10, h: 10, r: 4, cls: COBALT },
+  { x: 44, y: 28, w: 8, h: 18, r: -4, cls: INK },
+]
+const clarity: Frag[] = [
+  { x: 10, y: 12, w: 36, h: 10, r: 0, cls: INK },
+  { x: 54, y: 12, w: 36, h: 10, r: 0, cls: INK },
+  { x: 10, y: 34, w: 17, h: 17, r: 0, cls: PALE },
+  { x: 33, y: 34, w: 17, h: 17, r: 0, cls: PALE },
+  { x: 56, y: 34, w: 34, h: 17, r: 0, cls: INK },
+  { x: 10, y: 63, w: 55, h: 12, r: 0, cls: INK },
+  { x: 71, y: 63, w: 19, h: 12, r: 0, cls: COBALT },
+  { x: 10, y: 84, w: 80, h: 6, r: 0, cls: PALE },
+  { x: 0, y: 0, w: 0, h: 0, r: 0, cls: '' },
+]
+
+function Board({ frags, label, final }: { frags: Frag[]; label: string; final?: boolean }) {
+  return (
+    <figure className="flex min-w-0 flex-col gap-2">
+      <div
+        className={`relative aspect-[5/4] w-full border bg-white ${
+          final ? 'border-[var(--brand)]' : 'border-[var(--border)]'
+        }`}
+      >
+        {frags.map((f, i) =>
+          f.w === 0 ? null : (
+            <span
+              key={i}
+              className={`absolute block ${f.cls}`}
+              style={{
+                left: `${f.x}%`,
+                top: `${f.y}%`,
+                width: `${f.w}%`,
+                height: `${f.h}%`,
+                transform: `rotate(${f.r}deg)`,
+              }}
+            />
+          )
+        )}
+      </div>
+      <figcaption
+        className={`text-[10px] font-bold uppercase tracking-[0.18em] ${
+          final ? 'text-[var(--brand)]' : 'text-[var(--text-muted)]'
+        }`}
+      >
+        {label}
+      </figcaption>
+    </figure>
+  )
+}
+
+function HeroVisual() {
+  return (
+    <div
+      className="hero-fade mx-auto grid max-w-md grid-cols-[1fr_auto_1fr_auto_1fr] items-center gap-2 opacity-0 sm:gap-3 md:max-w-none"
+      aria-hidden
+    >
+      <Board frags={complexity} label="Complexity" />
+      <span className="pb-6 text-xl font-bold text-[var(--brand)]">→</span>
+      <Board frags={structure} label="Structure" />
+      <span className="pb-6 text-xl font-bold text-[var(--brand)]">→</span>
+      <Board frags={clarity} label="Clarity" final />
+    </div>
+  )
+}
+
 export default function Hero({ started = true }: { started?: boolean }) {
   const ref = useRef<HTMLElement>(null)
 
@@ -32,124 +123,54 @@ export default function Hero({ started = true }: { started?: boolean }) {
 
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)]">
-      <div className="mx-auto max-w-[1400px] px-5 pb-12 pt-16 md:px-12 md:pt-20">
-        <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
-          Design · Product · Digital · AI
-        </p>
-
-        {/* oversized fluid statement — full width, single h1 */}
-        <h1 className="mt-8 md:mt-10 max-w-5xl" aria-label="We design brands, products and digital experiences.">
-          <WordReveal
-            as="span"
-            text="We design brands,"
-            className="display-hero block text-[var(--ink)]"
-            ariaHidden
-          />
-          <WordReveal
-            as="span"
-            text="products and digital"
-            className="display-hero block text-[var(--ink)]"
-            stagger={0.06}
-            ariaHidden
-          />
-          <WordReveal
-            as="span"
-            text="experiences."
-            className="display-hero accent-text block"
-            stagger={0.08}
-            ariaHidden
-          />
-        </h1>
-
-        {/* lede + CTAs */}
-        <div className="mt-8 grid grid-cols-1 gap-8 md:mt-10 md:grid-cols-12 md:gap-8">
-          <p className="hero-fade max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-7">
-            From identity and websites to digital products, mobile apps, AI
-            experiences and frontend development — we turn complex ideas into
-            clear, useful and compelling experiences.
-          </p>
-          <div className="hero-fade flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center md:col-span-5 md:justify-end md:gap-4">
-            <Link to="/work" className="btn-ghost justify-center">
-              View Work <span aria-hidden>→</span>
-            </Link>
-            <Link to="/contact" className="btn-pill justify-center">
-              Let's Talk <span aria-hidden>→</span>
-            </Link>
-          </div>
-        </div>
-
-        {/* complexity → clarity — the studio's visual argument in one strip */}
-        <div className="hero-fade mt-12 border-y border-[var(--border-strong)] py-4 opacity-0 md:mt-14" aria-hidden>
-          <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-[13px] font-bold uppercase tracking-[0.14em]">
-            <span className="text-[var(--text-muted)] line-through decoration-[var(--text-muted)]/60 decoration-2">Complexity</span>
-            <span className="text-[var(--brand)]">→</span>
-            <span className="text-[var(--text-secondary)]">Strategy</span>
-            <span className="text-[var(--brand)]">→</span>
-            <span className="text-[var(--text-secondary)]">Design</span>
-            <span className="text-[var(--brand)]">→</span>
-            <span className="text-[var(--text-secondary)]">System</span>
-            <span className="text-[var(--brand)]">→</span>
-            <span className="text-[var(--text-secondary)]">Experience</span>
-            <span className="text-[var(--brand)]">→</span>
-            <span className="text-[var(--ink)]">Clarity</span>
-          </div>
-        </div>
-
-        {/* work index — full-width editorial rows with oversized numerals */}
-        <div className="hero-fade mt-12 opacity-0 md:mt-14">
-          <div className="flex items-baseline justify-between border-b border-[var(--border-strong)] pb-4">
-            <p className="rail-label text-[var(--text-secondary)]">Selected work</p>
-            <Link to="/work" className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] transition-colors hover:text-[var(--ink)]">
-              All work →
-            </Link>
-          </div>
-          <ul>
-            {projects.map((p, i) => (
-              <li key={p.slug}>
-                <Link
-                  to={`/work/${p.slug}`}
-                  className="ed-row group flex items-baseline gap-6 py-5 md:gap-12 md:py-6"
-                >
-                  <span className="index-num text-3xl text-[var(--ink)] md:text-5xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <span className="flex-1">
-                    <span className="block text-2xl font-extrabold tracking-[-0.02em] md:text-4xl">
-                      {p.name}
-                    </span>
-                    <span className="mt-2 block text-sm font-medium text-[var(--text-secondary)]">
-                      {p.category}
-                    </span>
-                  </span>
-                  <span className="hidden max-w-[240px] text-sm font-medium !leading-snug text-[var(--text-muted)] lg:block">
-                    {p.tagline}
-                  </span>
-                  <span aria-hidden className="text-2xl font-bold text-[var(--ink)] md:text-3xl">
-                    →
-                  </span>
-                </Link>
-              </li>
-            ))}
-            <li>
-              <Link
-                to="/contact"
-                className="ed-row group flex items-baseline gap-6 py-5 md:gap-12 md:py-6"
-              >
-                <span className="sec-index text-3xl md:text-5xl">03</span>
-                <span className="flex-1">
-                  <span className="block text-2xl font-extrabold tracking-[-0.02em] text-[var(--text-secondary)] md:text-4xl">
-                    Your project
-                  </span>
-                  <span className="mt-2 block text-sm font-medium text-[var(--text-muted)]">
-                    The third case study
-                  </span>
-                </span>
-                <span aria-hidden className="text-2xl font-bold text-[var(--ink)] md:text-3xl">
-                  →
-                </span>
+      <div className="mx-auto max-w-[1400px] px-5 pb-16 pt-16 md:px-12 md:pb-20 md:pt-24">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+          {/* statement */}
+          <div className="lg:col-span-7">
+            <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
+              Design · Product · Digital · AI
+            </p>
+            <h1 className="mt-8 md:mt-10" aria-label="We design brands, products and digital experiences.">
+              <WordReveal
+                as="span"
+                text="We design brands,"
+                className="display-hero block text-[var(--ink)]"
+                ariaHidden
+              />
+              <WordReveal
+                as="span"
+                text="products and digital"
+                className="display-hero block text-[var(--ink)]"
+                stagger={0.06}
+                ariaHidden
+              />
+              <WordReveal
+                as="span"
+                text="experiences."
+                className="display-hero accent-text block"
+                stagger={0.08}
+                ariaHidden
+              />
+            </h1>
+            <p className="hero-fade mt-8 max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0">
+              From identity and websites to digital products, mobile apps, AI
+              experiences and frontend development — we turn complex ideas into
+              clear, useful and compelling experiences.
+            </p>
+            <div className="hero-fade mt-9 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center">
+              <Link to="/contact" className="btn-pill justify-center">
+                Let's Talk <span aria-hidden>→</span>
               </Link>
-            </li>
-          </ul>
+              <Link to="/work" className="btn-ghost justify-center">
+                View Work <span aria-hidden>→</span>
+              </Link>
+            </div>
+          </div>
+
+          {/* signature visual — Complexity → Structure → Clarity */}
+          <div className="lg:col-span-5">
+            <HeroVisual />
+          </div>
         </div>
       </div>
     </section>

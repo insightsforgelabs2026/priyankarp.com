@@ -5,17 +5,20 @@ import ApproachStrip from '@/sections/home/ApproachStrip'
 import WhyUs from '@/sections/home/WhyUs'
 import InsightsTeaser from '@/sections/home/InsightsTeaser'
 import Pov from '@/sections/home/Pov'
+import WorkIndex from '@/sections/home/WorkIndex'
 
 /**
- * Homepage — brief's information architecture:
- * Hero (with selected work index) → Positioning → Capabilities → Approach
- * → Why work with the studio → Insights → Project CTA (footer) 
+ * Homepage rhythm (brief §53):
+ * Hero (with signature Complexity → Clarity visual)
+ * → cobalt problem statement → selected work index
+ * → editorial services composition → approach → why the studio → insights.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
       <Pov />
+      <WorkIndex />
       <WhatWeDo />
       <ApproachStrip />
       <WhyUs />
