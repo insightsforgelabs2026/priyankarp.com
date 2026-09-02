@@ -58,7 +58,7 @@ export default function ServicesPage() {
                     <p className="mt-4 text-base font-bold !leading-snug text-[var(--ink)] md:text-lg">
                       {s.tagline}
                     </p>
-                    <p className="mt-5 border-l-2 border-[var(--blue)] pl-4 text-base font-medium !leading-relaxed text-[var(--ink)]">
+                    <p className="mt-5 border-l-2 border-[var(--ink)] pl-4 text-base font-medium !leading-relaxed text-[var(--ink)]">
                       “{s.problem}”
                     </p>
                     {/* the chain — this category's visual language, in type */}
@@ -85,7 +85,7 @@ export default function ServicesPage() {
                         <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                           {s.deliverables.map((d) => (
                             <li key={d} className="flex items-center gap-2.5 text-[13px] font-medium text-[var(--ink)]">
-                              <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--blue)]" />
+                              <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--lime)]" />
                               {d}
                             </li>
                           ))}
@@ -105,7 +105,7 @@ export default function ServicesPage() {
                             to={`/work/${projects.find((p) => p.cats.includes(s.title as never))!.slug}`}
                             className="u-link text-sm font-bold text-[var(--text-secondary)]"
                           >
-                            Related work <span aria-hidden className="text-[var(--blue)]">→</span>
+                            Related work <span aria-hidden className="text-[var(--ink)]">→</span>
                           </Link>
                         )}
                       </div>

@@ -20,7 +20,7 @@ function Item({ q, a }: QA) {
         <span
           className={`flex h-9 w-9 shrink-0 items-center justify-center border text-lg transition-all duration-300 ${
             open
-              ? 'rotate-45 border-[var(--blue-soft)] text-[var(--blue-soft)]'
+              ? 'rotate-45 border-[var(--border-strong)] text-[var(--text-secondary)]'
               : 'border-[var(--line)] text-[var(--paper-dim)]'
           }`}
           aria-hidden

@@ -22,7 +22,7 @@ export default function Pov() {
             {['Brand', 'Digital', 'Product', 'AI', 'Creative', 'Frontend'].map((d, i, arr) => (
               <li key={d} className="flex items-center gap-3">
                 <span>{d}</span>
-                {i < arr.length - 1 && <span aria-hidden className="text-[#8f8ff8]">·</span>}
+                {i < arr.length - 1 && <span aria-hidden className="text-[var(--lime)]">·</span>}
               </li>
             ))}
           </ul>

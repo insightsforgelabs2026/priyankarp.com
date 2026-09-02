@@ -74,7 +74,7 @@ export default function Problems() {
                   </span>
                   <span
                     aria-hidden
-                    className="hidden shrink-0 text-2xl font-bold text-[var(--blue)] group-hover:text-white md:block"
+                    className="hidden shrink-0 text-2xl font-bold text-[var(--ink)] group-hover:text-white md:block"
                   >
                     →
                   </span>
@@ -87,7 +87,7 @@ export default function Problems() {
         <Fade delay={0.1} className="mt-10">
           <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
             Something else entirely?{' '}
-            <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--blue-ink)]">
+            <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--text-secondary)]">
               Tell us what you’re trying to solve
             </Link>{' '}
             — if we’re not the right studio for it, we’ll say so.

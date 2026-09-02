@@ -74,15 +74,15 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <div className="hero-fade mt-20 border-y border-[var(--border-strong)] py-6 opacity-0 md:mt-24" aria-hidden>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-[13px] font-bold uppercase tracking-[0.14em]">
             <span className="text-[var(--text-muted)] line-through decoration-[var(--text-muted)]/60 decoration-2">Complexity</span>
-            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--ink)]">→</span>
             <span className="text-[var(--text-secondary)]">Strategy</span>
-            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--ink)]">→</span>
             <span className="text-[var(--text-secondary)]">Design</span>
-            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--ink)]">→</span>
             <span className="text-[var(--text-secondary)]">System</span>
-            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--ink)]">→</span>
             <span className="text-[var(--text-secondary)]">Experience</span>
-            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--ink)]">→</span>
             <span className="text-[var(--ink)]">Clarity</span>
           </div>
         </div>
@@ -91,7 +91,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <div className="hero-fade mt-16 opacity-0 md:mt-20">
           <div className="flex items-baseline justify-between border-b border-[var(--border-strong)] pb-4">
             <p className="rail-label text-[var(--text-secondary)]">Selected work</p>
-            <Link to="/work" className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] transition-colors hover:text-[var(--blue)]">
+            <Link to="/work" className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] transition-colors hover:text-[var(--ink)]">
               All work →
             </Link>
           </div>
@@ -116,7 +116,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
                   <span className="hidden max-w-[240px] text-sm font-medium !leading-snug text-[var(--text-muted)] lg:block">
                     {p.tagline}
                   </span>
-                  <span aria-hidden className="text-2xl font-bold text-[var(--blue)] md:text-3xl">
+                  <span aria-hidden className="text-2xl font-bold text-[var(--ink)] md:text-3xl">
                     →
                   </span>
                 </Link>
@@ -136,7 +136,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
                     The third case study
                   </span>
                 </span>
-                <span aria-hidden className="text-2xl font-bold text-[var(--blue)] md:text-3xl">
+                <span aria-hidden className="text-2xl font-bold text-[var(--ink)] md:text-3xl">
                   →
                 </span>
               </Link>

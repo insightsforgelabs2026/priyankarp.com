@@ -46,7 +46,7 @@ export default function WhyUs() {
         </div>
         <Fade delay={0.15}>
           <Link to="/studio" className="u-link mt-10 inline-block text-base font-bold text-[var(--on-dark)]">
-            The studio behind the work <span aria-hidden className="text-[#8f8ff8]">→</span>
+            The studio behind the work <span aria-hidden className="text-[var(--lime)]">→</span>
           </Link>
         </Fade>
       </div>

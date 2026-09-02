@@ -45,8 +45,8 @@ export default function WorkPage() {
                 aria-pressed={active}
                 className={`border px-4 py-2 text-[12px] font-bold uppercase tracking-[0.08em] transition-colors ${
                   active
-                    ? 'border-[var(--blue)] bg-[var(--blue)] text-white'
-                    : 'border-[var(--border-strong)] text-[var(--ink)] hover:border-[var(--blue)] hover:text-[var(--blue)]'
+                    ? 'border-[var(--ink)] bg-[var(--lime)] text-[var(--ink)]'
+                    : 'border-[var(--border-strong)] text-[var(--ink)] hover:border-[var(--ink)] hover:text-[var(--ink)]'
                 }`}
               >
                 {f}

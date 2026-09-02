@@ -46,10 +46,10 @@ export default function SitemapPage() {
                   <li key={l.to}>
                     <Link
                       to={l.to}
-                      className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--blue)]"
+                      className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
                     >
                       {l.label}
-                      <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--blue)]">→</span>
+                      <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
                     </Link>
                   </li>
                 ))}
@@ -64,10 +64,10 @@ export default function SitemapPage() {
                 <li key={p.slug}>
                   <Link
                     to={`/work/${p.slug}`}
-                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--blue)]"
+                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
                   >
                     {p.name}
-                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--blue)]">→</span>
+                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
                   </Link>
                 </li>
               ))}
@@ -81,10 +81,10 @@ export default function SitemapPage() {
                 <li key={s.title}>
                   <Link
                     to="/services"
-                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--blue)]"
+                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
                   >
                     {s.title}
-                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--blue)]">→</span>
+                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
                   </Link>
                 </li>
               ))}
@@ -101,10 +101,10 @@ export default function SitemapPage() {
                 <li key={l.to}>
                   <Link
                     to={l.to}
-                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--blue)]"
+                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
                   >
                     {l.label}
-                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--blue)]">→</span>
+                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
                   </Link>
                 </li>
               ))}

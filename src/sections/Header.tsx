@@ -22,8 +22,8 @@ export default function Header() {
   }, [])
 
   const navCls = (to: string) =>
-    `nav-link text-[13px] font-bold uppercase tracking-[0.08em] transition-colors hover:text-[var(--blue)] ${
-      pathname.startsWith(to) ? 'text-[var(--blue)]' : 'text-[var(--ink)]'
+    `nav-link text-[13px] font-bold uppercase tracking-[0.08em] transition-colors hover:text-[var(--ink)] ${
+      pathname.startsWith(to) ? 'text-[var(--ink)]' : 'text-[var(--ink)]'
     }`
 
   return (
@@ -66,7 +66,7 @@ export default function Header() {
                   to={l.to}
                   onClick={() => setOpen(false)}
                   className={`block border-b border-[var(--line)] px-1 py-3.5 text-base font-bold uppercase tracking-[0.06em] ${
-                    pathname.startsWith(l.to) ? 'text-[var(--blue)]' : 'text-[var(--ink)]'
+                    pathname.startsWith(l.to) ? 'text-[var(--ink)]' : 'text-[var(--ink)]'
                   }`}
                 >
                   {l.label}

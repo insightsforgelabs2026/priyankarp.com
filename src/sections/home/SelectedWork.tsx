@@ -51,7 +51,7 @@ export default function SelectedWork() {
                     {p.scope.join('  ·  ')}
                   </p>
                   <Link to={`/work/${p.slug}`} className="u-link mt-9 inline-block text-base font-bold text-[var(--ink)]">
-                    View case study <span aria-hidden className="text-[var(--blue)]">→</span>
+                    View case study <span aria-hidden className="text-[var(--ink)]">→</span>
                   </Link>
                 </div>
 

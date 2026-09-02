@@ -279,7 +279,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
             <Fade>
               <p className="rail-label">{s.label}</p>
               <Link to={`/work/${next.slug}`} className="group mt-5 block">
-                <span className="text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] transition-colors group-hover:text-[var(--blue-ink)] md:text-6xl">
+                <span className="text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] transition-colors group-hover:text-[var(--text-secondary)] md:text-6xl">
                   {next.name}{' '}
                   <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-2">
                     →
@@ -374,7 +374,7 @@ export default function CaseStudy() {
             <li key={s.n}>
               <a
                 href={`#s-${s.n}`}
-                className="text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] transition-colors hover:text-[var(--blue)]"
+                className="text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] transition-colors hover:text-[var(--ink)]"
               >
                 {s.n} {s.label}
               </a>

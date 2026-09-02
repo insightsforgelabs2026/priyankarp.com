@@ -58,7 +58,7 @@ export default function ApproachStrip() {
 
         <Fade delay={0.1}>
           <p className="mt-10 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-base">
-            <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 bg-[var(--blue)]" />
+            <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 bg-[var(--lime)]" />
             Projects don’t always follow exactly the same sequence. The loop —
             understand → explore → test → refine — repeats inside every stage
             until the answer holds up, and progress is visible weekly.

@@ -4,47 +4,53 @@
 
 @layer base {
   :root {
-    /* ── Semantic design tokens ─────────────────────────────
-       Blue communicates action + interaction + emphasis only. */
-    --brand: #1717e8;
-    --brand-hover: #1212b8;
-    --brand-subtle: rgba(23, 23, 232, 0.08);
+    /* ── Approved palette ─────────────────────────────────
+       Warm White #F5F3EE · Near Black #111111 · Graphite #5E5E5A
+       Soft Gray #D9D7D0 · White #FFFFFF · Deep Ink #151515
+       Electric Lime #C8FF3D — sparingly, as signal only.
+       Lime is never text on light (1.1:1) — it appears on dark
+       surfaces (16:1) or as a filled marker / hover field. */
 
-    /* Light-first: white surfaces, deep navy ink */
-    --text-primary: #101018;
-    --text-secondary: rgba(16, 16, 24, 0.68);
-    --text-muted: rgba(16, 16, 24, 0.62);
+    --brand: #c8ff3d;              /* electric lime — the accent */
+    --brand-hover: #b0e626;        /* darker lime for hover fill */
+    --brand-subtle: rgba(200, 255, 61, 0.16);
 
-    --bg-primary: #ffffff;
-    --bg-secondary: #f5f5f1;
-    --bg-inverse: #101024; /* dark navy — footer / contrast sections */
+    /* Light-first: warm white ground, near-black ink */
+    --text-primary: #111111;
+    --text-secondary: #5e5e5a;     /* graphite — 5.9:1 on warm white */
+    --text-muted: #5e5e5a;
 
-    --surface: rgba(16, 16, 24, 0.03);
-    --border: rgba(16, 16, 24, 0.12);
-    --border-strong: rgba(16, 16, 24, 0.3);
+    --bg-primary: #f5f3ee;         /* warm white */
+    --bg-secondary: #ffffff;       /* white — alternating surfaces */
+    --bg-inverse: #151515;         /* deep ink — footer / dark sections */
 
-    --focus: #1717e8;
+    --surface: rgba(17, 17, 17, 0.03);
+    --border: #d9d7d0;             /* soft gray */
+    --border-strong: rgba(17, 17, 17, 0.35);
+
+    --focus: #111111;
     --success: #1e8f56;
     --error: #c81e1e;
 
-    /* ── Aliases (legacy names, light-first values) ──────── */
+    /* ── Aliases (legacy names, palette values) ──────────── */
     --navy: var(--bg-primary);
     --navy-soft: var(--bg-secondary);
     --paper: var(--text-primary);
     --paper-dim: var(--text-secondary);
     --paper-faint: var(--text-muted);
-    --blue: var(--brand);
-    --blue-ink: var(--brand-hover);
-    --blue-soft: var(--brand);
+    --blue: #111111;               /* light-surface "accent" → near-black (fills get lime text or lime markers) */
+    --blue-ink: #111111;
+    --blue-soft: #111111;
     --lav: var(--bg-secondary);
-    --lav-dim: rgba(17, 17, 24, 0.64);
+    --lav-dim: var(--text-secondary);
     --line: var(--border);
-    --light-line: rgba(17, 17, 24, 0.12);
-    --ink: #101018;
-    --on-dark: #f5f5f2;
-    --on-dark-dim: rgba(240, 240, 236, 0.66);
-    --on-dark-faint: rgba(240, 240, 236, 0.62);
-    --on-dark-line: rgba(240, 240, 236, 0.16);
+    --light-line: #d9d7d0;
+    --ink: #111111;
+    --on-dark: #f5f3ee;
+    --on-dark-dim: rgba(245, 243, 238, 0.68);
+    --on-dark-faint: rgba(245, 243, 238, 0.6);
+    --on-dark-line: rgba(245, 243, 238, 0.18);
+    --lime: #c8ff3d;
   }
 
   html.lenis,
@@ -64,12 +70,12 @@
   }
 
   ::selection {
-    background: var(--blue);
-    color: #fff;
+    background: var(--lime);
+    color: #111111;
   }
 
   :focus-visible {
-    outline: 2px solid var(--blue-soft);
+    outline: 2px solid var(--ink);
     outline-offset: 3px;
   }
 
@@ -181,11 +187,11 @@
     content: '';
     width: 3px;
     height: 1.05em;
-    background: var(--brand);
+    background: var(--ink);
     flex-shrink: 0;
   }
   .rail-label-on-dark::before {
-    background: #8f8ff8;
+    background: var(--lime);
   }
 
   /* Oversized structural section index */
@@ -235,7 +241,7 @@
     top: -1px;
     bottom: 0;
     width: 3px;
-    background: var(--brand);
+    background: var(--ink);
     transform: scaleY(0);
     transform-origin: top;
     transition: transform 0.22s cubic-bezier(0.44, 0, 0.56, 1);
@@ -248,7 +254,7 @@
     border-top: 1px solid var(--on-dark-line);
   }
   .ed-row-dark::before {
-    background: #8f8ff8;
+    background: var(--lime);
   }
 
   /* underline slide for text links */
@@ -275,14 +281,16 @@
   }
 
   .accent-text {
-    color: var(--blue-soft);
+    color: var(--ink);
+    /* lime underline accent instead of a second text color */
+    text-decoration: underline;
+    text-decoration-color: transparent;
   }
   .accent-text-light {
-    color: var(--blue-ink);
+    color: var(--ink);
   }
-  /* brand blue lifted for dark surfaces — 7.6:1 on --bg-inverse */
   .accent-text-on-dark {
-    color: #8f8ff8;
+    color: var(--lime); /* 16:1 on deep ink */
   }
 
   /* Primary action — a flat blue field, square edges. No pill, no lift. */
@@ -290,16 +298,17 @@
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    background: var(--blue);
-    color: #fff;
-    font-weight: 700;
+    background: var(--ink);
+    color: var(--lime);
+    font-weight: 800;
     padding: 1rem 1.6rem;
     font-size: 0.9rem;
     letter-spacing: 0.01em;
-    transition: background 0.18s ease;
+    transition: background 0.18s ease, color 0.18s ease;
   }
   .btn-pill:hover {
-    background: var(--brand-hover);
+    background: var(--lime);
+    color: var(--ink);
   }
   .btn-pill:disabled,
   .btn-pill[aria-disabled='true'] {
@@ -324,9 +333,9 @@
     transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
   }
   .btn-ghost:hover {
-    background: var(--blue);
-    border-color: var(--blue);
-    color: #fff;
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--lime);
   }
 
   .glass-card {
@@ -339,8 +348,8 @@
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    color: var(--blue);
-    font-weight: 700;
+    color: var(--ink);
+    font-weight: 800;
     font-size: 0.9rem;
     text-decoration: underline;
     text-underline-offset: 4px;
@@ -348,7 +357,7 @@
     transition: text-decoration-color 0.25s ease, color 0.25s ease;
   }
   .link-tertiary:hover {
-    text-decoration-color: var(--focus);
+    text-decoration-color: var(--ink);
   }
 
   .mask-line {

@@ -50,7 +50,7 @@ const initial: FormState = {
 }
 
 const inputCls =
-  'w-full border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--blue-soft)] focus:outline-none'
+  'w-full border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--ink)] focus:outline-none'
 const labelCls = 'mb-2 block text-sm font-bold text-[var(--ink)]'
 const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
@@ -182,7 +182,7 @@ export default function ContactPage() {
                   <p className="eyebrow text-[var(--paper-faint)]">Email</p>
                   <a
                     href={mailto('Project enquiry')}
-                    className="mt-2 inline-block text-lg font-bold text-[var(--ink)] underline-offset-4 transition-colors hover:text-[var(--blue-soft)] hover:underline"
+                    className="mt-2 inline-block text-lg font-bold text-[var(--ink)] underline-offset-4 transition-colors hover:text-[var(--ink)] hover:underline"
                   >
                     {DISPLAY_EMAIL}
                   </a>
@@ -309,8 +309,8 @@ export default function ContactPage() {
                             key={t}
                             className={`cursor-pointer border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
                               active
-                                ? 'border-[var(--blue)] bg-[var(--blue)] text-white'
-                                : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--blue-soft)]'
+                                ? 'border-[var(--ink)] bg-[var(--lime)] text-[var(--ink)]'
+                                : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--ink)]'
                             }`}
                           >
                             <input
@@ -442,7 +442,7 @@ export default function ContactPage() {
                 {sent && (
                   <p
                     role="status"
-                    className="mt-5 border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
+                    className="mt-5 border border-[var(--border-strong)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
                   >
                     {FORM_ENDPOINTS.length > 0
                       ? `Enquiry sent — thank you. You'll hear back personally, usually within a couple of working days.`

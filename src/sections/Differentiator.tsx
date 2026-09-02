@@ -92,8 +92,8 @@ export default function Differentiator() {
                       onClick={() => setStage(c)}
                       className={`flex flex-1 items-center justify-center border px-4 py-5 text-sm font-bold tracking-wide transition-colors ${
                         selected
-                          ? 'border-[var(--blue)] bg-[var(--blue)] text-white'
-                          : 'border-[var(--light-line)] bg-white/70 text-[var(--ink)] hover:border-[var(--blue-ink)]'
+                          ? 'border-[var(--ink)] bg-[var(--lime)] text-[var(--ink)]'
+                          : 'border-[var(--light-line)] bg-white/70 text-[var(--ink)] hover:border-[var(--ink)]'
                       }`}
                     >
                       {c}
