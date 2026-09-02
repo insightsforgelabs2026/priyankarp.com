@@ -4,31 +4,32 @@
 
 @layer base {
   :root {
-    /* ── Approved palette ─────────────────────────────────
-       Warm White #F5F3EE · Near Black #111111 · Graphite #5E5E5A
-       Soft Gray #D9D7D0 · White #FFFFFF · Deep Ink #151515
-       Electric Lime #C8FF3D — sparingly, as signal only.
-       Lime is never text on light (1.1:1) — it appears on dark
-       surfaces (16:1) or as a filled marker / hover field. */
+    /* ── Brand palette (studio brief) ─────────────────────
+       Cobalt #3155FF — signature brand color (CTA, links, accents)
+       Warm Ivory #F7F5EF — page ground · Carbon #111111 — text
+       Graphite #5F625F — secondary text · White — surfaces
+       Deep Ink #151A22 — dark sections · Pale Cobalt #E9EDFF — soft surfaces
+       Bright Cobalt #8FA3FF — cobalt tint for accents on dark (7:1+) */
 
-    --brand: #c8ff3d;              /* electric lime — the accent */
-    --brand-hover: #b0e626;        /* darker lime for hover fill */
-    --brand-subtle: rgba(200, 255, 61, 0.16);
+    --brand: #3155ff;              /* cobalt — the signature */
+    --brand-hover: #1f3ad1;        /* deeper cobalt for hover */
+    --brand-subtle: rgba(49, 85, 255, 0.1);
+    --pale-cobalt: #e9edff;
 
-    /* Light-first: warm white ground, near-black ink */
+    /* Light-first: warm ivory ground, carbon ink */
     --text-primary: #111111;
-    --text-secondary: #5e5e5a;     /* graphite — 5.9:1 on warm white */
-    --text-muted: #5e5e5a;
+    --text-secondary: #5f625f;     /* graphite — 5.9:1 on ivory */
+    --text-muted: #5f625f;
 
-    --bg-primary: #f5f3ee;         /* warm white */
+    --bg-primary: #f7f5ef;         /* warm ivory */
     --bg-secondary: #ffffff;       /* white — alternating surfaces */
-    --bg-inverse: #151515;         /* deep ink — footer / dark sections */
+    --bg-inverse: #151a22;         /* deep ink — footer / dark sections */
 
     --surface: rgba(17, 17, 17, 0.03);
-    --border: #d9d7d0;             /* soft gray */
+    --border: #ddd9cf;             /* soft warm gray */
     --border-strong: rgba(17, 17, 17, 0.35);
 
-    --focus: #111111;
+    --focus: #3155ff;
     --success: #1e8f56;
     --error: #c81e1e;
 
@@ -38,19 +39,19 @@
     --paper: var(--text-primary);
     --paper-dim: var(--text-secondary);
     --paper-faint: var(--text-muted);
-    --blue: #111111;               /* light-surface "accent" → near-black (fills get lime text or lime markers) */
-    --blue-ink: #111111;
-    --blue-soft: #111111;
-    --lav: var(--bg-secondary);
+    --blue: #3155ff;               /* cobalt — links, rails, markers, focus */
+    --blue-ink: #1f3ad1;
+    --blue-soft: #3155ff;
+    --lav: var(--pale-cobalt);
     --lav-dim: var(--text-secondary);
     --line: var(--border);
-    --light-line: #d9d7d0;
+    --light-line: #ddd9cf;
     --ink: #111111;
-    --on-dark: #f5f3ee;
-    --on-dark-dim: rgba(245, 243, 238, 0.68);
-    --on-dark-faint: rgba(245, 243, 238, 0.6);
-    --on-dark-line: rgba(245, 243, 238, 0.18);
-    --lime: #c8ff3d;
+    --on-dark: #f7f5ef;
+    --on-dark-dim: rgba(247, 245, 239, 0.68);
+    --on-dark-faint: rgba(247, 245, 239, 0.6);
+    --on-dark-line: rgba(247, 245, 239, 0.18);
+    --lime: #8fa3ff;               /* bright cobalt — accent on dark surfaces */
   }
 
   html.lenis,
@@ -64,18 +65,23 @@
   body {
     background: var(--bg-primary);
     color: var(--text-primary);
-    font-family: 'Manrope', sans-serif;
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
     -webkit-font-smoothing: antialiased;
     overflow-x: clip;
   }
 
+  h1, h2, h3, h4 {
+    font-family: 'Sora', sans-serif;
+  }
+
   ::selection {
-    background: var(--lime);
-    color: #111111;
+    background: var(--brand);
+    color: #ffffff;
   }
 
   :focus-visible {
-    outline: 2px solid var(--ink);
+    outline: 2px solid var(--focus);
     outline-offset: 3px;
   }
 
@@ -153,23 +159,26 @@
      Scale contrast carries hierarchy. Cobalt is structural,
      not decorative. Fluid type via clamp(). */
 
-  /* Display scale — editorial, restrained (brief: no 100px+ headings) */
+  /* Display scale — Sora, editorial, confident (brief: hero 72–96 desktop) */
   .display-hero {
-    font-weight: 800;
-    font-size: clamp(2.5rem, 4.4vw, 4.25rem); /* 40px → 68px */
-    line-height: 1.04;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.5rem, 5.5vw, 5.5rem); /* 40px → 88px */
+    line-height: 1.03;
     letter-spacing: -0.03em;
   }
   .display-page {
-    font-weight: 800;
-    font-size: clamp(2rem, 3.6vw, 3.25rem); /* 32px → 52px */
-    line-height: 1.06;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.25rem, 4.2vw, 4rem); /* 36px → 64px */
+    line-height: 1.05;
     letter-spacing: -0.025em;
   }
   .display-sec {
-    font-weight: 800;
-    font-size: clamp(1.75rem, 2.8vw, 2.625rem); /* 28px → 42px */
-    line-height: 1.1;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.125rem, 3.4vw, 3.5rem); /* 34px → 56px */
+    line-height: 1.08;
     letter-spacing: -0.02em;
   }
 
@@ -187,7 +196,7 @@
     content: '';
     width: 3px;
     height: 1.05em;
-    background: var(--ink);
+    background: var(--brand);
     flex-shrink: 0;
   }
   .rail-label-on-dark::before {
@@ -196,15 +205,16 @@
 
   /* Oversized structural section index */
   .sec-index {
-    font-weight: 800;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
     line-height: 0.8;
     letter-spacing: -0.05em;
     color: transparent;
-    -webkit-text-stroke: 1.5px #5e5e5a; /* graphite — AA on warm white */
+    -webkit-text-stroke: 1.5px #5f625f; /* graphite — AA on ivory */
   }
   .sec-index-on-dark {
-    -webkit-text-stroke: 1.5px rgba(240, 240, 236, 0.4);
+    -webkit-text-stroke: 1.5px rgba(247, 245, 239, 0.4);
   }
 
   /* Word-stagger reveal (JS assigns per-word delays) */
@@ -281,34 +291,35 @@
   }
 
   .accent-text {
-    color: var(--ink);
-    /* lime underline accent instead of a second text color */
-    text-decoration: underline;
-    text-decoration-color: transparent;
+    color: var(--brand);
   }
   .accent-text-light {
-    color: var(--ink);
+    color: var(--brand);
   }
   .accent-text-on-dark {
-    color: var(--lime); /* 16:1 on deep ink */
+    color: var(--lime); /* bright cobalt — 7:1+ on deep ink */
   }
 
-  /* Primary action — a flat blue field, square edges. No pill, no lift. */
+  /* Primary action — cobalt pill, white text (brief: radius 999px, ~50px) */
   .btn-pill {
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    background: var(--ink);
-    color: var(--lime);
-    font-weight: 800;
-    padding: 1rem 1.6rem;
-    font-size: 0.9rem;
+    background: var(--brand);
+    color: #ffffff;
+    font-weight: 700;
+    padding: 0.85rem 1.75rem;
+    font-size: 0.95rem;
     letter-spacing: 0.01em;
-    transition: background 0.18s ease, color 0.18s ease;
+    border-radius: 999px;
+    transition: background 0.18s ease, transform 0.18s ease;
   }
   .btn-pill:hover {
-    background: var(--lime);
-    color: var(--ink);
+    background: var(--brand-hover);
+    transform: translateY(-1px);
+  }
+  .btn-pill:active {
+    transform: translateY(0);
   }
   .btn-pill:disabled,
   .btn-pill[aria-disabled='true'] {
@@ -319,7 +330,7 @@
     transform: none;
   }
 
-  /* Secondary action — square outline, fills blue on hover */
+  /* Secondary action — pill outline, cobalt on hover */
   .btn-ghost {
     display: inline-flex;
     align-items: center;
@@ -327,15 +338,16 @@
     border: 1px solid var(--border-strong);
     color: var(--ink);
     font-weight: 700;
-    padding: 1rem 1.6rem;
-    font-size: 0.9rem;
+    padding: 0.85rem 1.75rem;
+    font-size: 0.95rem;
     letter-spacing: 0.01em;
-    transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    border-radius: 999px;
+    transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
   }
   .btn-ghost:hover {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: var(--lime);
+    border-color: var(--brand);
+    color: var(--brand);
+    background: var(--brand-subtle);
   }
 
   .glass-card {
@@ -348,16 +360,17 @@
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    color: var(--ink);
-    font-weight: 800;
-    font-size: 0.9rem;
+    color: var(--brand);
+    font-weight: 700;
+    font-size: 0.95rem;
     text-decoration: underline;
     text-underline-offset: 4px;
     text-decoration-color: transparent;
     transition: text-decoration-color 0.25s ease, color 0.25s ease;
   }
   .link-tertiary:hover {
-    text-decoration-color: var(--ink);
+    text-decoration-color: var(--brand);
+    color: var(--brand-hover);
   }
 
   .mask-line {
@@ -391,7 +404,7 @@
   }
 
   .eyebrow {
-    font-family: 'Manrope', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-weight: 700;
     font-size: 0.72rem;
     line-height: 1.5;
@@ -416,12 +429,13 @@
     content: '';
     width: 0.5rem;
     height: 0.5rem;
-    background: var(--blue);
+    background: var(--brand);
+    border-radius: 999px;
     flex-shrink: 0;
     transform: translateY(0.05em);
   }
   .sec-marker-on-dark::before {
-    background: #8f8ff8;
+    background: var(--lime);
   }
 
   /* Ruled index rows — direct children separated by hairlines */
@@ -440,12 +454,12 @@
     font-variant-numeric: tabular-nums;
   }
 
-  /* Row hover — a flat blue field shift, not a transform */
+  /* Row hover — a flat cobalt field shift, not a transform */
   .row-hover {
     transition: background 0.18s ease, color 0.18s ease;
   }
   .row-hover:hover {
-    background: var(--blue);
+    background: var(--brand);
     color: #fff;
   }
   .row-hover:hover .row-hover-dim {
@@ -508,7 +522,7 @@
     right: 0;
     z-index: 50;
     border-bottom: 1px solid transparent;
-    background: rgba(255, 255, 255, 0.92);
+    background: rgba(247, 245, 239, 0.92);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     transition: border-color 0.3s ease;

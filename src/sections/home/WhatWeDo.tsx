@@ -17,7 +17,7 @@ export default function WhatWeDo() {
             </Fade>
             <WordReveal
               as="h2"
-              text="Brand, digital, product, AI and creative — one studio."
+              text="One design practice. Many ways to solve a problem."
               className="display-sec mt-8 max-w-4xl !normal-case text-[var(--ink)]"
               stagger={0.05}
             />
@@ -33,7 +33,7 @@ export default function WhatWeDo() {
           {services.map((c, i) => (
             <Fade key={c.n} delay={i * 0.04}>
               <Link
-                to="/services"
+                to={`/services/${c.title.toLowerCase()}`}
                 className="ed-row group grid grid-cols-1 gap-4 py-8 pl-5 md:grid-cols-12 md:gap-6 md:py-10"
                 aria-label={`${c.title} — ${c.tagline}`}
               >

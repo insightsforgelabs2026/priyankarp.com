@@ -34,38 +34,46 @@ export default function Hero({ started = true }: { started?: boolean }) {
     <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)]">
       <div className="mx-auto max-w-[1400px] px-5 pb-12 pt-16 md:px-12 md:pt-20">
         <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
-          Priyankar P — Independent Design Studio
+          Design · Product · Digital · AI
         </p>
 
         {/* oversized fluid statement — full width, single h1 */}
-        <h1 className="mt-8 md:mt-10 max-w-4xl" aria-label="Designing brands, products and digital experiences.">
+        <h1 className="mt-8 md:mt-10 max-w-5xl" aria-label="We design brands, products and digital experiences.">
           <WordReveal
             as="span"
-            text="Designing brands, products"
+            text="We design brands,"
             className="display-hero block text-[var(--ink)]"
             ariaHidden
           />
           <WordReveal
             as="span"
-            text="and digital experiences."
-            className="display-hero accent-text block"
+            text="products and digital"
+            className="display-hero block text-[var(--ink)]"
             stagger={0.06}
+            ariaHidden
+          />
+          <WordReveal
+            as="span"
+            text="experiences."
+            className="display-hero accent-text block"
+            stagger={0.08}
             ariaHidden
           />
         </h1>
 
         {/* lede + CTAs */}
         <div className="mt-8 grid grid-cols-1 gap-8 md:mt-10 md:grid-cols-12 md:gap-8">
-          <p className="hero-fade max-w-md text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-6 md:text-xl">
-            A multidisciplinary design studio helping ambitious companies turn
-            complex ideas into clear, useful and scalable experiences.
+          <p className="hero-fade max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-7">
+            From identity and websites to digital products, mobile apps, AI
+            experiences and frontend development — we turn complex ideas into
+            clear, useful and compelling experiences.
           </p>
-          <div className="hero-fade flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center md:col-span-6 md:justify-end md:gap-4">
-            <Link to="/work" className="btn-pill justify-center">
-              View work <span aria-hidden>→</span>
+          <div className="hero-fade flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center md:col-span-5 md:justify-end md:gap-4">
+            <Link to="/work" className="btn-ghost justify-center">
+              View Work <span aria-hidden>→</span>
             </Link>
-            <Link to="/contact" className="btn-ghost justify-center">
-              Start a project <span aria-hidden>→</span>
+            <Link to="/contact" className="btn-pill justify-center">
+              Let's Talk <span aria-hidden>→</span>
             </Link>
           </div>
         </div>
@@ -74,15 +82,15 @@ export default function Hero({ started = true }: { started?: boolean }) {
         <div className="hero-fade mt-12 border-y border-[var(--border-strong)] py-4 opacity-0 md:mt-14" aria-hidden>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-[13px] font-bold uppercase tracking-[0.14em]">
             <span className="text-[var(--text-muted)] line-through decoration-[var(--text-muted)]/60 decoration-2">Complexity</span>
-            <span className="text-[var(--ink)]">→</span>
+            <span className="text-[var(--brand)]">→</span>
             <span className="text-[var(--text-secondary)]">Strategy</span>
-            <span className="text-[var(--ink)]">→</span>
+            <span className="text-[var(--brand)]">→</span>
             <span className="text-[var(--text-secondary)]">Design</span>
-            <span className="text-[var(--ink)]">→</span>
+            <span className="text-[var(--brand)]">→</span>
             <span className="text-[var(--text-secondary)]">System</span>
-            <span className="text-[var(--ink)]">→</span>
+            <span className="text-[var(--brand)]">→</span>
             <span className="text-[var(--text-secondary)]">Experience</span>
-            <span className="text-[var(--ink)]">→</span>
+            <span className="text-[var(--brand)]">→</span>
             <span className="text-[var(--ink)]">Clarity</span>
           </div>
         </div>

@@ -14,47 +14,28 @@ const projectTypes = [
   'Other',
 ]
 
-const timelines = [
-  'As soon as possible',
-  'Within 1–2 months',
-  'Within 3–6 months',
-  'Exploring — no fixed date',
-]
-
 interface FormState {
   name: string
   email: string
   company: string
-  website: string
   projectType: string
-  building: string
-  problem: string
-  helpWith: string
-  timeline: string
-  budget: string
-  info: string
+  message: string
 }
 
 const initial: FormState = {
   name: '',
   email: '',
   company: '',
-  website: '',
   projectType: '',
-  building: '',
-  problem: '',
-  helpWith: '',
-  timeline: '',
-  budget: '',
-  info: '',
+  message: '',
 }
 
 const inputCls =
-  'w-full border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--ink)] focus:outline-none'
+  'w-full rounded-xl border border-[var(--line)] bg-white px-4 py-3.5 text-[15px] font-normal text-[var(--ink)] placeholder:text-[var(--paper-faint)] transition-colors focus:border-[var(--brand)] focus:outline-none'
 const labelCls = 'mb-2 block text-sm font-bold text-[var(--ink)]'
 const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
-/** Start a Project — a premium intake built around the client's problem. */
+/** Let's Talk — a simple, premium contact experience (brief §35). */
 export default function ContactPage() {
   const [form, setForm] = useState<FormState>(initial)
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({})
@@ -79,7 +60,7 @@ export default function ContactPage() {
     if (!form.email.trim()) next.email = 'An email address is needed to reply.'
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim()))
       next.email = 'That email address doesn’t look right — please check it.'
-    if (!form.building.trim()) next.building = 'A sentence or two about the project is enough.'
+    if (!form.message.trim()) next.message = 'A sentence or two about the project is enough.'
     setErrors(next)
     if (Object.keys(next).length > 0) return
 
@@ -87,16 +68,9 @@ export default function ContactPage() {
       `Name: ${form.name}`,
       `Email: ${form.email}`,
       form.company && `Company: ${form.company}`,
-      form.website && `Website: ${form.website}`,
-      form.projectType && `Project type: ${form.projectType}`,
+      form.projectType && `Looking for: ${form.projectType}`,
       '',
-      `What are you building?\n${form.building}`,
-      '',
-      form.problem && `What problem are you facing?\n${form.problem}`,
-      form.helpWith && `What do you need help with?\n${form.helpWith}`,
-      form.timeline && `Timeline: ${form.timeline}`,
-      form.budget && `Budget range: ${form.budget}`,
-      form.info && `Additional information:\n${form.info}`,
+      `Message:\n${form.message}`,
     ]
       .filter((l) => l !== '' && l != null)
       .join('\n')
@@ -118,14 +92,8 @@ export default function ContactPage() {
           name: form.name,
           email: form.email,
           company: form.company,
-          website: form.website,
           projectType: form.projectType,
-          building: form.building,
-          problem: form.problem,
-          helpWith: form.helpWith,
-          timeline: form.timeline,
-          budget: form.budget,
-          info: form.info,
+          message: form.message,
           _subject: `Project enquiry — ${form.name}`,
           _template: 'box',
           _captcha: 'false',
@@ -166,15 +134,14 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             {/* left — intro */}
             <Fade className="lg:col-span-5">
-              <p className="rail-label">Start a project</p>
+              <p className="rail-label">Contact</p>
               <h1 className="display-page mt-10">
-                Have a <span className="accent-text">design problem?</span>
+                Let's <span className="accent-text">Talk.</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
-                Tell us what you’re building, what needs to change, and where you
-                need help. The more honest the brief, the more useful the
-                reply — you’ll hear back personally, usually within a couple of
-                working days.
+                Tell us what you're building, changing or trying to make
+                clearer. You'll hear back personally — a considered reply, not
+                a sales script, usually within a couple of working days.
               </p>
 
               <div className="mt-12 space-y-6">
@@ -209,8 +176,8 @@ export default function ContactPage() {
               <form
                 onSubmit={submit}
                 noValidate
-                className="relative border border-[var(--line)] bg-white p-6 md:p-10"
-                aria-label="Start a project — intake form"
+                className="relative rounded-2xl border border-[var(--line)] bg-white p-6 md:p-10"
+                aria-label="Contact the studio"
               >
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                   <div>
@@ -267,50 +234,19 @@ export default function ContactPage() {
                       onChange={(e) => set('company', e.target.value)}
                     />
                   </div>
-                  <div>
-                    <label htmlFor="f-website" className={labelCls}>Website{' '}
-                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
-                    <input
-                      id="f-website"
-                      type="url"
-                      autoComplete="url"
-                      placeholder="https://"
-                      className={inputCls}
-                      value={form.website}
-                      onChange={(e) => set('website', e.target.value)}
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="f-timeline" className={labelCls}>Timeline{' '}
-                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
-                    <select
-                      id="f-timeline"
-                      className={inputCls}
-                      value={form.timeline}
-                      onChange={(e) => set('timeline', e.target.value)}
-                    >
-                      <option value="">Select…</option>
-                      {timelines.map((t) => (
-                        <option key={t} value={t}>
-                          {t}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-
                   {/* project type — radio chips */}
                   <fieldset className="sm:col-span-2">
-                    <legend className={labelCls}>Project type</legend>
+                    <legend className={labelCls}>What are you looking for?</legend>
                     <div className="flex flex-wrap gap-2">
                       {projectTypes.map((t) => {
                         const active = form.projectType === t
                         return (
                           <label
                             key={t}
-                            className={`cursor-pointer border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
+                            className={`cursor-pointer rounded-full border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
                               active
-                                ? 'border-[var(--ink)] bg-[var(--lime)] text-[var(--ink)]'
-                                : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--ink)]'
+                                ? 'border-[var(--brand)] bg-[var(--brand)] text-white'
+                                : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--brand)] hover:text-[var(--brand)]'
                             }`}
                           >
                             <input
@@ -329,77 +265,25 @@ export default function ContactPage() {
                   </fieldset>
 
                   <div className="sm:col-span-2">
-                    <label htmlFor="f-building" className={labelCls}>
-                      What are you building? <span className="accent-text" aria-hidden>*</span>
+                    <label htmlFor="f-message" className={labelCls}>
+                      Message <span className="accent-text" aria-hidden>*</span>
                     </label>
                     <textarea
-                      id="f-building"
-                      rows={4}
+                      id="f-message"
+                      rows={6}
                       className={inputCls}
-                      placeholder="A new product that… / A redesign of… / A website for…"
-                      value={form.building}
-                      onChange={(e) => set('building', e.target.value)}
+                      placeholder="What are you building, changing or trying to make clearer? A few honest sentences are enough."
+                      value={form.message}
+                      onChange={(e) => set('message', e.target.value)}
                       aria-required="true"
-                      aria-invalid={!!errors.building}
-                      aria-describedby={errors.building ? 'e-building' : undefined}
+                      aria-invalid={!!errors.message}
+                      aria-describedby={errors.message ? 'e-message' : undefined}
                     />
-                    {errors.building && (
-                      <p id="e-building" role="alert" className={errCls}>
-                        <span aria-hidden>⚠</span> {errors.building}
+                    {errors.message && (
+                      <p id="e-message" role="alert" className={errCls}>
+                        <span aria-hidden>⚠</span> {errors.message}
                       </p>
                     )}
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label htmlFor="f-problem" className={labelCls}>
-                      What problem are you facing?{' '}
-                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span>
-                    </label>
-                    <textarea
-                      id="f-problem"
-                      rows={4}
-                      className={inputCls}
-                      placeholder="Who has this problem, and what does it cost them today?"
-                      value={form.problem}
-                      onChange={(e) => set('problem', e.target.value)}
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label htmlFor="f-help" className={labelCls}>
-                      What do you need help with?{' '}
-                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span>
-                    </label>
-                    <textarea
-                      id="f-help"
-                      rows={3}
-                      className={inputCls}
-                      placeholder="Research, strategy, UX, UI, a design system, the whole experience…"
-                      value={form.helpWith}
-                      onChange={(e) => set('helpWith', e.target.value)}
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label htmlFor="f-budget" className={labelCls}>Budget range{' '}
-                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
-                    <input
-                      id="f-budget"
-                      type="text"
-                      className={inputCls}
-                      placeholder="Optional — a range helps shape the right scope"
-                      value={form.budget}
-                      onChange={(e) => set('budget', e.target.value)}
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label htmlFor="f-info" className={labelCls}>Additional information{' '}
-                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
-                    <textarea
-                      id="f-info"
-                      rows={3}
-                      className={inputCls}
-                      placeholder="Anything else that would help — links, constraints, deadlines."
-                      value={form.info}
-                      onChange={(e) => set('info', e.target.value)}
-                    />
                   </div>
                 </div>
 
@@ -422,7 +306,7 @@ export default function ContactPage() {
                     disabled={sending}
                     className="btn-pill shrink-0 justify-center whitespace-nowrap disabled:cursor-wait disabled:opacity-70"
                   >
-                    {sending ? 'Sending…' : 'Start a conversation'} <span aria-hidden>→</span>
+                    {sending ? 'Sending…' : "Let's Talk"} <span aria-hidden>→</span>
                   </button>
                   <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
                     {FORM_ENDPOINTS.length > 0

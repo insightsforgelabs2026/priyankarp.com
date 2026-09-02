@@ -32,7 +32,7 @@ export default function ServicesPage() {
       >
         <div className="mt-10">
           <Link to="/contact" className="btn-pill">
-            Start a Project <span aria-hidden>→</span>
+            Let's Talk <span aria-hidden>→</span>
           </Link>
         </div>
       </PageHero>
@@ -53,7 +53,9 @@ export default function ServicesPage() {
                       id={`service-${s.n}`}
                       className="mt-6 text-3xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-5xl"
                     >
-                      {s.title}
+                      <Link to={`/services/${s.slug}`} className="u-link">
+                        {s.title}
+                      </Link>
                     </h2>
                     <p className="mt-4 text-base font-bold !leading-snug text-[var(--ink)] md:text-lg">
                       {s.tagline}
@@ -85,7 +87,7 @@ export default function ServicesPage() {
                         <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                           {s.deliverables.map((d) => (
                             <li key={d} className="flex items-center gap-2.5 text-[13px] font-medium text-[var(--ink)]">
-                              <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--lime)]" />
+                              <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--brand)]" />
                               {d}
                             </li>
                           ))}
@@ -97,8 +99,11 @@ export default function ServicesPage() {
                         <span className="font-bold text-[var(--ink)]">What you get:</span> {s.outcome}
                       </p>
                       <div className="mt-5 flex flex-wrap items-center gap-6">
-                        <Link to="/contact" className="link-tertiary">
-                          Discuss this problem <span aria-hidden>→</span>
+                        <Link to={`/services/${s.slug}`} className="link-tertiary">
+                          Explore {s.title} <span aria-hidden>→</span>
+                        </Link>
+                        <Link to="/contact" className="u-link text-sm font-bold text-[var(--ink)]">
+                          Discuss this problem <span aria-hidden className="text-[var(--brand)]">→</span>
                         </Link>
                         {projects.some((p) => p.cats.includes(s.title as never)) && (
                           <Link

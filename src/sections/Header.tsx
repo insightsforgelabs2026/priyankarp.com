@@ -30,7 +30,7 @@ export default function Header() {
       <div className="flex items-center justify-between px-5 py-3 md:px-7">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-9 w-auto md:h-11" />
-          <span className="hidden text-[15px] font-extrabold uppercase tracking-[0.14em] text-[var(--ink)] sm:block">
+          <span className="hidden text-[15px] font-bold uppercase tracking-[0.14em] text-[var(--ink)] sm:block" style={{ fontFamily: "'Sora', sans-serif" }}>
             PRIYANKAR P
           </span>
         </Link>
@@ -42,8 +42,8 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <Link to="/contact" className="btn-pill !px-5 !py-2.5 !text-[13px] uppercase tracking-[0.06em]">
-            Start a Project
+          <Link to="/contact" className="btn-pill !px-5 !py-2.5 !text-[13px] tracking-[0.02em]">
+            Let's Talk <span aria-hidden>→</span>
           </Link>
           <button
             className="flex h-11 w-11 items-center justify-center border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
@@ -76,9 +76,9 @@ export default function Header() {
               <NavLink
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="btn-pill w-full justify-center !text-[13px] uppercase tracking-[0.06em]"
+                className="btn-pill w-full justify-center !text-[13px] tracking-[0.02em]"
               >
-                Start a Project
+                Let's Talk <span aria-hidden>→</span>
               </NavLink>
             </li>
           </ul>

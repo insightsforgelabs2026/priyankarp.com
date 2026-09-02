@@ -17,10 +17,10 @@ export default function InsightsPage() {
         eyebrow="Insights"
         title={
           <>
-            Notes from <span className="accent-text">practice.</span>
+            Ideas worth <span className="accent-text">exploring.</span>
           </>
         }
-        lede="Short, opinionated perspectives on AI products, enterprise UX, design systems and UX strategy — from real practice, not content marketing."
+        lede="Short, considered perspectives on design, product, UX, AI, digital and brand — from real practice, not content marketing."
       />
 
       <section className="bg-white px-5 pb-24 md:px-12 md:pb-32">

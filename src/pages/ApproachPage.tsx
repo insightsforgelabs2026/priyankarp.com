@@ -8,7 +8,7 @@ import { Fade } from '@/components/anim'
 const stages = [
   {
     n: '01',
-    name: 'Discover',
+    name: 'Understand',
     desc: 'Understand users, business goals, product context and constraints before a single pixel moves.',
     artifacts: 'Research findings · audits · context maps',
     example: {
@@ -63,9 +63,9 @@ const stages = [
   },
   {
     n: '06',
-    name: 'Deliver',
-    desc: 'Prepare scalable, production-ready design and handoff — documented so the team extends the system without design debt.',
-    artifacts: 'Design system · component library · documentation',
+    name: 'Build',
+    desc: 'Design and frontend move together — production-ready design, documented systems and, where the engagement includes it, the implementation itself.',
+    artifacts: 'Design system · component library · production frontend',
     example: {
       text: 'Both engagements shipped as systems: brand guidelines, marketing site, product UI and a component library the team can scale without redesigning.',
       to: '/work',
@@ -192,7 +192,7 @@ export default function ApproachPage() {
               No black box. No surprises.
             </h2>
             <Link to="/contact" className="btn-pill mt-9">
-              Start a Project <span aria-hidden>→</span>
+              Let's Talk <span aria-hidden>→</span>
             </Link>
           </Fade>
           <Fade delay={0.1}>

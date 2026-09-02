@@ -71,7 +71,7 @@ export default function Engagement() {
 
         <Fade delay={0.15} className="mt-10">
           <Link to="/contact" className="btn-pill">
-            Start a Project <span aria-hidden>→</span>
+            Let's Talk <span aria-hidden>→</span>
           </Link>
         </Fade>
       </div>

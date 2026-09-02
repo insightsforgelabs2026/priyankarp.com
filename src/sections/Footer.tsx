@@ -13,11 +13,11 @@ const sitemap = [
 ]
 
 const serviceLinks = [
-  'Brand',
-  'Digital',
-  'Product',
-  'AI',
-  'Creative',
+  { label: 'Brand', to: '/services/brand' },
+  { label: 'Digital', to: '/services/digital' },
+  { label: 'Product', to: '/services/product' },
+  { label: 'AI', to: '/services/ai' },
+  { label: 'Creative', to: '/services/creative' },
 ]
 
 const socials = [
@@ -62,7 +62,7 @@ export default function Footer() {
       <div className="relative overflow-hidden border-t-2 border-[var(--ink)] bg-white px-5 py-16 md:px-12 md:py-24">
         <div className="relative mx-auto max-w-[1400px]">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">Start a project</p>
+            <p className="rail-label text-[var(--text-muted)]">Let's Talk</p>
             <h2 className="display-page mt-8 max-w-3xl text-[var(--ink)]">
               Have a <span className="accent-text">design problem?</span>
             </h2>
@@ -76,7 +76,7 @@ export default function Footer() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link to="/contact" className="btn-pill justify-center">
-                  Start a Project <span aria-hidden>→</span>
+                  Let's Talk <span aria-hidden>→</span>
                 </Link>
                 <button
                   onClick={copy}
@@ -123,9 +123,9 @@ export default function Footer() {
             <p className="eyebrow text-[var(--on-dark-faint)]">Services</p>
             <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--on-dark-dim)]">
               {serviceLinks.map((s) => (
-                <li key={s}>
-                  <Link to="/services" className="transition-colors hover:text-white">
-                    {s}
+                <li key={s.to}>
+                  <Link to={s.to} className="transition-colors hover:text-white">
+                    {s.label}
                   </Link>
                 </li>
               ))}

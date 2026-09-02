@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
@@ -6,21 +6,16 @@ import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 import { projects } from '@/data/projects'
 
-const FILTERS = ['All', 'Brand', 'Digital', 'Product', 'AI', 'Creative'] as const
-type Filter = (typeof FILTERS)[number]
-
 /**
- * Work — a professional case-study index with simple category filtering.
- * Large editorial presentations, one project at a time. No thumbnail grid.
+ * Work — a strong editorial project index. Large presentations, one project
+ * at a time. No filtering: the count doesn't justify it (brief §28).
  */
 export default function WorkPage() {
-  const [filter, setFilter] = useState<Filter>('All')
-
   useEffect(() => {
     initLenis()
   }, [])
 
-  const visible = projects.filter((p) => filter === 'All' || p.cats.includes(filter))
+  const visible = projects
 
   return (
     <Layout>
@@ -28,33 +23,11 @@ export default function WorkPage() {
         eyebrow="Selected work"
         title={
           <>
-            Work across brand, digital and product —{' '}
-            <span className="accent-text">documented honestly.</span>
+            Work that makes <span className="accent-text">complexity clearer.</span>
           </>
         }
-        lede="Real engagements, from problem to shipped result — the decisions, the trade-offs and what went out the door."
-      >
-        {/* filter — simple, per the brief */}
-        <div className="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter work by category">
-          {FILTERS.map((f) => {
-            const active = filter === f
-            return (
-              <button
-                key={f}
-                onClick={() => setFilter(f)}
-                aria-pressed={active}
-                className={`border px-4 py-2 text-[12px] font-bold uppercase tracking-[0.08em] transition-colors ${
-                  active
-                    ? 'border-[var(--ink)] bg-[var(--lime)] text-[var(--ink)]'
-                    : 'border-[var(--border-strong)] text-[var(--ink)] hover:border-[var(--ink)] hover:text-[var(--ink)]'
-                }`}
-              >
-                {f}
-              </button>
-            )
-          })}
-        </div>
-      </PageHero>
+        lede="A selection of brands, products and digital experiences — real engagements documented honestly, from problem to shipped result."
+      />
 
       {visible.map((p, i) => (
         <section
@@ -147,7 +120,7 @@ export default function WorkPage() {
               as engagements complete — or yours could be the first.
             </p>
             <Link to="/contact" className="btn-ghost mt-8">
-              Start a project <span aria-hidden>→</span>
+              Let's Talk <span aria-hidden>→</span>
             </Link>
           </div>
         </section>
@@ -166,7 +139,7 @@ export default function WorkPage() {
             </p>
           </div>
           <Link to="/contact" className="btn-pill shrink-0">
-            Start a Project <span aria-hidden>→</span>
+            Let's Talk <span aria-hidden>→</span>
           </Link>
         </Fade>
       </section>

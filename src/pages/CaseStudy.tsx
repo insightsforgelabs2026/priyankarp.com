@@ -292,7 +292,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
             </Fade>
             <Fade delay={0.1}>
               <Link to="/contact" className="btn-pill shrink-0">
-                Start a Project <span aria-hidden>→</span>
+                Let's Talk <span aria-hidden>→</span>
               </Link>
             </Fade>
           </div>

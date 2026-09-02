@@ -7,7 +7,7 @@ const stages = [
   { n: '03', t: 'Explore', d: 'Develop possible directions.' },
   { n: '04', t: 'Design', d: 'Create the experience and visual system.' },
   { n: '05', t: 'Validate', d: 'Prototype, test and refine.' },
-  { n: '06', t: 'Deliver', d: 'Prepare the work for implementation.' },
+  { n: '06', t: 'Build', d: 'Design and frontend built together, to spec.' },
   { n: '07', t: 'Evolve', d: 'Support iteration and scale.' },
 ]
 
@@ -58,7 +58,7 @@ export default function ApproachStrip() {
 
         <Fade delay={0.1}>
           <p className="mt-10 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-base">
-            <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 bg-[var(--lime)]" />
+            <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 rounded-full bg-[var(--brand)]" />
             Projects don’t always follow exactly the same sequence. The loop —
             understand → explore → test → refine — repeats inside every stage
             until the answer holds up, and progress is visible weekly.

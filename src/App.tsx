@@ -4,6 +4,8 @@ import Home from '@/pages/Home'
 import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
+import ServicePage from '@/pages/ServicePage'
+import { services } from '@/data/services'
 import ApproachPage from '@/pages/ApproachPage'
 import InsightsPage from '@/pages/InsightsPage'
 import FaqPage from '@/pages/FaqPage'
@@ -41,7 +43,7 @@ const meta: Record<string, RouteMeta> = {
   '/approach': {
     title: 'Approach — Priyankar P',
     description:
-      'Understand, define, explore, design, validate, deliver, evolve — a senior-led method that takes work from uncertainty to clarity.',
+      'Understand first. Design second. A senior-led method from uncertainty to clarity — understand, define, explore, design, validate, build, evolve.',
   },
   '/insights': {
     title: 'Insights — Priyankar P',
@@ -54,9 +56,9 @@ const meta: Record<string, RouteMeta> = {
       'Honest answers about working with an independent design studio — services, process, timelines and commercials.',
   },
   '/contact': {
-    title: 'Start a Project — Priyankar P',
+    title: "Let's Talk — Priyankar P",
     description:
-      'Have a design problem? Tell us what you’re building, what needs to change, and where you need help.',
+      'Tell us what you’re building, changing or trying to make clearer. You’ll hear back personally.',
   },
   '/privacy': {
     title: 'Privacy Policy — Priyankar P',
@@ -76,6 +78,15 @@ const fallback: RouteMeta = meta['/']
 
 function routeMeta(pathname: string): RouteMeta {
   if (meta[pathname]) return meta[pathname]
+  if (pathname.startsWith('/services/')) {
+    const s = services.find((x) => x.slug === pathname.split('/')[2])
+    if (s) {
+      return {
+        title: `${s.title} — Services — Priyankar P`,
+        description: `${s.hero} ${s.tagline}`,
+      }
+    }
+  }
   if (pathname.startsWith('/work/')) {
     const p = getProject(pathname.split('/')[2])
     if (p) {
@@ -131,6 +142,7 @@ export default function App() {
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
         <Route path="/services" element={<ServicesPage />} />
+        <Route path="/services/:slug" element={<ServicePage />} />
         <Route path="/approach" element={<ApproachPage />} />
         {/* legacy URLs — preserved as permanent redirects */}
         <Route path="/process" element={<Navigate to="/approach" replace />} />
