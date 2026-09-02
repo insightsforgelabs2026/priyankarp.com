@@ -244,22 +244,6 @@
     position: relative;
     transition: background 0.18s ease;
   }
-  .ed-row::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: -1px;
-    bottom: 0;
-    width: 3px;
-    background: var(--ink);
-    transform: scaleY(0);
-    transform-origin: top;
-    transition: transform 0.22s cubic-bezier(0.44, 0, 0.56, 1);
-  }
-  .ed-row:hover::before,
-  .ed-row:focus-within::before {
-    transform: scaleY(1);
-  }
   .ed-row-dark {
     border-top: 1px solid var(--on-dark-line);
   }

@@ -43,7 +43,7 @@ export default function ApproachStrip() {
         <ol className="mt-16 border-b border-[var(--border)] md:mt-20">
           {stages.map((s, i) => (
             <Fade as="li" key={s.n} delay={i * 0.04}>
-              <div className="ed-row flex flex-col gap-2 py-5 pl-5 md:flex-row md:items-baseline md:gap-14 md:py-7">
+              <div className="ed-row flex flex-col gap-2 py-5 md:flex-row md:items-baseline md:gap-14 md:py-7">
                 <span className="index-num w-14 shrink-0 text-2xl text-[var(--text-muted)] md:text-3xl">
                   {s.n}
                 </span>

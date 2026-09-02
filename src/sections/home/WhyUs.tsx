@@ -30,7 +30,7 @@ export default function WhyUs() {
         <div className="mt-16 border-b border-[var(--on-dark-line)] md:mt-20">
           {reasons.map((r, i) => (
             <Fade key={r.n} delay={i * 0.05}>
-              <div className="ed-row ed-row-dark flex flex-col gap-2 py-6 pl-5 md:flex-row md:items-baseline md:gap-10 md:py-7">
+              <div className="ed-row ed-row-dark flex flex-col gap-2 py-6 md:flex-row md:items-baseline md:gap-10 md:py-7">
                 <span className="index-num w-12 shrink-0 text-2xl text-[var(--on-dark-faint)] md:text-3xl">
                   {r.n}
                 </span>

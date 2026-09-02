@@ -28,7 +28,7 @@ export default function InsightsTeaser() {
         <div className="mt-14 border-b border-[var(--border)]">
           {notes.slice(0, 3).map((n, i) => (
             <Fade key={n.title} delay={i * 0.06}>
-              <Link to="/insights" className="ed-row group grid grid-cols-1 gap-3 py-7 pl-5 md:grid-cols-12 md:items-baseline md:gap-8 md:py-8">
+              <Link to="/insights" className="ed-row group grid grid-cols-1 gap-3 py-7 md:grid-cols-12 md:items-baseline md:gap-8 md:py-8">
                 <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em] md:col-span-2">
                   {n.tag}
                 </span>
