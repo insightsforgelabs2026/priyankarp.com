@@ -31,11 +31,8 @@ export default function ServicesPage() {
         }
         lede="Five disciplines, one accountable hand. Every engagement senior-led, from the first workshop to the shipped result."
       >
-        <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
+        <div className="mt-10 max-w-2xl">
           <PiecesInterlock />
-          <Link to="/contact" className="btn-pill shrink-0">
-            Let's Talk <span aria-hidden>→</span>
-          </Link>
         </div>
       </PageHero>
 
