@@ -48,20 +48,22 @@ export default function Hero({ started = true }: { started?: boolean }) {
           Independent UX &amp; Product Design Studio
         </p>
 
-        {/* oversized fluid statement — full width */}
-        <div className="mt-10 md:mt-14">
+        {/* oversized fluid statement — full width, single h1 */}
+        <h1 className="mt-10 md:mt-14" aria-label="Complex products. Clear experiences.">
           <WordReveal
-            as="h1"
+            as="span"
             text="Complex products."
-            className="display-hero text-[var(--ink)]"
+            className="display-hero block text-[var(--ink)]"
+            ariaHidden
           />
           <WordReveal
-            as="h1"
+            as="span"
             text="Clear experiences."
-            className="display-hero accent-text"
+            className="display-hero accent-text block"
             stagger={0.06}
+            ariaHidden
           />
-        </div>
+        </h1>
 
         {/* lede + CTAs — left-aligned editorial block */}
         <div className="mt-12 grid grid-cols-1 gap-10 md:mt-16 md:grid-cols-12 md:gap-8">

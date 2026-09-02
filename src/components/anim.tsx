@@ -53,11 +53,13 @@ export function WordReveal({
   className = '',
   as: Tag = 'h1',
   stagger = 0.045,
+  ariaHidden = false,
 }: {
   text: string
   className?: string
   as?: 'h1' | 'h2' | 'p' | 'span'
   stagger?: number
+  ariaHidden?: boolean
 }) {
   const ref = useRef<HTMLElement>(null)
   const words = text.split(' ')
@@ -87,7 +89,7 @@ export function WordReveal({
     return () => io.disconnect()
   }, [text, stagger])
   return (
-    <Tag ref={ref as never} className={`wreveal ${className}`} aria-label={text}>
+    <Tag ref={ref as never} className={`wreveal ${className}`} {...(ariaHidden ? { 'aria-hidden': true } : { 'aria-label': text })}>
       {words.map((w, i) => (
         <span key={i} className="w" aria-hidden>
           {w}
