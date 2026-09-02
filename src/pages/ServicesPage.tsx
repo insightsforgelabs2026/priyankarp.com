@@ -5,6 +5,7 @@ import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import Engagement from '@/sections/Engagement'
 import { Fade } from '@/components/anim'
+import { PiecesInterlock } from '@/components/banners'
 import { services } from '@/data/services'
 import { projects } from '@/data/projects'
 
@@ -30,8 +31,9 @@ export default function ServicesPage() {
         }
         lede="Five disciplines, one accountable hand. Every engagement senior-led, from the first workshop to the shipped result."
       >
-        <div className="mt-10">
-          <Link to="/contact" className="btn-pill">
+        <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
+          <PiecesInterlock />
+          <Link to="/contact" className="btn-pill shrink-0">
             Let's Talk <span aria-hidden>→</span>
           </Link>
         </div>

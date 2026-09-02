@@ -4,6 +4,7 @@ import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
+import { IterativeLoop } from '@/components/banners'
 
 const stages = [
   {
@@ -108,11 +109,15 @@ export default function ApproachPage() {
         eyebrow="Our approach"
         title={
           <>
-            We don’t start <span className="accent-text">with screens.</span>
+            Understand first. <span className="accent-text">Design second.</span>
           </>
         }
         lede="We start with the problem — and nothing moves to design until the problem is understood well enough to build against. Seven stages, one loop, no black box — and projects don’t always follow exactly the same sequence."
-      />
+      >
+        <div className="mt-12">
+          <IterativeLoop />
+        </div>
+      </PageHero>
 
       {/* the six stages, with real examples */}
       <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-label="The seven stages">

@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade } from '@/components/anim'
+import { Conversation } from '@/components/banners'
 import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINTS, mailto } from '@/lib/site'
 
 const projectTypes = [
@@ -143,6 +144,10 @@ export default function ContactPage() {
                 clearer. You'll hear back personally — a considered reply, not
                 a sales script, usually within a couple of working days.
               </p>
+
+              <Fade delay={0.05} className="mt-10 max-w-md">
+                <Conversation />
+              </Fade>
 
               <div className="mt-12 space-y-6">
                 <div className="border-t border-[var(--line)] pt-6">

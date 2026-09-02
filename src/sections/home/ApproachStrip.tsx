@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { Fade, WordReveal } from '@/components/anim'
+import { DesignToCode } from '@/components/banners'
 
 const stages = [
   { n: '01', t: 'Understand', d: 'Business, users, technology and constraints.' },
@@ -31,7 +32,8 @@ export default function ApproachStrip() {
               stagger={0.05}
             />
           </div>
-          <Fade>
+          <Fade className="flex flex-col items-start gap-8">
+            <DesignToCode />
             <Link to="/approach" className="btn-ghost shrink-0">
               See the approach <span aria-hidden>→</span>
             </Link>

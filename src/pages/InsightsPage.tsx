@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
+import { IdeasNotes } from '@/components/banners'
 import { Fade } from '@/components/anim'
 import { notes } from '@/data/notes'
 
@@ -21,7 +22,11 @@ export default function InsightsPage() {
           </>
         }
         lede="Short, considered perspectives on design, product, UX, AI, digital and brand — from real practice, not content marketing."
-      />
+      >
+        <div className="mt-12 max-w-xl">
+          <IdeasNotes />
+        </div>
+      </PageHero>
 
       <section className="bg-white px-5 pb-24 md:px-12 md:pb-32">
         <div className="mx-auto max-w-[1400px] border-b border-[var(--border)]">
