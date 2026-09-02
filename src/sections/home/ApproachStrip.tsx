@@ -15,7 +15,7 @@ const stages = [
 export default function ApproachStrip() {
   return (
     <section
-      className="bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-36"
+      className="bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24"
       aria-labelledby="approach-heading"
     >
       <div className="mx-auto max-w-[1400px]">

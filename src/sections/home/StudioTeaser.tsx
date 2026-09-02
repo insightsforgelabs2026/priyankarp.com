@@ -11,12 +11,12 @@ const facts = [
 /** Studio teaser — links to the Studio page. */
 export default function StudioTeaser() {
   return (
-    <section className="bg-white px-5 py-24 md:px-12 md:py-36" aria-labelledby="studio-teaser-heading">
+    <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="studio-teaser-heading">
       <div className="mx-auto max-w-[1400px]">
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Fade>
-              <p className="rail-label text-[var(--text-muted)]">Studio</p>
+              <p className="rail-label text-[var(--text-muted)]">Founder</p>
             </Fade>
             <WordReveal
               as="h2"
@@ -31,8 +31,8 @@ export default function StudioTeaser() {
                 it deserves, and adds specialist capabilities when a project
                 needs them.
               </p>
-              <Link to="/studio" className="btn-ghost mt-10">
-                About the studio <span aria-hidden>→</span>
+              <Link to="/about" className="btn-ghost mt-10">
+                About the founder & studio <span aria-hidden>→</span>
               </Link>
             </Fade>
           </div>

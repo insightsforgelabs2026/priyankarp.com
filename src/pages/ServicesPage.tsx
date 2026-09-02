@@ -37,7 +37,7 @@ export default function ServicesPage() {
         </div>
       </PageHero>
 
-      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="Service categories">
+      <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-label="Service categories">
         <div className="mx-auto max-w-[1400px]">
           {services.map((s) => (
             <Fade key={s.n}>

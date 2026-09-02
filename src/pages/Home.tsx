@@ -1,27 +1,16 @@
 import Layout from '@/sections/Layout'
 import Hero from '@/sections/Hero'
-import Pov from '@/sections/home/Pov'
 import WhatWeDo from '@/sections/home/WhatWeDo'
-import WhyUs from '@/sections/home/WhyUs'
 import ApproachStrip from '@/sections/home/ApproachStrip'
-import WhoWeHelp from '@/sections/home/WhoWeHelp'
-import InsightsTeaser from '@/sections/home/InsightsTeaser'
+import WhyUs from '@/sections/home/WhyUs'
 import StudioTeaser from '@/sections/home/StudioTeaser'
+import InsightsTeaser from '@/sections/home/InsightsTeaser'
+import Pov from '@/sections/home/Pov'
 
 /**
  * Homepage — brief's information architecture:
- * 01 Header (Layout)
- * 02 Hero
- * 03 Positioning statement
- * 04 Selected work (inside Hero as the work index)
- * 05 Services
- * 06 Why the studio
- * 07 Approach
- * 08 Client types / industries
- * 09 Capabilities (folded into Services rows — each category lists its scope)
- * 10 Insights
- * 11 Studio
- * 12 Contact CTA + 13 Footer (Layout)
+ * Hero (with selected work index) → Positioning → Capabilities → Approach
+ * → Studio model → Founder → Insights → Project CTA (footer) 
  */
 export default function Home() {
   return (
@@ -29,11 +18,10 @@ export default function Home() {
       <Hero />
       <Pov />
       <WhatWeDo />
-      <WhyUs />
       <ApproachStrip />
-      <WhoWeHelp />
-      <InsightsTeaser />
+      <WhyUs />
       <StudioTeaser />
+      <InsightsTeaser />
     </Layout>
   )
 }

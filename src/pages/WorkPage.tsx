@@ -59,14 +59,14 @@ export default function WorkPage() {
       {visible.map((p, i) => (
         <section
           key={p.slug}
-          className={`px-5 py-20 md:px-12 md:py-32 ${i % 2 === 1 ? 'bg-[var(--bg-secondary)]' : 'bg-white'}`}
+          className={`px-5 py-16 md:px-12 md:py-24 ${i % 2 === 1 ? 'bg-[var(--bg-secondary)]' : 'bg-white'}`}
           aria-labelledby={`work-${p.slug}`}
         >
           <div className="mx-auto max-w-[1400px]">
             <Fade>
               <div className="flex flex-wrap items-end justify-between gap-4 border-t-2 border-[var(--ink)] pt-8">
                 <div className="flex items-end gap-6 md:gap-10">
-                  <span className="sec-index text-[6rem] md:text-[9rem]" aria-hidden>
+                  <span className="sec-index text-6xl md:text-7xl" aria-hidden>
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className="pb-3 rail-label text-[var(--text-muted)] md:pb-5">
@@ -154,7 +154,7 @@ export default function WorkPage() {
       )}
 
       {/* your project */}
-      <section className="border-t-2 border-[var(--ink)] bg-white px-5 py-20 md:px-12 md:py-32">
+      <section className="border-t-2 border-[var(--ink)] bg-white px-5 py-16 md:px-12 md:py-24">
         <Fade className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <div>
             <p className="rail-label text-[var(--text-muted)]">Next</p>

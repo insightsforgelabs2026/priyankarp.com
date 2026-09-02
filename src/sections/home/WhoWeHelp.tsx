@@ -30,7 +30,7 @@ const audiences = [
 /** Client types — the four audiences from the brief, addressed directly. */
 export default function WhoWeHelp() {
   return (
-    <section className="bg-white px-5 py-24 md:px-12 md:py-36" aria-labelledby="whowehelp-heading">
+    <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="whowehelp-heading">
       <div className="mx-auto max-w-[1400px]">
         <Fade>
           <p className="rail-label text-[var(--text-muted)]">Who we work with</p>

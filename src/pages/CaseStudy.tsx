@@ -19,7 +19,7 @@ function SectionHead({ n, label, dark = false }: { n: string; label: string; dar
 
 function ContextSection({ project, s }: { project: Project; s: Extract<StorySection, { kind: 'context' }> }) {
   return (
-    <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32">
+    <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
       <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-14 md:grid-cols-12">
         <Fade className="md:col-span-4">
           <SectionHead n={s.n} label={s.label} />
@@ -79,7 +79,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'statement':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-24 md:px-12 md:py-32">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
@@ -93,7 +93,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'text':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-24 md:px-12 md:py-32">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
@@ -119,7 +119,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
       return (
         <section
           id={`s-${s.n}`}
-          className={`scroll-mt-28 px-5 py-24 md:px-12 md:py-32 ${
+          className={`scroll-mt-28 px-5 py-16 md:px-12 md:py-24 ${
             dark ? 'bg-[var(--bg-inverse)] text-[var(--on-dark)]' : 'bg-white'
           }`}
         >
@@ -173,7 +173,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'decisions':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
@@ -214,7 +214,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'image':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-24 md:px-12 md:py-32">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
@@ -238,7 +238,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'outcomes':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
               <SectionHead n={s.n} label={s.label} />
@@ -274,7 +274,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
     case 'next': {
       const next = projects.find((p) => p.slug !== project.slug)!
       return (
-        <section className="border-t border-[var(--line)] bg-white px-5 py-24 md:px-12 md:py-32">
+        <section className="border-t border-[var(--line)] bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 md:flex-row md:items-center">
             <Fade>
               <p className="rail-label">{s.label}</p>

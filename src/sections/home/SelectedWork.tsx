@@ -8,7 +8,7 @@ import { projects } from '@/data/projects'
  */
 export default function SelectedWork() {
   return (
-    <section className="bg-white px-5 py-24 md:px-12 md:py-36" aria-labelledby="selected-work-heading">
+    <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="selected-work-heading">
       <div className="mx-auto max-w-[1400px]">
         <Fade>
           <p className="rail-label text-[var(--text-muted)]">Case studies</p>

@@ -115,7 +115,7 @@ export default function ApproachPage() {
       />
 
       {/* the six stages, with real examples */}
-      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="The seven stages">
+      <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-label="The seven stages">
         <div className="mx-auto max-w-[1400px]">
           {stages.map((s) => (
             <Fade key={s.n}>
@@ -184,7 +184,7 @@ export default function ApproachPage() {
       </section>
 
       {/* what you can expect */}
-      <section className="bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32" aria-labelledby="expect-heading">
+      <section className="bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24" aria-labelledby="expect-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-2">
           <Fade>
             <p className="rail-label">What you can expect</p>

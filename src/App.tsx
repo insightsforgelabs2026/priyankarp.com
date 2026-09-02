@@ -44,10 +44,10 @@ const meta: Record<string, RouteMeta> = {
     description:
       'Understand, define, explore, design, validate, deliver, evolve — a senior-led method that takes work from uncertainty to clarity.',
   },
-  '/studio': {
+  '/about': {
     title: 'Studio — Priyankar P',
     description:
-      'A small, independent design and digital studio for ambitious teams and complex problems — senior-led across brand, digital, product, AI and creative.',
+      'Priyankar P — founder and designer. The independent studio model, design philosophy and approach.',
   },
   '/insights': {
     title: 'Insights — Priyankar P',
@@ -135,12 +135,13 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/work" element={<WorkPage />} />
         <Route path="/work/:slug" element={<CaseStudy />} />
+        <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/approach" element={<ApproachPage />} />
         {/* legacy URLs — preserved as permanent redirects */}
         <Route path="/process" element={<Navigate to="/approach" replace />} />
-        <Route path="/about" element={<Navigate to="/studio" replace />} />
-        <Route path="/studio" element={<StudioPage />} />
+        <Route path="/about" element={<StudioPage />} />
+        <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />

@@ -161,7 +161,7 @@ export default function ContactPage() {
 
   return (
     <Layout>
-      <section className="px-5 pb-24 pt-16 md:px-12 md:pb-32 md:pt-24">
+      <section className="px-5 pb-16 pt-16 md:px-12 md:pb-24 md:pt-20">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             {/* left — intro */}

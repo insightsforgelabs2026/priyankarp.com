@@ -23,10 +23,10 @@ export default function PageHero({
   const dim = 'text-[var(--paper-dim)]'
 
   return (
-    <section className={`${bg} px-5 pb-16 pt-24 text-[var(--ink)] md:px-12 md:pb-24 md:pt-32 ${className}`}>
+    <section className={`${bg} px-5 pb-12 pt-20 text-[var(--ink)] md:px-12 md:pb-16 md:pt-24 ${className}`}>
       <div className="mx-auto max-w-[1400px]">
         <p className="rail-label text-[var(--text-muted)]">{eyebrow}</p>
-        <h1 className="display-page mt-10 max-w-5xl">{title}</h1>
+        <h1 className="display-page mt-8 max-w-3xl">{title}</h1>
         {lede && (
           <p className={`mt-8 max-w-xl text-base font-normal !leading-relaxed ${dim} md:text-xl`}>
             {lede}

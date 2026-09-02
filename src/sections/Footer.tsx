@@ -7,7 +7,7 @@ const sitemap = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
-  { label: 'Studio', to: '/studio' },
+  { label: 'About', to: '/about' },
   { label: 'Insights', to: '/insights' },
   { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
@@ -60,11 +60,11 @@ export default function Footer() {
   return (
     <footer>
       {/* CTA block — left-aligned oversized editorial statement */}
-      <div className="relative overflow-hidden border-t-2 border-[var(--ink)] bg-white px-5 py-24 md:px-12 md:py-36">
+      <div className="relative overflow-hidden border-t-2 border-[var(--ink)] bg-white px-5 py-16 md:px-12 md:py-24">
         <div className="relative mx-auto max-w-[1400px]">
           <Fade>
             <p className="rail-label text-[var(--text-muted)]">Start a project</p>
-            <h2 className="display-hero mt-10 max-w-5xl text-[var(--ink)]">
+            <h2 className="display-page mt-8 max-w-3xl text-[var(--ink)]">
               Have a <span className="accent-text">design problem?</span>
             </h2>
           </Fade>
@@ -99,7 +99,7 @@ export default function Footer() {
             <span className="flex items-center gap-3.5">
               <img src="/logo-white.png" alt="" className="h-11 w-auto" />
               <span className="text-sm font-extrabold uppercase tracking-[0.16em] text-[var(--on-dark)]">
-                Priyankar P
+                PRIYANKAR P
               </span>
             </span>
             <p className="mt-4 text-[13px] font-normal !leading-relaxed text-[var(--on-dark-dim)]">

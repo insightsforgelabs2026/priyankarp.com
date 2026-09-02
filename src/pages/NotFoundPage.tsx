@@ -10,7 +10,7 @@ export default function NotFoundPage() {
 
   return (
     <Layout>
-      <section className="bg-[var(--lav)] px-5 py-28 text-[var(--ink)] md:px-12 md:py-40">
+      <section className="bg-[var(--lav)] px-5 py-20 text-[var(--ink)] md:px-12 md:py-28">
         <div className="mx-auto max-w-[1400px]">
           <p className="rail-label text-[var(--lav-dim)]">Error 404</p>
           <h1 className="display-page mt-10 max-w-3xl">

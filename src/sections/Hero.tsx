@@ -32,13 +32,13 @@ export default function Hero({ started = true }: { started?: boolean }) {
 
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)]">
-      <div className="mx-auto max-w-[1400px] px-5 pb-14 pt-24 md:px-12 md:pt-28">
+      <div className="mx-auto max-w-[1400px] px-5 pb-12 pt-16 md:px-12 md:pt-20">
         <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
-          Independent Design &amp; Digital Studio
+          Priyankar P — Independent Design Studio
         </p>
 
         {/* oversized fluid statement — full width, single h1 */}
-        <h1 className="mt-10 md:mt-14" aria-label="Designing brands, products and digital experiences.">
+        <h1 className="mt-8 md:mt-10 max-w-4xl" aria-label="Designing brands, products and digital experiences.">
           <WordReveal
             as="span"
             text="Designing brands, products"
@@ -55,7 +55,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         </h1>
 
         {/* lede + CTAs */}
-        <div className="mt-12 grid grid-cols-1 gap-10 md:mt-16 md:grid-cols-12 md:gap-8">
+        <div className="mt-8 grid grid-cols-1 gap-8 md:mt-10 md:grid-cols-12 md:gap-8">
           <p className="hero-fade max-w-md text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-6 md:text-xl">
             A multidisciplinary design studio helping ambitious companies turn
             complex ideas into clear, useful and scalable experiences.
@@ -71,7 +71,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         </div>
 
         {/* complexity → clarity — the studio's visual argument in one strip */}
-        <div className="hero-fade mt-20 border-y border-[var(--border-strong)] py-6 opacity-0 md:mt-24" aria-hidden>
+        <div className="hero-fade mt-12 border-y border-[var(--border-strong)] py-4 opacity-0 md:mt-14" aria-hidden>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-[13px] font-bold uppercase tracking-[0.14em]">
             <span className="text-[var(--text-muted)] line-through decoration-[var(--text-muted)]/60 decoration-2">Complexity</span>
             <span className="text-[var(--ink)]">→</span>
@@ -88,7 +88,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
         </div>
 
         {/* work index — full-width editorial rows with oversized numerals */}
-        <div className="hero-fade mt-16 opacity-0 md:mt-20">
+        <div className="hero-fade mt-12 opacity-0 md:mt-14">
           <div className="flex items-baseline justify-between border-b border-[var(--border-strong)] pb-4">
             <p className="rail-label text-[var(--text-secondary)]">Selected work</p>
             <Link to="/work" className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] transition-colors hover:text-[var(--ink)]">
@@ -100,9 +100,9 @@ export default function Hero({ started = true }: { started?: boolean }) {
               <li key={p.slug}>
                 <Link
                   to={`/work/${p.slug}`}
-                  className="ed-row group flex items-baseline gap-6 py-7 md:gap-12 md:py-9"
+                  className="ed-row group flex items-baseline gap-6 py-5 md:gap-12 md:py-6"
                 >
-                  <span className="index-num text-5xl text-[var(--ink)] md:text-7xl">
+                  <span className="index-num text-3xl text-[var(--ink)] md:text-5xl">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className="flex-1">
@@ -125,9 +125,9 @@ export default function Hero({ started = true }: { started?: boolean }) {
             <li>
               <Link
                 to="/contact"
-                className="ed-row group flex items-baseline gap-6 py-7 md:gap-12 md:py-9"
+                className="ed-row group flex items-baseline gap-6 py-5 md:gap-12 md:py-6"
               >
-                <span className="sec-index text-5xl md:text-7xl">03</span>
+                <span className="sec-index text-3xl md:text-5xl">03</span>
                 <span className="flex-1">
                   <span className="block text-2xl font-extrabold tracking-[-0.02em] text-[var(--text-secondary)] md:text-4xl">
                     Your project

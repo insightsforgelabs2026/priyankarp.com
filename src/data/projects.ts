@@ -181,7 +181,7 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: 'frameworkfirst',
+    slug: 'framework-first',
     name: 'Framework First',
     url: 'https://www.frameworkfirst.site/',
     category: 'EdTech · Learning Platform',

@@ -8,7 +8,7 @@ import { services } from '@/data/services'
  */
 export default function WhatWeDo() {
   return (
-    <section className="bg-white px-5 py-24 md:px-12 md:py-36" aria-labelledby="whatwedo-heading">
+    <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="whatwedo-heading">
       <div className="mx-auto max-w-[1400px]">
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <div>

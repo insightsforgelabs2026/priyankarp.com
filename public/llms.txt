@@ -42,10 +42,10 @@ implementation). No published pricing — every quote is scoped in writing.
 - [Home](https://www.priyankarp.com/): positioning, selected work, services, approach, client types
 - [Work](https://www.priyankarp.com/work): case-study index with category filters (Brand / Digital / Product / AI / Creative)
 - [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product — brand, website and product design
-- [Framework First case study](https://www.priyankarp.com/work/frameworkfirst): edtech learning platform — brand, site and learning experience
+- [Framework First case study](https://www.priyankarp.com/work/framework-first): edtech learning platform — brand, site and learning experience
 - [Services](https://www.priyankarp.com/services): the five categories, problem-led
 - [Approach](https://www.priyankarp.com/approach): the seven-stage method with real examples
-- [Studio](https://www.priyankarp.com/studio): why the studio exists, what it believes, how it collaborates
+- [About](https://www.priyankarp.com/about): why the studio exists, what it believes, how it collaborates
 - [Insights](https://www.priyankarp.com/insights): short, opinionated notes on design practice
 - [FAQ](https://www.priyankarp.com/faq): services, process, timelines, commercials
 - [Start a Project](https://www.priyankarp.com/contact): project intake — hello@priyankarp.com

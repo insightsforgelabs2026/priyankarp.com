@@ -61,7 +61,7 @@ export default function StudioPage() {
       />
 
       {/* the studio story */}
-      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="The studio">
+      <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-label="The studio">
         <div className="mx-auto max-w-[1400px]">
           {beliefs.map((x) => (
             <Fade key={x.n}>
@@ -80,7 +80,7 @@ export default function StudioPage() {
       </section>
 
       {/* the person behind the studio — a paragraph, not a resume */}
-      <section className="bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32" aria-labelledby="founder-heading">
+      <section className="bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24" aria-labelledby="founder-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-5">
             <p className="rail-label text-[var(--text-muted)]">The person behind the studio</p>

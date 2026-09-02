@@ -31,7 +31,7 @@ export const engagementModels = [
 export default function Engagement() {
   return (
     <section
-      className="bg-[var(--navy)] px-5 py-24 md:px-12 md:py-32"
+      className="bg-[var(--navy)] px-5 py-16 md:px-12 md:py-24"
       aria-labelledby="engagement-heading"
     >
       <div className="mx-auto max-w-[1400px]">
