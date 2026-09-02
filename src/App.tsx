@@ -5,7 +5,6 @@ import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ApproachPage from '@/pages/ApproachPage'
-import StudioPage from '@/pages/StudioPage'
 import InsightsPage from '@/pages/InsightsPage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
@@ -43,11 +42,6 @@ const meta: Record<string, RouteMeta> = {
     title: 'Approach — Priyankar P',
     description:
       'We don’t start with screens. Discover, define, explore, design, validate, deliver — a senior-led process that takes products from uncertainty to clarity.',
-  },
-  '/studio': {
-    title: 'Studio — Priyankar P',
-    description:
-      'A senior-led design studio built around difficult problems. Small by design, senior by default — 20 years across UX, product design and front-end.',
   },
   '/insights': {
     title: 'Insights — Priyankar P',
@@ -137,10 +131,9 @@ export default function App() {
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/approach" element={<ApproachPage />} />
-        <Route path="/studio" element={<StudioPage />} />
         {/* legacy URLs — preserved as permanent redirects */}
         <Route path="/process" element={<Navigate to="/approach" replace />} />
-        <Route path="/about" element={<Navigate to="/studio" replace />} />
+        <Route path="/about" element={<Navigate to="/" replace />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />

@@ -37,7 +37,6 @@ understand → explore → test → refine loop inside every stage.
 - [Framework First case study](https://www.priyankarp.com/work/frameworkfirst): edtech learning platform — brand, site and learning experience
 - [Services](https://www.priyankarp.com/services): the six services, problem-led
 - [Approach](https://www.priyankarp.com/approach): the six-stage method with real examples
-- [Studio](https://www.priyankarp.com/studio): philosophy, collaboration model, experience
 - [Insights](https://www.priyankarp.com/insights): short, opinionated notes on UX, products and websites
 - [FAQ](https://www.priyankarp.com/faq): services, process, timelines, commercials
 - [Start a Project](https://www.priyankarp.com/contact): project intake — hello@priyankarp.com

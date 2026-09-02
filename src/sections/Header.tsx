@@ -5,7 +5,6 @@ const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
-  { label: 'Studio', to: '/studio' },
 ]
 
 export default function Header() {
@@ -31,7 +30,7 @@ export default function Header() {
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-9 w-auto md:h-11" />
           <span className="hidden text-[15px] font-extrabold tracking-[-0.01em] text-[var(--ink)] sm:block">
-            Priyankar P<span className="text-[var(--blue)]">.</span>
+            Priyankar P
           </span>
         </Link>
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">

@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade } from '@/components/anim'
-import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINT, mailto } from '@/lib/site'
+import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINTS, mailto } from '@/lib/site'
 
 const projectTypes = [
   'New product',
@@ -101,32 +101,40 @@ export default function ContactPage() {
       return
     }
 
-    // Direct delivery when an endpoint is configured; otherwise fall back
+    // Direct delivery when endpoints are configured; otherwise fall back
     // to opening the visitor's email app with everything pre-filled.
-    if (FORM_ENDPOINT) {
+    // Sends to every configured recipient; succeeds if at least one accepts.
+    if (FORM_ENDPOINTS.length > 0) {
       setSending(true)
       setSendError(false)
       try {
-        const res = await fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({
-            name: form.name,
-            email: form.email,
-            company: form.company,
-            projectType: form.projectType,
-            building: form.building,
-            problem: form.problem,
-            helpWith: form.helpWith,
-            timeline: form.timeline,
-            budget: form.budget,
-            _subject: `Project enquiry — ${form.name}`,
-            _template: 'box',
-            _captcha: 'false',
-            _replyto: form.email,
-          }),
-        })
-        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        const payload = {
+          name: form.name,
+          email: form.email,
+          company: form.company,
+          projectType: form.projectType,
+          building: form.building,
+          problem: form.problem,
+          helpWith: form.helpWith,
+          timeline: form.timeline,
+          budget: form.budget,
+          _subject: `Project enquiry — ${form.name}`,
+          _template: 'box',
+          _captcha: 'false',
+          _replyto: form.email,
+        }
+        const results = await Promise.allSettled(
+          FORM_ENDPOINTS.map((ep) =>
+            fetch(ep, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+              body: JSON.stringify(payload),
+            }).then((r) => {
+              if (!r.ok) throw new Error(`HTTP ${r.status}`)
+            })
+          )
+        )
+        if (results.every((r) => r.status === 'rejected')) throw new Error('all endpoints failed')
         setSent(true)
       } catch {
         setSendError(true)
@@ -384,7 +392,7 @@ export default function ContactPage() {
                     {sending ? 'Sending…' : 'Start a conversation'} <span aria-hidden>→</span>
                   </button>
                   <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
-                    {FORM_ENDPOINT
+                    {FORM_ENDPOINTS.length > 0
                       ? 'Sent directly to the studio — your details go nowhere else.'
                       : 'Opens your email app with everything pre-filled — your details go nowhere else.'}
                   </p>
@@ -403,7 +411,7 @@ export default function ContactPage() {
                     role="status"
                     className="mt-5 border border-[var(--blue-soft)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
                   >
-                    {FORM_ENDPOINT
+                    {FORM_ENDPOINTS.length > 0
                       ? `Enquiry sent — thank you. You'll hear back personally, usually within a couple of working days.`
                       : `Your email app should now be open with the enquiry ready to send. If it didn't open, email ${DISPLAY_EMAIL} directly.`}
                   </p>

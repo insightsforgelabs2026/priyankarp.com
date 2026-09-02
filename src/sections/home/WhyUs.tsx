@@ -71,7 +71,7 @@ export default function WhyUs() {
           ))}
         </div>
         <Fade delay={0.2}>
-          <Link to="/studio" className="link-tertiary mt-10 !text-[#8f8ff8]">
+          <Link to="/" className="link-tertiary mt-10 !text-[#8f8ff8]">
             The studio behind the work <span aria-hidden>→</span>
           </Link>
         </Fade>

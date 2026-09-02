@@ -31,8 +31,8 @@ export default function StudioTeaser() {
                 takes on a limited number of engagements so every problem gets
                 the depth it deserves.
               </p>
-              <Link to="/studio" className="btn-ghost mt-10">
-                About the studio <span aria-hidden>→</span>
+              <Link to="/contact" className="btn-ghost mt-10">
+                Start a project <span aria-hidden>→</span>
               </Link>
             </Fade>
           </div>

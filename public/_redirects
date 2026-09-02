@@ -1,6 +1,6 @@
 # Legacy URLs — 301 to the renamed pages (must precede the SPA fallback)
 /process   /approach   301
-/about     /studio     301
+/about     /     301
 
 # Netlify SPA fallback
 /*    /index.html   200

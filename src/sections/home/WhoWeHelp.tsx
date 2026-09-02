@@ -28,7 +28,7 @@ const categories = [
     t: 'Enterprise Products',
     d: 'Role-heavy workflows simplified end to end.',
     proof: '20 years across enterprise UX & web',
-    to: '/studio',
+    to: '/',
   },
   {
     t: 'Web Experiences',

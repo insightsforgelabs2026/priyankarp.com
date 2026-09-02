@@ -7,7 +7,6 @@ const sitemap = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
-  { label: 'Studio', to: '/studio' },
   { label: 'Insights', to: '/insights' },
   { label: 'FAQ', to: '/faq' },
 ]
@@ -114,7 +113,7 @@ export default function Footer() {
             </p>
           </div>
           <nav aria-label="Footer">
-            <p className="eyebrow text-[var(--on-dark-faint)]">Studio</p>
+            <p className="eyebrow text-[var(--on-dark-faint)]">Explore</p>
             <ul className="mt-4 space-y-2.5 text-sm font-medium text-[var(--on-dark-dim)]">
               {sitemap.map((l) => (
                 <li key={l.to}>
