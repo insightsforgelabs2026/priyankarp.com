@@ -114,7 +114,7 @@ export default function ApproachPage() {
         }
         lede="We start with the problem — and nothing moves to design until the problem is understood well enough to build against. Seven stages, one loop, no black box — and projects don’t always follow exactly the same sequence."
       >
-        <div className="mt-12">
+        <div className="rounded-2xl border border-[var(--border)] bg-white p-6 md:p-8">
           <IterativeLoop />
         </div>
       </PageHero>

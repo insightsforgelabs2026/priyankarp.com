@@ -31,7 +31,7 @@ export default function ServicesPage() {
         }
         lede="Five disciplines, one accountable hand. Every engagement senior-led, from the first workshop to the shipped result."
       >
-        <div className="mt-10 max-w-2xl">
+        <div className="rounded-2xl border border-[var(--border)] bg-white p-6 md:p-8">
           <PiecesInterlock />
         </div>
       </PageHero>

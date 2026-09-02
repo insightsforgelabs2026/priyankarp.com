@@ -36,38 +36,50 @@ function BannerVisual({ service, theme }: { service: Service; theme: Theme }) {
   const line = onDark ? 'border-[var(--on-dark-line)]' : 'border-[var(--border)]'
   const dim = onDark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-muted)]'
   const accent = onDark ? 'text-[var(--lime)]' : 'text-[var(--brand)]'
-  const chip = onDark
-    ? 'border-[var(--on-dark-line)] text-[var(--on-dark-dim)]'
-    : 'border-[var(--border)] text-[var(--text-secondary)]'
 
-  // The chain IS the graphic: fragments organizing into a system.
+  // The chain IS the graphic: the discipline's process, step by step,
+  // resolving into its outcome — shown as a vertical rail in the banner.
   return (
-    <div className={`border-y ${line} py-6`} aria-hidden>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-        {service.chain.map((step, i) => (
-          <span key={step} className="flex items-center gap-4">
-            <span
-              className={`inline-flex items-center border px-4 py-2 text-[12px] font-bold uppercase tracking-[0.14em] ${chip} ${
-                i === service.chain.length - 1
-                  ? onDark
-                    ? '!border-[var(--lime)] !text-[var(--lime)]'
-                    : '!border-[var(--brand)] !text-[var(--brand)]'
-                  : ''
-              } ${theme === 'creative' && i % 2 === 1 ? '-rotate-2' : ''} ${
-                theme === 'creative' && i % 2 === 0 ? 'rotate-1' : ''
-              }`}
-            >
-              {step}
-            </span>
-            {i < service.chain.length - 1 && (
-              <span className={`text-lg font-bold ${accent}`}>→</span>
-            )}
-          </span>
-        ))}
-      </div>
-      <p className={`mt-4 text-[11px] font-semibold uppercase tracking-[0.18em] ${dim}`}>
+    <div className={`rounded-2xl border ${line} p-6 md:p-8 ${onDark ? 'bg-white/5' : 'bg-white'}`} aria-hidden>
+      <p className={`text-[10px] font-bold uppercase tracking-[0.2em] ${dim}`}>
         Complexity → Structure → Clarity
       </p>
+      <ol className="mt-5">
+        {service.chain.map((step, i) => {
+          const last = i === service.chain.length - 1
+          return (
+            <li key={step} className="relative pb-5 pl-8 last:pb-0">
+              {i < service.chain.length - 1 && (
+                <span aria-hidden className={`absolute left-[7px] top-6 h-full w-px ${onDark ? 'bg-[var(--on-dark-line)]' : 'bg-[var(--border)]'}`} />
+              )}
+              <span
+                aria-hidden
+                className={`absolute left-0 top-1.5 h-[15px] w-[15px] rounded-full border-2 ${
+                  last
+                    ? onDark
+                      ? 'border-[var(--lime)] bg-[var(--lime)]'
+                      : 'border-[var(--brand)] bg-[var(--brand)]'
+                    : onDark
+                      ? 'border-[var(--on-dark-line)] bg-transparent'
+                      : 'border-[var(--border-strong)] bg-transparent'
+                }`}
+              />
+              <span
+                className={`text-[13px] font-bold uppercase tracking-[0.14em] ${
+                  last ? accent : onDark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--ink)]'
+                } ${theme === 'creative' && i % 2 === 1 ? 'inline-block -rotate-1' : ''}`}
+              >
+                {step}
+              </span>
+              {last && (
+                <span className={`mt-1 block text-[11px] font-semibold normal-case tracking-normal ${dim}`}>
+                  The outcome
+                </span>
+              )}
+            </li>
+          )
+        })}
+      </ol>
     </div>
   )
 }
@@ -92,24 +104,26 @@ export default function ServicePage() {
     <Layout>
       {/* unique banner per service */}
       <section className={`px-5 pb-16 pt-28 md:px-12 md:pt-36 ${bannerCls[theme]}`} aria-labelledby="service-hero">
-        <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : 'text-[var(--text-secondary)]'}`}>
-              Services — {service.title}
-            </p>
-          </Fade>
-          <WordReveal
-            as="h1"
-            text={service.hero}
-            className={`display-page mt-8 max-w-4xl !normal-case ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}
-            stagger={0.05}
-          />
-          <Fade delay={0.1}>
-            <p className={`mt-6 max-w-xl text-lg !leading-relaxed ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>
-              {service.tagline}
-            </p>
-          </Fade>
-          <Fade delay={0.15} className="mt-10">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-7">
+            <Fade>
+              <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : 'text-[var(--text-secondary)]'}`}>
+                Services — {service.title}
+              </p>
+            </Fade>
+            <WordReveal
+              as="h1"
+              text={service.hero}
+              className={`display-page mt-8 max-w-4xl !normal-case ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}
+              stagger={0.05}
+            />
+            <Fade delay={0.1}>
+              <p className={`mt-6 max-w-xl text-lg !leading-relaxed ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>
+                {service.tagline}
+              </p>
+            </Fade>
+          </div>
+          <Fade delay={0.15} className="lg:col-span-5">
             <BannerVisual service={service} theme={theme} />
           </Fade>
         </div>

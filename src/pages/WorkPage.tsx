@@ -29,9 +29,7 @@ export default function WorkPage() {
         }
         lede="A selection of brands, products and digital experiences — real engagements documented honestly, from problem to shipped result."
       >
-        <div className="mt-12 max-w-2xl">
-          <IdeasExperiences />
-        </div>
+        <IdeasExperiences />
       </PageHero>
 
       {visible.map((p, i) => (

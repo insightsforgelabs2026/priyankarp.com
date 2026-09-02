@@ -23,9 +23,7 @@ export default function InsightsPage() {
         }
         lede="Short, considered perspectives on design, product, UX, AI, digital and brand — from real practice, not content marketing."
       >
-        <div className="mt-12 max-w-xl">
-          <IdeasNotes />
-        </div>
+        <IdeasNotes />
       </PageHero>
 
       <section className="bg-white px-5 pb-24 md:px-12 md:pb-32">
