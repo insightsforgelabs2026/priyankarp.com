@@ -8,4 +8,4 @@ export const mailto = (subject?: string) =>
 // a JSON POST and forwards email). Leave empty to keep the mailto fallback.
 // e.g. 'https://api.web3forms.com/submit' with access_key field added in
 // ContactPage, or 'https://formspree.io/f/your-id'.
-export const FORM_ENDPOINT = ''
+export const FORM_ENDPOINT = 'https://formsubmit.co/ajax/hello@priyankarp.com'

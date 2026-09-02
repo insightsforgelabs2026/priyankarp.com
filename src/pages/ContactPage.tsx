@@ -121,6 +121,9 @@ export default function ContactPage() {
             timeline: form.timeline,
             budget: form.budget,
             _subject: `Project enquiry — ${form.name}`,
+            _template: 'box',
+            _captcha: 'false',
+            _replyto: form.email,
           }),
         })
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
