@@ -28,6 +28,8 @@ export interface Project {
   tagline: string
   result: string
   scope: string[]
+  /** filter categories — from the brief's five service categories */
+  cats: ('Brand' | 'Digital' | 'Product' | 'AI' | 'Creative')[]
   year: string
   role: string
   deliverables: string[]
@@ -56,6 +58,7 @@ export const projects: Project[] = [
     tagline: 'Plain-English marketing analytics & daily reporting',
     result: 'From dashboard fatigue to a 60-second daily briefing',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
+    cats: ['Brand', 'Digital', 'Product'],
     year: '2025 — Ongoing',
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'UX research', 'Marketing site', 'Product flows', 'Design system'],
@@ -185,6 +188,7 @@ export const projects: Project[] = [
     tagline: 'Learn when to use each framework — not just how',
     result: '30 courses structured into a four-stage learning system',
     scope: ['Brand Identity', 'UX Architecture', 'Website Design', 'Design System'],
+    cats: ['Brand', 'Digital', 'Product'],
     year: '2025 — Ongoing',
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'Information architecture', 'Marketing site', 'Course UX', 'Component library'],

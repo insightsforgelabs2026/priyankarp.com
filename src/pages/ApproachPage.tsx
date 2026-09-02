@@ -72,6 +72,17 @@ const stages = [
       label: 'See what shipped',
     },
   },
+  {
+    n: '07',
+    name: 'Evolve',
+    desc: 'Support iteration and scale — the system keeps working as the product, brand and team grow.',
+    artifacts: 'System evolution · iteration support · scale guidance',
+    example: {
+      text: 'Both engagements shipped as living systems, not static deliverables — guidelines and component libraries the team extends without design debt, so the hundredth screen stays as considered as the first.',
+      to: '/work',
+      label: 'See the systems',
+    },
+  },
 ]
 
 const expectations = [
@@ -100,11 +111,11 @@ export default function ApproachPage() {
             We don’t start <span className="accent-text">with screens.</span>
           </>
         }
-        lede="We start with the problem — and nothing moves to design until the problem is understood well enough to build against. Six stages, one loop, no black box."
+        lede="We start with the problem — and nothing moves to design until the problem is understood well enough to build against. Seven stages, one loop, no black box — and projects don’t always follow exactly the same sequence."
       />
 
       {/* the six stages, with real examples */}
-      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="The six stages">
+      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="The seven stages">
         <div className="mx-auto max-w-[1400px]">
           {stages.map((s) => (
             <Fade key={s.n}>

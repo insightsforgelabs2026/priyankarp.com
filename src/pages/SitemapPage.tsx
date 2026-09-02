@@ -15,6 +15,7 @@ const groups = [
       { label: 'Work', to: '/work' },
       { label: 'Services', to: '/services' },
       { label: 'Approach', to: '/approach' },
+      { label: 'Studio', to: '/studio' },
       { label: 'Insights', to: '/insights' },
       { label: 'FAQ', to: '/faq' },
       { label: 'Start a Project', to: '/contact' },

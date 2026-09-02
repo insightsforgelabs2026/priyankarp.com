@@ -7,17 +7,18 @@ const sitemap = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
+  { label: 'Studio', to: '/studio' },
   { label: 'Insights', to: '/insights' },
   { label: 'FAQ', to: '/faq' },
+  { label: 'Contact', to: '/contact' },
 ]
 
 const serviceLinks = [
-  'UX Research',
-  'UX Strategy',
-  'Product Design',
-  'UX/UI Design',
-  'Design Systems',
-  'Website & Digital Experience',
+  'Brand',
+  'Digital',
+  'Product',
+  'AI',
+  'Creative',
 ]
 
 const socials = [
@@ -64,15 +65,15 @@ export default function Footer() {
           <Fade>
             <p className="rail-label text-[var(--text-muted)]">Start a project</p>
             <h2 className="display-hero mt-10 max-w-5xl text-[var(--ink)]">
-              Have a difficult <span className="accent-text">product problem?</span>
+              Have a <span className="accent-text">design problem?</span>
             </h2>
           </Fade>
           <Fade delay={0.1}>
             <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
               <p className="max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
-                Tell us what you're building, what's not working, or where your
-                users are struggling. You'll hear back personally — a considered
-                reply, not a sales script.
+                Tell us what you're building, what needs to change, and where you
+                need help. You'll hear back personally — a considered reply,
+                not a sales script.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link to="/contact" className="btn-pill justify-center">
@@ -102,9 +103,9 @@ export default function Footer() {
               </span>
             </span>
             <p className="mt-4 text-[13px] font-normal !leading-relaxed text-[var(--on-dark-dim)]">
-              A senior-led UX &amp; product design studio. Complex problems,
-              clear experiences — twenty years of practice, end-to-end
-              accountability for the work.
+              Designing brands, products and digital experiences — a
+              multidisciplinary studio for ambitious teams and complex
+              problems.
             </p>
           </div>
           <nav aria-label="Footer">

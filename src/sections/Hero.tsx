@@ -7,6 +7,11 @@ import { WordReveal } from '@/components/anim'
 
 gsap.registerPlugin(ScrollTrigger)
 
+/**
+ * Hero — the brief's primary direction:
+ * "Designing brands, products and digital experiences."
+ * with the Complexity → Clarity system carried in type, not decoration.
+ */
 export default function Hero({ started = true }: { started?: boolean }) {
   const ref = useRef<HTMLElement>(null)
 
@@ -18,23 +23,8 @@ export default function Hero({ started = true }: { started?: boolean }) {
         gsap.fromTo(
           '.hero-fade',
           { opacity: 0, y: 22 },
-          { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1, delay: 0.5 }
+          { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1, delay: 0.4 }
         )
-        // stat count-up
-        ref.current?.querySelectorAll<HTMLElement>('.stat-num').forEach((el) => {
-          const target = Number(el.dataset.n || '0')
-          const suffix = el.dataset.suffix || ''
-          const obj = { v: 0 }
-          gsap.to(obj, {
-            v: target,
-            duration: 1.4,
-            delay: 1.0,
-            ease: 'power2.out',
-            onUpdate: () => {
-              el.textContent = `${Math.round(obj.v)}${suffix}`
-            },
-          })
-        })
       }
     }, ref)
     return () => ctx.revert()
@@ -43,51 +33,67 @@ export default function Hero({ started = true }: { started?: boolean }) {
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)]">
       <div className="mx-auto max-w-[1400px] px-5 pb-14 pt-24 md:px-12 md:pt-28">
-        {/* rail label */}
         <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
-          Independent UX &amp; Product Design Studio
+          Independent Design &amp; Digital Studio
         </p>
 
         {/* oversized fluid statement — full width, single h1 */}
-        <h1 className="mt-10 md:mt-14" aria-label="Complex products. Clear experiences.">
+        <h1 className="mt-10 md:mt-14" aria-label="Designing brands, products and digital experiences.">
           <WordReveal
             as="span"
-            text="Complex products."
+            text="Designing brands, products"
             className="display-hero block text-[var(--ink)]"
             ariaHidden
           />
           <WordReveal
             as="span"
-            text="Clear experiences."
+            text="and digital experiences."
             className="display-hero accent-text block"
             stagger={0.06}
             ariaHidden
           />
         </h1>
 
-        {/* lede + CTAs — left-aligned editorial block */}
+        {/* lede + CTAs */}
         <div className="mt-12 grid grid-cols-1 gap-10 md:mt-16 md:grid-cols-12 md:gap-8">
-          <p className="hero-fade max-w-md text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-5 md:text-xl">
-            Brand strategy, identity, website and product design for ambitious
-            teams building digital products.
+          <p className="hero-fade max-w-md text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0 md:col-span-6 md:text-xl">
+            A multidisciplinary design studio helping ambitious companies turn
+            complex ideas into clear, useful and scalable experiences.
           </p>
-          <div className="hero-fade flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center md:col-span-7 md:justify-end md:gap-4">
-            <Link to="/contact" className="btn-pill justify-center">
-              Start a Project <span aria-hidden>→</span>
+          <div className="hero-fade flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center md:col-span-6 md:justify-end md:gap-4">
+            <Link to="/work" className="btn-pill justify-center">
+              View work <span aria-hidden>→</span>
             </Link>
-            <Link to="/work" className="btn-ghost justify-center">
-              View selected work <span aria-hidden>→</span>
+            <Link to="/contact" className="btn-ghost justify-center">
+              Start a project <span aria-hidden>→</span>
             </Link>
           </div>
         </div>
 
+        {/* complexity → clarity — the studio's visual argument in one strip */}
+        <div className="hero-fade mt-20 border-y border-[var(--border-strong)] py-6 opacity-0 md:mt-24" aria-hidden>
+          <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-[13px] font-bold uppercase tracking-[0.14em]">
+            <span className="text-[var(--text-muted)] line-through decoration-[var(--text-muted)]/60 decoration-2">Complexity</span>
+            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--text-secondary)]">Strategy</span>
+            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--text-secondary)]">Design</span>
+            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--text-secondary)]">System</span>
+            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--text-secondary)]">Experience</span>
+            <span className="text-[var(--blue)]">→</span>
+            <span className="text-[var(--ink)]">Clarity</span>
+          </div>
+        </div>
+
         {/* work index — full-width editorial rows with oversized numerals */}
-        <div className="hero-fade mt-20 opacity-0 md:mt-28">
+        <div className="hero-fade mt-16 opacity-0 md:mt-20">
           <div className="flex items-baseline justify-between border-b border-[var(--border-strong)] pb-4">
             <p className="rail-label text-[var(--text-secondary)]">Selected work</p>
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
-              2023 — 2025
-            </p>
+            <Link to="/work" className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] transition-colors hover:text-[var(--blue)]">
+              All work →
+            </Link>
           </div>
           <ul>
             {projects.map((p, i) => (
@@ -137,30 +143,6 @@ export default function Hero({ started = true }: { started?: boolean }) {
             </li>
           </ul>
         </div>
-
-        {/* credibility strip — ruled columns */}
-        <dl className="hero-fade mt-20 grid max-w-4xl grid-cols-1 gap-y-10 border-t border-[var(--border-strong)] pt-10 opacity-0 sm:grid-cols-3 sm:gap-y-0 md:mt-24">
-          {[
-            { n: 20, suffix: '', label: 'years designing for the web & products' },
-            { n: 10, suffix: '+', label: 'years — UX / Product Design' },
-            { n: 10, suffix: '+', label: 'years — Web Design / Front-end' },
-          ].map((s, i) => (
-            <div
-              key={s.label}
-              className={i > 0 ? 'sm:border-l sm:border-[var(--border)] sm:pl-10' : 'sm:pr-10'}
-            >
-              <dt className="sr-only">{s.label}</dt>
-              <dd className="text-6xl font-extrabold !leading-none tracking-[-0.04em] text-[var(--ink)] md:text-7xl">
-                <span className="stat-num" data-n={s.n} data-suffix={s.suffix}>
-                  0{s.suffix}
-                </span>
-              </dd>
-              <dd className="mt-4 max-w-[200px] text-[13.5px] font-medium !leading-snug text-[var(--text-secondary)]">
-                {s.label}
-              </dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </section>
   )

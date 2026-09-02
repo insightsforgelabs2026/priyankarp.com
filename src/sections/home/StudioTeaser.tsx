@@ -2,13 +2,13 @@ import { Link } from 'react-router'
 import { Fade, WordReveal } from '@/components/anim'
 
 const facts = [
-  { t: 'Senior-led', d: '20 years across UX, product design and front-end development.' },
+  { t: 'Senior-led', d: 'The person you talk to is the person who does the work — no account managers, no handoffs.' },
   { t: 'Problem-first', d: 'Research and definition before a single screen is drawn.' },
-  { t: 'Design + build in one hand', d: 'Front-end understanding shapes every design decision.' },
+  { t: 'Design + build in one hand', d: 'Frontend understanding shapes every design decision.' },
   { t: 'Fewer projects, more depth', d: 'A deliberately limited number of engagements at a time.' },
 ]
 
-/** About — the studio, oversized statement, cobalt-rail facts. */
+/** Studio teaser — links to the Studio page. */
 export default function StudioTeaser() {
   return (
     <section className="bg-white px-5 py-24 md:px-12 md:py-36" aria-labelledby="studio-teaser-heading">
@@ -16,23 +16,23 @@ export default function StudioTeaser() {
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Fade>
-              <p className="rail-label text-[var(--text-muted)]">About</p>
+              <p className="rail-label text-[var(--text-muted)]">Studio</p>
             </Fade>
             <WordReveal
               as="h2"
-              text="Small by design. Senior by default."
+              text="A small studio for ambitious teams and complex problems."
               className="display-sec mt-8 max-w-2xl !normal-case text-[var(--ink)]"
               stagger={0.05}
             />
             <Fade className="mt-8 max-w-xl">
               <p className="text-base font-normal !leading-relaxed text-[var(--text-secondary)] md:text-lg">
-                You work directly with the designer responsible for the work —
-                no account managers, no handoffs, no junior bench. The studio
-                takes on a limited number of engagements so every problem gets
-                the depth it deserves.
+                Small by design, senior by default — the studio takes on a
+                limited number of engagements so every problem gets the depth
+                it deserves, and adds specialist capabilities when a project
+                needs them.
               </p>
-              <Link to="/contact" className="btn-ghost mt-10">
-                Start a project <span aria-hidden>→</span>
+              <Link to="/studio" className="btn-ghost mt-10">
+                About the studio <span aria-hidden>→</span>
               </Link>
             </Fade>
           </div>

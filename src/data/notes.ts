@@ -10,33 +10,28 @@ export interface Note {
  */
 export const notes: Note[] = [
   {
-    tag: 'Website Design',
-    title: 'A website is a product, not a poster',
-    body: 'Treat your website like a product, not a poster. Posters get glanced at once and judged on surface; products get used. The sites that convert have a clear job for every page, a deliberate path from problem to enquiry, and copy that answers the question the visitor actually arrived with.',
+    tag: 'AI Design',
+    title: 'Designing AI products beyond the chatbot',
+    body: 'Most AI products fail on trust before they fail on capability. A chat window is not a design strategy. The real work is intent, context and control: what the system claims, how confident it is, what the user can verify, and what happens when it’s wrong. Design the feedback loop, not the prompt.',
   },
   {
-    tag: 'UX Design',
-    title: 'Complexity doesn’t disappear — it moves',
-    body: 'Complexity never disappears — it moves. Every product has essential complexity. Bad design pushes it onto the user; good design absorbs it into structure, defaults and sequencing. The craft of UX is deciding where complexity lives — and having the discipline to keep it away from the interface.',
-  },
-  {
-    tag: 'Product Design',
-    title: 'Data-dense products fail on trust, not features',
-    body: 'Data-dense products fail on trust before they fail on features. Dashboards, analytics and AI tools rarely lose users because a feature is missing — they lose them because the user can’t tell what the system is claiming, how confident it is, or what to do next. Clear states, honest empty states and legible hierarchy are the real feature work.',
+    tag: 'Enterprise UX',
+    title: 'Why enterprise software becomes unnecessarily complicated',
+    body: 'Enterprise software gets complicated by accretion, not by necessity. Every feature ships for a reason; none of them leave. Complexity never disappears — it moves. Bad design pushes it onto the user; good design absorbs it into structure, defaults and sequencing. The craft is deciding where complexity lives.',
   },
   {
     tag: 'Design Systems',
-    title: 'A design system is a promise about the future',
-    body: 'A design system is a promise that the hundredth screen gets designed as carefully as the first. Components are the easy part; the real value is that engineering stops re-solving solved problems. If your team is re-deciding button styles, you’re paying design debt on every release.',
+    title: 'When design systems become constraints',
+    body: 'A design system is a promise about the future — that the hundredth screen gets designed as carefully as the first. But a system that can’t be questioned becomes a cage. Components are the easy part; the governance — what may bend, and who decides — is the real design work.',
   },
   {
-    tag: 'Design Engineering',
-    title: 'The handoff is where good design goes to die',
-    body: 'The handoff is where good design loses fidelity — spacing, states, edge cases, intent, all diluted in translation. When the same person designs and builds, the feedback loop collapses to zero and the shipped product matches the design. That’s not a workflow preference; it’s a quality argument.',
+    tag: 'Product Design',
+    title: 'Designing products teams can actually scale',
+    body: 'Products fail to scale twice: once in the architecture, once in the interface. Design that scales is patterns, not pages — a screen designed to be re-derived, not re-decided. If your team is re-deciding button styles, you’re paying design debt on every release.',
   },
   {
-    tag: 'Process',
-    title: 'Prototype the risk, not the whole product',
-    body: 'Prototype the risk, not the whole product. Prototyping everything is waste; prototyping nothing is gambling. The skill is identifying the two or three decisions that would sink the product if wrong — the core flow, the pricing page, the onboarding — and testing those with realistic prototypes before committing to build.',
+    tag: 'UX Strategy',
+    title: 'What UX strategy should solve before UI begins',
+    body: 'UI is where undecided strategy goes to hide. Before a screen is drawn, someone has to state the problem plainly enough to build against: who it’s for, what they’re trying to do, and what success looks like. Everything after that is execution; everything before it is the work.',
   },
 ]

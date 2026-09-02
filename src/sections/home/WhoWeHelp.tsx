@@ -1,90 +1,74 @@
-import { Link } from 'react-router'
-import { Fade } from '@/components/anim'
+import { Fade, WordReveal } from '@/components/anim'
 
-/**
- * Section 08 — Who we help. Every category is backed by real, readable
- * experience (case study or documented practice) — no claimed industries.
- */
-const categories = [
+const audiences = [
   {
-    t: 'B2B SaaS',
-    d: 'Data-dense products where clarity is the feature.',
-    proof: 'DawnPulse — marketing analytics',
-    to: '/work/dawnpulse',
+    n: '01',
+    t: 'Software consultancies',
+    d: 'Senior design capacity for client work — UX/UI, product design, design systems and design-to-code, white-label where appropriate.',
+    items: ['Client projects', 'UX/UI & product design', 'Design systems', 'Design-to-code', 'White-label partner work'],
   },
   {
-    t: 'AI Products',
-    d: 'Interfaces that make machine output trustworthy.',
-    proof: 'DawnPulse — plain-language AI reporting',
-    to: '/work/dawnpulse',
+    n: '02',
+    t: 'Product companies',
+    d: 'From product strategy to shipped interface — SaaS, enterprise and mobile products designed to be trusted, used and scaled.',
+    items: ['Product strategy', 'UX & UI', 'SaaS & enterprise', 'Mobile', 'AI products'],
   },
   {
-    t: 'Digital Platforms',
-    d: 'Learning systems structured for real progress.',
-    proof: 'Framework First — learning platform',
-    to: '/work/frameworkfirst',
+    n: '03',
+    t: 'Startups',
+    d: 'Brand, MVP, website and product from one hand — the coherence a young company can’t get from three separate vendors.',
+    items: ['Brand', 'MVP', 'Website', 'Product & mobile', 'Launch assets'],
   },
   {
-    t: 'Enterprise Products',
-    d: 'Role-heavy workflows simplified end to end.',
-    proof: '20 years across enterprise UX & web',
-    to: '/',
-  },
-  {
-    t: 'Web Experiences',
-    d: 'Websites and digital experiences built to convert, not just to launch.',
-    proof: 'Framework First — digital experience',
-    to: '/work/frameworkfirst',
+    n: '04',
+    t: 'Enterprise & large technology organizations',
+    d: 'Complex workflows, product modernization and design systems — scalable design for organizations where consistency is the challenge.',
+    items: ['Complex workflows', 'Enterprise UX', 'Product modernization', 'Design systems', 'AI experiences'],
   },
 ]
 
+/** Client types — the four audiences from the brief, addressed directly. */
 export default function WhoWeHelp() {
   return (
-    <section className="bg-white px-5 py-24 md:px-10 md:py-32" aria-labelledby="whowehelp-heading">
-      <div className="mx-auto max-w-6xl">
+    <section className="bg-white px-5 py-24 md:px-12 md:py-36" aria-labelledby="whowehelp-heading">
+      <div className="mx-auto max-w-[1400px]">
         <Fade>
-          <p className="sec-marker text-[var(--paper-faint)]">Who we help</p>
-          <h2
-            id="whowehelp-heading"
-            className="mt-6 max-w-3xl text-4xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-6xl"
-          >
-            Built for teams <span className="accent-text">solving complex problems.</span>
-          </h2>
-          <p className="mt-6 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
-            Not a logo wall — every category below is backed by work you can
-            read in full, from problem to shipped result.
-          </p>
+          <p className="rail-label text-[var(--text-muted)]">Who we work with</p>
         </Fade>
+        <WordReveal
+          as="h2"
+          text="Credible to a founder. Sophisticated enough for an enterprise design leader."
+          className="display-sec mt-8 max-w-4xl !normal-case text-[var(--ink)]"
+          stagger={0.05}
+        />
 
-        <div className="rule-list mt-14 border-b border-[var(--border)]">
-          {categories.map((c, i) => (
-            <Fade key={c.t} delay={i * 0.06}>
-              <Link
-                to={c.to}
-                className="row-hover group -mx-3 flex flex-col gap-2 px-3 py-6 md:flex-row md:items-baseline md:gap-10 md:py-7"
-              >
-                <h3 className="w-56 shrink-0 text-xl font-extrabold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] group-hover:text-white md:text-2xl">
-                  {c.t}
-                </h3>
-                <p className="row-hover-dim max-w-md text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
-                  {c.d}
+        <div className="mt-16 grid grid-cols-1 gap-x-10 gap-y-12 md:mt-20 md:grid-cols-2">
+          {audiences.map((a, i) => (
+            <Fade key={a.n} delay={i * 0.05}>
+              <div className="border-t-2 border-[var(--ink)] pt-7">
+                <div className="flex items-baseline gap-5">
+                  <span className="index-num text-2xl text-[var(--text-muted)]">{a.n}</span>
+                  <h3 className="text-2xl font-extrabold !leading-[1.1] tracking-[-0.02em] text-[var(--ink)] md:text-3xl">
+                    {a.t}
+                  </h3>
+                </div>
+                <p className="mt-4 max-w-lg text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-[15px]">
+                  {a.d}
                 </p>
-                <span className="row-hover-dim text-[12px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] md:ml-auto md:text-right">
-                  {c.proof} <span aria-hidden>→</span>
-                </span>
-              </Link>
+                <ul className="mt-6 flex flex-wrap gap-2">
+                  {a.items.map((it) => (
+                    <li
+                      key={it}
+                      className="border border-[var(--border)] px-3 py-1.5 text-[12px] font-bold uppercase tracking-[0.06em] text-[var(--text-secondary)]"
+                    >
+                      {it}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </Fade>
           ))}
         </div>
-        <Fade delay={0.2}>
-          <p className="mt-8 max-w-2xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-            Working in another sector with a genuinely hard problem? The
-            approach travels — the problem matters more than the industry.{' '}
-            <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--blue-ink)]">
-              Tell us about it
-            </Link>
-          </p>
-        </Fade>
       </div>
     </section>
   )

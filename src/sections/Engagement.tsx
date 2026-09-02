@@ -4,27 +4,27 @@ import { Fade } from '@/components/anim'
 export const engagementModels = [
   {
     n: '01',
-    title: 'Project-based',
-    desc: 'A defined scope with a clear start, finish and deliverables — a new website, a redesign, a critical product flow. Outcomes agreed before work begins.',
-    best: 'Best for: new websites, redesigns, defined product work.',
+    title: 'Project',
+    desc: 'A defined scope with a clear start, finish and deliverables — a new brand, a website, a product redesign. Outcomes and timeline agreed in writing before work begins.',
+    best: 'Best for: defined projects with a clear finish line.',
   },
   {
     n: '02',
-    title: 'Design sprint',
-    desc: 'A short, intensive burst to crack one hard problem — an audit, a failing flow, a prototype to put in front of users or investors.',
-    best: 'Best for: audits, validation, unblocking a stuck decision.',
+    title: 'Partnership',
+    desc: 'Ongoing senior design support — brand, product and digital handled as one continuous relationship rather than a series of briefs.',
+    best: 'Best for: companies that need a senior design function without building one.',
   },
   {
     n: '03',
-    title: 'Embedded designer',
-    desc: 'Ongoing senior design capacity inside your team — UX, UI and front-end covered, without the cost and risk of a full-time hire.',
-    best: 'Best for: growing product teams without an in-house designer.',
+    title: 'Embedded',
+    desc: 'Working inside your existing team — alongside your engineers, product managers and stakeholders, at your cadence, in your tools.',
+    best: 'Best for: product teams that need senior design capacity in the room.',
   },
   {
     n: '04',
-    title: 'Advisory',
-    desc: 'Senior design judgment on call — reviews of your product, your designs or your design hires. Honest, specific, actionable.',
-    best: 'Best for: teams with designers who want a senior second pair of eyes.',
+    title: 'Design + Build',
+    desc: 'Design carried through to frontend implementation — the same hand designs it and builds it, so the shipped result matches the design exactly.',
+    best: 'Best for: clients who need design and frontend implementation from one accountable source.',
   },
 ]
 
@@ -41,8 +41,8 @@ export default function Engagement() {
             Ways to work together.
           </h2>
           <p className="mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
-            Every engagement is scoped around your project. Timeline,
-            deliverables and commercials are agreed in writing before work begins.
+            Four models, matched to how your team works. Scope, timeline and
+            commercials are agreed in writing before anything starts.
           </p>
         </Fade>
 

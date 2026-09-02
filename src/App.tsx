@@ -5,6 +5,7 @@ import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ApproachPage from '@/pages/ApproachPage'
+import StudioPage from '@/pages/StudioPage'
 import InsightsPage from '@/pages/InsightsPage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
@@ -24,39 +25,44 @@ interface RouteMeta {
 
 const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Priyankar P — UX & Product Design Studio',
+    title: 'Priyankar P — Independent Design & Digital Studio',
     description:
-      'A senior-led UX & product design studio solving complex digital product problems — UX research, product strategy, product design, design systems and digital experiences.',
+      'Designing brands, products and digital experiences. A multidisciplinary design studio helping ambitious companies turn complex ideas into clear, useful and scalable experiences.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',
     description:
-      'Case studies from a senior-led UX & product design studio — products and experiences where complexity gets in the way, documented from problem to shipped result.',
+      'Work across brand, digital and product — case studies documented honestly, from problem to shipped result.',
   },
   '/services': {
-    title: 'Services — UX Research, Product Design, Design Systems — Priyankar P',
+    title: 'Services — Brand, Digital, Product, AI, Creative — Priyankar P',
     description:
-      'Design expertise for difficult digital problems: UX research, UX strategy, product design, UX/UI design, design systems and website & digital experience design.',
+      'Five disciplines, one accountable hand: brand, digital, product, AI and creative — from strategy to implementation.',
   },
   '/approach': {
     title: 'Approach — Priyankar P',
     description:
-      'We don’t start with screens. Discover, define, explore, design, validate, deliver — a senior-led process that takes products from uncertainty to clarity.',
+      'Understand, define, explore, design, validate, deliver, evolve — a senior-led method that takes work from uncertainty to clarity.',
+  },
+  '/studio': {
+    title: 'Studio — Priyankar P',
+    description:
+      'A small, independent design and digital studio for ambitious teams and complex problems — senior-led across brand, digital, product, AI and creative.',
   },
   '/insights': {
     title: 'Insights — Priyankar P',
     description:
-      'Short, opinionated notes on product UX, complex SaaS, AI interfaces, design systems and website UX — from real engagements, not content marketing.',
+      'Short, opinionated notes on AI products, enterprise UX, design systems and UX strategy — from real practice, not content marketing.',
   },
   '/faq': {
     title: 'FAQ — Priyankar P',
     description:
-      'Honest answers about working with a senior-led UX & product design studio — services, process, timelines and commercials.',
+      'Honest answers about working with an independent design studio — services, process, timelines and commercials.',
   },
   '/contact': {
     title: 'Start a Project — Priyankar P',
     description:
-      'Tell us what you’re trying to solve — what you’re building, what’s not working, or where your users are struggling.',
+      'Have a design problem? Tell us what you’re building, what needs to change, and where you need help.',
   },
   '/privacy': {
     title: 'Privacy Policy — Priyankar P',
@@ -133,7 +139,8 @@ export default function App() {
         <Route path="/approach" element={<ApproachPage />} />
         {/* legacy URLs — preserved as permanent redirects */}
         <Route path="/process" element={<Navigate to="/approach" replace />} />
-        <Route path="/about" element={<Navigate to="/" replace />} />
+        <Route path="/about" element={<Navigate to="/studio" replace />} />
+        <Route path="/studio" element={<StudioPage />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />

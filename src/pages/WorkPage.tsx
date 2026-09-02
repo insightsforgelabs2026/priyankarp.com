@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
@@ -6,14 +6,21 @@ import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
 import { projects } from '@/data/projects'
 
+const FILTERS = ['All', 'Brand', 'Digital', 'Product', 'AI', 'Creative'] as const
+type Filter = (typeof FILTERS)[number]
+
 /**
- * Work — a professional case-study index.
+ * Work — a professional case-study index with simple category filtering.
  * Large editorial presentations, one project at a time. No thumbnail grid.
  */
 export default function WorkPage() {
+  const [filter, setFilter] = useState<Filter>('All')
+
   useEffect(() => {
     initLenis()
   }, [])
+
+  const visible = projects.filter((p) => filter === 'All' || p.cats.includes(filter))
 
   return (
     <Layout>
@@ -21,14 +28,35 @@ export default function WorkPage() {
         eyebrow="Selected work"
         title={
           <>
-            We work on products and experiences where{' '}
-            <span className="accent-text">complexity gets in the way.</span>
+            Work across brand, digital and product —{' '}
+            <span className="accent-text">documented honestly.</span>
           </>
         }
-        lede="Two engagements, documented honestly — the problem, the decisions, the trade-offs and what shipped."
-      />
+        lede="Real engagements, from problem to shipped result — the decisions, the trade-offs and what went out the door."
+      >
+        {/* filter — simple, per the brief */}
+        <div className="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter work by category">
+          {FILTERS.map((f) => {
+            const active = filter === f
+            return (
+              <button
+                key={f}
+                onClick={() => setFilter(f)}
+                aria-pressed={active}
+                className={`border px-4 py-2 text-[12px] font-bold uppercase tracking-[0.08em] transition-colors ${
+                  active
+                    ? 'border-[var(--blue)] bg-[var(--blue)] text-white'
+                    : 'border-[var(--border-strong)] text-[var(--ink)] hover:border-[var(--blue)] hover:text-[var(--blue)]'
+                }`}
+              >
+                {f}
+              </button>
+            )
+          })}
+        </div>
+      </PageHero>
 
-      {projects.map((p, i) => (
+      {visible.map((p, i) => (
         <section
           key={p.slug}
           className={`px-5 py-20 md:px-12 md:py-32 ${i % 2 === 1 ? 'bg-[var(--bg-secondary)]' : 'bg-white'}`}
@@ -61,7 +89,6 @@ export default function WorkPage() {
             </Fade>
 
             <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-12">
-              {/* large visual */}
               <Fade className="lg:col-span-8">
                 <Link
                   to={`/work/${p.slug}`}
@@ -79,16 +106,25 @@ export default function WorkPage() {
                 </Link>
               </Fade>
 
-              {/* context + capabilities */}
               <Fade delay={0.1} className="lg:col-span-4">
                 <div className="flex h-full flex-col">
                   <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-                    {p.tagline}. {p.scope.includes('Product UX') ? 'Brand, site and product experience designed end to end.' : 'Brand, architecture and digital experience designed end to end.'}
+                    {p.tagline}. Brand, architecture and experience designed end to end.
                   </p>
                   <div className="mt-8 border-t border-[var(--line)] pt-6">
                     <p className="eyebrow text-[var(--paper-faint)]">Capabilities</p>
                     <p className="mt-4 text-[12px] font-bold uppercase tracking-[0.1em] !leading-loose text-[var(--paper-dim)]">
                       {p.scope.join('  ·  ')}
+                    </p>
+                  </div>
+                  <div className="mt-6">
+                    <p className="eyebrow text-[var(--paper-faint)]">Categories</p>
+                    <p className="mt-3 flex flex-wrap gap-2">
+                      {p.cats.map((c) => (
+                        <span key={c} className="border border-[var(--border)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.06em] text-[var(--text-secondary)]">
+                          {c}
+                        </span>
+                      ))}
                     </p>
                   </div>
                   <div className="mt-auto pt-8">
@@ -103,13 +139,27 @@ export default function WorkPage() {
         </section>
       ))}
 
+      {visible.length === 0 && (
+        <section className="bg-white px-5 py-20 md:px-12 md:py-28">
+          <div className="mx-auto max-w-[1400px]">
+            <p className="max-w-xl text-lg font-medium !leading-relaxed text-[var(--text-secondary)]">
+              No published case studies in this category yet. New work is added
+              as engagements complete — or yours could be the first.
+            </p>
+            <Link to="/contact" className="btn-ghost mt-8">
+              Start a project <span aria-hidden>→</span>
+            </Link>
+          </div>
+        </section>
+      )}
+
       {/* your project */}
       <section className="border-t-2 border-[var(--ink)] bg-white px-5 py-20 md:px-12 md:py-32">
         <Fade className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <div>
             <p className="rail-label text-[var(--text-muted)]">Next</p>
             <h2 className="display-sec mt-8 max-w-2xl !normal-case text-[var(--ink)]">
-              Your project could be the third case study.
+              Your project could be the next case study.
             </h2>
             <p className="mt-4 max-w-md text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
               Tell us what you’re building and the problem it solves.

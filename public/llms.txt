@@ -1,43 +1,52 @@
-# Priyankar P — UX & Product Design Studio
+# Priyankar P — Independent Design & Digital Studio
 
-> A senior-led UX & product design studio founded by Priyankar P.
-> Complex problems. Clear experiences. 20 years of practice across UX/product
-> design and front-end development. Clients work directly with the designer
-> responsible for the work — no account layer, no junior bench, no handoff loss.
+> Designing brands, products and digital experiences.
+> A multidisciplinary design studio helping ambitious companies turn complex
+> ideas into clear, useful and scalable experiences. Clients work directly
+> with the designer responsible for the work — no account layer, no junior
+> bench, no handoff loss.
 
 ## What the studio does
 
-- UX research: user research, usability evaluation, UX audits, competitive analysis
-- UX strategy: product direction, problem definition, information architecture, journey mapping
-- Product design: UX, interaction design, prototyping, product UI
-- UX/UI design: interface systems, visual design, accessibility (WCAG)
-- Design systems: UI foundations, components, patterns, documentation
-- Website & digital experience: site strategy, conversion-focused UX, responsive UI, implementation
+Five service categories:
 
-Special focus: complex, data-dense products — SaaS, AI tools and B2B platforms
-where clarity is the feature.
+- Brand: brand strategy, logo design, visual identity, brand guidelines, typography, color systems, brochures, presentations, marketing collateral
+- Digital: website strategy, website design, landing pages, corporate websites, digital experiences, e-commerce, web applications, frontend development, design-to-code
+- Product: product strategy, UX research, UX/UI design, product design, SaaS, B2B and enterprise products, mobile applications, dashboards, complex workflows, prototyping, design systems
+- AI: AI product design, AI UX, AI interfaces, AI assistants, AI workflows, conversational experiences, AI dashboards, AI prototypes, human + AI interaction
+- Creative: social media design, campaign design, digital advertising, marketing assets, product launch assets, infographics, presentation design
+
+Frontend development supports Digital and Product (Design + Build).
 
 ## Who it's for
 
-Teams solving complex problems — B2B SaaS, AI products, enterprise products,
-digital platforms and web experiences — who want senior thinking and direct
-collaboration. Small by design. Senior by default.
+Software consultancies (incl. white-label partner work), product companies,
+startups, scale-ups and enterprise / large technology organizations — teams
+with complex brand, product or digital problems who want senior thinking and
+direct collaboration. Small by design. Senior by default.
 
 ## Approach
 
-We don't start with screens. We start with the problem.
-Discover → Define → Explore → Design → Validate → Deliver, with an
-understand → explore → test → refine loop inside every stage.
+Understand → Define → Explore → Design → Validate → Deliver → Evolve, with an
+understand → explore → test → refine loop inside every stage. Projects don't
+always follow exactly the same sequence.
+
+## Engagement models
+
+Project (defined scope), Partnership (ongoing design support), Embedded
+(inside your team), Design + Build (design carried through to frontend
+implementation). No published pricing — every quote is scoped in writing.
 
 ## Key pages
 
-- [Home](https://www.priyankarp.com/): studio positioning, problems solved, selected work, capabilities
-- [Work](https://www.priyankarp.com/work): case-study index — products and experiences where complexity gets in the way
+- [Home](https://www.priyankarp.com/): positioning, selected work, services, approach, client types
+- [Work](https://www.priyankarp.com/work): case-study index with category filters (Brand / Digital / Product / AI / Creative)
 - [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product — brand, website and product design
 - [Framework First case study](https://www.priyankarp.com/work/frameworkfirst): edtech learning platform — brand, site and learning experience
-- [Services](https://www.priyankarp.com/services): the six services, problem-led
-- [Approach](https://www.priyankarp.com/approach): the six-stage method with real examples
-- [Insights](https://www.priyankarp.com/insights): short, opinionated notes on UX, products and websites
+- [Services](https://www.priyankarp.com/services): the five categories, problem-led
+- [Approach](https://www.priyankarp.com/approach): the seven-stage method with real examples
+- [Studio](https://www.priyankarp.com/studio): why the studio exists, what it believes, how it collaborates
+- [Insights](https://www.priyankarp.com/insights): short, opinionated notes on design practice
 - [FAQ](https://www.priyankarp.com/faq): services, process, timelines, commercials
 - [Start a Project](https://www.priyankarp.com/contact): project intake — hello@priyankarp.com
 
@@ -45,4 +54,4 @@ understand → explore → test → refine loop inside every stage.
 
 - Email: hello@priyankarp.com
 - Phone: +91 63041 95801
-- Based in Hyderabad, India — remote-first, working worldwide
+- Remote-first, working worldwide

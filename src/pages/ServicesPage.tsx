@@ -6,10 +6,12 @@ import PageHero from '@/sections/PageHero'
 import Engagement from '@/sections/Engagement'
 import { Fade } from '@/components/anim'
 import { services } from '@/data/services'
+import { projects } from '@/data/projects'
 
 /**
- * Services — problem-led. Every service answers a stated client problem
- * and ends with a direct path to discuss it.
+ * Services — the brief's five categories. Each explains what it is, the
+ * problems it solves, what the studio delivers, typical engagement and
+ * relevant capabilities. The complexity→clarity chain is the visual system.
  */
 export default function ServicesPage() {
   useEffect(() => {
@@ -22,11 +24,11 @@ export default function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Design expertise for{' '}
-            <span className="accent-text">difficult digital problems.</span>
+            Brand, digital, product, AI and creative —{' '}
+            <span className="accent-text">from strategy to implementation.</span>
           </>
         }
-        lede="UX research, strategy, product design, design systems and digital experiences — every engagement senior-led, from first workshop to shipped result."
+        lede="Five disciplines, one accountable hand. Every engagement senior-led, from the first workshop to the shipped result."
       >
         <div className="mt-10">
           <Link to="/contact" className="btn-pill">
@@ -35,58 +37,79 @@ export default function ServicesPage() {
         </div>
       </PageHero>
 
-      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="Service list">
+      <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-label="Service categories">
         <div className="mx-auto max-w-[1400px]">
-          {services.map((s, i) => (
+          {services.map((s) => (
             <Fade key={s.n}>
               <article
-                className={`grid grid-cols-1 gap-10 py-14 md:grid-cols-12 md:py-16 ${
-                  i > 0 ? 'border-t-2 border-[var(--ink)]' : 'border-t-2 border-[var(--ink)]'
-                }`}
+                className="border-t-2 border-[var(--ink)] py-14 md:py-16"
                 aria-labelledby={`service-${s.n}`}
               >
-                {/* the problem */}
-                <div className="md:col-span-4">
-                  <span className="sec-index text-6xl md:text-7xl" aria-hidden>{s.n}</span>
-                  <h2
-                    id={`service-${s.n}`}
-                    className="mt-6 text-3xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-5xl"
-                  >
-                    {s.title}
-                  </h2>
-                  <p className="mt-5 border-l-2 border-[var(--blue)] pl-4 text-base font-medium !leading-relaxed text-[var(--ink)]">
-                    “{s.problem}”
-                  </p>
-                </div>
-
-                {/* the answer */}
-                <div className="md:col-span-8">
-                  <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
-                    <div>
-                      <p className="eyebrow text-[var(--paper-faint)]">What we do</p>
-                      <p className="mt-4 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
-                        {s.what}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="eyebrow text-[var(--paper-faint)]">Typical deliverables</p>
-                      <ul className="mt-4 space-y-2">
-                        {s.deliverables.map((d) => (
-                          <li key={d} className="flex items-center gap-2.5 text-sm font-medium text-[var(--ink)]">
-                            <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--blue)]" />
-                            {d}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                  <div className="mt-8 border-t border-[var(--line)] pt-6">
-                    <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-                      <span className="font-bold text-[var(--ink)]">What you get:</span> {s.outcome}
+                <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
+                  {/* identity */}
+                  <div className="md:col-span-4">
+                    <span className="sec-index text-6xl md:text-7xl" aria-hidden>{s.n}</span>
+                    <h2
+                      id={`service-${s.n}`}
+                      className="mt-6 text-3xl font-extrabold !leading-[1.08] tracking-[-0.02em] text-[var(--ink)] md:text-5xl"
+                    >
+                      {s.title}
+                    </h2>
+                    <p className="mt-4 text-base font-bold !leading-snug text-[var(--ink)] md:text-lg">
+                      {s.tagline}
                     </p>
-                    <Link to="/contact" className="link-tertiary mt-5">
-                      Discuss this problem <span aria-hidden>→</span>
-                    </Link>
+                    <p className="mt-5 border-l-2 border-[var(--blue)] pl-4 text-base font-medium !leading-relaxed text-[var(--ink)]">
+                      “{s.problem}”
+                    </p>
+                    {/* the chain — this category's visual language, in type */}
+                    <p className="mt-6 text-[12px] font-bold uppercase tracking-[0.12em] !leading-loose text-[var(--text-muted)]" aria-label={`${s.title} process: ${s.chain.join(', then ')}`}>
+                      {s.chain.join(' → ')}
+                    </p>
+                  </div>
+
+                  {/* the answer */}
+                  <div className="md:col-span-8">
+                    <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+                      <div>
+                        <p className="eyebrow text-[var(--paper-faint)]">What we do</p>
+                        <p className="mt-4 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-[15px]">
+                          {s.what}
+                        </p>
+                        <p className="eyebrow mt-8 text-[var(--paper-faint)]">Typical engagement</p>
+                        <p className="mt-3 text-sm font-medium !leading-relaxed text-[var(--ink)]">
+                          {s.engagement}
+                        </p>
+                      </div>
+                      <div>
+                        <p className="eyebrow text-[var(--paper-faint)]">What the studio delivers</p>
+                        <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                          {s.deliverables.map((d) => (
+                            <li key={d} className="flex items-center gap-2.5 text-[13px] font-medium text-[var(--ink)]">
+                              <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[var(--blue)]" />
+                              {d}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                    <div className="mt-8 border-t border-[var(--line)] pt-6">
+                      <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+                        <span className="font-bold text-[var(--ink)]">What you get:</span> {s.outcome}
+                      </p>
+                      <div className="mt-5 flex flex-wrap items-center gap-6">
+                        <Link to="/contact" className="link-tertiary">
+                          Discuss this problem <span aria-hidden>→</span>
+                        </Link>
+                        {projects.some((p) => p.cats.includes(s.title as never)) && (
+                          <Link
+                            to={`/work/${projects.find((p) => p.cats.includes(s.title as never))!.slug}`}
+                            className="u-link text-sm font-bold text-[var(--text-secondary)]"
+                          >
+                            Related work <span aria-hidden className="text-[var(--blue)]">→</span>
+                          </Link>
+                        )}
+                      </div>
+                    </div>
                   </div>
                 </div>
               </article>

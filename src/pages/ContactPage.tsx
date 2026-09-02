@@ -6,11 +6,11 @@ import { Fade } from '@/components/anim'
 import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINTS, mailto } from '@/lib/site'
 
 const projectTypes = [
-  'New product',
-  'Product redesign',
-  'UX audit',
-  'Website',
-  'Design system',
+  'Brand',
+  'Website / Digital',
+  'Product',
+  'AI',
+  'Creative / Campaign',
   'Other',
 ]
 
@@ -25,24 +25,28 @@ interface FormState {
   name: string
   email: string
   company: string
+  website: string
   projectType: string
   building: string
   problem: string
   helpWith: string
   timeline: string
   budget: string
+  info: string
 }
 
 const initial: FormState = {
   name: '',
   email: '',
   company: '',
+  website: '',
   projectType: '',
   building: '',
   problem: '',
   helpWith: '',
   timeline: '',
   budget: '',
+  info: '',
 }
 
 const inputCls =
@@ -83,6 +87,7 @@ export default function ContactPage() {
       `Name: ${form.name}`,
       `Email: ${form.email}`,
       form.company && `Company: ${form.company}`,
+      form.website && `Website: ${form.website}`,
       form.projectType && `Project type: ${form.projectType}`,
       '',
       `What are you building?\n${form.building}`,
@@ -91,6 +96,7 @@ export default function ContactPage() {
       form.helpWith && `What do you need help with?\n${form.helpWith}`,
       form.timeline && `Timeline: ${form.timeline}`,
       form.budget && `Budget range: ${form.budget}`,
+      form.info && `Additional information:\n${form.info}`,
     ]
       .filter((l) => l !== '' && l != null)
       .join('\n')
@@ -112,12 +118,14 @@ export default function ContactPage() {
           name: form.name,
           email: form.email,
           company: form.company,
+          website: form.website,
           projectType: form.projectType,
           building: form.building,
           problem: form.problem,
           helpWith: form.helpWith,
           timeline: form.timeline,
           budget: form.budget,
+          info: form.info,
           _subject: `Project enquiry — ${form.name}`,
           _template: 'box',
           _captcha: 'false',
@@ -160,11 +168,11 @@ export default function ContactPage() {
             <Fade className="lg:col-span-5">
               <p className="rail-label">Start a project</p>
               <h1 className="display-page mt-10">
-                Tell us what you’re <span className="accent-text">trying to solve.</span>
+                Have a <span className="accent-text">design problem?</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
-                What you’re building, what’s not working, or where your users
-                are struggling. The more honest the brief, the more useful the
+                Tell us what you’re building, what needs to change, and where you
+                need help. The more honest the brief, the more useful the
                 reply — you’ll hear back personally, usually within a couple of
                 working days.
               </p>
@@ -257,6 +265,19 @@ export default function ContactPage() {
                       className={inputCls}
                       value={form.company}
                       onChange={(e) => set('company', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="f-website" className={labelCls}>Website{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
+                    <input
+                      id="f-website"
+                      type="url"
+                      autoComplete="url"
+                      placeholder="https://"
+                      className={inputCls}
+                      value={form.website}
+                      onChange={(e) => set('website', e.target.value)}
                     />
                   </div>
                   <div>
@@ -366,6 +387,18 @@ export default function ContactPage() {
                       placeholder="Optional — a range helps shape the right scope"
                       value={form.budget}
                       onChange={(e) => set('budget', e.target.value)}
+                    />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label htmlFor="f-info" className={labelCls}>Additional information{' '}
+                      <span className="text-xs font-medium text-[var(--paper-faint)]">(optional)</span></label>
+                    <textarea
+                      id="f-info"
+                      rows={3}
+                      className={inputCls}
+                      placeholder="Anything else that would help — links, constraints, deadlines."
+                      value={form.info}
+                      onChange={(e) => set('info', e.target.value)}
                     />
                   </div>
                 </div>
