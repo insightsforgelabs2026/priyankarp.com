@@ -82,21 +82,17 @@ export default function Hero({ started = true }: { started?: boolean }) {
             </p>
             <h1 className="mt-8 text-[2.9rem] font-extrabold !leading-[1.04] tracking-[-0.03em] text-[var(--ink)] sm:text-7xl lg:text-[4.6rem] xl:text-[5.2rem]">
               <span className="hero-line mask-line">
-                <span>We solve complex</span>
-              </span>
-              <span className="hero-line mask-line">
-                <span>digital product</span>
+                <span>Complex products.</span>
               </span>
               <span className="hero-line mask-line">
                 <span>
-                  <span className="accent-text draw-line">problems.</span>
+                  <span className="accent-text draw-line">Clear experiences.</span>
                 </span>
               </span>
             </h1>
             <p className="hero-fade mt-9 max-w-xl text-base font-normal !leading-relaxed text-[var(--paper-dim)] opacity-0 md:text-lg">
-              We help ambitious teams simplify complex workflows, improve
-              usability and turn product challenges into clear, scalable
-              digital experiences.
+              Brand strategy, identity, website and product design for
+              ambitious teams building digital products.
             </p>
             <div className="hero-fade mt-10 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center sm:gap-4">
               <Link to="/contact" className="btn-pill justify-center">
