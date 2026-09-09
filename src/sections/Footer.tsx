@@ -63,6 +63,10 @@ export default function Footer() {
         <div className="relative mx-auto max-w-[1400px]">
           <Fade>
             <p className="rail-label text-[var(--text-muted)]">Let's Talk</p>
+            <p className="mt-4 inline-flex items-center gap-2.5 rounded-full border border-[var(--border-strong)] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--ink)]">
+              <span aria-hidden className="h-2 w-2 rounded-full bg-[var(--brand)]" />
+              Now booking new projects
+            </p>
             <h2 className="display-page mt-8 max-w-3xl text-[var(--ink)]">
               Have a <span className="accent-text">design problem?</span>
             </h2>

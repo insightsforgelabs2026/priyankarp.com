@@ -141,8 +141,8 @@ export default function ContactPage() {
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
                 Tell us what you're building, changing or trying to make
-                clearer. You'll hear back personally — a considered reply, not
-                a sales script, usually within a couple of working days.
+                clearer. You'll hear back personally — from Priyankar, not a
+                sales script — usually within a couple of working days.
               </p>
 
               <Fade delay={0.05} className="mt-10 max-w-md">
@@ -322,7 +322,13 @@ export default function ContactPage() {
                   />
                 </div>
 
-                <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <p className="mt-8 border-t border-[var(--line)] pt-5 text-[12.5px] font-medium !leading-relaxed text-[var(--paper-dim)]">
+                  <span className="font-bold text-[var(--ink)]">What happens next:</span>{' '}
+                  a short personal reply within a couple of working days — then a
+                  30-minute call if it sounds like a fit. No deck, no pitch.
+                </p>
+
+                <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <button
                     type="submit"
                     disabled={sending}

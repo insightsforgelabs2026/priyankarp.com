@@ -45,7 +45,11 @@ export default function WhyUs() {
           ))}
         </div>
         <Fade delay={0.15}>
-          <Link to="/approach" className="u-link mt-10 inline-block text-base font-bold text-[var(--on-dark)]">
+          <p className="mt-12 max-w-xl border-l-2 border-[var(--lime)] pl-5 text-base font-medium !leading-relaxed text-[var(--on-dark)]">
+            Every engagement is led personally by Priyankar P — the person you
+            brief is the person who designs and ships the work.
+          </p>
+          <Link to="/approach" className="u-link mt-8 inline-block text-base font-bold text-[var(--on-dark)]">
             See how engagements run <span aria-hidden className="text-[var(--lime)]">→</span>
           </Link>
         </Fade>

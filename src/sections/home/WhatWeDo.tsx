@@ -48,7 +48,10 @@ export default function WhatWeDo() {
                 </h3>
               </div>
               <div className="mt-10">
-                <p className="max-w-md text-base font-medium !leading-relaxed text-[var(--text-secondary)]">
+                <p className="max-w-md text-base font-semibold !leading-relaxed text-[var(--ink)]">
+                  “{brand.problem}”
+                </p>
+                <p className="mt-3 max-w-md text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
                   {brand.tagline}
                 </p>
                 <p className="mt-6 text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
@@ -75,7 +78,10 @@ export default function WhatWeDo() {
                     {digital.title}
                   </h3>
                 </div>
-                <p className="mt-4 text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
+                <p className="mt-4 text-sm font-semibold !leading-relaxed text-[var(--ink)]">
+                  “{digital.problem}”
+                </p>
+                <p className="mt-2 text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
                   {digital.tagline}
                 </p>
               </div>
@@ -96,7 +102,10 @@ export default function WhatWeDo() {
                 </h3>
               </div>
               <div className="mt-10 border-t border-[var(--border)] pt-6">
-                <p className="text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
+                <p className="text-sm font-semibold !leading-relaxed text-[var(--ink)]">
+                  “{product.problem}”
+                </p>
+                <p className="mt-2 text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
                   {product.tagline}
                 </p>
                 <p className="mt-5 text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
@@ -122,9 +131,14 @@ export default function WhatWeDo() {
                   {ai.tagline}
                 </span>
               </div>
-              <p className="mt-10 max-w-xl text-[12px] font-bold uppercase tracking-[0.12em] !leading-loose text-[var(--on-dark-dim)]">
-                {ai.chain.join(' → ')}
-              </p>
+              <div className="mt-10 max-w-xl">
+                <p className="text-base font-medium !leading-relaxed text-[var(--on-dark)]">
+                  “{ai.problem}”
+                </p>
+                <p className="mt-4 text-[12px] font-bold uppercase tracking-[0.12em] !leading-loose text-[var(--on-dark-dim)]">
+                  {ai.chain.join(' → ')}
+                </p>
+              </div>
             </Link>
           </Fade>
 
@@ -141,8 +155,11 @@ export default function WhatWeDo() {
                   {creative.title}
                 </h3>
               </div>
-              <p className="max-w-sm text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
-                {creative.tagline}
+              <p className="max-w-sm text-sm font-semibold !leading-relaxed text-[var(--ink)]">
+                “{creative.problem}”
+                <span className="mt-2 block text-sm font-medium text-[var(--text-secondary)]">
+                  {creative.tagline}
+                </span>
               </p>
               <p className="flex flex-wrap gap-2">
                 {creative.chain.map((c, i) => (
