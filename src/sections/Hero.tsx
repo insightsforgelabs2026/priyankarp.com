@@ -75,6 +75,19 @@ export default function Hero({ started = true }: { started?: boolean }) {
                 View Work <span aria-hidden>→</span>
               </Link>
             </div>
+            {/* proof on the first screen — recent shipped work, one line */}
+            <p className="hero-fade mt-8 max-w-lg border-t border-[var(--border)] pt-5 text-[13px] font-medium !leading-relaxed text-[var(--text-muted)] opacity-0">
+              Recently shipped —{' '}
+              <Link to="/work/dawnpulse" className="font-semibold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)] hover:decoration-[var(--brand)]">
+                DawnPulse
+              </Link>
+              , plain-English marketing analytics ·{' '}
+              <Link to="/work/framework-first" className="font-semibold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)] hover:decoration-[var(--brand)]">
+                Framework First
+              </Link>
+              , a four-stage learning system.{' '}
+              <span className="text-[var(--text-secondary)]">Design and frontend, one accountable hand.</span>
+            </p>
           </div>
 
           {/* signature visual — Complexity → Structure → Clarity */}

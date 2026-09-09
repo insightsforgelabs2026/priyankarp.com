@@ -160,6 +160,23 @@ export default function ContactPage() {
                   </a>
                 </div>
                 <div className="border-t border-[var(--line)] pt-6">
+                  <p className="eyebrow text-[var(--paper-faint)]">Recent work</p>
+                  <ul className="mt-3 space-y-3 text-sm font-normal !leading-relaxed">
+                    <li>
+                      <Link to="/work/dawnpulse" className="font-bold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)]">
+                        DawnPulse
+                      </Link>{' '}
+                      <span className="text-[var(--paper-dim)]">— from dashboard fatigue to a 60-second daily briefing.</span>
+                    </li>
+                    <li>
+                      <Link to="/work/framework-first" className="font-bold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)]">
+                        Framework First
+                      </Link>{' '}
+                      <span className="text-[var(--paper-dim)]">— 30 courses restructured into a four-stage learning system.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div className="border-t border-[var(--line)] pt-6">
                   <p className="eyebrow text-[var(--paper-faint)]">Prefer to look first?</p>
                   <p className="mt-2 text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
                     The{' '}
