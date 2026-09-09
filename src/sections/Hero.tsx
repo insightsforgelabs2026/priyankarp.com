@@ -109,8 +109,8 @@ export default function Hero({ started = true }: { started?: boolean }) {
   }, [started])
 
   return (
-    <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)]">
-      <div className="mx-auto max-w-[1400px] px-5 pb-16 pt-16 md:px-12 md:pb-20 md:pt-24">
+    <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)] px-5 md:px-12">
+      <div className="mx-auto max-w-[1400px] pb-16 pt-16 md:pb-20 md:pt-24">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           {/* statement */}
           <div className="lg:col-span-7">

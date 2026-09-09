@@ -26,8 +26,8 @@ export default function Header() {
     }`
 
   return (
-    <header className="site-header" data-scrolled={scrolled}>
-      <div className="flex items-center justify-between px-5 py-3 md:px-7">
+    <header className="site-header px-5 md:px-12" data-scrolled={scrolled}>
+      <div className="mx-auto flex w-full max-w-[1400px] items-center justify-between py-3">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-9 w-auto md:h-11" />
           <span className="hidden text-[15px] font-bold uppercase tracking-[0.14em] text-[var(--ink)] sm:block" style={{ fontFamily: "'Sora', sans-serif" }}>
@@ -57,7 +57,7 @@ export default function Header() {
         </div>
       </div>
       {open && (
-        <nav id="mobile-nav" className="border-t border-[var(--line)] bg-white px-5 py-4 lg:hidden" aria-label="Mobile">
+        <nav id="mobile-nav" className="border-t border-[var(--line)] bg-white py-4 lg:hidden" aria-label="Mobile">
           <ul className="space-y-1">
             {links.map((l) => (
               <li key={l.to}>
