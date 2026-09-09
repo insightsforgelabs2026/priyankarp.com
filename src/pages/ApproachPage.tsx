@@ -196,8 +196,8 @@ export default function ApproachPage() {
             <h2 id="expect-heading" className="display-sec mt-10">
               No black box. No surprises.
             </h2>
-            <Link to="/contact" className="btn-pill mt-9">
-              Let's Talk <span aria-hidden>→</span>
+            <Link to="/contact" className="u-link mt-9 inline-block text-sm font-semibold text-[var(--brand)]">
+              Start a conversation →
             </Link>
           </Fade>
           <Fade delay={0.1}>

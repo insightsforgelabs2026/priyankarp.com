@@ -6,8 +6,10 @@ import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ServicePage from '@/pages/ServicePage'
 import { services } from '@/data/services'
+import { notes } from '@/data/notes'
 import ApproachPage from '@/pages/ApproachPage'
 import InsightsPage from '@/pages/InsightsPage'
+import NotePage from '@/pages/NotePage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
@@ -96,6 +98,15 @@ function routeMeta(pathname: string): RouteMeta {
       }
     }
   }
+  if (pathname.startsWith('/insights/')) {
+    const n = notes.find((x) => x.slug === pathname.split('/')[2])
+    if (n) {
+      return {
+        title: `${n.title} — Insights — Priyankar P`,
+        description: n.body.split('. ')[0] + '.',
+      }
+    }
+  }
   return { title: "Page not found — Priyankar P", description: fallback.description }
 }
 
@@ -156,6 +167,7 @@ export default function App() {
         <Route path="/about" element={<Navigate to="/" replace />} />
         <Route path="/studio" element={<Navigate to="/" replace />} />
         <Route path="/insights" element={<InsightsPage />} />
+        <Route path="/insights/:slug" element={<NotePage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />

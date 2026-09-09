@@ -16,7 +16,7 @@ export type StorySection =
   | { kind: 'text'; n: string; label: string; title: string; body: string[] }
   | { kind: 'points'; n: string; label: string; title: string; intro?: string; items: { title: string; desc: string }[]; dark?: boolean }
   | { kind: 'decisions'; n: string; label: string; title: string; intro: string }
-  | { kind: 'image'; n: string; label: string; shot: number; alt: string; caption: string }
+  | { kind: 'image'; n: string; label: string; shot: number; alt: string; caption: string; notes?: { label: string; text: string }[] }
   | { kind: 'outcomes'; n: string; label: string }
   | { kind: 'next'; n: string; label: string; title: string; body: string }
 
@@ -160,7 +160,11 @@ export const projects: Project[] = [
         ],
       },
       { kind: 'decisions', n: '08', label: 'Key design decisions', title: 'Three decisions carry the product', intro: 'Problem → decision → reasoning → design response. These are the calls the experience stands on.' },
-      { kind: 'image', n: '09', label: 'Final experience', shot: 1, alt: 'DawnPulse — the morning briefing experience', caption: 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.' },
+      { kind: 'image', n: '09', label: 'Final experience', shot: 1, alt: 'DawnPulse — the morning briefing experience', caption: 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.',
+        notes: [
+          { label: 'What we changed', text: 'Replaced the configurable dashboard with a single written briefing — no filters, no chart-junk, nothing to set up before value arrives.' },
+          { label: 'Why', text: 'Operators trust prose they can finish in sixty seconds more than charts they have to interpret. The design optimizes for being read, not explored.' },
+        ] },
       {
         kind: 'text', n: '10', label: 'Validation', title: 'Tested with the people who would use it',
         body: [
@@ -307,7 +311,11 @@ export const projects: Project[] = [
         ],
       },
       { kind: 'decisions', n: '11', label: 'Key design decisions', title: 'Three decisions carry the experience', intro: 'Problem → decision → reasoning → design response. These are the calls the experience stands on.' },
-      { kind: 'image', n: '12', label: 'Final experience', shot: 1, alt: 'Framework First — the four-stage learning experience', caption: 'The system is the design: Diagnose → Automate → Manage → Deliver, visible in every page of the experience.' },
+      { kind: 'image', n: '12', label: 'Final experience', shot: 1, alt: 'Framework First — the four-stage learning experience', caption: 'The system is the design: Diagnose → Automate → Manage → Deliver, visible in every page of the experience.',
+        notes: [
+          { label: 'What we changed', text: 'Turned a loose curriculum into a visible four-stage system — stage navigation, progress and templates share one structure on every page.' },
+          { label: 'Why', text: 'Learners drop off when they can’t see where they are. Making the method itself the interface keeps orientation free — attention stays on the content.' },
+        ] },
       { kind: 'image', n: '13', label: 'Responsive experience', shot: 2, alt: 'Framework First — course and curriculum detail', caption: 'Course cards, stage navigation and curriculum templates shipped as one component library — consistent from mobile to desktop.' },
       {
         kind: 'text', n: '14', label: 'Validation & refinement', title: 'Thirty seconds to the right stage',

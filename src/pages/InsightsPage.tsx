@@ -37,9 +37,18 @@ export default function InsightsPage() {
                 <h2 className="text-2xl font-extrabold !leading-[1.2] tracking-[-0.015em] text-[var(--ink)] md:col-span-4 md:text-3xl">
                   {n.title}
                 </h2>
-                <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:col-span-6 md:text-[15px]">
+                <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:col-span-5 md:text-[15px]">
                   {n.body}
                 </p>
+                <div className="md:col-span-1 md:justify-self-end md:self-center">
+                  <Link
+                    to={`/insights/${n.slug}`}
+                    className="u-link text-[13px] font-semibold text-[var(--brand)]"
+                    aria-label={`Read: ${n.title}`}
+                  >
+                    Read →
+                  </Link>
+                </div>
               </article>
             </Fade>
           ))}

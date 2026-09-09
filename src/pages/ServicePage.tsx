@@ -37,14 +37,19 @@ function BannerVisual({ service, theme }: { service: Service; theme: Theme }) {
   const dim = onDark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-muted)]'
   const accent = onDark ? 'text-[var(--lime)]' : 'text-[var(--brand)]'
 
-  // The chain IS the graphic: the discipline's process, step by step,
-  // resolving into its outcome — shown as a vertical rail in the banner.
-  return (
-    <div className={`rounded-2xl border ${line} p-6 md:p-8 ${onDark ? 'bg-white/5' : 'bg-white'}`} aria-hidden>
-      <p className={`text-[10px] font-bold uppercase tracking-[0.2em] ${dim}`}>
-        Complexity → Structure → Clarity
-      </p>
-      <ol className="mt-5">
+  // The chain IS the graphic — but each discipline shows it inside its own
+  // artifact: an identity tile, a browser, a device, an AI response, a collage.
+  const headers: Record<Service['slug'], string> = {
+    brand: 'Identity, built step by step',
+    digital: 'Shipped as a working site',
+    product: 'A product, end to end',
+    ai: 'An AI feature that explains itself',
+    creative: 'A system with room to play',
+  }
+
+  const chain = (
+    <>
+      <ol>
         {service.chain.map((step, i) => {
           const last = i === service.chain.length - 1
           return (
@@ -80,6 +85,79 @@ function BannerVisual({ service, theme }: { service: Service; theme: Theme }) {
           )
         })}
       </ol>
+    </>
+  )
+
+  const panel = `rounded-2xl border ${line} p-6 md:p-8 ${onDark ? 'bg-white/5' : 'bg-white'}`
+  const head = <p className={`mb-5 text-[10px] font-bold uppercase tracking-[0.2em] ${dim}`}>{headers[service.slug]}</p>
+
+  if (service.slug === 'brand') {
+    return (
+      <div className={panel} aria-hidden>
+        <div className="flex items-center gap-5">
+          <span className={`flex h-16 w-16 shrink-0 items-center justify-center border-2 text-2xl font-extrabold ${onDark ? 'border-[var(--lime)] text-[var(--lime)]' : 'border-[var(--brand)] text-[var(--brand)]'}`} style={{ fontFamily: "'Sora', sans-serif" }}>
+            Aa
+          </span>
+          {head}
+        </div>
+        {chain}
+      </div>
+    )
+  }
+
+  if (service.slug === 'digital') {
+    return (
+      <div className={`overflow-hidden rounded-2xl border ${line} ${onDark ? 'bg-white/5' : 'bg-white'}`} aria-hidden>
+        <div className={`flex items-center gap-2 border-b ${line} px-5 py-3`}>
+          <span className="h-2.5 w-2.5 rounded-full bg-[var(--border-strong)]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[var(--border-strong)]" />
+          <span className={`h-2.5 w-2.5 rounded-full ${onDark ? 'bg-[var(--lime)]' : 'bg-[var(--brand)]'}`} />
+          <span className={`ml-3 rounded-md border ${line} px-3 py-1 text-[10px] font-semibold ${dim}`}>
+            yourproduct.com
+          </span>
+        </div>
+        <div className="p-6 md:p-8">{head}{chain}</div>
+      </div>
+    )
+  }
+
+  if (service.slug === 'product') {
+    return (
+      <div className={`rounded-[28px] border-2 p-2 ${onDark ? 'border-[var(--on-dark-line)]' : 'border-[var(--ink)]'}`} aria-hidden>
+        <div className={`rounded-[22px] border ${line} p-6 md:p-8 ${onDark ? 'bg-white/5' : 'bg-white'}`}>
+          {head}
+          {chain}
+        </div>
+      </div>
+    )
+  }
+
+  if (service.slug === 'ai') {
+    return (
+      <div className={panel} aria-hidden>
+        {head}
+        {chain}
+        <div className={`mt-5 border-t ${line} pt-4`}>
+          <div className="flex items-center justify-between">
+            <span className={`text-[10px] font-bold uppercase tracking-[0.14em] ${dim}`}>Confidence</span>
+            <span className={`text-[10px] font-bold ${accent}`}>Stated, not hidden</span>
+          </div>
+          <div className={`mt-2 h-1.5 w-full rounded-full ${onDark ? 'bg-white/10' : 'bg-[var(--pale-cobalt)]'}`}>
+            <div className={`h-full w-3/4 rounded-full ${onDark ? 'bg-[var(--lime)]' : 'bg-[var(--brand)]'}`} />
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  // creative — a collage: offset backing card, slight rotation
+  return (
+    <div className="relative" aria-hidden>
+      <div className={`absolute inset-0 rotate-2 rounded-2xl border ${line} ${onDark ? 'bg-white/5' : 'bg-[var(--pale-cobalt)]'}`} />
+      <div className={`relative -rotate-1 ${panel}`}>
+        {head}
+        {chain}
+      </div>
     </div>
   )
 }

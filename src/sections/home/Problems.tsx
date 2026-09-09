@@ -57,11 +57,11 @@ export default function Problems() {
                 aria-label={`${p.t} — ${p.d}`}
               >
                 <div className="flex items-baseline gap-5 px-2 md:gap-10 md:px-4">
-                  <span className="index-num shrink-0 text-xl text-[var(--paper-faint)] group-hover:text-white md:text-2xl">
+                  <span className="index-num shrink-0 text-xl text-[var(--paper-faint)] group-hover:text-[var(--brand)] md:text-2xl">
                     {p.n}
                   </span>
                   <span className="flex-1">
-                    <span className="block text-2xl font-bold !leading-[1.2] tracking-[-0.01em] text-[var(--ink)] group-hover:text-white md:text-4xl">
+                    <span className="block text-2xl font-bold !leading-[1.2] tracking-[-0.01em] text-[var(--ink)] md:text-4xl">
                       {p.t}
                     </span>
                     <span className="grid grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-out md:grid-rows-[0fr] md:group-hover:grid-rows-[1fr]">
@@ -74,7 +74,7 @@ export default function Problems() {
                   </span>
                   <span
                     aria-hidden
-                    className="hidden shrink-0 text-2xl font-bold text-[var(--ink)] group-hover:text-white md:block"
+                    className="hidden shrink-0 text-2xl font-bold text-[var(--ink)] group-hover:text-[var(--brand)] md:block"
                   >
                     →
                   </span>

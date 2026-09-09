@@ -438,19 +438,18 @@
     font-variant-numeric: tabular-nums;
   }
 
-  /* Row hover — a flat cobalt field shift, not a transform */
+  /* Row hover — a quiet pale-cobalt wash; cobalt reserved for the accent */
   .row-hover {
     transition: background 0.18s ease, color 0.18s ease;
   }
   .row-hover:hover {
-    background: var(--brand);
-    color: #fff;
+    background: var(--pale-cobalt);
   }
   .row-hover:hover .row-hover-dim {
-    color: rgba(255, 255, 255, 0.75);
+    color: var(--text-secondary);
   }
   .row-hover:hover .row-hover-accent {
-    color: #fff;
+    color: var(--brand);
   }
 
   /* Subtle dot-grid texture — monochrome, no blue decoration */

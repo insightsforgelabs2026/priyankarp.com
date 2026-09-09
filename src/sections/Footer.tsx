@@ -58,8 +58,8 @@ export default function Footer() {
 
   return (
     <footer>
-      {/* CTA block — left-aligned oversized editorial statement */}
-      <div className="relative overflow-hidden border-t-2 border-[var(--ink)] bg-white px-5 py-16 md:px-12 md:py-24">
+      {/* CTA — its own quiet moment, separated from the navigation grid */}
+      <div className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-24 md:px-12 md:py-36">
         <div className="relative mx-auto max-w-[1400px]">
           <Fade>
             <p className="rail-label text-[var(--text-muted)]">Let's Talk</p>
@@ -95,9 +95,9 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Link grid — dark navy */}
-      <div className="bg-[var(--bg-inverse)] text-[var(--on-dark)]">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-5 md:px-12">
+      {/* Link grid — dark navy, deliberately separate from the CTA above */}
+      <div className="border-t border-[var(--on-dark-line)] bg-[var(--bg-inverse)] text-[var(--on-dark)]">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 px-5 py-20 sm:grid-cols-2 lg:grid-cols-5 md:px-12">
           <div>
             <span className="flex items-center gap-3.5">
               <img src="/logo-white.png" alt="" className="h-11 w-auto" />

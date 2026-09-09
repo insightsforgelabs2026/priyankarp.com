@@ -29,7 +29,7 @@ export default function InsightsTeaser() {
           {notes.slice(0, 3).map((n, i) => (
             <Fade key={n.title} delay={i * 0.06}>
               <Link
-                to={`/insights#note-${i}`}
+                to={`/insights/${notes[i].slug}`}
                 className="group flex h-full flex-col rounded-2xl border border-[var(--border)] bg-[var(--bg-primary)] p-7 transition-colors hover:border-[var(--brand)] md:p-8"
               >
                 <span className="accent-text text-[11px] font-bold uppercase tracking-[0.14em]">

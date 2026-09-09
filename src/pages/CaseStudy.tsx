@@ -231,6 +231,20 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
                   {s.caption}
                 </figcaption>
               </figure>
+              {s.notes && (
+                <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--line)] bg-[var(--line)] md:grid-cols-2">
+                  {s.notes.map((note) => (
+                    <div key={note.label} className="bg-white p-7 md:p-9">
+                      <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--brand)]">
+                        {note.label}
+                      </p>
+                      <p className="mt-3 text-[15px] font-normal !leading-relaxed text-[var(--paper-dim)]">
+                        {note.text}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
             </Fade>
           </div>
         </section>
@@ -238,22 +252,23 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
 
     case 'outcomes':
       return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
+        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--brand)] px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <SectionHead n={s.n} label={s.label} />
-              <h2 className="display-sec mt-10 max-w-3xl">
-                What the design <span className="accent-text">holds itself to.</span>
+              <p className="sec-index text-white/40" aria-hidden>{s.n}</p>
+              <p className="rail-label mt-4 text-white/70">{s.label}</p>
+              <h2 className="display-sec mt-10 max-w-3xl text-white">
+                What the design holds itself to.
               </h2>
             </Fade>
-            <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
+            <div className="mt-12 grid grid-cols-1 gap-px border border-white/25 bg-white/25 sm:grid-cols-3">
               {project.outcomes.map((o, i) => (
-                <Fade key={o.label} delay={i * 0.08} className="bg-white">
+                <Fade key={o.label} delay={i * 0.08} className="bg-[var(--brand)]">
                   <div className="flex h-full flex-col items-center gap-3 px-6 py-12 text-center">
-                    <span className="accent-text text-6xl font-extrabold !leading-none md:text-7xl">
+                    <span className="text-6xl font-extrabold !leading-none text-white md:text-7xl">
                       {o.value}
                     </span>
-                    <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--paper-dim)]">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-white/75">
                       {o.label}
                     </span>
                   </div>
@@ -261,7 +276,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
               ))}
             </div>
             <Fade delay={0.15}>
-              <p className="mt-8 text-center text-sm font-normal !leading-relaxed text-[var(--paper-faint)]">
+              <p className="mt-8 text-center text-sm font-normal !leading-relaxed text-white/70">
                 These are the standards designed into the product — not invented
                 metrics. Client names and direct references available on request,
                 with the client’s permission.

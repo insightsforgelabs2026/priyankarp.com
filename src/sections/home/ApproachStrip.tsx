@@ -70,6 +70,25 @@ export default function ApproachStrip() {
             until the answer holds up, and progress is visible weekly.
           </p>
         </Fade>
+
+        {/* in practice — the stages are real, not decorative */}
+        <Fade delay={0.15}>
+          <div className="mt-10 max-w-3xl rounded-xl border border-[var(--border)] bg-white p-6 md:p-7">
+            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--brand)]">
+              In practice
+            </p>
+            <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">
+              On{' '}
+              <Link to="/work/dawnpulse" className="u-link font-semibold text-[var(--ink)]">
+                DawnPulse
+              </Link>
+              , stage 02 killed the dashboard entirely: the real problem wasn’t
+              chart configuration, it was that operators never read charts at
+              all. The deliverable became a sixty-second written briefing —
+              decided in Define, before a single screen was drawn.
+            </p>
+          </div>
+        </Fade>
       </div>
     </section>
   )
