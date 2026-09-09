@@ -35,7 +35,7 @@ export default function WorkIndex() {
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <span className="flex-1">
-                  <span className="block text-2xl font-bold tracking-[-0.02em] text-[var(--ink)] md:text-4xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                  <span className="block text-2xl font-bold tracking-[-0.02em] text-[var(--ink)] md:text-4xl" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
                     {p.name}
                   </span>
                   <span className="mt-2 block text-sm font-medium text-[var(--text-secondary)]">

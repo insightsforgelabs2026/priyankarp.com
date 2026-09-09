@@ -43,7 +43,7 @@ export default function WhatWeDo() {
             >
               <div className="flex items-baseline gap-5">
                 <span className="index-num text-2xl text-[var(--text-muted)]">{brand.n}</span>
-                <h3 className="text-5xl font-bold !leading-[0.95] tracking-[-0.03em] text-[var(--ink)] md:text-7xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                <h3 className="text-5xl font-bold !leading-[0.95] tracking-[-0.03em] text-[var(--ink)] md:text-7xl" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
                   {brand.title}
                 </h3>
               </div>
@@ -74,7 +74,7 @@ export default function WhatWeDo() {
               <div className="mt-12">
                 <div className="flex items-baseline gap-4">
                   <span className="index-num text-xl text-[var(--brand)]">{digital.n}</span>
-                  <h3 className="text-3xl font-bold tracking-[-0.02em] text-[var(--ink)] md:text-4xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                  <h3 className="text-3xl font-bold tracking-[-0.02em] text-[var(--ink)] md:text-4xl" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
                     {digital.title}
                   </h3>
                 </div>
@@ -97,7 +97,7 @@ export default function WhatWeDo() {
             >
               <div className="flex items-baseline gap-4">
                 <span className="index-num text-xl text-[var(--text-muted)]">{product.n}</span>
-                <h3 className="text-3xl font-bold tracking-[-0.02em] text-[var(--ink)] md:text-4xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                <h3 className="text-3xl font-bold tracking-[-0.02em] text-[var(--ink)] md:text-4xl" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
                   {product.title}
                 </h3>
               </div>
@@ -124,7 +124,7 @@ export default function WhatWeDo() {
             >
               <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2">
                 <span className="index-num text-2xl text-[var(--on-dark-faint)]">{ai.n}</span>
-                <h3 className="text-5xl font-bold !leading-[0.95] tracking-[-0.03em] text-[var(--on-dark)] md:text-6xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                <h3 className="text-5xl font-bold !leading-[0.95] tracking-[-0.03em] text-[var(--on-dark)] md:text-6xl" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
                   {ai.title}
                 </h3>
                 <span className="text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--lime)]">
@@ -151,7 +151,7 @@ export default function WhatWeDo() {
             >
               <div className="flex items-baseline gap-5">
                 <span className="index-num text-2xl text-[var(--text-muted)]">{creative.n}</span>
-                <h3 className="text-4xl font-bold italic tracking-[-0.02em] text-[var(--ink)] md:text-6xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                <h3 className="text-4xl font-bold italic tracking-[-0.02em] text-[var(--ink)] md:text-6xl" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
                   {creative.title}
                 </h3>
               </div>

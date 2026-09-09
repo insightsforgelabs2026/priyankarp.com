@@ -95,7 +95,7 @@ function BannerVisual({ service, theme }: { service: Service; theme: Theme }) {
     return (
       <div className={panel} aria-hidden>
         <div className="flex items-center gap-5">
-          <span className={`flex h-16 w-16 shrink-0 items-center justify-center border-2 text-2xl font-extrabold ${onDark ? 'border-[var(--lime)] text-[var(--lime)]' : 'border-[var(--brand)] text-[var(--brand)]'}`} style={{ fontFamily: "'Sora', sans-serif" }}>
+          <span className={`flex h-16 w-16 shrink-0 items-center justify-center border-2 text-2xl font-extrabold ${onDark ? 'border-[var(--lime)] text-[var(--lime)]' : 'border-[var(--brand)] text-[var(--brand)]'}`} style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
             Aa
           </span>
           {head}
@@ -208,21 +208,22 @@ export default function ServicePage() {
       </section>
 
       {/* problem → response → experience */}
-      <section className="bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-24" aria-label={`${service.title} — problem and response`}>
+      <section className="bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-24" aria-label={`${service.title} — problem, approach, deliverables`}>
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
             <span className="sec-index text-6xl md:text-7xl" aria-hidden>{service.n}</span>
             <h2 className="mt-6 text-3xl font-bold !leading-[1.1] tracking-[-0.02em] text-[var(--ink)] md:text-4xl">
               {service.title}
             </h2>
-            <p className="mt-6 border-l-2 border-[var(--brand)] pl-4 text-base font-medium !leading-relaxed text-[var(--ink)]">
+            <p className="eyebrow mt-6 text-[var(--text-muted)]">The problem</p>
+            <p className="mt-3 border-l-2 border-[var(--brand)] pl-4 text-base font-medium !leading-relaxed text-[var(--ink)]">
               “{service.problem}”
             </p>
           </div>
           <div className="md:col-span-8">
             <div className="grid grid-cols-1 gap-10 sm:grid-cols-2">
               <div>
-                <p className="eyebrow text-[var(--brand)]">The response</p>
+                <p className="eyebrow text-[var(--brand)]">The approach</p>
                 <p className="mt-4 text-[15px] !leading-relaxed text-[var(--text-secondary)]">
                   {service.what}
                 </p>
@@ -232,7 +233,7 @@ export default function ServicePage() {
                 </p>
               </div>
               <div>
-                <p className="eyebrow text-[var(--text-muted)]">Capabilities</p>
+                <p className="eyebrow text-[var(--text-muted)]">Deliverables</p>
                 <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                   {service.deliverables.map((d) => (
                     <li key={d} className="flex items-center gap-2.5 text-[13px] font-medium text-[var(--ink)]">
@@ -249,7 +250,7 @@ export default function ServicePage() {
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-6">
                 <Link to="/contact" className="btn-pill">
-                  Let's Talk <span aria-hidden>→</span>
+                  Start a project <span aria-hidden>→</span>
                 </Link>
                 {related.length > 0 && (
                   <Link to={`/work/${related[0].slug}`} className="u-link text-sm font-bold text-[var(--ink)]">

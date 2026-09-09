@@ -7,6 +7,7 @@ const sitemap = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
+  { label: 'About', to: '/about' },
   { label: 'Insights', to: '/insights' },
   { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
@@ -62,7 +63,7 @@ export default function Footer() {
       <div className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-24 md:px-12 md:py-36">
         <div className="relative mx-auto max-w-[1400px]">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">Let's Talk</p>
+            <p className="rail-label text-[var(--text-muted)]">Start a project</p>
             <p className="mt-4 inline-flex items-center gap-2.5 rounded-full border border-[var(--border-strong)] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--ink)]">
               <span aria-hidden className="h-2 w-2 rounded-full bg-[var(--brand)]" />
               Now booking new projects
@@ -80,7 +81,7 @@ export default function Footer() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link to="/contact" className="btn-pill justify-center">
-                  Let's Talk <span aria-hidden>→</span>
+                  Start a project <span aria-hidden>→</span>
                 </Link>
                 <button
                   onClick={copy}

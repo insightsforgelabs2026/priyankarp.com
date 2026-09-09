@@ -105,7 +105,7 @@ export default function WorkPage() {
                   </div>
                   <div className="mt-auto pt-8">
                     <Link to={`/work/${p.slug}`} className="link-tertiary">
-                      View case study <span aria-hidden>→</span>
+                      Explore case study <span aria-hidden>→</span>
                     </Link>
                   </div>
                 </div>
@@ -123,7 +123,7 @@ export default function WorkPage() {
               as engagements complete — or yours could be the first.
             </p>
             <Link to="/contact" className="btn-ghost mt-8">
-              Let's Talk <span aria-hidden>→</span>
+              Start a project <span aria-hidden>→</span>
             </Link>
           </div>
         </section>
@@ -142,7 +142,7 @@ export default function WorkPage() {
             </p>
           </div>
           <Link to="/contact" className="btn-pill shrink-0">
-            Let's Talk <span aria-hidden>→</span>
+            Start a project <span aria-hidden>→</span>
           </Link>
         </Fade>
       </section>

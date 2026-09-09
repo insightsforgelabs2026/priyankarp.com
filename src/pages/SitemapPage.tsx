@@ -22,7 +22,7 @@ const groups = [
       { label: 'Approach', to: '/approach' },
       { label: 'Insights', to: '/insights' },
       { label: 'FAQ', to: '/faq' },
-      { label: "Let's Talk", to: '/contact' },
+      { label: "Start a project", to: '/contact' },
     ],
   },
 ]

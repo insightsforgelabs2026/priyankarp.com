@@ -70,7 +70,7 @@ export default function NotePage() {
                 </Link>
               </div>
               <Link to="/contact" className="btn-pill shrink-0 justify-center">
-                Let's Talk <span aria-hidden>→</span>
+                Discuss your project <span aria-hidden>→</span>
               </Link>
             </div>
           </Fade>

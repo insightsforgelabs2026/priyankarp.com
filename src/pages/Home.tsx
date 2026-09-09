@@ -3,28 +3,27 @@ import Hero from '@/sections/Hero'
 import WhatWeDo from '@/sections/home/WhatWeDo'
 import ApproachStrip from '@/sections/home/ApproachStrip'
 import WhyUs from '@/sections/home/WhyUs'
-import InsightsTeaser from '@/sections/home/InsightsTeaser'
-import Pov from '@/sections/home/Pov'
+import Problems from '@/sections/home/Problems'
 import WorkIndex from '@/sections/home/WorkIndex'
+import InsightsTeaser from '@/sections/home/InsightsTeaser'
 import { GiantStatement, WorkImagery } from '@/sections/home/Rhythm'
 
 /**
- * Homepage rhythm (brief §53):
- * Hero (with signature Complexity → Clarity visual)
- * → cobalt problem statement → selected work index
- * → editorial services composition → approach → why the studio → insights.
+ * Zero-based homepage — a sales experience:
+ * Hero (positioning + CTAs) → problems the studio solves → selected work
+ * → work imagery → capabilities → point of view → process → trust/studio → thinking.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
-      <Pov />
+      <Problems />
       <WorkIndex />
+      <WorkImagery />
       <WhatWeDo />
       <GiantStatement />
       <ApproachStrip />
       <WhyUs />
-      <WorkImagery />
       <InsightsTeaser />
     </Layout>
   )

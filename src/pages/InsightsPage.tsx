@@ -69,7 +69,7 @@ export default function InsightsPage() {
                 Recognize one of these problems in your own product?
               </p>
               <Link to="/contact" className="btn-pill mt-5 md:ml-auto">
-                Let's Talk <span aria-hidden>→</span>
+                Start a project <span aria-hidden>→</span>
               </Link>
             </div>
           </div>

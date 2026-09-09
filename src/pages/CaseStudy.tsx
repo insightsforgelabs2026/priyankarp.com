@@ -6,13 +6,20 @@ import { Fade } from '@/components/anim'
 import { getProject, projects, type Project, type StorySection } from '@/data/projects'
 
 /** Numbered section label — the storytelling spine shared by both case studies. */
-function SectionHead({ n, label, dark = false }: { n: string; label: string; dark?: boolean }) {
+function SectionHead({ n, label, spine, dark = false }: { n: string; label: string; spine?: string; dark?: boolean }) {
   return (
-    <div className="flex items-baseline gap-6">
-      <span aria-hidden className={`sec-index text-7xl md:text-8xl ${dark ? 'sec-index-on-dark' : ''}`}>
-        {n}
-      </span>
-      <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : ''}`}>{label}</p>
+    <div>
+      <div className="flex items-baseline gap-6">
+        <span aria-hidden className={`sec-index text-7xl md:text-8xl ${dark ? 'sec-index-on-dark' : ''}`}>
+          {n}
+        </span>
+        <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : ''}`}>{label}</p>
+      </div>
+      {spine && (
+        <p className={`mt-4 text-[11px] font-bold uppercase tracking-[0.14em] ${dark ? 'text-[var(--lime)]' : 'text-[var(--brand)]'}`}>
+          {spine}
+        </p>
+      )}
     </div>
   )
 }
@@ -22,7 +29,7 @@ function ContextSection({ project, s }: { project: Project; s: Extract<StorySect
     <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
       <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-14 md:grid-cols-12">
         <Fade className="md:col-span-4">
-          <SectionHead n={s.n} label={s.label} />
+          <SectionHead n={s.n} label={s.label} spine={spineGroup(s)} />
           <dl className="mt-8 space-y-6">
             {[
               ['Client', project.name],
@@ -72,6 +79,34 @@ function ContextSection({ project, s }: { project: Project; s: Extract<StorySect
   )
 }
 
+
+/** The brief's 7-part spine. Every story section reports which of the seven
+ * case-study movements it belongs to — the nav and section heads show it. */
+const SPINE = ['Context', 'Challenge', 'Insight', 'Strategy', 'Design', 'System', 'Outcome'] as const
+
+function spineGroup(s: StorySection): (typeof SPINE)[number] {
+  switch (s.kind) {
+    case 'context': return 'Context'
+    case 'statement': return 'Challenge'
+    case 'outcomes': return 'Outcome'
+    case 'decisions': return 'Strategy'
+    case 'image': return 'Design'
+    case 'points': {
+      const l = s.label.toLowerCase()
+      if (l.includes('insight') || l.includes('understanding') || l.includes('discovery')) return 'Insight'
+      if (l.includes('define')) return 'Strategy'
+      return 'Insight'
+    }
+    case 'text': {
+      const l = s.label.toLowerCase()
+      if (l.includes('information architecture') || l.includes('explore')) return 'Strategy'
+      if (l.includes('validation')) return 'System'
+      return 'Design'
+    }
+    default: return 'Design'
+  }
+}
+
 function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
   switch (s.kind) {
     case 'context':
@@ -82,7 +117,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
         <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <SectionHead n={s.n} label={s.label} />
+              <SectionHead n={s.n} label={s.label} spine={spineGroup(s)} />
               <p className="mt-8 max-w-4xl text-2xl font-medium !leading-relaxed text-[var(--ink)] md:text-[2rem] md:!leading-[1.5]">
                 {s.text}
               </p>
@@ -96,7 +131,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
         <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <SectionHead n={s.n} label={s.label} />
+              <SectionHead n={s.n} label={s.label} spine={spineGroup(s)} />
               <h2 className="display-sec mt-10 max-w-3xl">
                 {s.title}
               </h2>
@@ -125,7 +160,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
         >
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <SectionHead n={s.n} label={s.label} dark={dark} />
+              <SectionHead n={s.n} label={s.label} spine={spineGroup(s)} dark={dark} />
               <h2
                 className={`display-sec mt-10 max-w-3xl ${
                   dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'
@@ -176,7 +211,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
         <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <SectionHead n={s.n} label={s.label} />
+              <SectionHead n={s.n} label={s.label} spine={spineGroup(s)} />
               <h2 className="display-sec mt-10 max-w-3xl">
                 {s.title}
               </h2>
@@ -217,7 +252,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
         <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <SectionHead n={s.n} label={s.label} />
+              <SectionHead n={s.n} label={s.label} spine={spineGroup(s)} />
               <figure className="mt-8">
                 <div className={`${project.theme.card} p-3 md:p-5`}>
                   <img
@@ -307,7 +342,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
             </Fade>
             <Fade delay={0.1}>
               <Link to="/contact" className="btn-pill shrink-0">
-                Let's Talk <span aria-hidden>→</span>
+                Discuss your project <span aria-hidden>→</span>
               </Link>
             </Fade>
           </div>
@@ -382,20 +417,29 @@ export default function CaseStudy() {
         </Fade>
       </section>
 
-      {/* story index — in-page navigation for long-form reading */}
-      <nav aria-label="Case study sections" className="border-b border-[var(--line)] bg-white px-5 py-5 md:px-12">
-        <ul className="mx-auto flex max-w-[1400px] flex-wrap gap-x-5 gap-y-2">
-          {index.map((s) => (
-            <li key={s.n}>
-              <a
-                href={`#s-${s.n}`}
-                className="text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] transition-colors hover:text-[var(--ink)]"
-              >
-                {s.n} {s.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+      {/* the seven movements — Context → Outcome, anchored into the story */}
+      <nav aria-label="Case study sections" className="border-b border-[var(--line)] bg-white px-5 py-6 md:px-12">
+        <ol className="mx-auto flex max-w-[1400px] flex-wrap gap-x-6 gap-y-2.5">
+          {SPINE.map((g, gi) => {
+            const first = index.find((s) => spineGroup(s) === g)
+            return (
+              <li key={g}>
+                <a
+                  href={first ? `#s-${first.n}` : undefined}
+                  aria-disabled={!first}
+                  className={`text-[11px] font-bold uppercase tracking-[0.1em] transition-colors ${
+                    first
+                      ? 'text-[var(--paper-dim)] hover:text-[var(--brand)]'
+                      : 'cursor-default text-[var(--paper-faint)] opacity-50'
+                  }`}
+                >
+                  <span className="mr-1.5 text-[var(--brand)]">0{gi + 1}</span>
+                  {g}
+                </a>
+              </li>
+            )
+          })}
+        </ol>
       </nav>
 
       {/* ── The story ────────────────────────────────────── */}
