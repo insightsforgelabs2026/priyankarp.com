@@ -53,7 +53,7 @@ export default function PrivacyPage() {
         lede="Plain-language, like everything else here. The short version: your information is used to talk about your project — nothing else."
       />
 
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
+      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
         <div className="mx-auto max-w-4xl">
           {sections.map((s, i) => (
             <Fade key={s.title} delay={i * 0.03}>

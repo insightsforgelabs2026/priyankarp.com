@@ -14,10 +14,10 @@ const facts = [
 export default function Proof() {
   return (
     <section
-      className="bg-[var(--bg-secondary)] px-5 py-24 md:px-10 md:py-32"
+      className="bg-[var(--bg-secondary)] px-5 py-24 md:px-12 md:py-32"
       aria-labelledby="proof-heading"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-[1400px]">
         <Fade>
           <p className="sec-marker text-[var(--paper-faint)]">Proof</p>
           <h2

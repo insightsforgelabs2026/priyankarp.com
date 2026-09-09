@@ -36,8 +36,8 @@ const problems = [
  */
 export default function Problems() {
   return (
-    <section className="bg-white px-5 py-24 md:px-10 md:py-32" aria-labelledby="problems-heading">
-      <div className="mx-auto max-w-6xl">
+    <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-labelledby="problems-heading">
+      <div className="mx-auto max-w-[1400px]">
         <Fade>
           <p className="sec-marker text-[var(--paper-faint)]">Problems we solve</p>
           <h2

@@ -71,7 +71,7 @@ export default function FaqPage() {
         }
       />
 
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
+      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
         <div className="mx-auto max-w-[1400px]">
           {groups.map((g, gi) => (
             <Fade key={g.name} delay={gi * 0.05} className="mt-14 first:mt-0">

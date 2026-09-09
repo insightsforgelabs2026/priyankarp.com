@@ -69,7 +69,7 @@ export default function TermsPage() {
         lede="The plain-language basis for using this website and working with the studio. Your signed proposal always comes first."
       />
 
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
+      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
         <div className="mx-auto max-w-4xl">
           {sections.map((s, i) => (
             <Fade key={s.title} delay={i * 0.03}>

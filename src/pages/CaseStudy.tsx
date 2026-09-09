@@ -318,7 +318,7 @@ export default function CaseStudy() {
     <Layout>
       {/* ── Hero: client-branded header ─────────────────── */}
       <section
-        className={`${project.theme.card} relative overflow-hidden px-5 pb-16 pt-20 md:px-10 md:pb-24 md:pt-28`}
+        className={`${project.theme.card} relative overflow-hidden px-5 pb-16 pt-20 md:px-12 md:pb-24 md:pt-28`}
       >
         <div aria-hidden className="dot-grid pointer-events-none absolute inset-0 opacity-70 [mask-image:radial-gradient(ellipse_70%_80%_at_70%_20%,black_20%,transparent_75%)]" />
         <div className="relative mx-auto max-w-[1400px]">
@@ -355,7 +355,7 @@ export default function CaseStudy() {
       </section>
 
       {/* hero screenshot */}
-      <section className={`${project.theme.card} px-5 pb-16 md:px-10 md:pb-20`}>
+      <section className={`${project.theme.card} px-5 pb-16 md:px-12 md:pb-20`}>
         <Fade className="mx-auto max-w-[1400px]">
           <img
             src={`/work/${project.shots[0]}.png`}
@@ -368,7 +368,7 @@ export default function CaseStudy() {
       </section>
 
       {/* story index — in-page navigation for long-form reading */}
-      <nav aria-label="Case study sections" className="border-b border-[var(--line)] bg-white px-5 py-5 md:px-10">
+      <nav aria-label="Case study sections" className="border-b border-[var(--line)] bg-white px-5 py-5 md:px-12">
         <ul className="mx-auto flex max-w-[1400px] flex-wrap gap-x-5 gap-y-2">
           {index.map((s) => (
             <li key={s.n}>

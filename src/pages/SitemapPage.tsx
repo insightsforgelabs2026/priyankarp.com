@@ -40,8 +40,8 @@ export default function SitemapPage() {
         lede="Every page on priyankarp.com, in one place."
       />
 
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-10 md:pb-32">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
           {groups.map((g) => (
             <Fade key={g.name}>
               <h2 className="eyebrow text-[var(--paper-faint)]">{g.name}</h2>

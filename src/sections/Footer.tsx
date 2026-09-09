@@ -93,7 +93,7 @@ export default function Footer() {
 
       {/* Link grid — dark navy */}
       <div className="bg-[var(--bg-inverse)] text-[var(--on-dark)]">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-5 md:px-10">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-5 md:px-12">
           <div>
             <span className="flex items-center gap-3.5">
               <img src="/logo-white.png" alt="" className="h-11 w-auto" />
@@ -178,7 +178,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="flex flex-col items-center justify-between gap-3 border-t border-[var(--on-dark-line)] px-5 py-5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] sm:flex-row md:px-10">
+        <div className="flex flex-col items-center justify-between gap-3 border-t border-[var(--on-dark-line)] px-5 py-5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] sm:flex-row md:px-12">
           <p>© 2026 Priyankar P</p>
           <nav aria-label="Legal">
             <ul className="flex items-center gap-6">
