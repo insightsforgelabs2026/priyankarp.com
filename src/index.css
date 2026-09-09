@@ -51,7 +51,8 @@
     --on-dark-dim: rgba(250, 248, 244, 0.68);
     --on-dark-faint: rgba(250, 248, 244, 0.6);
     --on-dark-line: rgba(250, 248, 244, 0.18);
-    --lime: #dc8c6e;               /* ember — accent on dark surfaces */
+    --ember: #dc8c6e;              /* warm ember — accent on dark surfaces */
+    --lime: var(--ember);           /* legacy alias — ember */
   }
 
   html.lenis,
@@ -200,7 +201,7 @@
     flex-shrink: 0;
   }
   .rail-label-on-dark::before {
-    background: var(--lime);
+    background: var(--ember);
   }
 
   /* Oversized structural section index */
@@ -238,7 +239,7 @@
     }
   }
 
-  /* Editorial rule row — cobalt rail grows on hover, not a field flood */
+  /* Editorial rule row — a thin accent rail grows on hover, not a field flood */
   .ed-row {
     border-top: 1px solid var(--border);
     position: relative;
@@ -248,7 +249,7 @@
     border-top: 1px solid var(--on-dark-line);
   }
   .ed-row-dark::before {
-    background: var(--lime);
+    background: var(--ember);
   }
 
   /* underline slide for text links */
@@ -281,7 +282,7 @@
     color: var(--brand);
   }
   .accent-text-on-dark {
-    color: var(--lime); /* bright cobalt — 7:1+ on deep ink */
+    color: var(--ember); /* 7:1+ on deep ink */
   }
 
   /* Primary action — cobalt pill, white text (brief: radius 999px, ~50px) */
@@ -419,7 +420,7 @@
     transform: translateY(0.05em);
   }
   .sec-marker-on-dark::before {
-    background: var(--lime);
+    background: var(--ember);
   }
 
   /* Ruled index rows — direct children separated by hairlines */
