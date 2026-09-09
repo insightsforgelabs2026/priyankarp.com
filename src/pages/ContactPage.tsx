@@ -15,11 +15,20 @@ const projectTypes = [
   'Other',
 ]
 
+const budgetRanges = [
+  'Under $5k',
+  '$5k – $15k',
+  '$15k – $40k',
+  '$40k+',
+  'Not sure yet',
+]
+
 interface FormState {
   name: string
   email: string
   company: string
   projectType: string
+  budget: string
   message: string
 }
 
@@ -28,6 +37,7 @@ const initial: FormState = {
   email: '',
   company: '',
   projectType: '',
+  budget: '',
   message: '',
 }
 
@@ -70,6 +80,7 @@ export default function ContactPage() {
       `Email: ${form.email}`,
       form.company && `Company: ${form.company}`,
       form.projectType && `Looking for: ${form.projectType}`,
+      form.budget && `Budget / scope: ${form.budget}`,
       '',
       `Message:\n${form.message}`,
     ]
@@ -94,6 +105,7 @@ export default function ContactPage() {
           email: form.email,
           company: form.company,
           projectType: form.projectType,
+          budget: form.budget,
           message: form.message,
           _subject: `Project enquiry — ${form.name}`,
           _template: 'box',
@@ -280,6 +292,38 @@ export default function ContactPage() {
                               className="sr-only"
                             />
                             {t}
+                          </label>
+                        )
+                      })}
+                    </div>
+                  </fieldset>
+
+                  {/* budget / scope — optional radio chips */}
+                  <fieldset className="sm:col-span-2">
+                    <legend className={labelCls}>
+                      Budget / scope <span className="font-normal text-[var(--paper-faint)]">(optional — a rough range is fine)</span>
+                    </legend>
+                    <div className="flex flex-wrap gap-2">
+                      {budgetRanges.map((b) => {
+                        const active = form.budget === b
+                        return (
+                          <label
+                            key={b}
+                            className={`cursor-pointer rounded-full border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
+                              active
+                                ? 'border-[var(--brand)] bg-[var(--brand)] text-white'
+                                : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--brand)] hover:text-[var(--brand)]'
+                            }`}
+                          >
+                            <input
+                              type="radio"
+                              name="budget-range"
+                              value={b}
+                              checked={active}
+                              onChange={(e) => set('budget', e.target.value)}
+                              className="sr-only"
+                            />
+                            {b}
                           </label>
                         )
                       })}

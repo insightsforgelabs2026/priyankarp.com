@@ -44,6 +44,24 @@ export default function WhyUs() {
             </Fade>
           ))}
         </div>
+        {/* the studio, in three sentences — independence as the advantage */}
+        <Fade delay={0.1}>
+          <div className="mt-16 grid grid-cols-1 gap-10 border border-[var(--on-dark-line)] p-8 md:grid-cols-12 md:p-12">
+            <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)] md:col-span-3">
+              The studio
+            </p>
+            <div className="md:col-span-9">
+              <p className="max-w-2xl text-lg font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-xl">
+                Priyankar P is an independent design studio — deliberately. One
+                senior designer holds the whole problem: the strategy, the
+                brand, the interface and the build. No account layers, no
+                handoffs. Decisions happen in the room, the work gets full
+                attention, and nothing is lost between the brief and the build.
+              </p>
+            </div>
+          </div>
+        </Fade>
+
         <Fade delay={0.15}>
           <p className="mt-12 max-w-xl border-l-2 border-[var(--lime)] pl-5 text-base font-medium !leading-relaxed text-[var(--on-dark)]">
             Every engagement is led personally by Priyankar P — the person you
