@@ -484,6 +484,12 @@
   .nav-link[aria-current='page']::after {
     transform: scaleX(1);
   }
+  .nav-link[aria-current='page'] {
+    color: var(--brand);
+  }
+  .nav-link[aria-current='page']::after {
+    background: var(--brand);
+  }
 
   /* Buttons & links — arrow nudge on hover */
   .btn-pill > span[aria-hidden],

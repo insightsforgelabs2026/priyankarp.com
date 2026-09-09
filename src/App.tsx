@@ -110,9 +110,16 @@ function setMeta(name: string, content: string, attr: 'name' | 'property' = 'nam
 }
 
 function ScrollManager() {
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
   useEffect(() => {
-    window.scrollTo(0, 0)
+    if (hash) {
+      const el = document.getElementById(hash.slice(1))
+      if (el) {
+        requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }))
+      }
+    } else {
+      window.scrollTo(0, 0)
+    }
     const m = routeMeta(pathname)
     const url = `${SITE}${pathname}`
     document.title = m.title

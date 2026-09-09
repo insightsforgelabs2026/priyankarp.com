@@ -30,7 +30,7 @@ export default function InsightsPage() {
         <div className="mx-auto max-w-[1400px] border-b border-[var(--border)]">
           {notes.map((n, i) => (
             <Fade key={n.title} delay={(i % 2) * 0.08}>
-              <article className="ed-row grid grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-10 md:py-11">
+              <article id={`note-${i}`} className="ed-row grid scroll-mt-24 grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-10 md:py-11">
                 <span className="accent-text text-[11px] font-bold uppercase tracking-[0.1em] md:col-span-2">
                   {n.tag}
                 </span>
@@ -46,12 +46,24 @@ export default function InsightsPage() {
         </div>
 
         <Fade delay={0.1} className="mx-auto mt-16 max-w-[1400px]">
-          <p className="text-sm font-normal text-[var(--paper-dim)]">
-            Longer case-study writing lives with the work itself.
-          </p>
-          <Link to="/work" className="btn-ghost mt-6">
-            View work <span aria-hidden>→</span>
-          </Link>
+          <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+            <div className="max-w-xl">
+              <p className="text-sm font-normal text-[var(--paper-dim)]">
+                Longer case-study writing lives with the work itself.
+              </p>
+              <Link to="/work" className="btn-ghost mt-5">
+                View work <span aria-hidden>→</span>
+              </Link>
+            </div>
+            <div className="max-w-xl md:text-right">
+              <p className="text-sm font-normal text-[var(--paper-dim)]">
+                Recognize one of these problems in your own product?
+              </p>
+              <Link to="/contact" className="btn-pill mt-5 md:ml-auto">
+                Let's Talk <span aria-hidden>→</span>
+              </Link>
+            </div>
+          </div>
         </Fade>
       </section>
     </Layout>
