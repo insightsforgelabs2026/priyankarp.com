@@ -29,19 +29,19 @@ interface RouteMeta {
 
 const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Priyankar P — Independent Design & Digital Studio',
+    title: 'Priyankar P — Product Design Studio',
     description:
-      'Senior product design for complex digital products — SaaS, B2B and enterprise software. Product-first, with web and brand in support. Independent studio, one accountable hand.',
+      'Independent product design studio for complex digital products, SaaS and enterprise experiences. UX, UI, product strategy and design systems.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',
     description:
-      'Work across brand, digital and product — case studies documented honestly, from problem to shipped result.',
+      'Product and digital design case studies, documented from problem to shipped result.',
   },
   '/services': {
-    title: 'Services — Brand, Digital, Product, AI, Creative — Priyankar P',
+    title: 'Services — Product, Digital, Brand — Priyankar P',
     description:
-      'Five disciplines, one accountable hand: brand, digital, product, AI and creative — from strategy to implementation.',
+      'Product strategy, UX and UI for complex digital products — with websites and brand identity in support.',
   },
   '/approach': {
     title: 'Approach — Priyankar P',
@@ -56,7 +56,7 @@ const meta: Record<string, RouteMeta> = {
   '/about': {
     title: 'About — Priyankar P',
     description:
-      'One senior designer, the whole problem. What the studio believes, how it works, and why direct collaboration matters.',
+      'Independent by design. Product design led directly by Priyankar P — 20+ years across design, digital and front-end development.',
   },
   '/faq': {
     title: 'FAQ — Priyankar P',

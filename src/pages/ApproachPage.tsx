@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
@@ -99,9 +97,6 @@ const expectations = [
  * validation beyond what the case studies support.
  */
 export default function ApproachPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>

@@ -1,12 +1,7 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 
 export default function NotFoundPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>

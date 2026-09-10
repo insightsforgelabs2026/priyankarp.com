@@ -1,82 +1,117 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade, WordReveal } from '@/components/anim'
 
-const beliefs = [
+const principles = [
   {
-    t: 'Complexity should not be passed to users',
-    d: 'Every product carries real complexity — rules, data, edge cases. The design question is never whether it exists, only who carries it. Good design absorbs it into structure, defaults and sequencing so the person using the product doesn’t have to.',
+    t: 'Complexity belongs in the design, not with the user.',
+    d: 'Products can be complicated. The experience doesn’t have to be. Good design absorbs unnecessary complexity through structure, defaults and clear decisions.',
   },
   {
-    t: 'Screens come last',
-    d: 'Interface design is the visible end of a chain of decisions — positioning, structure, language. When those are made honestly, the interface almost designs itself. When they aren’t, no amount of polish saves it.',
+    t: 'Start with the problem, not the screen.',
+    d: 'Strong interfaces come from clear decisions about users, workflows and product goals.',
   },
   {
-    t: 'Design must account for how things get built',
-    d: 'Decisions are made with implementation in mind — states, data, constraints, and the component system behind the screen. Twenty years of building what gets designed keeps the work honest and shippable.',
+    t: 'Design has to survive implementation.',
+    d: 'A design is only useful if it can be built, tested and maintained. Front-end experience keeps the work grounded in real constraints.',
   },
 ]
 
 const how = [
-  ['Understand', 'Business, users, product and constraints — before any screen is drawn.'],
-  ['Define', 'The actual problem, stated plainly enough to build against.'],
+  ['Understand', 'The product, users, business goals and constraints — before any screen is drawn.'],
+  ['Define', 'The real problem, stated plainly enough to build against.'],
   ['Design', 'Flows, interactions, interfaces and the system behind them.'],
   ['Validate', 'Prototype, test, refine — before anyone commits to build.'],
-  ['Ship', 'Production-ready design, documented systems, and implementation where the engagement includes it.'],
+  ['Ship', 'Production-ready design and documentation, with implementation support when included.'],
 ]
 
 const fit = [
   'A SaaS or B2B product that has grown powerful and hard to use',
   'A startup turning a complex idea into a first product people understand',
   'An enterprise platform whose workflows have outgrown their interface',
-  'A leadership team that wants design and frontend from one accountable source',
+  'A leadership team that wants design and front-end from one accountable source',
 ]
 
-/** About — who is behind the studio, what it believes, how it works, what fits. */
+/** About — integrated banner hero, experience, principles, how it works, fit. */
 export default function AboutPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
-
   return (
     <Layout>
-      {/* statement */}
-      <section className="px-5 pb-16 pt-28 md:px-12 md:pt-36" aria-labelledby="about-heading">
+      {/* Banner — one integrated composition: type + brand visual, not a photo under a heading */}
+      <section className="px-5 pt-10 md:px-12 md:pt-14" aria-labelledby="about-heading">
         <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <p className="rail-label text-[var(--text-secondary)]">About the studio</p>
-          </Fade>
-          <WordReveal
-            as="h1"
-            text="One senior designer. The whole problem."
-            className="display-page mt-8 max-w-4xl !normal-case text-[var(--ink)]"
-            stagger={0.05}
-          />
-          <Fade delay={0.1}>
-            <p className="mt-8 max-w-2xl text-lg font-normal !leading-relaxed text-[var(--text-secondary)] md:text-xl">
-              Priyankar P is an independent, product-first design studio —
-              deliberately. The person you brief is the person who does the
-              strategy, the UX, the interface and, where the engagement
-              includes it, the frontend build. No account layers, no handoffs,
-              no juniors learning on your budget.
+          <div className="relative overflow-hidden bg-[var(--bg-inverse)]">
+            {/* brand visual — giant letterform, gradient-masked, blended into the panel */}
+            <div aria-hidden className="pointer-events-none absolute inset-0">
+              <span
+                className="absolute -right-10 top-1/2 hidden -translate-y-1/2 select-none text-[26rem] font-extrabold leading-none text-[var(--brand)] opacity-[0.22] md:block lg:-right-4 lg:text-[34rem]"
+                style={{ fontFamily: "'Sora', sans-serif" }}
+              >
+                P
+              </span>
+              <span className="absolute inset-0 bg-gradient-to-r from-[var(--bg-inverse)] via-[var(--bg-inverse)]/78 to-transparent" />
+              <span className="absolute bottom-0 left-0 h-1 w-40 bg-[var(--brand)]" />
+            </div>
+
+            <div className="relative px-6 py-16 md:px-14 md:py-24 lg:py-28">
+              <Fade>
+                <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">
+                  About the studio
+                </p>
+              </Fade>
+              <WordReveal
+                as="h1"
+                text="Independent by design."
+                className="display-page mt-8 max-w-3xl !normal-case text-[var(--on-dark)]"
+                stagger={0.05}
+              />
+              <Fade delay={0.1}>
+                <p className="mt-7 max-w-xl text-lg font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-xl">
+                  Product design led directly by Priyankar P, combining UX, UI,
+                  visual design and front-end experience.
+                </p>
+              </Fade>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* statement + experience */}
+      <section className="px-5 py-16 md:px-12 md:py-20" aria-labelledby="about-statement">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 md:grid-cols-12">
+          <Fade className="md:col-span-8">
+            <h2 id="about-statement" className="sr-only">The studio</h2>
+            <p className="max-w-2xl text-xl font-normal !leading-relaxed text-[var(--ink)] md:text-2xl">
+              Priyankar P is an independent product design studio led directly
+              by its founder. The work combines product thinking, UX, UI,
+              visual design and front-end experience, keeping decisions
+              connected from the problem through to the final interface.
             </p>
+          </Fade>
+          <Fade delay={0.1} className="md:col-span-4">
+            <div className="border-l-2 border-[var(--brand)] pl-5">
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                Experience
+              </p>
+              <p className="mt-3 text-base font-medium !leading-relaxed text-[var(--text-secondary)]">
+                20+ years across design, digital and front-end development,
+                with 10+ years focused on UX and product design.
+              </p>
+            </div>
           </Fade>
         </div>
       </section>
 
-      {/* beliefs */}
-      <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="beliefs-heading">
+      {/* principles */}
+      <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="principles-heading">
         <div className="mx-auto max-w-[1400px]">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">What the studio believes</p>
-            <h2 id="beliefs-heading" className="display-sec mt-8 max-w-3xl !normal-case text-[var(--ink)]">
-              Good design removes unnecessary complexity.
+            <p className="rail-label text-[var(--text-muted)]">Principles</p>
+            <h2 id="principles-heading" className="sr-only">
+              Three principles the studio works by
             </h2>
           </Fade>
-          <div className="mt-14 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
-            {beliefs.map((b, i) => (
+          <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
+            {principles.map((b, i) => (
               <Fade key={b.t} delay={i * 0.06} className="bg-white">
                 <div className="flex h-full flex-col p-8 md:p-10">
                   <span className="index-num text-xl text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</span>
@@ -94,12 +129,12 @@ export default function AboutPage() {
       </section>
 
       {/* how it works */}
-      <section className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-24" aria-labelledby="how-heading">
+      <section className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-20" aria-labelledby="how-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-4">
             <p className="rail-label text-[var(--text-muted)]">How it works</p>
             <h2 id="how-heading" className="mt-8 text-3xl font-bold !leading-[1.1] tracking-[-0.02em] text-[var(--ink)] md:text-4xl">
-              Research → thinking → design → validation → delivery.
+              Understand. Define. Design. Validate. Ship.
             </h2>
             <Link to="/approach" className="u-link mt-8 inline-block text-sm font-semibold text-[var(--brand)]">
               The approach in detail →
@@ -112,7 +147,7 @@ export default function AboutPage() {
                   <span className="index-num w-10 shrink-0 text-lg text-[var(--text-muted)]">
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <span className="w-32 shrink-0 text-base font-bold text-[var(--ink)]">{t}</span>
+                  <span className="w-28 shrink-0 text-base font-bold text-[var(--ink)]">{t}</span>
                   <span className="text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">{d}</span>
                 </li>
               ))}
@@ -122,7 +157,7 @@ export default function AboutPage() {
       </section>
 
       {/* fit + CTA */}
-      <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="fit-heading">
+      <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="fit-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-5">
             <p className="rail-label text-[var(--text-muted)]">Good fit</p>

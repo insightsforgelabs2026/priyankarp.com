@@ -1,6 +1,5 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
@@ -43,9 +42,6 @@ function Item({ q, a }: QA) {
 }
 
 export default function FaqPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>
@@ -87,7 +83,7 @@ export default function FaqPage() {
           <Fade delay={0.1} className="mt-16 text-center">
             <p className="text-lg font-bold text-[var(--ink)]">Still deciding?</p>
             <Link to="/contact" className="btn-pill mt-6">
-              Let's Talk <span aria-hidden>→</span>
+              Start a project <span aria-hidden>→</span>
             </Link>
           </Fade>
         </div>

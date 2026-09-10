@@ -1,10 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 
 const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
-  { label: 'Approach', to: '/approach' },
   { label: 'About', to: '/about' },
 ]
 
@@ -12,6 +11,7 @@ export default function Header() {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const menuBtnRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24)
@@ -19,6 +19,21 @@ export default function Header() {
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  // Escape closes the mobile menu and returns focus to the trigger
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpen(false)
+        menuBtnRef.current?.focus()
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [open])
+
+  // menu items close the menu on click (onClick below), so no route-watch effect is needed
 
   const navCls = (to: string) =>
     `nav-link text-[13px] font-bold uppercase tracking-[0.08em] transition-colors hover:text-[var(--ink)] ${
@@ -46,6 +61,7 @@ export default function Header() {
             Start a project <span aria-hidden>→</span>
           </Link>
           <button
+            ref={menuBtnRef}
             className="flex h-11 w-11 items-center justify-center border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
             onClick={() => setOpen(!open)}
             aria-expanded={open}

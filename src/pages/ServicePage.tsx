@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link, useParams, Navigate } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade, WordReveal } from '@/components/anim'
 import { services, type Service } from '@/data/services'
@@ -166,9 +164,6 @@ export default function ServicePage() {
   const { slug } = useParams()
   const service = services.find((s) => s.slug === slug)
 
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   if (!service) return <Navigate to="/services" replace />
 
@@ -249,7 +244,7 @@ export default function ServicePage() {
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-6">
                 <Link to="/contact" className="btn-pill">
-                  Let's Talk <span aria-hidden>→</span>
+                  Start a project <span aria-hidden>→</span>
                 </Link>
                 {related.length > 0 && (
                   <Link to={`/work/${related[0].slug}`} className="u-link text-sm font-bold text-[var(--ink)]">

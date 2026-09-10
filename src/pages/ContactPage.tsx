@@ -1,6 +1,5 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade } from '@/components/anim'
 import { Conversation } from '@/components/banners'
@@ -55,7 +54,7 @@ const inputCls =
 const labelCls = 'mb-2 block text-sm font-bold text-[var(--ink)]'
 const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
-/** Let's Talk — a simple, premium contact experience (brief §35). */
+/** Start a project — a simple, premium contact experience (brief §35). */
 export default function ContactPage() {
   const [form, setForm] = useState<FormState>(initial)
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({})
@@ -64,9 +63,6 @@ export default function ContactPage() {
   const [sendError, setSendError] = useState(false)
   const [honey, setHoney] = useState('') // spam trap — invisible to humans
 
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   const set = (k: keyof FormState, v: string) => {
     setForm((f) => ({ ...f, [k]: v }))
@@ -421,7 +417,7 @@ export default function ContactPage() {
                     disabled={sending}
                     className="btn-pill shrink-0 justify-center whitespace-nowrap disabled:cursor-wait disabled:opacity-70"
                   >
-                    {sending ? 'Sending…' : "Let's Talk"} <span aria-hidden>→</span>
+                    {sending ? 'Sending…' : 'Start a project'} <span aria-hidden>→</span>
                   </button>
                   <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
                     {FORM_ENDPOINTS.length > 0

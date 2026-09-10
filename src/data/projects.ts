@@ -117,7 +117,7 @@ export const projects: Project[] = [
       { kind: 'context', n: '01', label: 'Context' },
       { kind: 'statement', n: '02', label: 'The challenge', text: 'Marketing operators drown in dashboards they never asked for. The insight exists in their data, but it is buried behind configuration, filters and chart-junk. DawnPulse needed a brand and product experience that felt like the antithesis of enterprise BI — calm, opinionated and readable in sixty seconds. The design challenge: make an analytics product that people with no analytics background trust at first glance.' },
       {
-        kind: 'points', n: '03', label: 'Understanding the problem', title: 'The insight exists. The attention does not.',
+        kind: 'points', n: '03', label: 'Understanding the problem', title: 'The information was there — finding it took too long',
         intro: 'Before any screen was drawn, the existing experience was taken apart — the tools operators actually use, and where those tools spend their users’ patience.',
         items: [
           { title: 'Configuration before answers', desc: 'Incumbent analytics tools ask for setup, filters and chart choices before they give anything back. The user does the analyst’s job first.' },
@@ -174,6 +174,13 @@ export const projects: Project[] = [
       },
       { kind: 'outcomes', n: '11', label: 'Outcome' },
       { kind: 'image', n: '12', label: 'Final product', shot: 2, alt: 'DawnPulse — product and brand detail', caption: 'Brand, marketing site and product experience shipped as one system — complex data, delivered calmly.' },
+      {
+        kind: 'text', n: '13', label: 'Reflection', title: 'What this project confirmed',
+        body: [
+          'The strongest decision was also the hardest to sell early: removing the dashboard entirely. It held because it came from the problem definition, not from taste — once “a sixty-second written briefing” was agreed as the goal, the configurable dashboard had no argument left.',
+          'The constraint that shaped everything — one artifact, three readers — is a pattern that repeats in most B2B products. Defining the critical events first made every later decision faster, and it is now a fixed step in how the studio runs Define.',
+        ],
+      },
       { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
     ],
     theme: {
@@ -325,6 +332,13 @@ export const projects: Project[] = [
         ],
       },
       { kind: 'outcomes', n: '15', label: 'Outcome' },
+      {
+        kind: 'text', n: '16', label: 'Reflection', title: 'What this project confirmed',
+        body: [
+          'The four-stage model worked because it was real before it was visual. The design did not invent a story for the academy — it made a structure the founder already taught from visible in the interface. Systems that exist in the business first always survive contact with users better than systems invented for the website.',
+          'The thirty-second test — find the right stage for a real problem, unaided — proved more useful than any review meeting. A single, concrete quality bar kept every later iteration honest.',
+        ],
+      },
       { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
     ],
     theme: {

@@ -4,90 +4,67 @@ import { Fade } from '@/components/anim'
 const problems = [
   {
     n: '01',
-    t: 'Product is difficult to use',
-    d: 'We identify friction and simplify critical user journeys.',
+    t: 'A powerful product has become difficult to use.',
+    d: 'Features have accumulated, but the experience has become harder to understand.',
   },
   {
     n: '02',
-    t: 'Product has become too complex',
-    d: 'We simplify workflows, navigation and information architecture.',
+    t: 'A new product needs structure.',
+    d: 'The idea is clear, but the product experience still needs a strong foundation.',
   },
   {
     n: '03',
-    t: 'Building a new product',
-    d: 'We turn product ideas into usable, testable experiences.',
+    t: 'The workflow is too complicated.',
+    d: 'Too many steps, decisions or states are slowing users down.',
   },
   {
     n: '04',
-    t: 'Interface is inconsistent',
-    d: 'We create scalable UI foundations and design systems.',
+    t: 'The interface has become inconsistent.',
+    d: 'Different parts of the product no longer feel like one system.',
   },
   {
     n: '05',
-    t: 'Website isn’t working',
-    d: 'We rethink the digital experience around users and business goals.',
+    t: 'The website isn’t doing its job.',
+    d: 'The value is unclear, the experience is confusing, or visitors aren’t taking the next step.',
   },
 ]
 
 /**
- * Section 03 — problem-led entry points. Large typographic rows, not cards:
- * hover expands the supporting line and slides the arrow in (always visible
- * on touch). Each row routes to the matching capability.
+ * 03 — Problems we solve. Direct client language, concise rows.
+ * Supporting line always visible (no hover dependency).
  */
 export default function Problems() {
   return (
-    <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-labelledby="problems-heading">
+    <section className="bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1400px]">
         <Fade>
-          <p className="sec-marker text-[var(--paper-faint)]">Problems we solve</p>
-          <h2
-            id="problems-heading"
-            className="mt-6 max-w-3xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
-          >
-            What are you <span className="accent-text">trying to solve?</span>
-          </h2>
+          <p className="rail-label text-[var(--text-muted)]" id="problems-heading">
+            Problems we solve
+          </p>
         </Fade>
 
-        <div className="mt-14">
+        <div className="mt-10">
           {problems.map((p, i) => (
             <Fade key={p.n} delay={i * 0.04}>
-              <Link
-                to="/services"
-                className="row-hover group block border-t border-[var(--line)] py-7 last:border-b md:py-8"
-                aria-label={`${p.t} — ${p.d}`}
-              >
-                <div className="flex items-baseline gap-5 px-2 md:gap-10 md:px-4">
-                  <span className="index-num shrink-0 text-xl text-[var(--paper-faint)] group-hover:text-[var(--brand)] md:text-2xl">
-                    {p.n}
-                  </span>
-                  <span className="flex-1">
-                    <span className="block text-2xl font-bold !leading-[1.2] tracking-[-0.01em] text-[var(--ink)] md:text-4xl">
-                      {p.t}
-                    </span>
-                    <span className="grid grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-out md:grid-rows-[0fr] md:group-hover:grid-rows-[1fr]">
-                      <span className="overflow-hidden">
-                        <span className="row-hover-dim block pt-3 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
-                          {p.d}
-                        </span>
-                      </span>
-                    </span>
-                  </span>
-                  <span
-                    aria-hidden
-                    className="hidden shrink-0 text-2xl font-bold text-[var(--ink)] group-hover:text-[var(--brand)] md:block"
-                  >
-                    →
-                  </span>
-                </div>
-              </Link>
+              <div className="grid grid-cols-1 gap-2 border-t border-[var(--line)] py-6 last:border-b md:grid-cols-12 md:items-baseline md:gap-10 md:py-7">
+                <span className="index-num text-xl text-[var(--brand)] md:col-span-1">
+                  {p.n}
+                </span>
+                <h3 className="text-xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)] md:col-span-6 md:text-2xl">
+                  {p.t}
+                </h3>
+                <p className="text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:col-span-5 md:text-base">
+                  {p.d}
+                </p>
+              </div>
             </Fade>
           ))}
         </div>
 
-        <Fade delay={0.1} className="mt-10">
-          <p className="text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
+        <Fade delay={0.1} className="mt-8">
+          <p className="text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">
             Something else entirely?{' '}
-            <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--text-secondary)]">
+            <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--brand)]">
               Tell us what you’re trying to solve
             </Link>{' '}
             — if we’re not the right studio for it, we’ll say so.

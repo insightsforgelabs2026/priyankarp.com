@@ -159,25 +159,26 @@
      Scale contrast carries hierarchy. Cobalt is structural,
      not decorative. Fluid type via clamp(). */
 
-  /* Display scale — Sora, editorial, confident (brief: hero 72–96 desktop) */
+  /* Display scale — Sora, editorial, confident.
+     Final audit: hero capped at 80px desktop, 40px mobile (§03/§07). */
   .display-hero {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.5rem, 5.5vw, 5.5rem); /* 40px → 88px */
-    line-height: 1.03;
+    font-size: clamp(2.5rem, 4.6vw, 5rem); /* 40px → 80px */
+    line-height: 1.04;
     letter-spacing: -0.03em;
   }
   .display-page {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.25rem, 4.2vw, 4rem); /* 36px → 64px */
+    font-size: clamp(2.25rem, 4vw, 4.5rem); /* 36px → 72px */
     line-height: 1.05;
     letter-spacing: -0.025em;
   }
   .display-sec {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.125rem, 3.4vw, 3.5rem); /* 34px → 56px */
+    font-size: clamp(2.25rem, 3.2vw, 3.25rem); /* 36px → 52px */
     line-height: 1.08;
     letter-spacing: -0.02em;
   }

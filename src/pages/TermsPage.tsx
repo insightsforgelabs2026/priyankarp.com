@@ -1,5 +1,3 @@
-import { useEffect } from 'react'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
@@ -57,9 +55,6 @@ const sections = [
 ]
 
 export default function TermsPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>

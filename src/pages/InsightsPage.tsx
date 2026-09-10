@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { IdeasNotes } from '@/components/banners'
@@ -8,9 +6,6 @@ import { Fade } from '@/components/anim'
 import { notes } from '@/data/notes'
 
 export default function InsightsPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>
@@ -69,7 +64,7 @@ export default function InsightsPage() {
                 Recognize one of these problems in your own product?
               </p>
               <Link to="/contact" className="btn-pill mt-5 md:ml-auto">
-                Let's Talk <span aria-hidden>→</span>
+                Start a project <span aria-hidden>→</span>
               </Link>
             </div>
           </div>

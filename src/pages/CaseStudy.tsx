@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link, useParams, Navigate } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade } from '@/components/anim'
 import { getProject, projects, type Project, type StorySection } from '@/data/projects'
@@ -307,7 +305,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
             </Fade>
             <Fade delay={0.1}>
               <Link to="/contact" className="btn-pill shrink-0">
-                Let's Talk <span aria-hidden>→</span>
+                Start a project <span aria-hidden>→</span>
               </Link>
             </Fade>
           </div>
@@ -321,9 +319,6 @@ export default function CaseStudy() {
   const { slug } = useParams()
   const project = slug ? getProject(slug) : undefined
 
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   if (!project) return <Navigate to="/work" replace />
 

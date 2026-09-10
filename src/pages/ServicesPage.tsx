@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import Engagement from '@/sections/Engagement'
@@ -15,9 +13,6 @@ import { projects } from '@/data/projects'
  * relevant capabilities. The complexity→clarity chain is the visual system.
  */
 export default function ServicesPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>

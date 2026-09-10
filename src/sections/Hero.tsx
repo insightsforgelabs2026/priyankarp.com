@@ -42,12 +42,14 @@ const STAGES: { label: string; frags: Frag[] }[] = [
 
 /** Signature demonstration — one board that visibly resolves complexity into clarity, on loop. */
 function ComplexityDemo() {
-  const [stage, setStage] = useState(0)
+  const [stage, setStage] = useState(() =>
+    typeof window !== 'undefined' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? 2
+      : 0
+  )
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setStage(2)
-      return
-    }
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const id = window.setInterval(() => setStage((s) => (s + 1) % 3), 2400)
     return () => window.clearInterval(id)
   }, [])
@@ -110,14 +112,14 @@ export default function Hero({ started = true }: { started?: boolean }) {
 
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--bg-primary)] px-5 md:px-12">
-      <div className="mx-auto max-w-[1400px] pb-16 pt-16 md:pb-20 md:pt-24">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+      <div className="mx-auto max-w-[1400px] pb-12 pt-12 md:pb-16 md:pt-16">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* statement */}
           <div className="lg:col-span-7">
-            <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
+            <p className="hero-fade rail-label text-[var(--text-secondary)]">
               Product-first design studio
             </p>
-            <h1 className="mt-8 md:mt-10" aria-label="We design digital products that make complexity clear.">
+            <h1 className="mt-6 md:mt-8" aria-label="We design digital products that make complexity clear.">
               <WordReveal
                 as="span"
                 text="We design digital products"
@@ -139,36 +141,22 @@ export default function Hero({ started = true }: { started?: boolean }) {
                 ariaHidden
               />
             </h1>
-            <p className="hero-fade mt-8 max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0">
-              Senior product design for companies building complex digital
-              experiences — SaaS, B2B and enterprise software — with web and
-              brand capability supporting the whole product.
+            <p className="hero-fade mt-7 max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)]">
+              Product design for companies building complex software, from
+              early-stage products to established enterprise platforms.
             </p>
-            <div className="hero-fade mt-9 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center">
+            <div className="hero-fade mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Link to="/contact" className="btn-pill justify-center">
-                Let's Talk <span aria-hidden>→</span>
+                Start a project <span aria-hidden>→</span>
               </Link>
               <Link to="/work" className="btn-ghost justify-center">
-                View Work <span aria-hidden>→</span>
+                View work <span aria-hidden>→</span>
               </Link>
             </div>
-            {/* proof on the first screen — recent shipped work, one line */}
-            <p className="hero-fade mt-8 max-w-lg border-t border-[var(--border)] pt-5 text-[13px] font-medium !leading-relaxed text-[var(--text-muted)] opacity-0">
-              Recently shipped —{' '}
-              <Link to="/work/dawnpulse" className="font-semibold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)] hover:decoration-[var(--brand)]">
-                DawnPulse
-              </Link>
-              , plain-English marketing analytics ·{' '}
-              <Link to="/work/framework-first" className="font-semibold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)] hover:decoration-[var(--brand)]">
-                Framework First
-              </Link>
-              , a four-stage learning system.{' '}
-              <span className="text-[var(--text-secondary)]">Design and frontend, one accountable hand.</span>
-            </p>
           </div>
 
           {/* signature demonstration — the same idea, visibly made clear */}
-          <div className="hero-fade lg:col-span-5 opacity-0">
+          <div className="hero-fade lg:col-span-5">
             <div className="rounded-2xl border border-[var(--border)] bg-white p-5 shadow-[0_1px_0_rgba(17,17,17,0.04)] md:p-7">
               <ComplexityDemo />
               <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">

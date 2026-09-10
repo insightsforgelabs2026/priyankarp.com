@@ -3,13 +3,11 @@ import { Fade, WordReveal } from '@/components/anim'
 import { DesignToCode } from '@/components/banners'
 
 const stages = [
-  { n: '01', t: 'Understand', d: 'Business, users, technology and constraints.' },
-  { n: '02', t: 'Define', d: 'Identify the actual problem.' },
-  { n: '03', t: 'Explore', d: 'Develop possible directions.' },
-  { n: '04', t: 'Design', d: 'Create the experience and visual system.' },
-  { n: '05', t: 'Validate', d: 'Prototype, test and refine.' },
-  { n: '06', t: 'Build', d: 'Design and frontend built together, to spec.' },
-  { n: '07', t: 'Evolve', d: 'Support iteration and scale.' },
+  { n: '01', t: 'Understand', d: 'Understand the product, users, business goals and constraints.' },
+  { n: '02', t: 'Define', d: 'Identify the real problem and decide what matters most.' },
+  { n: '03', t: 'Design', d: 'Shape the flows, interface and system around the problem.' },
+  { n: '04', t: 'Validate', d: 'Prototype, test and refine before committing to build.' },
+  { n: '05', t: 'Ship', d: 'Deliver production-ready design and documentation, with implementation support when included.' },
 ]
 
 /** Approach — seven stages, cobalt-rail rows. */
@@ -40,7 +38,7 @@ export default function ApproachStrip() {
           </Fade>
         </div>
 
-        <ol className="mt-16 grid gap-8 md:mt-20 md:grid-cols-7 md:gap-0">
+        <ol className="mt-12 grid gap-8 md:mt-16 md:grid-cols-5 md:gap-0">
           {stages.map((s, i) => (
             <Fade as="li" key={s.n} delay={i * 0.04} className="md:pr-6">
               <div className="relative border-t-2 border-[var(--border)] pt-5">
@@ -63,11 +61,11 @@ export default function ApproachStrip() {
         </ol>
 
         <Fade delay={0.1}>
-          <p className="mt-10 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-base">
+          <p className="mt-8 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-base">
             <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 rounded-full bg-[var(--brand)]" />
-            Projects don’t always follow exactly the same sequence. The loop —
-            understand → explore → test → refine — repeats inside every stage
-            until the answer holds up, and progress is visible weekly.
+            Projects don’t always follow the same sequence. The loop —
+            understand, test, refine — repeats inside every stage until the
+            answer holds up. Progress is visible weekly.
           </p>
         </Fade>
 

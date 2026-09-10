@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { Fade } from '@/components/anim'
@@ -22,15 +20,12 @@ const groups = [
       { label: 'Approach', to: '/approach' },
       { label: 'Insights', to: '/insights' },
       { label: 'FAQ', to: '/faq' },
-      { label: "Let's Talk", to: '/contact' },
+      { label: "Start a project", to: "/contact" },
     ],
   },
 ]
 
 export default function SitemapPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   return (
     <Layout>

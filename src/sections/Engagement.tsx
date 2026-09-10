@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { Fade } from '@/components/anim'
 
-export const engagementModels = [
+const engagementModels = [
   {
     n: '01',
     title: 'Audit',

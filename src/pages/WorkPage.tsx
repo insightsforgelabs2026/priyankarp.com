@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { IdeasExperiences } from '@/components/banners'
@@ -12,9 +10,6 @@ import { projects } from '@/data/projects'
  * at a time. No filtering: the count doesn't justify it (brief §28).
  */
 export default function WorkPage() {
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   const visible = projects
 
@@ -123,7 +118,7 @@ export default function WorkPage() {
               as engagements complete — or yours could be the first.
             </p>
             <Link to="/contact" className="btn-ghost mt-8">
-              Let's Talk <span aria-hidden>→</span>
+              Start a project <span aria-hidden>→</span>
             </Link>
           </div>
         </section>
@@ -142,7 +137,7 @@ export default function WorkPage() {
             </p>
           </div>
           <Link to="/contact" className="btn-pill shrink-0">
-            Let's Talk <span aria-hidden>→</span>
+            Start a project <span aria-hidden>→</span>
           </Link>
         </Fade>
       </section>

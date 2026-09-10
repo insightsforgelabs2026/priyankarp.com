@@ -17,7 +17,7 @@ export default function WhatWeDo() {
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <div>
             <Fade>
-              <p className="rail-label text-[var(--text-muted)]">What we do</p>
+              <p className="rail-label text-[var(--text-muted)]">Services</p>
             </Fade>
             <WordReveal
               as="h2"

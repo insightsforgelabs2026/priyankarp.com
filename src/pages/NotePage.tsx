@@ -1,6 +1,4 @@
-import { useEffect } from 'react'
 import { Link, useParams, Navigate } from 'react-router'
-import { initLenis } from '@/lib/scroll'
 import Layout from '@/sections/Layout'
 import { Fade, WordReveal } from '@/components/anim'
 import { notes } from '@/data/notes'
@@ -11,9 +9,6 @@ export default function NotePage() {
   const idx = notes.findIndex((n) => n.slug === slug)
   const note = notes[idx]
 
-  useEffect(() => {
-    initLenis()
-  }, [])
 
   if (!note) return <Navigate to="/insights" replace />
   const next = notes[(idx + 1) % notes.length]
@@ -70,7 +65,7 @@ export default function NotePage() {
                 </Link>
               </div>
               <Link to="/contact" className="btn-pill shrink-0 justify-center">
-                Let's Talk <span aria-hidden>→</span>
+                Start a project <span aria-hidden>→</span>
               </Link>
             </div>
           </Fade>

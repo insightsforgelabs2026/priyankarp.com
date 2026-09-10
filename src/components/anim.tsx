@@ -134,11 +134,7 @@ export function Fade({
     return () => ctx.revert()
   }, [delay, y])
   return (
-    <Tag
-      ref={ref as never}
-      className={className}
-      style={prefersReduced() ? undefined : { opacity: 0 }}
-    >
+    <Tag ref={ref as never} className={className}>
       {children}
     </Tag>
   )
