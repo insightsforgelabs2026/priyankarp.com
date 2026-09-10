@@ -7,12 +7,19 @@ import { Conversation } from '@/components/banners'
 import { CONTACT_EMAIL, DISPLAY_EMAIL, FORM_ENDPOINTS, mailto } from '@/lib/site'
 
 const projectTypes = [
-  'Brand',
+  'Product design',
+  'Product redesign',
   'Website / Digital',
-  'Product',
-  'AI',
-  'Creative / Campaign',
+  'Brand',
+  'AI feature',
   'Other',
+]
+
+const timelines = [
+  'ASAP',
+  '1–2 months',
+  '2–4 months',
+  'Flexible',
 ]
 
 const budgetRanges = [
@@ -28,6 +35,7 @@ interface FormState {
   email: string
   company: string
   projectType: string
+  timeline: string
   budget: string
   message: string
 }
@@ -37,6 +45,7 @@ const initial: FormState = {
   email: '',
   company: '',
   projectType: '',
+  timeline: '',
   budget: '',
   message: '',
 }
@@ -80,6 +89,7 @@ export default function ContactPage() {
       `Email: ${form.email}`,
       form.company && `Company: ${form.company}`,
       form.projectType && `Looking for: ${form.projectType}`,
+      form.timeline && `Timeline: ${form.timeline}`,
       form.budget && `Budget / scope: ${form.budget}`,
       '',
       `Message:\n${form.message}`,
@@ -105,6 +115,7 @@ export default function ContactPage() {
           email: form.email,
           company: form.company,
           projectType: form.projectType,
+          timeline: form.timeline,
           budget: form.budget,
           message: form.message,
           _subject: `Project enquiry — ${form.name}`,
@@ -149,7 +160,7 @@ export default function ContactPage() {
             <Fade className="lg:col-span-5">
               <p className="rail-label">Contact</p>
               <h1 className="display-page mt-10">
-                Let's <span className="accent-text">Talk.</span>
+                Have a product that <span className="accent-text">needs work?</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
                 Tell us what you're building, changing or trying to make
@@ -298,6 +309,38 @@ export default function ContactPage() {
                     </div>
                   </fieldset>
 
+                  {/* timeline — optional radio chips */}
+                  <fieldset className="sm:col-span-2">
+                    <legend className={labelCls}>
+                      Timeline <span className="font-normal text-[var(--paper-faint)]">(optional)</span>
+                    </legend>
+                    <div className="flex flex-wrap gap-2">
+                      {timelines.map((t) => {
+                        const active = form.timeline === t
+                        return (
+                          <label
+                            key={t}
+                            className={`cursor-pointer rounded-full border px-4 py-2.5 text-[13px] font-semibold transition-colors ${
+                              active
+                                ? 'border-[var(--brand)] bg-[var(--brand)] text-white'
+                                : 'border-[var(--line)] bg-white text-[var(--ink)] hover:border-[var(--brand)] hover:text-[var(--brand)]'
+                            }`}
+                          >
+                            <input
+                              type="radio"
+                              name="timeline"
+                              value={t}
+                              checked={active}
+                              onChange={(e) => set('timeline', e.target.value)}
+                              className="sr-only"
+                            />
+                            {t}
+                          </label>
+                        )
+                      })}
+                    </div>
+                  </fieldset>
+
                   {/* budget / scope — optional radio chips */}
                   <fieldset className="sm:col-span-2">
                     <legend className={labelCls}>
@@ -338,7 +381,7 @@ export default function ContactPage() {
                       id="f-message"
                       rows={6}
                       className={inputCls}
-                      placeholder="What are you building, changing or trying to make clearer? A few honest sentences are enough."
+                      placeholder="What are you building, and what problem are you trying to solve? A few honest sentences are enough."
                       value={form.message}
                       onChange={(e) => set('message', e.target.value)}
                       aria-required="true"

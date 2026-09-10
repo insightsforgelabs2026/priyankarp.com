@@ -6,7 +6,7 @@ import WhyUs from '@/sections/home/WhyUs'
 import InsightsTeaser from '@/sections/home/InsightsTeaser'
 import Pov from '@/sections/home/Pov'
 import WorkIndex from '@/sections/home/WorkIndex'
-import { GiantStatement, WorkImagery } from '@/sections/home/Rhythm'
+import { GiantStatement, ProjectTypes, WorkImagery } from '@/sections/home/Rhythm'
 
 /**
  * Homepage rhythm (brief §53):
@@ -24,6 +24,7 @@ export default function Home() {
       <GiantStatement />
       <ApproachStrip />
       <WhyUs />
+      <ProjectTypes />
       <WorkImagery />
       <InsightsTeaser />
     </Layout>

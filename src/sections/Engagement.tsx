@@ -4,31 +4,31 @@ import { Fade } from '@/components/anim'
 export const engagementModels = [
   {
     n: '01',
-    title: 'Project',
-    desc: 'A defined scope with a clear start, finish and deliverables — a new brand, a website, a product redesign. Outcomes and timeline agreed in writing before work begins.',
-    best: 'Best for: defined projects with a clear finish line.',
-    econ: 'Fixed scope, fixed quote — the price is agreed before work begins, and it doesn’t drift.',
+    title: 'Audit',
+    desc: 'A senior review of your product, website or design system — what’s working, what’s costing you users, and a prioritized plan for what to fix first.',
+    best: 'Best for: teams who know something is wrong but need a senior read on what and why.',
+    econ: 'Fixed fee, fixed timeline — you get findings and a plan you can act on with or without us.',
   },
   {
     n: '02',
-    title: 'Partnership',
-    desc: 'Ongoing senior design support — brand, product and digital handled as one continuous relationship rather than a series of briefs.',
-    best: 'Best for: companies that need a senior design function without building one.',
-    econ: 'A flat monthly retainer — senior design capacity without a senior hire’s salary, notice period or overhead.',
+    title: 'Sprint',
+    desc: 'One focused product problem, solved end-to-end — a confusing flow, an onboarding that loses users, a feature nobody finds. Scoped tightly, designed, prototyped and validated.',
+    best: 'Best for: a specific, urgent problem with a measurable shape.',
+    econ: 'Fixed scope, fixed quote — the price is agreed before work begins, and it doesn’t drift.',
   },
   {
     n: '03',
-    title: 'Embedded',
-    desc: 'Working inside your existing team — alongside your engineers, product managers and stakeholders, at your cadence, in your tools.',
-    best: 'Best for: product teams that need senior design capacity in the room.',
-    econ: 'A weekly day-rate, billed on actuals — scale up for a push, scale down when it’s done.',
+    title: 'Project',
+    desc: 'A product, feature or experience designed end-to-end — research, UX, UI, design system, and frontend implementation where the engagement includes it. One accountable hand from brief to shipped.',
+    best: 'Best for: a defined build or redesign with a clear finish line.',
+    econ: 'Fixed scope, fixed quote — no design-to-development handoff tax, no two vendors blaming each other.',
   },
   {
     n: '04',
-    title: 'Design + Build',
-    desc: 'Design carried through to frontend implementation — the same hand designs it and builds it, so the shipped result matches the design exactly.',
-    best: 'Best for: clients who need design and frontend implementation from one accountable source.',
-    econ: 'One quote, one accountable hand — no design-to-development handoff tax, no two agencies blaming each other.',
+    title: 'Partnership',
+    desc: 'Ongoing senior product-design support — a continuous design function rather than a series of briefs. Product, web and brand handled as one relationship.',
+    best: 'Best for: companies that need a senior design function without building one.',
+    econ: 'A flat monthly retainer — senior design capacity without a senior hire’s salary, notice period or overhead.',
   },
 ]
 
@@ -45,8 +45,8 @@ export default function Engagement() {
             Ways to work together.
           </h2>
           <p className="mt-5 max-w-xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
-            Four models, matched to how your team works. Scope, timeline and
-            commercials are agreed in writing before anything starts.
+            Four ways to engage, matched to where your product is. Scope,
+            timeline and commercials are agreed in writing before anything starts.
           </p>
         </Fade>
 

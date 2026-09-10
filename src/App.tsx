@@ -8,6 +8,7 @@ import ServicePage from '@/pages/ServicePage'
 import { services } from '@/data/services'
 import { notes } from '@/data/notes'
 import ApproachPage from '@/pages/ApproachPage'
+import AboutPage from '@/pages/AboutPage'
 import InsightsPage from '@/pages/InsightsPage'
 import NotePage from '@/pages/NotePage'
 import FaqPage from '@/pages/FaqPage'
@@ -30,7 +31,7 @@ const meta: Record<string, RouteMeta> = {
   '/': {
     title: 'Priyankar P — Independent Design & Digital Studio',
     description:
-      'Designing brands, products and digital experiences. A multidisciplinary design studio helping ambitious companies turn complex ideas into clear, useful and scalable experiences.',
+      'Senior product design for complex digital products — SaaS, B2B and enterprise software. Product-first, with web and brand in support. Independent studio, one accountable hand.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',
@@ -52,13 +53,18 @@ const meta: Record<string, RouteMeta> = {
     description:
       'Short, opinionated notes on AI products, enterprise UX, design systems and UX strategy — from real practice, not content marketing.',
   },
+  '/about': {
+    title: 'About — Priyankar P',
+    description:
+      'One senior designer, the whole problem. What the studio believes, how it works, and why direct collaboration matters.',
+  },
   '/faq': {
     title: 'FAQ — Priyankar P',
     description:
       'Honest answers about working with an independent design studio — services, process, timelines and commercials.',
   },
   '/contact': {
-    title: "Let's Talk — Priyankar P",
+    title: 'Start a Project — Priyankar P',
     description:
       'Tell us what you’re building, changing or trying to make clearer. You’ll hear back personally.',
   },
@@ -164,8 +170,8 @@ export default function App() {
         <Route path="/approach" element={<ApproachPage />} />
         {/* legacy URLs — preserved as permanent redirects */}
         <Route path="/process" element={<Navigate to="/approach" replace />} />
-        <Route path="/about" element={<Navigate to="/" replace />} />
-        <Route path="/studio" element={<Navigate to="/" replace />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/insights/:slug" element={<NotePage />} />
         <Route path="/faq" element={<FaqPage />} />

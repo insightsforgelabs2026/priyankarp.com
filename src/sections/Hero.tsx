@@ -115,34 +115,34 @@ export default function Hero({ started = true }: { started?: boolean }) {
           {/* statement */}
           <div className="lg:col-span-7">
             <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
-              Design · Product · Digital · AI
+              Product-first design studio
             </p>
-            <h1 className="mt-8 md:mt-10" aria-label="We design brands, products and digital experiences.">
+            <h1 className="mt-8 md:mt-10" aria-label="We design digital products that make complexity clear.">
               <WordReveal
                 as="span"
-                text="We design brands,"
+                text="We design digital products"
                 className="display-hero block text-[var(--ink)]"
                 ariaHidden
               />
               <WordReveal
                 as="span"
-                text="products and digital"
+                text="that make complexity"
                 className="display-hero block text-[var(--ink)]"
                 stagger={0.06}
                 ariaHidden
               />
               <WordReveal
                 as="span"
-                text="experiences."
+                text="clear."
                 className="display-hero accent-text block"
                 stagger={0.08}
                 ariaHidden
               />
             </h1>
             <p className="hero-fade mt-8 max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0">
-              From identity and websites to digital products, mobile apps, AI
-              experiences and frontend development — we turn complex ideas into
-              clear, useful and compelling experiences.
+              Senior product design for companies building complex digital
+              experiences — SaaS, B2B and enterprise software — with web and
+              brand capability supporting the whole product.
             </p>
             <div className="hero-fade mt-9 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center">
               <Link to="/contact" className="btn-pill justify-center">
