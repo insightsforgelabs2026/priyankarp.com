@@ -39,12 +39,12 @@ export default function Problems() {
     <section className="bg-white px-5 py-24 md:px-12 md:py-32" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1400px]">
         <Fade>
-          <p className="sec-marker text-[var(--paper-faint)]">What the studio solves</p>
+          <p className="sec-marker text-[var(--paper-faint)]">Problems we solve</p>
           <h2
             id="problems-heading"
             className="mt-6 max-w-3xl text-4xl font-bold !leading-[1.08] tracking-[-0.015em] text-[var(--ink)] md:text-6xl"
           >
-            Complicated things, <span className="accent-text">made clear.</span>
+            What are you <span className="accent-text">trying to solve?</span>
           </h2>
         </Fade>
 

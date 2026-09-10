@@ -46,7 +46,7 @@ const inputCls =
 const labelCls = 'mb-2 block text-sm font-bold text-[var(--ink)]'
 const errCls = 'mt-2 flex items-center gap-2 text-[13px] font-semibold text-[var(--error)]'
 
-/** Start a project — a simple, premium contact experience. */
+/** Let's Talk — a simple, premium contact experience (brief §35). */
 export default function ContactPage() {
   const [form, setForm] = useState<FormState>(initial)
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({})
@@ -149,7 +149,7 @@ export default function ContactPage() {
             <Fade className="lg:col-span-5">
               <p className="rail-label">Contact</p>
               <h1 className="display-page mt-10">
-                Start a <span className="accent-text">project.</span>
+                Let's <span className="accent-text">Talk.</span>
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
                 Tell us what you're building, changing or trying to make
@@ -378,7 +378,7 @@ export default function ContactPage() {
                     disabled={sending}
                     className="btn-pill shrink-0 justify-center whitespace-nowrap disabled:cursor-wait disabled:opacity-70"
                   >
-                    {sending ? 'Sending…' : 'Start a project'} <span aria-hidden>→</span>
+                    {sending ? 'Sending…' : "Let's Talk"} <span aria-hidden>→</span>
                   </button>
                   <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
                     {FORM_ENDPOINTS.length > 0

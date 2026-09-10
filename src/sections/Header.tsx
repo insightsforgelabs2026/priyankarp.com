@@ -5,7 +5,7 @@ const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
-  { label: 'About', to: '/about' },
+  { label: 'Insights', to: '/insights' },
 ]
 
 export default function Header() {
@@ -29,8 +29,8 @@ export default function Header() {
     <header className="site-header px-5 md:px-12" data-scrolled={scrolled}>
       <div className="mx-auto flex w-full max-w-[1400px] items-center justify-between py-3">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
-          <img src="/logo-ink.png" alt="Priyankar P logo" className="h-9 w-auto md:h-11" />
-          <span className="hidden text-[15px] font-bold uppercase tracking-[0.14em] text-[var(--ink)] sm:block" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>
+          <img src="/logo-blue.png" alt="Priyankar P logo" className="h-9 w-auto md:h-11" />
+          <span className="hidden text-[15px] font-bold uppercase tracking-[0.14em] text-[var(--ink)] sm:block" style={{ fontFamily: "'Sora', sans-serif" }}>
             PRIYANKAR P
           </span>
         </Link>
@@ -43,7 +43,7 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-3">
           <Link to="/contact" className="btn-pill !px-5 !py-2.5 !text-[13px] tracking-[0.02em]">
-            Start a project <span aria-hidden>→</span>
+            Let's Talk <span aria-hidden>→</span>
           </Link>
           <button
             className="flex h-11 w-11 items-center justify-center border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
@@ -78,7 +78,7 @@ export default function Header() {
                 onClick={() => setOpen(false)}
                 className="btn-pill w-full justify-center !text-[13px] tracking-[0.02em]"
               >
-                Start a project <span aria-hidden>→</span>
+                Let's Talk <span aria-hidden>→</span>
               </NavLink>
             </li>
           </ul>

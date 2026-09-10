@@ -4,55 +4,54 @@
 
 @layer base {
   :root {
-    /* ── Zero-based identity ───────────────────────────────
-       Ink #14110F — near-black warm carbon (text, decisive lines)
-       Paper #FAF8F4 — warm paper ground · White — surfaces
-       Oxblood #8A3324 — the single restrained accent (CTA, marks)
-       Ember #C4644F — accent on dark surfaces (7:1+)
-       Stone #6B665E — secondary text (5.9:1 on paper)
-       Deep #171310 — dark sections */
+    /* ── Brand palette (studio brief) ─────────────────────
+       Cobalt #3155FF — signature brand color (CTA, links, accents)
+       Warm Ivory #F7F5EF — page ground · Carbon #111111 — text
+       Graphite #5F625F — secondary text · White — surfaces
+       Deep Ink #151A22 — dark sections · Pale Cobalt #E9EDFF — soft surfaces
+       Bright Cobalt #8FA3FF — cobalt tint for accents on dark (7:1+) */
 
-    --brand: #8a3324;
-    --brand-hover: #6e2819;
-    --brand-subtle: rgba(138, 51, 36, 0.09);
-    --pale-cobalt: #f0e8e1;        /* pale clay — soft tinted surface */
+    --brand: #3155ff;              /* cobalt — the signature */
+    --brand-hover: #1f3ad1;        /* deeper cobalt for hover */
+    --brand-subtle: rgba(49, 85, 255, 0.1);
+    --pale-cobalt: #e9edff;
 
-    --text-primary: #14110f;
-    --text-secondary: #6b665e;
-    --text-muted: #6b665e;
+    /* Light-first: warm ivory ground, carbon ink */
+    --text-primary: #111111;
+    --text-secondary: #5f625f;     /* graphite — 5.9:1 on ivory */
+    --text-muted: #5f625f;
 
-    --bg-primary: #faf8f4;
-    --bg-secondary: #ffffff;
-    --bg-inverse: #171310;
+    --bg-primary: #f7f5ef;         /* warm ivory */
+    --bg-secondary: #ffffff;       /* white — alternating surfaces */
+    --bg-inverse: #151a22;         /* deep ink — footer / dark sections */
 
-    --surface: rgba(20, 17, 15, 0.03);
-    --border: #e2ddd4;
-    --border-strong: rgba(20, 17, 15, 0.35);
+    --surface: rgba(17, 17, 17, 0.03);
+    --border: #ddd9cf;             /* soft warm gray */
+    --border-strong: rgba(17, 17, 17, 0.35);
 
-    --focus: #8a3324;
+    --focus: #3155ff;
     --success: #1e8f56;
-    --error: #b3261e;
+    --error: #c81e1e;
 
-    /* Aliases */
+    /* ── Aliases (legacy names, palette values) ──────────── */
     --navy: var(--bg-primary);
     --navy-soft: var(--bg-secondary);
     --paper: var(--text-primary);
     --paper-dim: var(--text-secondary);
     --paper-faint: var(--text-muted);
-    --blue: #8a3324;
-    --blue-ink: #6e2819;
-    --blue-soft: #8a3324;
+    --blue: #3155ff;               /* cobalt — links, rails, markers, focus */
+    --blue-ink: #1f3ad1;
+    --blue-soft: #3155ff;
     --lav: var(--pale-cobalt);
     --lav-dim: var(--text-secondary);
     --line: var(--border);
-    --light-line: #e2ddd4;
-    --ink: #14110f;
-    --on-dark: #faf8f4;
-    --on-dark-dim: rgba(250, 248, 244, 0.68);
-    --on-dark-faint: rgba(250, 248, 244, 0.6);
-    --on-dark-line: rgba(250, 248, 244, 0.18);
-    --ember: #dc8c6e;              /* warm ember — accent on dark surfaces */
-    --lime: var(--ember);           /* legacy alias — ember */
+    --light-line: #ddd9cf;
+    --ink: #111111;
+    --on-dark: #f7f5ef;
+    --on-dark-dim: rgba(247, 245, 239, 0.68);
+    --on-dark-faint: rgba(247, 245, 239, 0.6);
+    --on-dark-line: rgba(247, 245, 239, 0.18);
+    --lime: #8fa3ff;               /* bright cobalt — accent on dark surfaces */
   }
 
   html.lenis,
@@ -73,7 +72,7 @@
   }
 
   h1, h2, h3, h4 {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Sora', sans-serif;
   }
 
   ::selection {
@@ -160,23 +159,23 @@
      Scale contrast carries hierarchy. Cobalt is structural,
      not decorative. Fluid type via clamp(). */
 
-  /* Display scale — Fraunces, editorial serif, quiet confidence */
+  /* Display scale — Sora, editorial, confident (brief: hero 72–96 desktop) */
   .display-hero {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Sora', sans-serif;
     font-weight: 700;
     font-size: clamp(2.5rem, 5.5vw, 5.5rem); /* 40px → 88px */
     line-height: 1.03;
     letter-spacing: -0.03em;
   }
   .display-page {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Sora', sans-serif;
     font-weight: 700;
     font-size: clamp(2.25rem, 4.2vw, 4rem); /* 36px → 64px */
     line-height: 1.05;
     letter-spacing: -0.025em;
   }
   .display-sec {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Sora', sans-serif;
     font-weight: 700;
     font-size: clamp(2.125rem, 3.4vw, 3.5rem); /* 34px → 56px */
     line-height: 1.08;
@@ -201,18 +200,18 @@
     flex-shrink: 0;
   }
   .rail-label-on-dark::before {
-    background: var(--ember);
+    background: var(--lime);
   }
 
   /* Oversized structural section index */
   .sec-index {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Sora', sans-serif;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     line-height: 0.8;
     letter-spacing: -0.05em;
     color: transparent;
-    -webkit-text-stroke: 1.5px #6b665e; /* stone — AA on paper */
+    -webkit-text-stroke: 1.5px #5f625f; /* graphite — AA on ivory */
   }
   .sec-index-on-dark {
     -webkit-text-stroke: 1.5px rgba(247, 245, 239, 0.4);
@@ -239,7 +238,7 @@
     }
   }
 
-  /* Editorial rule row — a thin accent rail grows on hover, not a field flood */
+  /* Editorial rule row — cobalt rail grows on hover, not a field flood */
   .ed-row {
     border-top: 1px solid var(--border);
     position: relative;
@@ -249,7 +248,7 @@
     border-top: 1px solid var(--on-dark-line);
   }
   .ed-row-dark::before {
-    background: var(--ember);
+    background: var(--lime);
   }
 
   /* underline slide for text links */
@@ -282,7 +281,7 @@
     color: var(--brand);
   }
   .accent-text-on-dark {
-    color: var(--ember); /* 7:1+ on deep ink */
+    color: var(--lime); /* bright cobalt — 7:1+ on deep ink */
   }
 
   /* Primary action — cobalt pill, white text (brief: radius 999px, ~50px) */
@@ -420,7 +419,7 @@
     transform: translateY(0.05em);
   }
   .sec-marker-on-dark::before {
-    background: var(--ember);
+    background: var(--lime);
   }
 
   /* Ruled index rows — direct children separated by hairlines */

@@ -115,33 +115,41 @@ export default function Hero({ started = true }: { started?: boolean }) {
           {/* statement */}
           <div className="lg:col-span-7">
             <p className="hero-fade rail-label text-[var(--text-secondary)] opacity-0">
-              Independent design studio
+              Design · Product · Digital · AI
             </p>
-            <h1 className="mt-8 md:mt-10" aria-label="Complex ideas, made clear.">
+            <h1 className="mt-8 md:mt-10" aria-label="We design brands, products and digital experiences.">
               <WordReveal
                 as="span"
-                text="Complex ideas,"
+                text="We design brands,"
                 className="display-hero block text-[var(--ink)]"
                 ariaHidden
               />
               <WordReveal
                 as="span"
-                text="made clear."
+                text="products and digital"
+                className="display-hero block text-[var(--ink)]"
+                stagger={0.06}
+                ariaHidden
+              />
+              <WordReveal
+                as="span"
+                text="experiences."
                 className="display-hero accent-text block"
                 stagger={0.08}
                 ariaHidden
               />
             </h1>
             <p className="hero-fade mt-8 max-w-lg text-lg font-normal !leading-relaxed text-[var(--text-secondary)] opacity-0">
-              Brands, products and websites designed by one senior hand — so
-              the thing your company does becomes the thing people understand.
+              From identity and websites to digital products, mobile apps, AI
+              experiences and frontend development — we turn complex ideas into
+              clear, useful and compelling experiences.
             </p>
             <div className="hero-fade mt-9 flex flex-col gap-3 opacity-0 sm:flex-row sm:items-center">
               <Link to="/contact" className="btn-pill justify-center">
-                Start a project <span aria-hidden>→</span>
+                Let's Talk <span aria-hidden>→</span>
               </Link>
               <Link to="/work" className="btn-ghost justify-center">
-                View selected work <span aria-hidden>→</span>
+                View Work <span aria-hidden>→</span>
               </Link>
             </div>
             {/* proof on the first screen — recent shipped work, one line */}
