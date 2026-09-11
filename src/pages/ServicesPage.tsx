@@ -20,11 +20,11 @@ export default function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Product design first —{' '}
+            Product design first.{' '}
             <span className="accent-text">web and brand in support.</span>
           </>
         }
-        lede="The core business is product design: strategy, UX and UI for complex software. Web and digital experiences support it, brand underpins it — one senior, accountable hand from the first workshop to the shipped result."
+        lede="The core business is product design: strategy, UX and UI for complex software. Web and digital experiences support it, brand underpins it. One senior, accountable hand from the first workshop to the shipped result."
       >
         <div className="rounded-2xl border border-[var(--border)] bg-white p-6 md:p-8">
           <PiecesInterlock />
@@ -43,7 +43,7 @@ export default function ServicesPage() {
                   {/* identity */}
                   <div className="md:col-span-4">
                     <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--brand)]">
-                      {s.tier === 'primary' ? 'Primary' : s.tier === 'secondary' ? 'Secondary' : s.tier === 'supporting' ? 'Supporting' : s.slug === 'ai' ? 'Specialization — within Product' : 'Specialization — within Brand'}
+                      {s.tier === 'primary' ? 'Primary' : s.tier === 'secondary' ? 'Secondary' : s.tier === 'supporting' ? 'Supporting' : s.slug === 'ai' ? 'Specialization, within Product' : 'Specialization, within Brand'}
                     </p>
                     <span className="sec-index mt-4 block text-6xl md:text-7xl" aria-hidden>{s.n}</span>
                     <h2

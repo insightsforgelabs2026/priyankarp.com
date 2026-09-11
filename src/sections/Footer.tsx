@@ -42,7 +42,7 @@ export default function Footer() {
             <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
               <p className="max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
                 Tell us what you're building, what needs to change, and where
-                you need help. You'll hear back personally — a considered
+                you need help. You'll hear back personally with a considered
                 reply, not a sales script.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">

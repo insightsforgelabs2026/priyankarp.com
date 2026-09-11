@@ -181,7 +181,7 @@ export default function ServicePage() {
           <div className="lg:col-span-7">
             <Fade>
               <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : 'text-[var(--text-secondary)]'}`}>
-                Services — {service.title}
+                Services / {service.title}
               </p>
             </Fade>
             <WordReveal
@@ -248,7 +248,7 @@ export default function ServicePage() {
                 </Link>
                 {related.length > 0 && (
                   <Link to={`/work/${related[0].slug}`} className="u-link text-sm font-bold text-[var(--ink)]">
-                    Related work — {related[0].name} <span aria-hidden className="text-[var(--brand)]">→</span>
+                    Related work: {related[0].name} <span aria-hidden className="text-[var(--brand)]">→</span>
                   </Link>
                 )}
               </div>

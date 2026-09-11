@@ -25,7 +25,7 @@ export default function ApproachStrip() {
             </Fade>
             <WordReveal
               as="h2"
-              text="From uncertainty to clarity."
+              text="From uncertainty to clarity"
               className="display-sec mt-8 max-w-3xl !normal-case text-[var(--ink)]"
               stagger={0.05}
             />
@@ -63,8 +63,8 @@ export default function ApproachStrip() {
         <Fade delay={0.1}>
           <p className="mt-8 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--text-secondary)] md:text-base">
             <span aria-hidden className="mr-3 inline-block h-2.5 w-2.5 rounded-full bg-[var(--brand)]" />
-            Projects don’t always follow the same sequence. The loop —
-            understand, test, refine — repeats inside every stage until the
+            Projects don’t always follow the same sequence. The loop of
+            understand, test, refine, repeats inside every stage until the
             answer holds up. Progress is visible weekly.
           </p>
         </Fade>
@@ -82,7 +82,7 @@ export default function ApproachStrip() {
               </Link>
               , stage 02 killed the dashboard entirely: the real problem wasn’t
               chart configuration, it was that operators never read charts at
-              all. The deliverable became a sixty-second written briefing —
+              all. The deliverable became a sixty-second written briefing:
               decided in Define, before a single screen was drawn.
             </p>
           </div>

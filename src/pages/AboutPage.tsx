@@ -4,24 +4,24 @@ import { Fade, WordReveal } from '@/components/anim'
 
 const principles = [
   {
-    t: 'Complexity belongs in the design, not with the user.',
+    t: 'Complexity belongs in the design, not with the user',
     d: 'Products can be complicated. The experience doesn’t have to be. Good design absorbs unnecessary complexity through structure, defaults and clear decisions.',
   },
   {
-    t: 'Start with the problem, not the screen.',
+    t: 'Start with the problem, not the screen',
     d: 'Strong interfaces come from clear decisions about users, workflows and product goals.',
   },
   {
-    t: 'Design has to survive implementation.',
+    t: 'Design has to survive implementation',
     d: 'A design is only useful if it can be built, tested and maintained. Front-end experience keeps the work grounded in real constraints.',
   },
 ]
 
 const how = [
-  ['Understand', 'The product, users, business goals and constraints — before any screen is drawn.'],
+  ['Understand', 'The product, users, business goals and constraints, before any screen is drawn.'],
   ['Define', 'The real problem, stated plainly enough to build against.'],
   ['Design', 'Flows, interactions, interfaces and the system behind them.'],
-  ['Validate', 'Prototype, test, refine — before anyone commits to build.'],
+  ['Validate', 'Prototype, test, refine, before anyone commits to build.'],
   ['Ship', 'Production-ready design and documentation, with implementation support when included.'],
 ]
 

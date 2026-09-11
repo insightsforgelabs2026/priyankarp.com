@@ -41,27 +41,27 @@ const meta: Record<string, RouteMeta> = {
   '/services': {
     title: 'Services — Product, Digital, Brand — Priyankar P',
     description:
-      'Product strategy, UX and UI for complex digital products — with websites and brand identity in support.',
+      'Product strategy, UX and UI for complex digital products, with websites and brand identity in support.',
   },
   '/approach': {
     title: 'Approach — Priyankar P',
     description:
-      'Understand first. Design second. A senior-led method from uncertainty to clarity — understand, define, explore, design, validate, build, evolve.',
+      'Understand first. Design second. A senior-led method from uncertainty to clarity.',
   },
   '/insights': {
     title: 'Insights — Priyankar P',
     description:
-      'Short, opinionated notes on AI products, enterprise UX, design systems and UX strategy — from real practice, not content marketing.',
+      'Short, opinionated notes on AI products, enterprise UX, design systems and UX strategy, from real practice rather than content marketing.',
   },
   '/about': {
     title: 'About — Priyankar P',
     description:
-      'Independent by design. Product design led directly by Priyankar P — 20+ years across design, digital and front-end development.',
+      'Independent by design. Product design led directly by Priyankar P, with 20+ years across design, digital and front-end development.',
   },
   '/faq': {
     title: 'FAQ — Priyankar P',
     description:
-      'Honest answers about working with an independent design studio — services, process, timelines and commercials.',
+      'Honest answers about working with an independent design studio: services, process, timelines and commercials.',
   },
   '/contact': {
     title: 'Start a Project — Priyankar P',
@@ -70,7 +70,7 @@ const meta: Record<string, RouteMeta> = {
   },
   '/privacy': {
     title: 'Privacy Policy — Priyankar P',
-    description: 'How priyankarp.com handles your information — in plain language.',
+    description: 'How priyankarp.com handles your information, in plain language.',
   },
   '/terms': {
     title: 'Terms & Conditions — Priyankar P',

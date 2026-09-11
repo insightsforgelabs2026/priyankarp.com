@@ -5,6 +5,7 @@ const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'About', to: '/about' },
+  { label: 'Insights', to: '/insights' },
 ]
 
 export default function Header() {

@@ -62,7 +62,7 @@ export default function FaqPage() {
             >
               {DISPLAY_EMAIL}
             </a>{' '}
-            — you'll get a straight answer.
+            and you'll get a straight answer.
           </>
         }
       />

@@ -75,7 +75,7 @@ export default function ContactPage() {
     if (!form.name.trim()) next.name = 'Please tell us your name.'
     if (!form.email.trim()) next.email = 'An email address is needed to reply.'
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim()))
-      next.email = 'That email address doesn’t look right — please check it.'
+      next.email = 'That email address doesn’t look right. Please check it.'
     if (!form.message.trim()) next.message = 'A sentence or two about the project is enough.'
     setErrors(next)
     if (Object.keys(next).length > 0) return
@@ -160,8 +160,8 @@ export default function ContactPage() {
               </h1>
               <p className="mt-8 max-w-md text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
                 Tell us what you're building, changing or trying to make
-                clearer. You'll hear back personally — from Priyankar, not a
-                sales script — usually within a couple of working days.
+                clearer. You'll hear back personally from Priyankar, not a
+                sales script, usually within a couple of working days.
               </p>
 
               <Fade delay={0.05} className="mt-10 max-w-md">
@@ -185,13 +185,13 @@ export default function ContactPage() {
                       <Link to="/work/dawnpulse" className="font-bold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)]">
                         DawnPulse
                       </Link>{' '}
-                      <span className="text-[var(--paper-dim)]">— from dashboard fatigue to a 60-second daily briefing.</span>
+                      <span className="text-[var(--paper-dim)]">from dashboard fatigue to a 60-second daily briefing.</span>
                     </li>
                     <li>
                       <Link to="/work/framework-first" className="font-bold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--brand)]">
                         Framework First
                       </Link>{' '}
-                      <span className="text-[var(--paper-dim)]">— 30 courses restructured into a four-stage learning system.</span>
+                      <span className="text-[var(--paper-dim)]">30 courses restructured into a four-stage learning system.</span>
                     </li>
                   </ul>
                 </div>
@@ -340,7 +340,7 @@ export default function ContactPage() {
                   {/* budget / scope — optional radio chips */}
                   <fieldset className="sm:col-span-2">
                     <legend className={labelCls}>
-                      Budget / scope <span className="font-normal text-[var(--paper-faint)]">(optional — a rough range is fine)</span>
+                      Budget / scope <span className="font-normal text-[var(--paper-faint)]">(optional, a rough range is fine)</span>
                     </legend>
                     <div className="flex flex-wrap gap-2">
                       {budgetRanges.map((b) => {
@@ -407,7 +407,7 @@ export default function ContactPage() {
 
                 <p className="mt-8 border-t border-[var(--line)] pt-5 text-[12.5px] font-medium !leading-relaxed text-[var(--paper-dim)]">
                   <span className="font-bold text-[var(--ink)]">What happens next:</span>{' '}
-                  a short personal reply within a couple of working days — then a
+                  a short personal reply within a couple of working days, then a
                   30-minute call if it sounds like a fit. No deck, no pitch.
                 </p>
 
@@ -421,8 +421,8 @@ export default function ContactPage() {
                   </button>
                   <p className="text-[12px] font-normal !leading-relaxed text-[var(--paper-faint)]">
                     {FORM_ENDPOINTS.length > 0
-                      ? 'Sent directly to the studio — your details go nowhere else.'
-                      : 'Opens your email app with everything pre-filled — your details go nowhere else.'}
+                      ? 'Sent directly to the studio. Your details go nowhere else.'
+                      : 'Opens your email app with everything pre-filled. Your details go nowhere else.'}
                   </p>
                 </div>
                 {sendError && (
@@ -431,7 +431,7 @@ export default function ContactPage() {
                     className="mt-5 border border-[var(--error)] px-4 py-3 text-sm font-semibold text-[var(--error)]"
                   >
                     Something went wrong sending the enquiry. Please email{' '}
-                    {DISPLAY_EMAIL} directly — apologies for the friction.
+                    {DISPLAY_EMAIL} directly. Sorry for the friction.
                   </p>
                 )}
                 {sent && (
@@ -440,7 +440,7 @@ export default function ContactPage() {
                     className="mt-5 border border-[var(--border-strong)] px-4 py-3 text-sm font-semibold text-[var(--ink)]"
                   >
                     {FORM_ENDPOINTS.length > 0
-                      ? `Enquiry sent — thank you. You'll hear back personally, usually within a couple of working days.`
+                      ? `Enquiry sent, thank you. You'll hear back personally, usually within a couple of working days.`
                       : `Your email app should now be open with the enquiry ready to send. If it didn't open, email ${DISPLAY_EMAIL} directly.`}
                   </p>
                 )}

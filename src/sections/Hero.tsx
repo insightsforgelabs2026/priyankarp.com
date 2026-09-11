@@ -119,7 +119,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
             <p className="hero-fade rail-label text-[var(--text-secondary)]">
               Product-first design studio
             </p>
-            <h1 className="mt-6 md:mt-8" aria-label="We design digital products that make complexity clear.">
+            <h1 className="mt-6 md:mt-8" aria-label="We design digital products that make complexity clear">
               <WordReveal
                 as="span"
                 text="We design digital products"
@@ -135,7 +135,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
               />
               <WordReveal
                 as="span"
-                text="clear."
+                text="clear"
                 className="display-hero accent-text block"
                 stagger={0.08}
                 ariaHidden
@@ -160,7 +160,7 @@ export default function Hero({ started = true }: { started?: boolean }) {
             <div className="rounded-2xl border border-[var(--border)] bg-white p-5 shadow-[0_1px_0_rgba(17,17,17,0.04)] md:p-7">
               <ComplexityDemo />
               <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
-                The same idea — <span className="text-[var(--brand)]">made clear</span>
+                The same idea, <span className="text-[var(--brand)]">made clear</span>
               </p>
             </div>
           </div>

@@ -11,7 +11,7 @@ const stages = [
     desc: 'Understand users, business goals, product context and constraints before a single pixel moves.',
     artifacts: 'Research findings · audits · context maps',
     example: {
-      text: 'DawnPulse began with an audit of incumbent analytics tools and interviews with the operators who use them. Framework First began with a review of competing academies — the gap was consistent: content everywhere, judgment nowhere.',
+      text: 'DawnPulse began with an audit of incumbent analytics tools and interviews with the operators who use them. Framework First began with a review of competing academies. The gap was consistent: content everywhere, judgment nowhere.',
       to: '/work/dawnpulse',
       label: 'See it in DawnPulse',
     },
@@ -19,7 +19,7 @@ const stages = [
   {
     n: '02',
     name: 'Define',
-    desc: 'Identify the problems, opportunities, journeys and priorities — and state the right problem plainly enough to build against.',
+    desc: 'Identify the problems, opportunities, journeys and priorities, and state the right problem plainly enough to build against.',
     artifacts: 'Problem definition · jobs-to-be-done · priorities',
     example: {
       text: 'For DawnPulse, definition meant one constraint the whole product could be designed against: the day’s insight as a sixty-second read. For Framework First, it meant validating the four-stage framing before any design work began.',
@@ -30,7 +30,7 @@ const stages = [
   {
     n: '03',
     name: 'Explore',
-    desc: 'Create information architecture, user flows, concepts and wireframes — in volume, without preciousness.',
+    desc: 'Create information architecture, user flows, concepts and wireframes, in volume and without preciousness.',
     artifacts: 'Information architecture · user flows · wireframes',
     example: {
       text: 'Briefing layouts, ingestion flows and site narratives were sketched and discarded until the sixty-second read held up on a phone. Stage-based navigation and course patterns were wireframed until the four-stage structure carried real browsing.',
@@ -41,7 +41,7 @@ const stages = [
   {
     n: '04',
     name: 'Design',
-    desc: 'Create the interaction, UI, prototypes and systems — designed in tight feedback loops, not in a vacuum.',
+    desc: 'Create the interaction, UI, prototypes and systems, designed in tight feedback loops rather than in a vacuum.',
     artifacts: 'Interaction design · product UI · prototypes',
     example: {
       text: 'DawnPulse’s narrative-first UX and dawn-inspired identity demonstrate the product promise before a feature is explained. Framework First’s blueprint-inspired language positions it as a practitioner’s reference, not a course marketplace.',
@@ -52,7 +52,7 @@ const stages = [
   {
     n: '05',
     name: 'Validate',
-    desc: 'Test assumptions, usability and design decisions with realistic prototypes — the risk gets prototyped, not the whole product.',
+    desc: 'Test assumptions, usability and design decisions with realistic prototypes. The risk gets prototyped, not the whole product.',
     artifacts: 'Prototype tests · usability findings · refinements',
     example: {
       text: 'DawnPulse prototypes were reviewed with the founding team and pilot users until first-time readers parsed every screen unaided. Framework First’s catalog was tested against one measure: the right stage for a real problem, found in under thirty seconds.',
@@ -63,7 +63,7 @@ const stages = [
   {
     n: '06',
     name: 'Build',
-    desc: 'Design and frontend move together — production-ready design, documented systems and, where the engagement includes it, the implementation itself.',
+    desc: 'Design and frontend move together: production-ready design, documented systems and, where the engagement includes it, the implementation itself.',
     artifacts: 'Design system · component library · production frontend',
     example: {
       text: 'Both engagements shipped as systems: brand guidelines, marketing site, product UI and a component library the team can scale without redesigning.',
@@ -74,10 +74,10 @@ const stages = [
   {
     n: '07',
     name: 'Evolve',
-    desc: 'Support iteration and scale — the system keeps working as the product, brand and team grow.',
+    desc: 'Support iteration and scale. The system keeps working as the product, brand and team grow.',
     artifacts: 'System evolution · iteration support · scale guidance',
     example: {
-      text: 'Both engagements shipped as living systems, not static deliverables — guidelines and component libraries the team extends without design debt, so the hundredth screen stays as considered as the first.',
+      text: 'Both engagements shipped as living systems, not static deliverables. Guidelines and component libraries the team extends without design debt, so the hundredth screen stays as considered as the first.',
       to: '/work',
       label: 'See the systems',
     },
@@ -85,10 +85,10 @@ const stages = [
 ]
 
 const expectations = [
-  ['Direct communication', 'You talk to the person doing the work — always. Answers come from the decision-maker, not through a relay.'],
+  ['Direct communication', 'You talk to the person doing the work, always. Answers come from the decision-maker, not through a relay.'],
   ['Visible progress', 'Regular walkthroughs of real work-in-progress, not status decks. You watch the design form.'],
   ['Decisions with reasons', 'Every significant choice arrives with the thinking behind it, so your team can defend it long after the engagement ends.'],
-  ['Honest scope', 'If something is out of scope — or simply a bad idea — you hear it early, not on an invoice.'],
+  ['Honest scope', 'If something is out of scope, or simply a bad idea, you hear it early, not on an invoice.'],
 ]
 
 /**
@@ -107,7 +107,7 @@ export default function ApproachPage() {
             Understand first. <span className="accent-text">Design second.</span>
           </>
         }
-        lede="We start with the problem — and nothing moves to design until the problem is understood well enough to build against. Seven stages, one loop, no black box — and projects don’t always follow exactly the same sequence."
+        lede="We start with the problem, and nothing moves to design until the problem is understood well enough to build against. Seven stages, one loop, no black box. Projects don’t always follow exactly the same sequence."
       >
         <div className="rounded-2xl border border-[var(--border)] bg-white p-6 md:p-8">
           <IterativeLoop />
@@ -159,13 +159,13 @@ export default function ApproachPage() {
           <Fade className="md:col-span-7">
             <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">Why it works</p>
             <h2 id="loop-heading" className="display-sec mt-10 max-w-xl">
-              Iterative by design —{' '}
+              Iterative by design.{' '}
               <span className="accent-text-on-dark">not a straight line.</span>
             </h2>
             <p className="mt-6 max-w-xl text-base font-normal !leading-relaxed text-[var(--on-dark-dim)]">
               Inside every stage the same loop runs: understand → explore →
               test → refine. Wrong answers surface early, when they are cheap.
-              Progress is visible weekly — never saved for a big reveal.
+              Progress is visible weekly, never saved for a big reveal.
             </p>
           </Fade>
           <Fade delay={0.1} className="md:col-span-5">

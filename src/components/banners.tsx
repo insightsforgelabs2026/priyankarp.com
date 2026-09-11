@@ -130,7 +130,7 @@ export function PiecesInterlock() {
         ))}
       </div>
       <p className="mt-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--text-muted)]">
-        One problem — one connected solution
+        One problem, one connected solution
       </p>
     </div>
   )

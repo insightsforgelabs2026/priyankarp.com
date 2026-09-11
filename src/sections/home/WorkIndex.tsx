@@ -31,7 +31,7 @@ export default function WorkIndex() {
                 to={`/work/${p.slug}`}
                 className="ed-row group flex items-baseline gap-6 py-6 md:gap-12 md:py-7"
               >
-                <span className="index-num text-3xl text-[var(--ink)] md:text-5xl">
+                <span className="index-num text-2xl text-[var(--ink)] md:text-3xl">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <span className="flex-1">
@@ -58,7 +58,7 @@ export default function WorkIndex() {
         <Fade delay={0.12} className="mt-10 border-t border-[var(--border)] pt-8">
           <p className="max-w-xl text-sm font-normal !leading-relaxed text-[var(--text-muted)]">
             Two engagements, published in full. The next case study could be
-            yours —{' '}
+            yours.{' '}
             <Link to="/contact" className="u-link font-semibold text-[var(--brand)]">
               tell us what you’re building
             </Link>

@@ -253,10 +253,10 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
         <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--brand)] px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto max-w-[1400px]">
             <Fade>
-              <p className="sec-index text-white/40" aria-hidden>{s.n}</p>
-              <p className="rail-label mt-4 text-white/70">{s.label}</p>
+              <p className="sec-index" style={{ WebkitTextStroke: '1.5px #ffffff' }} aria-hidden>{s.n}</p>
+              <p className="rail-label mt-4 text-white">{s.label}</p>
               <h2 className="display-sec mt-10 max-w-3xl text-white">
-                What the design holds itself to.
+                What the design holds itself to
               </h2>
             </Fade>
             <div className="mt-12 grid grid-cols-1 gap-px border border-white/25 bg-white/25 sm:grid-cols-3">
@@ -266,7 +266,7 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
                     <span className="text-6xl font-extrabold !leading-none text-white md:text-7xl">
                       {o.value}
                     </span>
-                    <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-white/75">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-white">
                       {o.label}
                     </span>
                   </div>
@@ -274,8 +274,8 @@ function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
               ))}
             </div>
             <Fade delay={0.15}>
-              <p className="mt-8 text-center text-sm font-normal !leading-relaxed text-white/70">
-                These are the standards designed into the product — not invented
+              <p className="mt-8 text-center text-sm font-normal !leading-relaxed text-white">
+                These are the standards designed into the product, not invented
                 metrics. Client names and direct references available on request,
                 with the client’s permission.
               </p>

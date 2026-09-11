@@ -4,27 +4,27 @@ import { Fade } from '@/components/anim'
 const problems = [
   {
     n: '01',
-    t: 'A powerful product has become difficult to use.',
+    t: 'A powerful product has become difficult to use',
     d: 'Features have accumulated, but the experience has become harder to understand.',
   },
   {
     n: '02',
-    t: 'A new product needs structure.',
+    t: 'A new product needs structure',
     d: 'The idea is clear, but the product experience still needs a strong foundation.',
   },
   {
     n: '03',
-    t: 'The workflow is too complicated.',
+    t: 'The workflow is too complicated',
     d: 'Too many steps, decisions or states are slowing users down.',
   },
   {
     n: '04',
-    t: 'The interface has become inconsistent.',
+    t: 'The interface has become inconsistent',
     d: 'Different parts of the product no longer feel like one system.',
   },
   {
     n: '05',
-    t: 'The website isn’t doing its job.',
+    t: 'The website isn’t doing its job',
     d: 'The value is unclear, the experience is confusing, or visitors aren’t taking the next step.',
   },
 ]
@@ -67,7 +67,7 @@ export default function Problems() {
             <Link to="/contact" className="font-semibold text-[var(--ink)] underline underline-offset-4 transition-colors hover:text-[var(--brand)]">
               Tell us what you’re trying to solve
             </Link>{' '}
-            — if we’re not the right studio for it, we’ll say so.
+            and if we’re not the right studio for it, we’ll say so.
           </p>
         </Fade>
       </div>

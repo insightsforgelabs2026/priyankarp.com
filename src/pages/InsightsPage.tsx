@@ -16,7 +16,7 @@ export default function InsightsPage() {
             Ideas worth <span className="accent-text">exploring.</span>
           </>
         }
-        lede="Short, considered perspectives on design, product, UX, AI, digital and brand — from real practice, not content marketing."
+        lede="Short, considered perspectives on design, product, UX, AI, digital and brand, from real practice, not content marketing."
       >
         <IdeasNotes />
       </PageHero>

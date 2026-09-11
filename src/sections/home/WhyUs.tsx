@@ -37,7 +37,7 @@ export default function WhyUs() {
         </Fade>
         <WordReveal
           as="h2"
-          text="Design decisions start with the product problem."
+          text="Design decisions start with the product problem"
           className="display-sec mt-8 max-w-4xl !normal-case text-[var(--on-dark)]"
           stagger={0.05}
         />

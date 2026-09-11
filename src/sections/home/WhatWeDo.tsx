@@ -21,7 +21,7 @@ export default function WhatWeDo() {
             </Fade>
             <WordReveal
               as="h2"
-              text="A product-design studio, first. Web and brand in support."
+              text="A product-design studio first, web and brand in support"
               className="display-sec mt-8 max-w-4xl !normal-case text-[var(--ink)]"
               stagger={0.05}
             />
@@ -43,11 +43,11 @@ export default function WhatWeDo() {
             >
               <div className="md:col-span-5">
                 <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--brand)]">
-                  Primary — the core business
+                  Primary: the core business
                 </p>
                 <div className="mt-4 flex items-baseline gap-5">
                   <span className="index-num text-3xl text-[var(--brand)]">{product.n}</span>
-                  <h3 className="text-5xl font-bold !leading-[0.95] tracking-[-0.03em] text-[var(--ink)] md:text-7xl" style={{ fontFamily: "'Sora', sans-serif" }}>
+                  <h3 className="text-4xl font-bold !leading-[1] tracking-[-0.03em] text-[var(--ink)] md:text-6xl" style={{ fontFamily: "'Sora', sans-serif" }}>
                     {product.title}
                   </h3>
                 </div>
@@ -147,20 +147,20 @@ export default function WhatWeDo() {
           <Fade delay={0.15} className="md:col-span-12">
             <div className="flex flex-col gap-4 border-t border-[var(--border)] pt-8 md:flex-row md:items-center md:justify-between">
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
-                Specializations — folded into the work above, not sold separately
+                Specializations, folded into the work above, not sold separately
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link
                   to={`/services/${ai.slug}`}
                   className="group inline-flex items-center gap-2.5 rounded-full border border-[var(--border-strong)] px-4 py-2 text-[12px] font-bold uppercase tracking-[0.1em] text-[var(--ink)] transition-colors hover:border-[var(--brand)] hover:text-[var(--brand)]"
                 >
-                  {ai.title} <span className="font-medium normal-case tracking-normal text-[var(--text-muted)] group-hover:text-[var(--brand)]">— within product</span>
+                  {ai.title} <span className="font-medium normal-case tracking-normal text-[var(--text-muted)] group-hover:text-[var(--brand)]">(within product)</span>
                 </Link>
                 <Link
                   to={`/services/${creative.slug}`}
                   className="group inline-flex items-center gap-2.5 rounded-full border border-[var(--border-strong)] px-4 py-2 text-[12px] font-bold uppercase tracking-[0.1em] text-[var(--ink)] transition-colors hover:border-[var(--brand)] hover:text-[var(--brand)]"
                 >
-                  {creative.title} <span className="font-medium normal-case tracking-normal text-[var(--text-muted)] group-hover:text-[var(--brand)]">— within brand</span>
+                  {creative.title} <span className="font-medium normal-case tracking-normal text-[var(--text-muted)] group-hover:text-[var(--brand)]">(within brand)</span>
                 </Link>
               </div>
             </div>

@@ -6,11 +6,11 @@ import { DISPLAY_EMAIL, mailto } from '@/lib/site'
 const sections = [
   {
     title: 'What this policy covers',
-    body: 'This privacy policy explains how priyankarp.com — an independent design studio operated by Priyankar P — handles information when you visit this website or get in touch about a project.',
+    body: 'This privacy policy explains how priyankarp.com, an independent design studio operated by Priyankar P, handles information when you visit this website or get in touch about a project.',
   },
   {
     title: 'Information you share',
-    body: 'If you contact the studio — by email or through the contact page — you may share your name, email address, company, website and details about your project. This information is used only to respond to your enquiry and, if we proceed, to scope and deliver the engagement. It is never sold, rented or shared with third parties for marketing.',
+    body: 'If you contact the studio, by email or through the contact page, you may share your name, email address, company, website and details about your project. This information is used only to respond to your enquiry and, if we proceed, to scope and deliver the engagement. It is never sold, rented or shared with third parties for marketing.',
   },
   {
     title: 'Information collected automatically',
@@ -45,7 +45,7 @@ export default function PrivacyPage() {
       <PageHero
         eyebrow="Legal"
         title="Privacy Policy"
-        lede="Plain-language, like everything else here. The short version: your information is used to talk about your project — nothing else."
+        lede="Plain-language, like everything else here. The short version: your information is used to talk about your project. Nothing else."
       />
 
       <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">

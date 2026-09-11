@@ -22,7 +22,7 @@ export default function WorkPage() {
             Work that makes <span className="accent-text">complexity clearer.</span>
           </>
         }
-        lede="A selection of brands, products and digital experiences — real engagements documented honestly, from problem to shipped result."
+        lede="A selection of brands, products and digital experiences. Real engagements documented honestly, from problem to shipped result."
       >
         <IdeasExperiences />
       </PageHero>
@@ -115,7 +115,7 @@ export default function WorkPage() {
           <div className="mx-auto max-w-[1400px]">
             <p className="max-w-xl text-lg font-medium !leading-relaxed text-[var(--text-secondary)]">
               No published case studies in this category yet. New work is added
-              as engagements complete — or yours could be the first.
+              as engagements complete, or yours could be the first.
             </p>
             <Link to="/contact" className="btn-ghost mt-8">
               Start a project <span aria-hidden>→</span>

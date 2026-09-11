@@ -164,22 +164,22 @@
   .display-hero {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.5rem, 4.6vw, 5rem); /* 40px → 80px */
-    line-height: 1.04;
+    font-size: clamp(2.375rem, 3.9vw, 4.25rem); /* 38px → 68px */
+    line-height: 1.06;
     letter-spacing: -0.03em;
   }
   .display-page {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.25rem, 4vw, 4.5rem); /* 36px → 72px */
-    line-height: 1.05;
+    font-size: clamp(2.25rem, 3.6vw, 4rem); /* 36px → 64px */
+    line-height: 1.06;
     letter-spacing: -0.025em;
   }
   .display-sec {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.25rem, 3.2vw, 3.25rem); /* 36px → 52px */
-    line-height: 1.08;
+    font-size: clamp(1.875rem, 2.9vw, 3rem); /* 30px → 48px */
+    line-height: 1.12;
     letter-spacing: -0.02em;
   }
 

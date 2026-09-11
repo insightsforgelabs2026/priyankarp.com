@@ -5,30 +5,30 @@ const engagementModels = [
   {
     n: '01',
     title: 'Audit',
-    desc: 'A senior review of your product, website or design system — what’s working, what’s costing you users, and a prioritized plan for what to fix first.',
+    desc: 'A senior review of your product, website or design system: what’s working, what’s costing you users, and a prioritized plan for what to fix first.',
     best: 'Best for: teams who know something is wrong but need a senior read on what and why.',
-    econ: 'Fixed fee, fixed timeline — you get findings and a plan you can act on with or without us.',
+    econ: 'Fixed fee, fixed timeline. You get findings and a plan you can act on with or without us.',
   },
   {
     n: '02',
     title: 'Sprint',
-    desc: 'One focused product problem, solved end-to-end — a confusing flow, an onboarding that loses users, a feature nobody finds. Scoped tightly, designed, prototyped and validated.',
+    desc: 'One focused product problem, solved end-to-end: a confusing flow, an onboarding that loses users, a feature nobody finds. Scoped tightly, designed, prototyped and validated.',
     best: 'Best for: a specific, urgent problem with a measurable shape.',
-    econ: 'Fixed scope, fixed quote — the price is agreed before work begins, and it doesn’t drift.',
+    econ: 'Fixed scope, fixed quote. The price is agreed before work begins, and it doesn’t drift.',
   },
   {
     n: '03',
     title: 'Project',
-    desc: 'A product, feature or experience designed end-to-end — research, UX, UI, design system, and frontend implementation where the engagement includes it. One accountable hand from brief to shipped.',
+    desc: 'A product, feature or experience designed end-to-end: research, UX, UI, design system, and frontend implementation where the engagement includes it. One accountable hand from brief to shipped.',
     best: 'Best for: a defined build or redesign with a clear finish line.',
-    econ: 'Fixed scope, fixed quote — no design-to-development handoff tax, no two vendors blaming each other.',
+    econ: 'Fixed scope, fixed quote. No design-to-development handoff tax, no two vendors blaming each other.',
   },
   {
     n: '04',
     title: 'Partnership',
-    desc: 'Ongoing senior product-design support — a continuous design function rather than a series of briefs. Product, web and brand handled as one relationship.',
+    desc: 'Ongoing senior product-design support: a continuous design function rather than a series of briefs. Product, web and brand handled as one relationship.',
     best: 'Best for: companies that need a senior design function without building one.',
-    econ: 'A flat monthly retainer — senior design capacity without a senior hire’s salary, notice period or overhead.',
+    econ: 'A flat monthly retainer: senior design capacity without a senior hire’s salary, notice period or overhead.',
   },
 ]
 
@@ -80,7 +80,7 @@ export default function Engagement() {
 
         <Fade delay={0.15} className="mt-10">
           <Link to="/contact" className="u-link text-sm font-semibold text-[var(--on-dark)]">
-            Not sure which fits? Describe the problem — we'll recommend one →
+            Not sure which fits? Describe the problem and we'll recommend one →
           </Link>
         </Fade>
       </div>
