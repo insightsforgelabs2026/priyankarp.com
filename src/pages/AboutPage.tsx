@@ -3,7 +3,6 @@ import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { OnePractice } from '@/components/banners'
 import { Fade } from '@/components/anim'
-import { projects } from '@/data/projects'
 
 const bring = [
   ['UX', 'Research, flows, information architecture and the decisions that make complex products understandable.'],
@@ -179,85 +178,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 6 · Selected work — real projects with case-study links */}
-      <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="work-heading">
-        <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <div className="flex items-baseline justify-between gap-6">
-              <p className="rail-label text-[var(--text-muted)]">Selected work</p>
-              <Link to="/work" className="u-link text-sm font-semibold text-[var(--brand)]">
-                All work →
-              </Link>
-            </div>
-            <h2 id="work-heading" className="sr-only">Selected case studies</h2>
-          </Fade>
-          <div className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-8">
-            {projects.map((p, i) => (
-              <Fade key={p.slug} delay={i * 0.06}>
-                <Link
-                  to={`/work/${p.slug}`}
-                  className="group block"
-                  aria-label={`${p.name} case study: ${p.tagline}`}
-                >
-                  <div className="overflow-hidden border border-[var(--border)] bg-[var(--bg-primary)]">
-                    <img
-                      src={`/work/${p.shots[0]}.png`}
-                      alt={`${p.name}, ${p.tagline}`}
-                      loading="lazy"
-                      className="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02]"
-                    />
-                  </div>
-                  <div className="mt-5 flex items-baseline justify-between gap-6">
-                    <div>
-                      <p className="text-xl font-bold tracking-[-0.01em] text-[var(--ink)]">
-                        {p.name}
-                      </p>
-                      <p className="mt-1 text-sm font-medium text-[var(--text-muted)]">
-                        {p.category}
-                      </p>
-                    </div>
-                    <span aria-hidden className="text-xl text-[var(--brand)] transition-transform duration-300 group-hover:translate-x-1">
-                      →
-                    </span>
-                  </div>
-                  <p className="mt-2 max-w-md text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">
-                    {p.tagline}
-                  </p>
-                </Link>
-              </Fade>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 7 · Start a project — final CTA */}
-      <section className="border-t border-[var(--on-dark-line)] bg-[var(--bg-inverse)] px-5 py-16 text-[var(--on-dark)] md:px-12 md:py-24" aria-labelledby="cta-heading">
-        <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">
-              Start a project
-            </p>
-            <h2 id="cta-heading" className="display-sec mt-8 max-w-2xl text-[var(--on-dark)]">
-              Have a product that needs <span className="text-[var(--brand)]">serious design?</span>
-            </h2>
-          </Fade>
-          <Fade delay={0.1}>
-            <p className="mt-6 max-w-xl text-base font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-lg">
-              Tell me what you're building, what needs to change, and where
-              you need help. You'll hear back personally with a considered
-              reply, not a sales script.
-            </p>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Link to="/contact" className="btn-pill justify-center">
-                Start a project <span aria-hidden>→</span>
-              </Link>
-              <a href="mailto:hello@priyankarp.com" className="btn-ghost justify-center !border-[var(--on-dark-line)] !text-[var(--on-dark)]">
-                hello@priyankarp.com
-              </a>
-            </div>
-          </Fade>
-        </div>
-      </section>
     </Layout>
   )
 }
