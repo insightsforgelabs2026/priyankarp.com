@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { OnePractice } from '@/components/banners'
 import { Fade } from '@/components/anim'
+import BottomCta from '@/sections/BottomCta'
 
 const bring = [
   ['UX', 'Research, flows, information architecture and the decisions that make complex products understandable.'],
@@ -158,8 +159,15 @@ export default function AboutPage() {
             ))}
           </div>
         </div>
+        <Fade className="mx-auto mt-12 max-w-[1400px]">
+          <Link to="/work" className="u-link text-sm font-semibold text-[var(--brand)]">
+            View Work →
+          </Link>
+        </Fade>
       </section>
 
+      {/* 6 · Closing CTA */}
+      <BottomCta />
     </Layout>
   )
 }

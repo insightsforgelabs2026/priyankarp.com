@@ -4,6 +4,7 @@ import WhatWeDo from '@/sections/home/WhatWeDo'
 import ApproachStrip from '@/sections/home/ApproachStrip'
 import WhyUs from '@/sections/home/WhyUs'
 import Problems from '@/sections/home/Problems'
+import BottomCta from '@/sections/BottomCta'
 
 /**
  * Homepage structure (final audit §05):
@@ -20,6 +21,7 @@ export default function Home() {
       <WhatWeDo />
       <ApproachStrip />
       <WhyUs />
+      <BottomCta />
     </Layout>
   )
 }

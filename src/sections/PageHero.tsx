@@ -25,7 +25,7 @@ export default function PageHero({
   const dim = 'text-[var(--paper-dim)]'
 
   return (
-    <section className={`${bg} px-5 text-[var(--ink)] md:px-12 ${compact ? 'pb-8 pt-12 md:pb-10 md:pt-14' : 'pb-12 pt-20 md:pb-16 md:pt-24'} ${className}`}>
+    <section className={`${bg} px-5 text-[var(--ink)] md:px-12 ${compact ? 'pb-8 pt-12 md:pb-10 md:pt-14' : 'flex min-h-[560px] flex-col justify-center pb-12 pt-20 md:pb-16 md:pt-24'} ${className}`}>
       <div className="mx-auto max-w-[1400px]">
         <div className={children ? 'grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14' : ''}>
           <div className={children ? 'lg:col-span-7' : ''}>

@@ -171,7 +171,7 @@
   .display-page {
     font-family: 'Sora', sans-serif;
     font-weight: 700;
-    font-size: clamp(2.25rem, 3.6vw, 4rem); /* 36px → 64px */
+    font-size: clamp(2.375rem, 3.6vw, 3.75rem); /* 38px → 60px */
     line-height: 1.06;
     letter-spacing: -0.025em;
   }
