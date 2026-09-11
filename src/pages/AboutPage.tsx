@@ -37,9 +37,9 @@ export default function AboutPage() {
   return (
     <Layout>
       {/* Banner — one integrated composition: type + brand visual, not a photo under a heading */}
-      <section className="px-5 pt-10 md:px-12 md:pt-14" aria-labelledby="about-heading">
-        <div className="mx-auto max-w-[1400px]">
-          <div className="relative overflow-hidden bg-[var(--bg-inverse)]">
+      <section aria-labelledby="about-heading">
+        <div>
+          <div className="relative min-h-[calc(100svh-68px)] overflow-hidden md:min-h-[calc(100svh-76px)] bg-[var(--bg-inverse)]">
             {/* brand visual — giant letterform, gradient-masked, blended into the panel */}
             <div aria-hidden className="pointer-events-none absolute inset-0">
               <span
@@ -52,7 +52,7 @@ export default function AboutPage() {
               <span className="absolute bottom-0 left-0 h-1 w-40 bg-[var(--brand)]" />
             </div>
 
-            <div className="relative px-6 py-16 md:px-14 md:py-24 lg:py-28">
+            <div className="relative flex min-h-[calc(100svh-68px)] flex-col md:min-h-[calc(100svh-76px)] justify-center px-6 py-16 md:px-14 md:py-24">
               <Fade>
                 <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">
                   About the studio
