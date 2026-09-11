@@ -152,7 +152,7 @@ function ScrollManager() {
     }
     canonical.href = url
     requestAnimationFrame(() => ScrollTrigger.refresh())
-  }, [pathname])
+  }, [pathname, hash])
   return null
 }
 
