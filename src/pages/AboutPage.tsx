@@ -36,42 +36,69 @@ const fit = [
 export default function AboutPage() {
   return (
     <Layout>
-      {/* Banner — one integrated composition: type + brand visual, not a photo under a heading */}
-      <section aria-labelledby="about-heading">
-        <div>
-          <div className="relative min-h-[calc(100svh-68px)] overflow-hidden md:min-h-[calc(100svh-76px)] bg-[var(--bg-inverse)]">
-            {/* brand visual — giant letterform, gradient-masked, blended into the panel */}
-            <div aria-hidden className="pointer-events-none absolute inset-0">
-              <span
-                className="absolute -right-10 top-1/2 hidden -translate-y-1/2 select-none text-[26rem] font-extrabold leading-none text-[var(--brand)] opacity-[0.22] md:block lg:-right-4 lg:text-[34rem]"
-                style={{ fontFamily: "'Sora', sans-serif" }}
-              >
-                P
-              </span>
-              <span className="absolute inset-0 bg-gradient-to-r from-[var(--bg-inverse)] via-[var(--bg-inverse)]/78 to-transparent" />
-              <span className="absolute bottom-0 left-0 h-1 w-40 bg-[var(--brand)]" />
-            </div>
-
-            <div className="relative flex min-h-[calc(100svh-68px)] flex-col md:min-h-[calc(100svh-76px)] justify-center px-6 py-16 md:px-14 md:py-24">
-              <Fade>
-                <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">
-                  About the studio
-                </p>
-              </Fade>
-              <WordReveal
-                as="h1"
-                text="Independent by design."
-                className="display-page mt-8 max-w-3xl !normal-case text-[var(--on-dark)]"
-                stagger={0.05}
-              />
-              <Fade delay={0.1}>
-                <p className="mt-7 max-w-xl text-lg font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-xl">
-                  Product design led directly by Priyankar P, combining UX, UI,
-                  visual design and front-end experience.
-                </p>
-              </Fade>
-            </div>
+      {/* Banner — dark hero: statement + principle grid resolving into a cobalt cell */}
+      <section aria-labelledby="about-heading" className="bg-[var(--bg-inverse)]">
+        <div className="mx-auto grid min-h-[calc(100svh-68px)] max-w-[1400px] grid-cols-1 items-center gap-12 px-5 py-16 md:min-h-[calc(100svh-76px)] md:px-12 md:py-20 lg:grid-cols-12">
+          {/* statement */}
+          <div className="lg:col-span-7">
+            <Fade>
+              <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">
+                About the studio
+              </p>
+            </Fade>
+            <WordReveal
+              as="h1"
+              text="One designer. Every decision."
+              className="display-page mt-8 max-w-2xl !normal-case text-[var(--on-dark)]"
+              stagger={0.05}
+            />
+            <Fade delay={0.1}>
+              <p className="mt-7 max-w-xl text-lg font-normal !leading-relaxed text-[var(--on-dark-dim)] md:text-xl">
+                An independent product design studio, led personally by
+                Priyankar P. No account layers, no handoffs, nothing lost
+                between the people who decide and the person who designs.
+              </p>
+            </Fade>
+            <Fade delay={0.18}>
+              <dl className="mt-10 flex flex-wrap gap-x-12 gap-y-6 border-t border-[var(--on-dark-line)] pt-8">
+                {[
+                  ['20+', 'years across design, digital and front-end'],
+                  ['10+', 'years focused on UX and product design'],
+                  ['1', 'senior designer, end to end'],
+                ].map(([v, l]) => (
+                  <div key={l}>
+                    <dt className="sr-only">{l}</dt>
+                    <dd className="text-3xl font-extrabold tracking-tight text-[var(--on-dark)] md:text-4xl">
+                      {v}
+                    </dd>
+                    <dd className="mt-1.5 max-w-[180px] text-[13px] font-medium !leading-snug text-[var(--on-dark-faint)]">
+                      {l}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </Fade>
           </div>
+
+          {/* brand visual — fragments aligning into one clear grid, echoing the home hero */}
+          <Fade delay={0.12} className="lg:col-span-5">
+            <div aria-hidden className="relative mx-auto aspect-[4/3] w-full max-w-[520px]">
+              <span className="absolute left-0 top-0 h-[18%] w-[56%] border border-[var(--on-dark-line)]" />
+              <span className="absolute left-[62%] top-0 h-[18%] w-[38%] bg-[var(--on-dark-line)]/50" />
+              <span className="absolute left-0 top-[26%] h-[30%] w-[30%] bg-[var(--on-dark-line)]/50" />
+              <span className="absolute left-[36%] top-[26%] h-[30%] w-[64%] border border-[var(--on-dark-line)]" />
+              <span className="absolute left-0 top-[64%] h-[16%] w-[70%] border border-[var(--on-dark-line)]" />
+              <span className="absolute left-[76%] top-[64%] h-[16%] w-[24%] bg-[var(--brand)]" />
+              <span className="absolute left-0 top-[88%] h-[12%] w-full bg-[var(--on-dark-line)]/30" />
+            </div>
+            <p className="mt-6 flex items-center justify-between border-t border-[var(--on-dark-line)] pt-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--on-dark-faint)]">
+              <span>Complexity</span>
+              <span aria-hidden>→</span>
+              <span>Structure</span>
+              <span aria-hidden>→</span>
+              <span className="text-[var(--brand)]">Clarity</span>
+            </p>
+          </Fade>
         </div>
       </section>
 
