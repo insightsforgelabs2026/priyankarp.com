@@ -7,7 +7,7 @@ const primary = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'About', to: '/about' },
-  { label: 'Start a project', to: '/contact' },
+  { label: 'Contact Us', to: '/contact' },
 ]
 
 export default function Footer() {
@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-24">
         <div className="mx-auto max-w-[1400px]">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">Start a project</p>
+            <p className="rail-label text-[var(--text-muted)]">Contact Us</p>
             <p className="mt-4 inline-flex items-center gap-2.5 rounded-full border border-[var(--border-strong)] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--ink)]">
               <span aria-hidden className="h-2 w-2 rounded-full bg-[var(--brand)]" />
               Now booking new projects
@@ -47,7 +47,7 @@ export default function Footer() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link to="/contact" className="btn-pill justify-center">
-                  Start a project <span aria-hidden>→</span>
+                  Contact Us <span aria-hidden>→</span>
                 </Link>
                 <button
                   onClick={copy}
