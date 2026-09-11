@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { Fade } from '@/components/anim'
 import { DISPLAY_EMAIL, mailto } from '@/lib/site'
 
@@ -12,6 +12,8 @@ const primary = [
 
 export default function Footer() {
   const [copied, setCopied] = useState(false)
+  const { pathname } = useLocation()
+  const showCta = pathname === '/'
 
   const copy = async () => {
     try {
@@ -25,7 +27,8 @@ export default function Footer() {
 
   return (
     <footer>
-      {/* Final CTA — one clear next step */}
+      {/* Final CTA — home page only */}
+      {showCta && (
       <div className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-24">
         <div className="mx-auto max-w-[1400px]">
           <Fade>
@@ -61,6 +64,7 @@ export default function Footer() {
           </Fade>
         </div>
       </div>
+      )}
 
       {/* Bottom bar — dark, deliberately simple */}
       <div className="border-t border-[var(--on-dark-line)] bg-[var(--bg-inverse)] px-5 text-[var(--on-dark)] md:px-12">
