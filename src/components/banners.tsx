@@ -239,3 +239,33 @@ export function DesignToCode() {
     </div>
   )
 }
+
+/** ABOUT — one practice: many disciplines resolving into a single accountable hand */
+export function OnePractice() {
+  const INK = 'border border-[var(--ink)]'
+  const PALE = 'bg-[var(--pale-cobalt)] border border-[var(--brand)]/40'
+  const disciplines = ['UX', 'UI', 'Visual', 'Front-end']
+  return (
+    <div aria-hidden className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 sm:gap-5">
+      <div className="flex flex-col items-start gap-2.5">
+        {disciplines.map((d, i) => (
+          <span key={d} className={`flex h-8 items-center gap-2.5 ${i % 2 === 0 ? 'ml-0' : 'ml-4'}`}>
+            <span className={`block h-4 w-14 ${i % 2 === 0 ? INK : PALE}`} style={{ transform: `rotate(${i % 2 === 0 ? -3 : 3}deg)` }} />
+            <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">{d}</span>
+          </span>
+        ))}
+      </div>
+      <Arrow />
+      <div>
+        <div className="border-2 border-[var(--brand)] bg-white p-4">
+          <span className="block h-5 w-3/4 bg-[var(--brand)]" />
+          <span className="mt-2.5 block h-3 w-full border border-[var(--ink)]" />
+          <span className="mt-2 block h-3 w-5/6 bg-[var(--pale-cobalt)]" />
+          <span className="mt-2 block h-3 w-2/3 border border-[var(--ink)]" />
+          <span className="mt-3.5 block h-2.5 w-1/2 bg-[var(--pale-cobalt)]" />
+        </div>
+        <span className="mt-2 block text-right text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--brand)]">One practice</span>
+      </div>
+    </div>
+  )
+}
