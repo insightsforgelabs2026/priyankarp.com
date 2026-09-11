@@ -12,7 +12,7 @@ export default function WhatWeDo() {
   const [product, digital, brand, ai, creative] = services
 
   return (
-    <section className="bg-white px-5 py-16 md:px-12 md:py-24" aria-labelledby="whatwedo-heading">
+    <section className="bg-white px-5 py-10 md:px-12 md:py-14" aria-labelledby="whatwedo-heading">
       <div className="mx-auto max-w-[1400px]">
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <div>
@@ -33,7 +33,7 @@ export default function WhatWeDo() {
           </Fade>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-6 md:mt-20 md:grid-cols-12">
+        <div className="mt-10 grid grid-cols-1 gap-6 md:mt-12 md:grid-cols-12">
           {/* 01 Product — dominant: full width, cobalt rail, largest type */}
           <Fade className="md:col-span-12">
             <Link

@@ -28,7 +28,7 @@ const reasons = [
 export default function WhyUs() {
   return (
     <section
-      className="bg-[var(--bg-inverse)] px-5 py-16 text-[var(--on-dark)] md:px-12 md:py-24"
+      className="bg-[var(--bg-inverse)] px-5 py-10 text-[var(--on-dark)] md:px-12 md:py-14"
       aria-labelledby="whyus-heading"
     >
       <div className="mx-auto max-w-[1400px]">
@@ -42,7 +42,7 @@ export default function WhyUs() {
           stagger={0.05}
         />
 
-        <div className="mt-12 border-b border-[var(--on-dark-line)] md:mt-16">
+        <div className="mt-8 border-b border-[var(--on-dark-line)] md:mt-10">
           {reasons.map((r, i) => (
             <Fade key={r.n} delay={i * 0.05}>
               <div className="ed-row ed-row-dark flex flex-col gap-2 py-6 md:flex-row md:items-baseline md:gap-10 md:py-7">

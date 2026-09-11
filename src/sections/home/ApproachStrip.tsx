@@ -14,7 +14,7 @@ const stages = [
 export default function ApproachStrip() {
   return (
     <section
-      className="bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24"
+      className="bg-[var(--bg-secondary)] px-5 py-10 md:px-12 md:py-14"
       aria-labelledby="approach-heading"
     >
       <div className="mx-auto max-w-[1400px]">
@@ -38,7 +38,7 @@ export default function ApproachStrip() {
           </Fade>
         </div>
 
-        <ol className="mt-12 grid gap-8 md:mt-16 md:grid-cols-5 md:gap-0">
+        <ol className="mt-8 grid gap-8 md:mt-10 md:grid-cols-5 md:gap-0">
           {stages.map((s, i) => (
             <Fade as="li" key={s.n} delay={i * 0.04} className="md:pr-6">
               <div className="relative border-t-2 border-[var(--border)] pt-5">
