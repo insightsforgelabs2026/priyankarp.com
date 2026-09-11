@@ -37,20 +37,33 @@ const think = [
 export default function AboutPage() {
   return (
     <Layout>
-      {/* 1 · Hero — who I am + product-design focus */}
-      <section aria-labelledby="about-heading" className="border-b border-[var(--border)] bg-[var(--bg-primary)] px-5 md:px-12">
-        <div className="mx-auto max-w-[1400px] py-14 md:py-20">
+{/* 1 · Hero — dark banner: text woven into a fragment-grid composition */}
+      <section aria-labelledby="about-heading" className="relative overflow-hidden border-b border-[var(--on-dark-line)] bg-[var(--bg-inverse)] px-5 text-[var(--on-dark)] md:px-12">
+        {/* graphic — fragments resolving into one clear structure, blended behind the text */}
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <span className="absolute right-[8%] top-[10%] hidden h-[14%] w-[26%] border border-[var(--on-dark-line)] md:block" />
+          <span className="absolute right-[22%] top-[30%] hidden h-[20%] w-[14%] bg-[var(--on-dark-line)]/40 md:block" />
+          <span className="absolute right-[6%] top-[34%] hidden h-[20%] w-[12%] border border-[var(--on-dark-line)] md:block" />
+          <span className="absolute right-[24%] top-[62%] hidden h-[12%] w-[22%] border border-[var(--on-dark-line)] lg:block" />
+          <span className="absolute right-[6%] top-[62%] hidden h-[12%] w-[15%] bg-[var(--brand)] md:block" />
+          <span className="absolute bottom-0 right-[14%] hidden h-[8%] w-[34%] bg-[var(--on-dark-line)]/25 md:block" />
+          {/* soft mask so the text side stays quiet and readable */}
+          <span className="absolute inset-0 bg-gradient-to-r from-[var(--bg-inverse)] via-[var(--bg-inverse)]/82 to-[var(--bg-inverse)]/35" />
+          <span className="absolute bottom-0 left-0 h-1 w-40 bg-[var(--brand)]" />
+        </div>
+
+        <div className="relative mx-auto max-w-[1400px] py-16 md:py-24 lg:py-28">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">About</p>
+            <p className="rail-label rail-label-on-dark text-[var(--on-dark-faint)]">About</p>
           </Fade>
           <WordReveal
             as="h1"
             text="Product design, from the problem to the final interface"
-            className="display-page mt-8 max-w-4xl !normal-case text-[var(--ink)]"
+            className="display-page mt-8 max-w-3xl !normal-case text-[var(--on-dark)]"
             stagger={0.04}
           />
           <Fade delay={0.1}>
-            <p className="mt-7 max-w-2xl text-lg font-normal !leading-relaxed text-[var(--text-secondary)]">
+            <p className="mt-7 max-w-2xl text-lg font-normal !leading-relaxed text-[var(--on-dark-dim)]">
               I’m Priyankar P, an independent product designer. I work with
               companies building complex software, taking products from
               research and UX through UI, visual design and implementation
@@ -58,7 +71,7 @@ export default function AboutPage() {
             </p>
           </Fade>
           <Fade delay={0.16}>
-            <p className="mt-8 max-w-2xl border-l-2 border-[var(--brand)] pl-5 text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
+            <p className="mt-8 max-w-2xl border-l-2 border-[var(--brand)] pl-5 text-sm font-medium !leading-relaxed text-[var(--on-dark-dim)]">
               20+ years across design, digital and front-end development,
               with 10+ years focused on UX and product design.
             </p>
@@ -68,7 +81,7 @@ export default function AboutPage() {
               <Link to="/contact" className="btn-pill justify-center">
                 Start a project <span aria-hidden>→</span>
               </Link>
-              <Link to="/work" className="btn-ghost justify-center">
+              <Link to="/work" className="btn-ghost justify-center !border-[var(--on-dark-line)] !text-[var(--on-dark)]">
                 View my work <span aria-hidden>→</span>
               </Link>
             </div>
@@ -76,7 +89,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 2 · Experience — what the years bring to a project */}
+            {/* 2 · Experience — what the years bring to a project */}
       <section className="bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="experience-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-4">
