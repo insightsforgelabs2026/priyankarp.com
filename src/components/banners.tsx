@@ -251,7 +251,7 @@ export function OnePractice() {
         {disciplines.map((d, i) => (
           <span key={d} className={`flex h-8 items-center gap-2.5 ${i % 2 === 0 ? 'ml-0' : 'ml-4'}`}>
             <span className={`block h-4 w-14 ${i % 2 === 0 ? INK : PALE}`} style={{ transform: `rotate(${i % 2 === 0 ? -3 : 3}deg)` }} />
-            <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">{d}</span>
+            <span className="text-[12px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">{d}</span>
           </span>
         ))}
       </div>
