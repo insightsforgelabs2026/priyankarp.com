@@ -47,7 +47,7 @@ export default function AboutPage() {
           </>
         }
         lede="I’m Priyankar P, an independent product designer. I work with companies building complex software, taking products from research and UX through UI, visual design and implementation support. You work directly with me on every decision."
-        compact
+
       >
         <OnePractice />
       </PageHero>
