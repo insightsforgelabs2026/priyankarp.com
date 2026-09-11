@@ -108,11 +108,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 4 · How I work — simple credible process */}
+      {/* 4 · How we work — simple credible process */}
       <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="how-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-4">
-            <p className="rail-label text-[var(--text-muted)]">How I work</p>
+            <p className="rail-label text-[var(--text-muted)]">How we work</p>
             <h2 id="how-heading" className="mt-8 text-3xl font-bold !leading-[1.12] tracking-[-0.02em] text-[var(--ink)] md:text-4xl">
               Understand. Define. Design. Validate. Ship.
             </h2>
@@ -136,11 +136,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 5 · What I bring — UX + UI + visual + implementation */}
+      {/* 5 · What we bring — UX + UI + visual + implementation */}
       <section className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-20" aria-labelledby="bring-heading">
         <div className="mx-auto max-w-[1400px]">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">What I bring</p>
+            <p className="rail-label text-[var(--text-muted)]">What we bring</p>
             <h2 id="bring-heading" className="sr-only">
               UX, UI, visual design and implementation understanding
             </h2>
