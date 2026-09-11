@@ -47,29 +47,11 @@ export default function AboutPage() {
           </>
         }
         lede="I’m Priyankar P, an independent product designer. I work with companies building complex software, taking products from research and UX through UI, visual design and implementation support. You work directly with me on every decision."
+        compact
       >
         <OnePractice />
       </PageHero>
-      <div className="border-b border-[var(--border)] bg-[var(--lav)] px-5 pb-12 md:px-12 md:pb-16">
-        <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <p className="max-w-2xl border-l-2 border-[var(--brand)] pl-5 text-sm font-medium !leading-relaxed text-[var(--text-secondary)]">
-              20+ years across design, digital and front-end development,
-              with 10+ years focused on UX and product design.
-            </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Link to="/contact" className="btn-pill justify-center">
-                Start a project <span aria-hidden>→</span>
-              </Link>
-              <Link to="/work" className="btn-ghost justify-center">
-                View my work <span aria-hidden>→</span>
-              </Link>
-            </div>
-          </Fade>
-        </div>
-      </div>
-
-            {/* 2 · Experience — what the years bring to a project */}
+      {/* 2 · Experience — what the years bring to a project */}
       <section className="bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="experience-heading">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
           <Fade className="md:col-span-4">
