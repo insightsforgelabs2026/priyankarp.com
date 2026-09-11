@@ -82,11 +82,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3 · How I think — product/UX principles */}
+      {/* 3 · How we think — product/UX principles */}
       <section className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-20" aria-labelledby="think-heading">
         <div className="mx-auto max-w-[1400px]">
           <Fade>
-            <p className="rail-label text-[var(--text-muted)]">How I think</p>
+            <p className="rail-label text-[var(--text-muted)]">How we think</p>
             <h2 id="think-heading" className="sr-only">
               Three principles behind the work
             </h2>
