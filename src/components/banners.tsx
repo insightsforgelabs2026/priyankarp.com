@@ -7,7 +7,6 @@
  *  IdeasExperiences   — abstract idea blocks become a browser window (work)
  *  PiecesInterlock    — one discipline rarely solves it: pieces lock together (services)
  *  IterativeLoop      — the design loop as a circle of blocks (approach)
- *  IdeasNotes         — an editorial spread forming (insights)
  *  Conversation       — two voices resolving into one message (contact)
  */
 
@@ -169,31 +168,6 @@ export function IterativeLoop() {
 }
 
 /** INSIGHTS — an editorial spread forming */
-export function IdeasNotes() {
-  return (
-    <div aria-hidden className="border border-[var(--border)] bg-white p-4 md:p-5">
-      <div className="grid grid-cols-5 gap-3">
-        <div className="col-span-3">
-          <span className="block h-3 w-16 bg-[var(--brand)]" />
-          <span className="mt-3 block h-5 w-full border border-[var(--ink)]" />
-          <span className="mt-2 block h-5 w-4/5 border border-[var(--ink)]" />
-          <span className="mt-4 block h-2.5 w-full bg-[var(--pale-cobalt)]" />
-          <span className="mt-1.5 block h-2.5 w-full bg-[var(--pale-cobalt)]" />
-          <span className="mt-1.5 block h-2.5 w-2/3 bg-[var(--pale-cobalt)]" />
-        </div>
-        <div className="col-span-2 flex flex-col gap-3">
-          <span className="block h-14 bg-[var(--pale-cobalt)]" />
-          <span className="block h-2.5 w-full bg-[var(--pale-cobalt)]" />
-          <span className="block h-2.5 w-3/4 bg-[var(--pale-cobalt)]" />
-          <span className="mt-auto block h-6 w-16 border border-[var(--brand)]" />
-        </div>
-      </div>
-      <p className="mt-3 text-right text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--text-muted)]">
-        Practice → writing
-      </p>
-    </div>
-  )
-}
 
 /** HOME — design doesn't stop at handoff: design mock → shipped code */
 export function DesignToCode() {

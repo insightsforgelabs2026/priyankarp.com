@@ -6,11 +6,8 @@ import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ServicePage from '@/pages/ServicePage'
 import { services } from '@/data/services'
-import { notes } from '@/data/notes'
 import ApproachPage from '@/pages/ApproachPage'
 import AboutPage from '@/pages/AboutPage'
-import InsightsPage from '@/pages/InsightsPage'
-import NotePage from '@/pages/NotePage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
@@ -47,11 +44,6 @@ const meta: Record<string, RouteMeta> = {
     title: 'Approach — Priyankar P',
     description:
       'Understand first. Design second. A senior-led method from uncertainty to clarity.',
-  },
-  '/insights': {
-    title: 'Insights — Priyankar P',
-    description:
-      'Short, opinionated notes on AI products, enterprise UX, design systems and UX strategy, from real practice rather than content marketing.',
   },
   '/about': {
     title: 'About — Priyankar P',
@@ -101,15 +93,6 @@ function routeMeta(pathname: string): RouteMeta {
       return {
         title: `${p.name} — Case Study — Priyankar P`,
         description: `${p.tagline}. ${p.category} case study: ${p.result}.`,
-      }
-    }
-  }
-  if (pathname.startsWith('/insights/')) {
-    const n = notes.find((x) => x.slug === pathname.split('/')[2])
-    if (n) {
-      return {
-        title: `${n.title} — Insights — Priyankar P`,
-        description: n.body.split('. ')[0] + '.',
       }
     }
   }
@@ -172,8 +155,9 @@ export default function App() {
         <Route path="/process" element={<Navigate to="/approach" replace />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
-        <Route path="/insights" element={<InsightsPage />} />
-        <Route path="/insights/:slug" element={<NotePage />} />
+        {/* legacy URLs — Insights removed, send visitors to Work */}
+        <Route path="/insights" element={<Navigate to="/work" replace />} />
+        <Route path="/insights/:slug" element={<Navigate to="/work" replace />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
