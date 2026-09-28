@@ -54,10 +54,10 @@ export default function Hero() {
   return (
     <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="hero-heading">
       <MeshBackground />
-      <div className="relative mx-auto max-w-[1440px] pb-24 pt-20 md:pb-32 md:pt-28">
+      <div className="relative mx-auto max-w-[1440px] pb-16 pt-16 md:pb-20 md:pt-20">
         <div className="max-w-3xl">
           <Reveal delay={80}>
-            <h1 id="hero-heading" className="t-hero">
+            <h1 id="hero-heading" className="t-hero-sm">
               Senior Agentic AI Product Designer | B2B SaaS UX/UI Expert
             </h1>
           </Reveal>
@@ -68,7 +68,6 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={240}>
             <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/work" className="btn">View Work</Link>
               <Link
                 to="/contact"
                 className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
@@ -78,7 +77,7 @@ export default function Hero() {
             </div>
           </Reveal>
           <Reveal delay={320}>
-            <p className="t-meta mt-14 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
+            <p className="t-meta mt-10 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
               {['Industrial', 'Healthcare', 'E-commerce', 'AI', 'Gaming', 'Digital Marketing', 'Automotive', 'Enterprise'].map((i) => (
                 <span key={i}>{i}</span>
               ))}

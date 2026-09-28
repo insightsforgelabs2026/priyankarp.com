@@ -85,6 +85,12 @@
     font-weight: 800;
     letter-spacing: -0.03em;
   }
+  .t-hero-sm {
+    font-size: clamp(1.75rem, 3vw, 2.75rem); /* 28 → 44px */
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -0.028em;
+  }
   .t-page {
     font-size: clamp(2.125rem, 3.6vw, 3.25rem); /* 34 → 52px */
     line-height: 1.1;
