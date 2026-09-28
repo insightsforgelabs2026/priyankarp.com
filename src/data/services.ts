@@ -18,6 +18,8 @@ export interface Service {
   outcome: string
   /** complexity -> clarity chain for the visual system */
   chain: string[]
+  /** small system glyph for navigation/menu visuals */
+  mark: 'layers' | 'cursor' | 'swatch' | 'nodes' | 'palette'
 }
 
 /**
@@ -31,6 +33,7 @@ export const services: Service[] = [
     n: '01',
     slug: 'product',
     title: 'Product',
+    mark: 'layers',
     tier: 'primary',
     hero: 'Complex products, made clear.',
     tagline: 'Product design for SaaS, B2B and enterprise software.',
@@ -45,6 +48,7 @@ export const services: Service[] = [
     n: '02',
     slug: 'digital',
     title: 'Digital',
+    mark: 'cursor',
     tier: 'secondary',
     hero: 'From first click to final interaction.',
     tagline: 'Websites and digital experiences built to be used.',
@@ -59,6 +63,7 @@ export const services: Service[] = [
     n: '03',
     slug: 'brand',
     title: 'Brand',
+    mark: 'swatch',
     tier: 'supporting',
     hero: 'Make the idea recognizable.',
     tagline: 'Identity that survives contact with every touchpoint.',
@@ -73,6 +78,7 @@ export const services: Service[] = [
     n: '04',
     slug: 'ai',
     title: 'AI Product Design',
+    mark: 'nodes',
     tier: 'specialization',
     hero: 'Make intelligence useful.',
     tagline: 'Designing AI features around human intent, trust, feedback and control.',
@@ -87,6 +93,7 @@ export const services: Service[] = [
     n: '05',
     slug: 'creative',
     title: 'Creative',
+    mark: 'palette',
     tier: 'specialization',
     hero: 'Give ideas a visual language.',
     tagline: 'A specialization of brand design, carrying the identity beyond the product.',
