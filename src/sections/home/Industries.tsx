@@ -9,7 +9,7 @@ export default function Industries() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label s-label-on-dark"><span className="n">06</span> Industries</p>
+            <p className="s-label s-label-on-dark">Industries</p>
           </Reveal>
           <Reveal delay={60}>
             <h2 id="ind-heading" className="t-sec mt-6">
@@ -31,7 +31,6 @@ export default function Industries() {
                 </span>
                 <div>
                   <h3 className="text-lg font-bold tracking-[-0.01em]">{ind.name}</h3>
-                  <span className="t-meta mt-1 block text-[var(--on-dark-dim)]">{String(i + 1).padStart(2, '0')}</span>
                 </div>
               </Reveal>
             ))}

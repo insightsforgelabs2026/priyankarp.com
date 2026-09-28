@@ -34,7 +34,7 @@ export default function Services() {
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">05</span> Services</p>
+          <p className="s-label">Services</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="services-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
@@ -44,7 +44,6 @@ export default function Services() {
         <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-2">
           {services.map((s, i) => (
             <Reveal key={s.n} delay={i * 60} className="bg-[var(--bg)] p-8 md:p-10">
-              <p className="t-meta text-[var(--brand)]">{s.n}</p>
               <h3 className="t-sub mt-4 text-[var(--ink)]">{s.title}</h3>
               <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
               <Link to={s.to} className="u-link mt-6 inline-block text-sm font-bold text-[var(--brand)]">

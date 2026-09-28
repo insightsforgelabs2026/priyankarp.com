@@ -19,7 +19,7 @@ export default function ServicePage() {
               <ol className="flex items-center">
                 <li><Link to="/services" className="u-link text-[var(--brand)]">Services</Link></li>
                 <li aria-hidden><span className="mx-2">/</span></li>
-                <li aria-current="page">{s.n}</li>
+                <li aria-current="page">{s.title}</li>
               </ol>
             </nav>
           </Reveal>
@@ -37,19 +37,19 @@ export default function ServicePage() {
           <div className="space-y-12 md:col-span-8">
             <Reveal>
               <div>
-                <h2 className="s-label"><span className="n">01</span> The problem it answers</h2>
+                <h2 className="s-label">The problem it answers</h2>
                 <p className="t-sub mt-6 max-w-2xl text-[var(--ink)]">{s.problem}</p>
               </div>
             </Reveal>
             <Reveal>
               <div>
-                <h2 className="s-label"><span className="n">02</span> What the studio does</h2>
+                <h2 className="s-label">What the studio does</h2>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{s.what}</p>
               </div>
             </Reveal>
             <Reveal>
               <div>
-                <h2 className="s-label"><span className="n">03</span> What you walk away with</h2>
+                <h2 className="s-label">What you walk away with</h2>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{s.outcome}</p>
               </div>
             </Reveal>

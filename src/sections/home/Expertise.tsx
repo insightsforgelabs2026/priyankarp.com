@@ -15,7 +15,7 @@ export default function Expertise() {
     <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="exp-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">04</span> Expertise</p>
+          <p className="s-label">Expertise</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="exp-heading" className="t-sec mt-8 max-w-2xl text-[var(--ink)]">
@@ -25,7 +25,6 @@ export default function Expertise() {
         <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-2 lg:grid-cols-3">
           {expertise.map((e, i) => (
             <Reveal key={e.n} delay={i * 50} className={`bg-[var(--surface)] p-8 md:p-9 ${i === 0 ? 'lg:col-span-2' : ''}`}>
-              <p className="t-meta text-[var(--brand)]">{e.n}</p>
               <h3 className="mt-3 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{e.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{e.body}</p>
               <h4 className="t-meta mt-5 text-[var(--text-muted)]">Deliverables</h4>

@@ -40,8 +40,7 @@ export default function ApproachPage() {
         <h2 id="stages-heading" className="sr-only">The four stages</h2>
         <ol className="mx-auto max-w-[1440px] border-t border-[var(--border)]">
           {steps.map((s, i) => (
-            <Reveal as="li" key={s.n} delay={i * 50} className="grid grid-cols-1 gap-3 border-b border-[var(--border)] py-10 md:grid-cols-12 md:gap-8">
-              <span className="t-meta text-[var(--brand)] md:col-span-1">{s.n}</span>
+            <Reveal as="li" key={s.n} delay={i * 50} className="grid grid-cols-1 gap-3 border-b border-[var(--border)] py-10 md:grid-cols-11 md:gap-8">
               <h3 className="t-sub text-[var(--ink)] md:col-span-4">{s.t}</h3>
               <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-7">{s.d}</p>
             </Reveal>

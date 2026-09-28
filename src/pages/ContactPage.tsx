@@ -161,9 +161,9 @@ export default function ContactPage() {
                 </a>
                 <h3 className="t-meta mt-8 text-[var(--text-muted)]">What happens next</h3>
                 <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
-                  <li><strong className="text-[var(--ink)]">01 —</strong> You describe the problem.</li>
-                  <li><strong className="text-[var(--ink)]">02 —</strong> You get an honest read on fit, within one working day.</li>
-                  <li><strong className="text-[var(--ink)]">03 —</strong> If it fits, a written scope with deliverables, timeline and commercials — before anything starts.</li>
+                  <li>You describe the problem.</li>
+                  <li>You get an honest read on fit, within one working day.</li>
+                  <li>If it fits, a written scope with deliverables, timeline and commercials — before anything starts.</li>
                 </ol>
               </div>
             </Reveal>

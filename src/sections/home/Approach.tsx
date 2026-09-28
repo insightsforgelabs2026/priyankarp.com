@@ -18,10 +18,9 @@ function WorkflowDiagram() {
           const x = 60 + i * 360
           return (
             <g key={s.n}>
-              <rect x={x - 14} y={46} width="28" height="28" fill={i === 3 ? 'var(--brand)' : 'var(--surface)'} stroke={i === 3 ? 'var(--brand)' : 'var(--border-strong)'} strokeWidth="1.5" />
-              <text x={x} y={65} textAnchor="middle" fontSize="11" fontWeight="800" fill={i === 3 ? '#fff' : 'var(--brand)'} fontFamily="Manrope, sans-serif">
-                {s.n}
-              </text>
+              <rect x={x - 14} y={46} width="28" height="28" rx={i === 3 ? 14 : 4} fill={i === 3 ? 'var(--brand)' : 'var(--surface)'} stroke={i === 3 ? 'var(--brand)' : 'var(--border-strong)'} strokeWidth="1.5" />
+              {i !== 3 && <circle cx={x} cy={60} r="4" fill="var(--brand)" />}
+              {i === 3 && <path d={`M${x - 6} 60 l 4 4 l 8 -8`} fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" />}
               <text x={x} y={100} textAnchor="middle" fontSize="12" fontWeight="700" letterSpacing="2" fill="var(--text-muted)" fontFamily="Manrope, sans-serif">
                 {s.t.toUpperCase()}
               </text>
@@ -42,7 +41,7 @@ export default function Approach() {
     <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="approach-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">08</span> Approach</p>
+          <p className="s-label">Approach</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="approach-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">

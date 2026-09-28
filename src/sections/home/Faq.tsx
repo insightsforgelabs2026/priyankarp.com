@@ -10,7 +10,7 @@ export default function Faq() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label"><span className="n">10</span> FAQ</p>
+            <p className="s-label">FAQ</p>
           </Reveal>
           <Reveal delay={60}>
             <h2 id="faq-heading" className="t-sec mt-8 text-[var(--ink)]">

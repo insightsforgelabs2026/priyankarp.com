@@ -86,10 +86,9 @@ export default function Timeline() {
     <div className="mt-12">
       <p className="t-meta text-[var(--on-dark-dim)]">20 years — the medium kept changing, the discipline didn’t</p>
       <ol className="mt-6 grid grid-cols-2 gap-px border border-[var(--on-dark-line)] bg-[var(--on-dark-line)] sm:grid-cols-3 lg:grid-cols-6">
-        {eras.map((e, i) => (
+        {eras.map((e) => (
           <li key={e.era} className="flex flex-col bg-[var(--bg-dark)] p-5">
-            <span className="t-meta text-[var(--brand-on-dark)]">{String(i + 1).padStart(2, '0')}</span>
-            <div className="mt-4 h-12">
+            <div className="h-12">
               <Frag kind={e.frag} />
             </div>
             <h3 className="mt-4 text-sm font-extrabold tracking-[-0.01em] text-[var(--on-dark)]">{e.era}</h3>

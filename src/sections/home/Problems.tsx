@@ -33,7 +33,7 @@ export default function Problems() {
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">03</span> Problems → Solutions</p>
+          <p className="s-label">Problems → Solutions</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="problems-heading" className="t-sec mt-8 max-w-2xl text-[var(--ink)]">
@@ -42,8 +42,7 @@ export default function Problems() {
         </Reveal>
         <ol className="mt-12 border-t border-[var(--border)]">
           {problems.map((p, i) => (
-            <Reveal as="li" key={p.n} delay={i * 60} className="grid grid-cols-1 gap-4 border-b border-[var(--border)] py-9 md:grid-cols-12 md:gap-8">
-              <span className="t-meta text-[var(--brand)] md:col-span-1">{p.n}</span>
+            <Reveal as="li" key={p.n} delay={i * 60} className="grid grid-cols-1 gap-4 border-b border-[var(--border)] py-9 md:grid-cols-11 md:gap-8">
               <div className="md:col-span-5">
                 <h3 className="t-sub text-[var(--ink)]">{p.title}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.body}</p>

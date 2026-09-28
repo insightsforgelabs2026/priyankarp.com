@@ -132,10 +132,6 @@
     text-transform: uppercase;
     color: var(--text-muted);
   }
-  .s-label .n {
-    color: var(--brand);
-    font-variant-numeric: tabular-nums;
-  }
   .s-label::after {
     content: '';
     flex: 1;
@@ -145,9 +141,6 @@
   }
   .s-label-on-dark {
     color: var(--on-dark-dim);
-  }
-  .s-label-on-dark .n {
-    color: var(--brand-on-dark);
   }
   .s-label-on-dark::after {
     background: var(--on-dark-line);

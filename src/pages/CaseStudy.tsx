@@ -93,7 +93,7 @@ function ContextBlock({ project }: { project: Project }) {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label"><span className="n">01</span> Context</p>
+            <p className="s-label">Context</p>
           </Reveal>
         </div>
         <div className="md:col-span-8">
@@ -115,7 +115,7 @@ function ProblemBlock({ project }: { project: Project }) {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label"><span className="n">02</span> Problem</p>
+            <p className="s-label">Problem</p>
           </Reveal>
         </div>
         <div className="md:col-span-8">
@@ -133,12 +133,11 @@ function DecisionsBlock({ project }: { project: Project }) {
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-decisions">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <h2 id="cs-decisions" className="s-label"><span className="n">03</span> Key decisions</h2>
+          <h2 id="cs-decisions" className="s-label">Key decisions</h2>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
           {project.approach.map((a, i) => (
             <Reveal key={a.title} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
-              <p className="t-meta text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</p>
               <h3 className="mt-4 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{a.title}</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{a.desc}</p>
             </Reveal>
@@ -164,7 +163,7 @@ function ProductBlock({ project }: { project: Project }) {
     <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-product">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <h2 id="cs-product" className="s-label s-label-on-dark"><span className="n">04</span> Product</h2>
+          <h2 id="cs-product" className="s-label s-label-on-dark">Product</h2>
         </Reveal>
         <div className="mt-10 space-y-12 md:space-y-16">
           {project.shots.slice(1).map((s, i) => (
@@ -196,7 +195,7 @@ function EvidenceBlock({ project }: { project: Project }) {
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-evidence">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <h2 id="cs-evidence" className="s-label"><span className="n">05</span> Evidence</h2>
+          <h2 id="cs-evidence" className="s-label">Evidence</h2>
         </Reveal>
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3">
           {project.outcomes.map((o, i) => (

@@ -8,7 +8,7 @@ export default function About() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label"><span className="n">07</span> About</p>
+            <p className="s-label">About</p>
           </Reveal>
           <Reveal delay={60}>
             <h2 id="about-heading" className="t-sec mt-6 text-[var(--ink)]">

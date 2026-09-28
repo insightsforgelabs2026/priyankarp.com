@@ -34,7 +34,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
             <Reveal>
-              <p className="s-label"><span className="n">01</span> Experience</p>
+              <p className="s-label">Experience</p>
             </Reveal>
             <Reveal delay={60}>
               <h2 id="exp-heading" className="t-sec mt-6 text-[var(--ink)]">
@@ -79,13 +79,12 @@ export default function AboutPage() {
       <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="think-heading">
         <div className="mx-auto max-w-[1440px]">
           <Reveal>
-            <p className="s-label"><span className="n">02</span> How we think</p>
+            <p className="s-label">How we think</p>
           </Reveal>
           <h2 id="think-heading" className="sr-only">Three principles behind the work</h2>
           <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
             {principles.map((p, i) => (
               <Reveal key={p.t} delay={i * 70} className="bg-[var(--surface)] p-8 md:p-10">
-                <p className="t-meta text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</p>
                 <h3 className="mt-4 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
               </Reveal>

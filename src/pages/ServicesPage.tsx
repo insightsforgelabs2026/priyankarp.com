@@ -23,11 +23,10 @@ export default function ServicesPage() {
                 to={`/services/${s.slug}`}
                 className="group grid grid-cols-1 gap-3 py-8 transition-colors md:grid-cols-12 md:items-baseline md:gap-8"
               >
-                <span className="t-meta text-[var(--brand)] md:col-span-1">{s.n}</span>
                 <h3 className="t-sub text-[var(--ink)] transition-colors group-hover:text-[var(--brand)] md:col-span-4">
                   {s.title}
                 </h3>
-                <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-6">{s.tagline}</p>
+                <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-7">{s.tagline}</p>
                 <span className="text-sm font-bold text-[var(--brand)] md:col-span-1 md:text-right" aria-hidden>→</span>
               </Link>
             </Reveal>
