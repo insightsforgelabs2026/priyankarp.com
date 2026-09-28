@@ -56,13 +56,8 @@ export default function Hero() {
       <MeshBackground />
       <div className="relative mx-auto max-w-[1440px] pb-24 pt-20 md:pb-32 md:pt-28">
         <div className="max-w-3xl">
-          <Reveal>
-            <p className="t-meta text-[var(--on-dark-dim)]">
-              <span className="text-[var(--brand-on-dark)]">Priyankar P — Independent design studio</span>
-            </p>
-          </Reveal>
           <Reveal delay={80}>
-            <h1 id="hero-heading" className="t-hero mt-6">
+            <h1 id="hero-heading" className="t-hero">
               Senior Agentic AI Product Designer | B2B SaaS UX/UI Expert
             </h1>
           </Reveal>
