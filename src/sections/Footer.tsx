@@ -15,7 +15,7 @@ export default function Footer() {
               Independent Product Design Studio
             </p>
             <p className="mt-2 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              SaaS · Fintech · Health
+              SaaS · Fintech · Health Care
             </p>
           </div>
           <nav className="md:col-span-3" aria-labelledby="f-studio">
