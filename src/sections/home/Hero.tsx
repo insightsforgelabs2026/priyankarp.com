@@ -67,7 +67,14 @@ export default function Hero() {
             </p>
           </Reveal>
           <Reveal delay={240}>
-            <div className="mt-9 flex flex-wrap gap-4">
+            <p className="t-meta mt-9 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
+              {['Industrial', 'Healthcare', 'E-commerce', 'AI', 'Gaming', 'Digital Marketing', 'Automotive', 'Enterprise'].map((i) => (
+                <span key={i}>{i}</span>
+              ))}
+            </p>
+          </Reveal>
+          <Reveal delay={320}>
+            <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 to="/contact"
                 className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
@@ -75,13 +82,6 @@ export default function Hero() {
                 Start a Project
               </Link>
             </div>
-          </Reveal>
-          <Reveal delay={320}>
-            <p className="t-meta mt-10 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
-              {['Industrial', 'Healthcare', 'E-commerce', 'AI', 'Gaming', 'Digital Marketing', 'Automotive', 'Enterprise'].map((i) => (
-                <span key={i}>{i}</span>
-              ))}
-            </p>
           </Reveal>
         </div>
       </div>

@@ -198,7 +198,7 @@ export default function Header() {
 
         <div className="flex items-center gap-3">
           <Link to="/contact" className="btn hidden !px-5 !py-2.5 !text-[13px] sm:inline-flex">
-            Start a Project
+            Let’s Talk
           </Link>
           <button
             ref={menuBtnRef}
