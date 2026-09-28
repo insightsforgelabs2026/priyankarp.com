@@ -38,16 +38,10 @@ export interface NavService {
 
 export const navServices: NavService[] = [
   {
-    title: 'Agentic AI Product Design',
+    title: 'AI/ML Experience',
     desc: 'Designing AI features around human intent, trust, feedback and control.',
     to: '/services/ai',
     mark: 'nodes',
-  },
-  {
-    title: 'B2B SaaS Product Design',
-    desc: 'Product design for SaaS, B2B and enterprise software.',
-    to: '/services/product',
-    mark: 'chart',
   },
   {
     title: 'Product Design',
@@ -56,28 +50,28 @@ export const navServices: NavService[] = [
     mark: 'layers',
   },
   {
-    title: 'UX/UI Design',
-    desc: 'UX research and UX/UI design for complex software, prototyped and validated.',
-    to: '/services/digital',
-    mark: 'cursor',
+    title: 'SaaS Branding',
+    desc: 'Brand strategy, identity and guidelines for SaaS and product companies.',
+    to: '/services/brand',
+    mark: 'grid',
   },
   {
-    title: 'UX Audit',
-    desc: 'A senior review of what exists, ending in a prioritized plan for what to fix first.',
-    to: '/#ways-to-work',
-    mark: 'search',
-  },
-  {
-    title: 'Design Systems',
+    title: 'Design System',
     desc: 'Systematized so the hundredth screen is as considered as the first.',
     to: '/services/product',
     mark: 'grid',
   },
   {
-    title: 'Design Partnership',
-    desc: 'Ongoing senior design ownership, embedded with your team, month to month.',
-    to: '/#ways-to-work',
-    mark: 'org',
+    title: 'UI UX Design/Audit',
+    desc: 'UX research and UX/UI design for complex software — reviewed, prototyped and validated.',
+    to: '/services/digital',
+    mark: 'cursor',
+  },
+  {
+    title: 'Figma Design',
+    desc: 'Design delivered in Figma, ready for your team to build from directly.',
+    to: '/services/digital',
+    mark: 'layers',
   },
 ]
 

@@ -129,59 +129,28 @@ export default function Header() {
                       : 'invisible -translate-x-1/2 translate-y-2 opacity-0'
                   }`}
                 >
-                  <div className="w-[min(880px,calc(100vw-3rem))] rounded-[14px] border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_24px_64px_rgba(16,16,24,0.14)] md:p-7">
-                    <div className="flex items-baseline justify-between border-b border-[var(--border)] pb-4">
-                      <p className="t-meta text-[var(--text-muted)]">Services</p>
-                      <Link
-                        to="/services"
-                        className="u-link text-[13px] font-bold text-[var(--brand)]"
-                        onClick={() => setSvcOpen(false)}
-                      >
-                        All services →
-                      </Link>
-                    </div>
-                    <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                      {navServices.map((s) => (
+                  <div className="w-[min(320px,calc(100vw-3rem))] rounded-[14px] border border-[var(--border)] bg-[var(--surface)] px-6 py-5 shadow-[0_24px_64px_rgba(16,16,24,0.14)]">
+                    <ul>
+                      {navServices.map((s, i) => (
                         <li key={s.title}>
                           <Link
                             to={s.to}
                             onClick={() => setSvcOpen(false)}
-                            className="group flex items-start gap-4 rounded-[12px] p-4 transition-colors duration-300 hover:bg-[var(--bg)]"
+                            className={`group inline-flex items-center gap-2 py-2.5 text-[15px] font-medium text-[var(--ink)] transition-colors duration-300 hover:text-[var(--brand)] ${i > 0 ? 'mt-1' : ''}`}
                           >
-                            <ServiceMark mark={s.mark} />
-                            <span>
-                              <span className="flex items-center gap-2 text-[15px] font-extrabold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
-                                {s.title}
-                                <span
-                                  className="text-[var(--brand)] opacity-0 transition-all duration-300 group-hover:translate-x-0.5 group-hover:opacity-100"
-                                  aria-hidden
-                                >
-                                  →
-                                </span>
-                              </span>
-                              <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
-                                {s.desc}
-                              </span>
+                            <span className="underline decoration-transparent underline-offset-4 transition-[text-decoration-color] duration-300 group-hover:decoration-current">
+                              {s.title}
                             </span>
                           </Link>
                         </li>
                       ))}
-                      {/* Ways-to-work tile — rounds the 3×2 grid out with genuine WaysToWork content */}
-                      <li>
+                      <li className="mt-3 border-t border-[var(--border)] pt-3">
                         <Link
-                          to="/contact"
+                          to="/services"
+                          className="u-link text-[13px] font-bold text-[var(--brand)]"
                           onClick={() => setSvcOpen(false)}
-                          className="group flex h-full flex-col justify-between rounded-[12px] border border-[var(--border)] bg-[var(--bg)] p-4 transition-colors duration-300 hover:border-[var(--brand)] hover:bg-[var(--brand-tint)]"
                         >
-                          <span>
-                            <span className="t-meta text-[var(--brand)]">Engagement</span>
-                            <span className="mt-2 block text-[15px] font-extrabold tracking-[-0.01em] text-[var(--ink)]">
-                              UX Audit · Project · Design Partner
-                            </span>
-                          </span>
-                          <span className="mt-3 block text-[13px] font-bold text-[var(--brand)]">
-                            Start a Project →
-                          </span>
+                          All services →
                         </Link>
                       </li>
                     </ul>
