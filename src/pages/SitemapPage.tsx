@@ -1,113 +1,65 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
-import PageHero from '@/sections/PageHero'
-import { Fade } from '@/components/anim'
-import { projects } from '@/data/projects'
-import { services } from '@/data/services'
 
-const groups = [
+const groups: { name: string; links: [string, string][] }[] = [
   {
-    name: 'Main',
+    name: 'Studio',
     links: [
-      { label: 'Home', to: '/' },
-      { label: 'Work', to: '/work' },
-      { label: 'Services', to: '/services' },
-      { label: 'Brand', to: '/services/brand' },
-      { label: 'Digital', to: '/services/digital' },
-      { label: 'Product', to: '/services/product' },
-      { label: 'AI', to: '/services/ai' },
-      { label: 'Creative', to: '/services/creative' },
-      { label: 'Approach', to: '/approach' },
-          { label: 'FAQ', to: '/faq' },
-      { label: "Start a project", to: "/contact" },
+      ['Home', '/'],
+      ['Work', '/work'],
+      ['Services', '/services'],
+      ['Approach', '/approach'],
+      ['About', '/about'],
+      ['FAQ', '/faq'],
+      ['Contact', '/contact'],
+    ],
+  },
+  {
+    name: 'Case studies',
+    links: [
+      ['DawnPulse', '/work/dawnpulse'],
+      ['Framework First', '/work/framework-first'],
+    ],
+  },
+  {
+    name: 'Services',
+    links: [
+      ['Product', '/services/product'],
+      ['Digital', '/services/digital'],
+      ['Brand', '/services/brand'],
+      ['AI Product Design', '/services/ai'],
+      ['Creative', '/services/creative'],
+    ],
+  },
+  {
+    name: 'Legal',
+    links: [
+      ['Privacy', '/privacy'],
+      ['Terms', '/terms'],
     ],
   },
 ]
 
 export default function SitemapPage() {
-
   return (
     <Layout>
-      <PageHero
-        eyebrow="Index"
-        title="Site Map"
-        lede="Every page on priyankarp.com, in one place."
-      />
-
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
-          {groups.map((g) => (
-            <Fade key={g.name}>
-              <h2 className="eyebrow text-[var(--paper-faint)]">{g.name}</h2>
-              <ul className="mt-5 space-y-1">
-                {g.links.map((l) => (
-                  <li key={l.to}>
-                    <Link
-                      to={l.to}
-                      className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
-                    >
-                      {l.label}
-                      <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </Fade>
-          ))}
-
-          <Fade delay={0.05}>
-            <h2 className="eyebrow text-[var(--paper-faint)]">Case studies</h2>
-            <ul className="mt-5 space-y-1">
-              {projects.map((p) => (
-                <li key={p.slug}>
-                  <Link
-                    to={`/work/${p.slug}`}
-                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
-                  >
-                    {p.name}
-                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </Fade>
-
-          <Fade delay={0.1}>
-            <h2 className="eyebrow text-[var(--paper-faint)]">Services</h2>
-            <ul className="mt-5 space-y-1">
-              {services.map((s) => (
-                <li key={s.title}>
-                  <Link
-                    to="/services"
-                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
-                  >
-                    {s.title}
-                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </Fade>
-
-          <Fade delay={0.15}>
-            <h2 className="eyebrow text-[var(--paper-faint)]">Legal</h2>
-            <ul className="mt-5 space-y-1">
-              {[
-                { label: 'Privacy Policy', to: '/privacy' },
-                { label: 'Terms & Conditions', to: '/terms' },
-              ].map((l) => (
-                <li key={l.to}>
-                  <Link
-                    to={l.to}
-                    className="group flex items-center justify-between border-b border-[var(--line)] py-3 text-base font-semibold text-[var(--ink)] transition-colors hover:text-[var(--ink)]"
-                  >
-                    {l.label}
-                    <span aria-hidden className="text-[var(--paper-faint)] transition-all group-hover:translate-x-1 group-hover:text-[var(--ink)]">→</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </Fade>
+      <section className="px-5 py-16 md:px-10 md:py-24">
+        <div className="mx-auto max-w-[1440px]">
+          <h1 className="t-page text-[var(--ink)]">Site map</h1>
+          <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+            {groups.map((g) => (
+              <div key={g.name}>
+                <p className="t-meta text-[var(--text-muted)]">{g.name}</p>
+                <ul className="mt-4 space-y-2.5 text-[15px] font-semibold">
+                  {g.links.map(([label, to]) => (
+                    <li key={to}>
+                      <Link to={to} className="u-link text-[var(--ink)]">{label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </Layout>

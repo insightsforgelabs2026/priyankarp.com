@@ -1,77 +1,56 @@
 import { Link } from 'react-router'
-import { mailto } from '@/lib/site'
-
-const primary = [
-  { label: 'Work', to: '/work' },
-  { label: 'Services', to: '/services' },
-  { label: 'About', to: '/about' },
-  { label: 'Contact Us', to: '/contact' },
-]
+import { CONTACT_EMAIL } from '@/lib/site'
 
 export default function Footer() {
   return (
-    <footer>
-      {/* Bottom bar — dark, deliberately simple */}
-      <div className="border-t border-[var(--on-dark-line)] bg-[var(--bg-inverse)] px-5 text-[var(--on-dark)] md:px-12">
-        <div className="mx-auto flex max-w-[1400px] flex-col gap-8 py-10 md:flex-row md:items-center md:justify-between">
-          <span className="flex items-center gap-3.5">
-            <img src="/logo-white.png" alt="" className="h-9 w-auto" />
-            <span className="text-sm font-extrabold uppercase tracking-[0.16em] text-[var(--on-dark)]">
-              PRIYANKAR P
-            </span>
-          </span>
-          <nav aria-label="Footer">
-            <ul className="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm font-medium text-[var(--on-dark-dim)]">
-              {primary.map((l) => (
-                <li key={l.to}>
-                  <Link to={l.to} className="transition-colors hover:text-white">
-                    {l.label}
+    <footer className="bg-[var(--bg-dark)] text-[var(--on-dark)]">
+      <div className="mx-auto max-w-[1440px] px-5 py-14 md:px-10 md:py-16">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
+          <div className="md:col-span-5">
+            <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
+              <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
+              <span className="text-[14px] font-extrabold uppercase tracking-[0.14em]">Priyankar P</span>
+            </Link>
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
+              Independent product design studio for complex digital products — AI, SaaS and enterprise software that needs to become easier to understand, use and scale.
+            </p>
+          </div>
+          <nav className="md:col-span-3" aria-label="Footer">
+            <p className="t-meta text-[var(--on-dark-dim)]">Studio</p>
+            <ul className="mt-4 space-y-2.5 text-sm font-semibold">
+              {[
+                ['Work', '/work'],
+                ['Services', '/services'],
+                ['Approach', '/approach'],
+                ['About', '/about'],
+                ['FAQ', '/faq'],
+                ['Contact', '/contact'],
+              ].map(([label, to]) => (
+                <li key={to}>
+                  <Link to={to} className="u-link text-[var(--on-dark)]">
+                    {label}
                   </Link>
                 </li>
               ))}
             </ul>
           </nav>
-          <ul className="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm font-medium text-[var(--on-dark-dim)]">
-            <li>
-              <a
-                href="https://www.linkedin.com/in/priyankar-p-b06542433/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition-colors hover:text-white"
-              >
-                LinkedIn
-              </a>
-            </li>
-            <li>
-              <a href={mailto()} className="transition-colors hover:text-white">
-                Email
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div className="border-t border-[var(--on-dark-line)]">
-          <div className="mx-auto flex w-full max-w-[1400px] flex-col items-center justify-between gap-3 py-5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-faint)] sm:flex-row">
-            <p>© 2026 Priyankar P</p>
-            <nav aria-label="Legal">
-              <ul className="flex items-center gap-6">
-                <li>
-                  <Link to="/privacy" className="transition-colors hover:text-white">
-                    Privacy
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/terms" className="transition-colors hover:text-white">
-                    Terms
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/sitemap" className="transition-colors hover:text-white">
-                    Site map
-                  </Link>
-                </li>
-              </ul>
-            </nav>
+          <div className="md:col-span-4">
+            <p className="t-meta text-[var(--on-dark-dim)]">Contact</p>
+            <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
+              {CONTACT_EMAIL}
+            </a>
+            <p className="mt-6 text-sm text-[var(--on-dark-dim)]">
+              Remote-first. Working with product teams worldwide.
+            </p>
           </div>
+        </div>
+        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] pt-6 text-[13px] text-[var(--on-dark-dim)]">
+          <p>© {new Date().getFullYear()} Priyankar P. All rights reserved.</p>
+          <p className="flex gap-6">
+            <Link to="/privacy" className="u-link">Privacy</Link>
+            <Link to="/terms" className="u-link">Terms</Link>
+            <Link to="/sitemap" className="u-link">Site map</Link>
+          </p>
         </div>
       </div>
     </footer>

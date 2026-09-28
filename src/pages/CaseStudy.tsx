@@ -1,402 +1,211 @@
-import { Link, useParams, Navigate } from 'react-router'
+import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
-import { Fade } from '@/components/anim'
-import { getProject, projects, type Project, type StorySection } from '@/data/projects'
+import FinalCta from '@/sections/home/FinalCta'
+import { getProject, projects, type Project } from '@/data/projects'
+import { Reveal } from '@/components/Reveal'
 
-/** Numbered section label — the storytelling spine shared by both case studies. */
-function SectionHead({ n, label, dark = false }: { n: string; label: string; dark?: boolean }) {
+/**
+ * Case study — an editorial product story, not a UX-process template.
+ * Context → Problem → Key decisions → Product → Evidence.
+ */
+export default function CaseStudy() {
+  const { slug } = useParams()
+  const project = slug ? getProject(slug) : undefined
+  if (!project) return <Navigate to="/work" replace />
+  const idx = projects.findIndex((p) => p.slug === project.slug)
+  const next = projects[(idx + 1) % projects.length]
+
   return (
-    <div className="flex items-baseline gap-6">
-      <span aria-hidden className={`sec-index text-7xl md:text-8xl ${dark ? 'sec-index-on-dark' : ''}`}>
-        {n}
-      </span>
-      <p className={`rail-label ${dark ? 'rail-label-on-dark text-[var(--on-dark-faint)]' : ''}`}>{label}</p>
-    </div>
+    <Layout>
+      {/* Masthead */}
+      <section className="border-b border-[var(--border)] px-5 md:px-10">
+        <div className="mx-auto max-w-[1440px] pb-12 pt-16 md:pb-16 md:pt-24">
+          <Reveal>
+            <p className="t-meta text-[var(--text-muted)]">
+              <Link to="/work" className="u-link text-[var(--brand)]">Work</Link>
+              <span className="mx-2" aria-hidden>/</span>
+              {project.category}
+            </p>
+          </Reveal>
+          <Reveal delay={80}>
+            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{project.name}</h1>
+          </Reveal>
+          <Reveal delay={160}>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{project.overview}</p>
+          </Reveal>
+          <Reveal delay={220}>
+            <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--border)] pt-6 text-[13px] sm:grid-cols-4">
+              <div>
+                <dt className="font-bold text-[var(--text-muted)]">Role</dt>
+                <dd className="mt-1 text-[var(--ink)]">{project.role}</dd>
+              </div>
+              <div>
+                <dt className="font-bold text-[var(--text-muted)]">Year</dt>
+                <dd className="mt-1 text-[var(--ink)]">{project.year}</dd>
+              </div>
+              <div>
+                <dt className="font-bold text-[var(--text-muted)]">Scope</dt>
+                <dd className="mt-1 text-[var(--ink)]">{project.scope.join(', ')}</dd>
+              </div>
+              <div>
+                <dt className="font-bold text-[var(--text-muted)]">Live</dt>
+                <dd className="mt-1">
+                  <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-bold text-[var(--brand)]">
+                    Visit site ↗
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </Reveal>
+        </div>
+      </section>
+
+      <ContextBlock project={project} />
+      <ProblemBlock project={project} />
+      <DecisionsBlock project={project} />
+      <ProductBlock project={project} />
+      <EvidenceBlock project={project} />
+
+      {/* Next project */}
+      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20">
+        <Reveal className="mx-auto max-w-[1440px]">
+          <p className="t-meta text-[var(--text-muted)]">Next case study</p>
+          <Link to={`/work/${next.slug}`} className="group mt-4 block">
+            <h2 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h2>
+            <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{next.result}.</p>
+          </Link>
+        </Reveal>
+      </section>
+      <FinalCta />
+    </Layout>
   )
 }
 
-function ContextSection({ project, s }: { project: Project; s: Extract<StorySection, { kind: 'context' }> }) {
+function ContextBlock({ project }: { project: Project }) {
   return (
-    <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
-      <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-14 md:grid-cols-12">
-        <Fade className="md:col-span-4">
-          <SectionHead n={s.n} label={s.label} />
-          <dl className="mt-8 space-y-6">
-            {[
-              ['Client', project.name],
-              ['Engagement', project.year],
-              ['Role', project.role],
-              ['Live site', project.url.replace('https://www.', '')],
-            ].map(([k, v]) => (
-              <div key={k} className="border-t border-[var(--line)] pt-4">
-                <dt className="text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--paper-faint)]">
-                  {k}
-                </dt>
-                <dd className="mt-1.5 text-sm font-medium text-[var(--ink)]">{v}</dd>
-              </div>
-            ))}
-            <div className="border-t border-[var(--line)] pt-4">
-              <dt className="text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--paper-faint)]">
-                Deliverables
-              </dt>
-              <dd className="mt-2 flex flex-wrap gap-1.5">
-                {project.deliverables.map((d) => (
-                  <span
-                    key={d}
-                    className="border border-[var(--line)] bg-white px-3 py-1 text-[11px] font-medium text-[var(--paper-dim)]"
-                  >
-                    {d}
-                  </span>
-                ))}
-              </dd>
-            </div>
-          </dl>
-        </Fade>
-        <Fade delay={0.1} className="md:col-span-7 md:col-start-6">
-          <p className="text-2xl font-medium !leading-relaxed text-[var(--ink)] md:text-3xl">
-            {project.overview}
-          </p>
-          <a
-            href={project.url}
-            target="_blank"
-            rel="noreferrer"
-            className="link-tertiary mt-8"
-          >
-            Visit live site <span aria-hidden>↗</span>
-          </a>
-        </Fade>
+    <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-context">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
+        <div className="md:col-span-4">
+          <Reveal>
+            <p className="s-label"><span className="n">01</span> Context</p>
+          </Reveal>
+        </div>
+        <div className="md:col-span-8">
+          <Reveal delay={80}>
+            <h2 id="cs-context" className="t-sub max-w-2xl text-[var(--ink)]">{project.tagline}.</h2>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+              Deliverables: {project.deliverables.join(', ')}.
+            </p>
+          </Reveal>
+        </div>
       </div>
     </section>
   )
 }
 
-function StoryBlock({ project, s }: { project: Project; s: StorySection }) {
-  switch (s.kind) {
-    case 'context':
-      return <ContextSection project={project} s={s} />
+function ProblemBlock({ project }: { project: Project }) {
+  return (
+    <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-problem">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
+        <div className="md:col-span-4">
+          <Reveal>
+            <p className="s-label"><span className="n">02</span> Problem</p>
+          </Reveal>
+        </div>
+        <div className="md:col-span-8">
+          <Reveal delay={80}>
+            <p id="cs-problem" className="t-sub max-w-2xl text-[var(--ink)]">{project.challenge}</p>
+          </Reveal>
+        </div>
+      </div>
+    </section>
+  )
+}
 
-    case 'statement':
-      return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
-          <div className="mx-auto max-w-[1400px]">
-            <Fade>
-              <SectionHead n={s.n} label={s.label} />
-              <p className="mt-8 max-w-4xl text-2xl font-medium !leading-relaxed text-[var(--ink)] md:text-[2rem] md:!leading-[1.5]">
-                {s.text}
-              </p>
-            </Fade>
-          </div>
-        </section>
-      )
+function DecisionsBlock({ project }: { project: Project }) {
+  return (
+    <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-decisions">
+      <div className="mx-auto max-w-[1440px]">
+        <Reveal>
+          <p className="s-label"><span className="n">03</span> Key decisions</p>
+        </Reveal>
+        <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
+          {project.approach.map((a, i) => (
+            <Reveal key={a.title} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
+              <p className="t-meta text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</p>
+              <h3 className="mt-4 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{a.title}</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{a.desc}</p>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
 
-    case 'text':
-      return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
-          <div className="mx-auto max-w-[1400px]">
-            <Fade>
-              <SectionHead n={s.n} label={s.label} />
-              <h2 className="display-sec mt-10 max-w-3xl">
-                {s.title}
-              </h2>
-            </Fade>
-            <Fade delay={0.08}>
-              <div className="mt-8 max-w-3xl space-y-6">
-                {s.body.map((p, i) => (
-                  <p key={i} className="text-base font-normal !leading-relaxed text-[var(--paper-dim)] md:text-lg">
-                    {p}
-                  </p>
-                ))}
-              </div>
-            </Fade>
-          </div>
-        </section>
-      )
-
-    case 'points': {
-      const dark = !!s.dark
-      return (
-        <section
-          id={`s-${s.n}`}
-          className={`scroll-mt-28 px-5 py-16 md:px-12 md:py-24 ${
-            dark ? 'bg-[var(--bg-inverse)] text-[var(--on-dark)]' : 'bg-white'
-          }`}
-        >
-          <div className="mx-auto max-w-[1400px]">
-            <Fade>
-              <SectionHead n={s.n} label={s.label} dark={dark} />
-              <h2
-                className={`display-sec mt-10 max-w-3xl ${
-                  dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'
-                }`}
-              >
-                {s.title}
-              </h2>
-              {s.intro && (
-                <p
-                  className={`mt-5 max-w-2xl text-base font-normal !leading-relaxed ${
-                    dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--paper-dim)]'
-                  }`}
-                >
-                  {s.intro}
-                </p>
-              )}
-            </Fade>
-            <div
-              className={`mt-12 grid grid-cols-1 gap-px border ${s.items.length % 3 === 0 ? 'md:grid-cols-3' : 'md:grid-cols-2'} ${
-                dark
-                  ? 'border-[var(--on-dark-line)] bg-[var(--on-dark-line)]'
-                  : 'border-[var(--line)] bg-[var(--line)]'
-              }`}
-            >
-              {s.items.map((it, i) => (
-                <Fade key={it.title} delay={i * 0.08} className={dark ? 'bg-[var(--bg-inverse)]' : 'bg-white'}>
-                  <div className="h-full p-7 md:p-8">
-                    <span className={`text-[12px] font-extrabold ${dark ? 'text-[var(--on-dark-faint)]' : 'text-[var(--paper-faint)]'}`}>
-                      0{i + 1}
-                    </span>
-                    <h3 className={`mt-4 text-xl font-bold !leading-[1.3] ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>
-                      {it.title}
-                    </h3>
-                    <p className={`mt-3 text-sm font-normal !leading-relaxed ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--paper-dim)]'}`}>
-                      {it.desc}
-                    </p>
-                  </div>
-                </Fade>
-              ))}
-            </div>
-          </div>
-        </section>
-      )
-    }
-
-    case 'decisions':
-      return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--bg-secondary)] px-5 py-16 md:px-12 md:py-24">
-          <div className="mx-auto max-w-[1400px]">
-            <Fade>
-              <SectionHead n={s.n} label={s.label} />
-              <h2 className="display-sec mt-10 max-w-3xl">
-                {s.title}
-              </h2>
-              <p className="mt-5 max-w-2xl text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
-                {s.intro}
-              </p>
-            </Fade>
-            <div className="mt-12 space-y-6">
-              {project.approach.map((a, i) => (
-                <Fade key={a.title} delay={i * 0.06}>
-                  <div className="grid grid-cols-1 gap-6 border border-[var(--line)] bg-white p-7 md:grid-cols-12 md:p-10">
-                    <div className="md:col-span-4">
-                      <span className="text-[12px] font-extrabold text-[var(--paper-faint)]">
-                        Decision 0{i + 1}
-                      </span>
-                      <h3 className="mt-3 text-2xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)]">
-                        {a.title}
-                      </h3>
-                    </div>
-                    <div className="md:col-span-8">
-                      <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--paper-faint)]">
-                        Reasoning &amp; design response
-                      </p>
-                      <p className="mt-3 text-base font-normal !leading-relaxed text-[var(--paper-dim)]">
-                        {a.desc}
-                      </p>
-                    </div>
-                  </div>
-                </Fade>
-              ))}
-            </div>
-          </div>
-        </section>
-      )
-
-    case 'image':
-      return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-white px-5 py-16 md:px-12 md:py-24">
-          <div className="mx-auto max-w-[1400px]">
-            <Fade>
-              <SectionHead n={s.n} label={s.label} />
-              <figure className="mt-8">
-                <div className={`${project.theme.card} p-3 md:p-5`}>
+function ProductBlock({ project }: { project: Project }) {
+  const captions: Record<string, string> = {
+    [project.shots[1]]:
+      project.slug === 'dawnpulse'
+        ? 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.'
+        : 'The system is the design: Diagnose → Automate → Manage → Deliver, visible in every page.',
+    [project.shots[2]]:
+      project.slug === 'dawnpulse'
+        ? 'Brand, marketing site and product experience shipped as one system: complex data, delivered calmly.'
+        : 'Course cards, stage navigation and curriculum templates shipped as one component library.',
+  }
+  return (
+    <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-product">
+      <div className="mx-auto max-w-[1440px]">
+        <Reveal>
+          <p className="s-label s-label-on-dark"><span className="n">04</span> Product</p>
+        </Reveal>
+        <div className="mt-10 space-y-12 md:space-y-16">
+          {project.shots.slice(1).map((s, i) => (
+            <Reveal key={s} delay={i * 80}>
+              <figure>
+                <div className="frame frame-dark">
                   <img
-                    src={`/work/${project.shots[s.shot]}.png`}
-                    alt={s.alt}
-                    className="w-full"
+                    src={`/work/${s}.png`}
+                    alt={`${project.name} — product detail ${i + 1}`}
+                    width={1440}
+                    height={900}
                     loading="lazy"
                   />
                 </div>
-                <figcaption className="mt-4 max-w-2xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-                  {s.caption}
+                <figcaption className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
+                  {captions[s]}
                 </figcaption>
               </figure>
-              {s.notes && (
-                <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--line)] bg-[var(--line)] md:grid-cols-2">
-                  {s.notes.map((note) => (
-                    <div key={note.label} className="bg-white p-7 md:p-9">
-                      <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--brand)]">
-                        {note.label}
-                      </p>
-                      <p className="mt-3 text-[15px] font-normal !leading-relaxed text-[var(--paper-dim)]">
-                        {note.text}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              )}
-            </Fade>
-          </div>
-        </section>
-      )
-
-    case 'outcomes':
-      return (
-        <section id={`s-${s.n}`} className="scroll-mt-28 bg-[var(--brand)] px-5 py-16 md:px-12 md:py-24">
-          <div className="mx-auto max-w-[1400px]">
-            <Fade>
-              <p className="sec-index" style={{ WebkitTextStroke: '1.5px #ffffff' }} aria-hidden>{s.n}</p>
-              <p className="rail-label mt-4 text-white">{s.label}</p>
-              <h2 className="display-sec mt-10 max-w-3xl text-white">
-                What the design holds itself to
-              </h2>
-            </Fade>
-            <div className="mt-12 grid grid-cols-1 gap-px border border-white/25 bg-white/25 sm:grid-cols-3">
-              {project.outcomes.map((o, i) => (
-                <Fade key={o.label} delay={i * 0.08} className="bg-[var(--brand)]">
-                  <div className="flex h-full flex-col items-center gap-3 px-6 py-12 text-center">
-                    <span className="text-6xl font-extrabold !leading-none text-white md:text-7xl">
-                      {o.value}
-                    </span>
-                    <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-white">
-                      {o.label}
-                    </span>
-                  </div>
-                </Fade>
-              ))}
-            </div>
-            <Fade delay={0.15}>
-              <p className="mt-8 text-center text-sm font-normal !leading-relaxed text-white">
-                These are the standards designed into the product, not invented
-                metrics. Client names and direct references available on request,
-                with the client’s permission.
-              </p>
-            </Fade>
-          </div>
-        </section>
-      )
-
-    case 'next': {
-      const next = projects.find((p) => p.slug !== project.slug)!
-      return (
-        <section className="border-t border-[var(--line)] bg-white px-5 py-16 md:px-12 md:py-24">
-          <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 md:flex-row md:items-center">
-            <Fade>
-              <p className="rail-label">{s.label}</p>
-              <Link to={`/work/${next.slug}`} className="group mt-5 block">
-                <span className="text-4xl font-bold tracking-[-0.015em] text-[var(--ink)] transition-colors group-hover:text-[var(--text-secondary)] md:text-6xl">
-                  {next.name}{' '}
-                  <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-2">
-                    →
-                  </span>
-                </span>
-                <span className="mt-3 block max-w-md text-sm font-normal !leading-relaxed text-[var(--paper-dim)]">
-                  {next.result}
-                </span>
-              </Link>
-            </Fade>
-            <Fade delay={0.1}>
-              <Link to="/contact" className="btn-pill shrink-0">
-                Start a project <span aria-hidden>→</span>
-              </Link>
-            </Fade>
-          </div>
-        </section>
-      )
-    }
-  }
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
 }
 
-export default function CaseStudy() {
-  const { slug } = useParams()
-  const project = slug ? getProject(slug) : undefined
-
-
-  if (!project) return <Navigate to="/work" replace />
-
-  const index = project.story.filter((s) => s.kind !== 'next')
-
+function EvidenceBlock({ project }: { project: Project }) {
   return (
-    <Layout>
-      {/* ── Hero: client-branded header ─────────────────── */}
-      <section
-        className={`${project.theme.card} relative overflow-hidden px-5 pb-16 pt-20 md:px-12 md:pb-24 md:pt-28`}
-      >
-        <div aria-hidden className="dot-grid pointer-events-none absolute inset-0 opacity-70 [mask-image:radial-gradient(ellipse_70%_80%_at_70%_20%,black_20%,transparent_75%)]" />
-        <div className="relative mx-auto max-w-[1400px]">
-          <Fade>
-            <div className="flex flex-wrap items-center justify-between gap-4">
-              <Link
-                to="/work"
-                className={`text-[12px] font-bold uppercase tracking-[0.1em] ${project.theme.sub} transition-opacity hover:opacity-70`}
-              >
-                ← All work
-              </Link>
-              <span className={`text-[12px] font-bold uppercase tracking-[0.1em] ${project.theme.accent}`}>
-                {project.category}
-              </span>
-            </div>
-            <h1 className={`display-page mt-10 max-w-5xl ${project.theme.ink}`}>
-              {project.name}
-            </h1>
-            <p className={`mt-6 max-w-2xl text-xl font-normal !leading-relaxed md:text-2xl ${project.theme.sub}`}>
-              {project.result}
-            </p>
-            <div className="mt-10 flex flex-wrap gap-2">
-              {project.scope.map((s) => (
-                <span
-                  key={s}
-                  className={`border px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] ${project.theme.chip}`}
-                >
-                  {s}
-                </span>
-              ))}
-            </div>
-          </Fade>
-        </div>
-      </section>
-
-      {/* hero screenshot */}
-      <section className={`${project.theme.card} px-5 pb-16 md:px-12 md:pb-20`}>
-        <Fade className="mx-auto max-w-[1400px]">
-          <img
-            src={`/work/${project.shots[0]}.png`}
-            alt={`${project.name} — ${project.tagline}`}
-            className="w-full border border-white/10"
-            fetchPriority="high"
-            loading="eager"
-          />
-        </Fade>
-      </section>
-
-      {/* story index — in-page navigation for long-form reading */}
-      <nav aria-label="Case study sections" className="border-b border-[var(--line)] bg-white px-5 py-5 md:px-12">
-        <ul className="mx-auto flex max-w-[1400px] flex-wrap gap-x-5 gap-y-2">
-          {index.map((s) => (
-            <li key={s.n}>
-              <a
-                href={`#s-${s.n}`}
-                className="text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--paper-faint)] transition-colors hover:text-[var(--ink)]"
-              >
-                {s.n} {s.label}
-              </a>
-            </li>
+    <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-evidence">
+      <div className="mx-auto max-w-[1440px]">
+        <Reveal>
+          <p className="s-label"><span className="n">05</span> Evidence</p>
+        </Reveal>
+        <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3">
+          {project.outcomes.map((o, i) => (
+            <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
+              <p className="t-sec text-[var(--brand)]">{o.value}</p>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{o.label}</p>
+            </Reveal>
           ))}
-        </ul>
-      </nav>
-
-      {/* ── The story ────────────────────────────────────── */}
-      {project.story.map((s, i) => (
-        <StoryBlock key={`${s.kind}-${s.n}-${i}`} project={project} s={s} />
-      ))}
-    </Layout>
+        </ol>
+        <Reveal delay={120}>
+          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-[var(--text-muted)]">
+            Outcomes as designed and delivered — no invented metrics. What was validated with real users is documented in the process itself.
+          </p>
+        </Reveal>
+      </div>
+    </section>
   )
 }

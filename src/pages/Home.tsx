@@ -1,27 +1,30 @@
 import Layout from '@/sections/Layout'
-import Hero from '@/sections/Hero'
-import WhatWeDo from '@/sections/home/WhatWeDo'
-import ApproachStrip from '@/sections/home/ApproachStrip'
-import WhyUs from '@/sections/home/WhyUs'
+import Hero from '@/sections/home/Hero'
+import Credibility from '@/sections/home/Credibility'
 import Problems from '@/sections/home/Problems'
-import BottomCta from '@/sections/BottomCta'
+import SelectedWork from '@/sections/home/SelectedWork'
+import Services from '@/sections/home/Services'
+import Approach from '@/sections/home/Approach'
+import About from '@/sections/home/About'
+import Faq from '@/sections/home/Faq'
+import FinalCta from '@/sections/home/FinalCta'
 
 /**
- * Homepage structure (final audit §05):
- * 01 Hero → 02 Problems We Solve → 03 Services
- * → 04 Approach → 05 Why the Studio → 06 Footer.
- * No duplicated POV, positioning statements, project-type strips,
- * work imagery repeats or homepage insights.
+ * Homepage — 01 Hero → 02 Credibility → 03 Problems → 04 Selected Work
+ * → 05 Services → 06 Approach → 07 About → 08 FAQ → 09 Final CTA.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
+      <Credibility />
       <Problems />
-      <WhatWeDo />
-      <ApproachStrip />
-      <WhyUs />
-      <BottomCta />
+      <SelectedWork />
+      <Services />
+      <Approach />
+      <About />
+      <Faq />
+      <FinalCta />
     </Layout>
   )
 }

@@ -44,7 +44,7 @@ implementation). No published pricing — every quote is scoped in writing.
 - [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product — brand, website and product design
 - [Framework First case study](https://www.priyankarp.com/work/framework-first): edtech learning platform — brand, site and learning experience
 - [Services](https://www.priyankarp.com/services): the five categories, problem-led
-- [Approach](https://www.priyankarp.com/approach): the seven-stage method with real examples
+- [Approach](https://www.priyankarp.com/approach): the four-stage method: understand, structure, design, validate
 - [FAQ](https://www.priyankarp.com/faq): services, process, timelines, commercials
 - [Start a Project](https://www.priyankarp.com/contact): project intake — hello@priyankarp.com
 

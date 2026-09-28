@@ -1,7 +1,7 @@
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
-import { Fade } from '@/components/anim'
-import { DISPLAY_EMAIL, mailto } from '@/lib/site'
+import { CONTACT_EMAIL } from '@/lib/site'
+import { Reveal } from '@/components/Reveal'
 
 const sections = [
   {
@@ -50,45 +50,27 @@ const sections = [
   },
   {
     title: 'Contact',
-    body: `Questions about these terms: email ${DISPLAY_EMAIL}.`,
+    body: `Questions about these terms: email ${CONTACT_EMAIL}.`,
   },
 ]
 
 export default function TermsPage() {
-
   return (
     <Layout>
-      <PageHero
-        eyebrow="Legal"
-        title={<>Terms &amp; Conditions</>}
-        lede="The plain-language basis for using this website and working with the studio. Your signed proposal always comes first."
-      />
-
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
-        <div className="mx-auto max-w-4xl">
-          {sections.map((s, i) => (
-            <Fade key={s.title} delay={i * 0.03}>
-              <div className="border-t border-[var(--line)] py-8 last:border-b">
-                <h2 className="text-xl font-bold !leading-[1.3] text-[var(--ink)]">
-                  <span className="accent-text mr-3 text-sm font-extrabold">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  {s.title}
-                </h2>
-                <p className="mt-4 max-w-3xl text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
-                  {s.body}
-                </p>
-                {s.title === 'Contact' && (
-                  <a
-                    href={mailto('Terms question')}
-                    className="accent-text mt-3 inline-block text-sm font-semibold underline underline-offset-4"
-                  >
-                    {DISPLAY_EMAIL}
-                  </a>
-                )}
-              </div>
-            </Fade>
+      <PageHero label="Terms" title="Terms & conditions" lede="The plain-language basis for using this website and working with the studio." />
+      <section className="px-5 py-14 md:px-10 md:py-20">
+        <div className="mx-auto max-w-[780px] space-y-10">
+          {sections.map((s) => (
+            <Reveal key={s.title}>
+              <h2 className="t-sub text-[var(--ink)]">{s.title}</h2>
+              <p className="mt-3 text-base leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
+            </Reveal>
           ))}
+          <Reveal>
+            <p className="text-base text-[var(--text-secondary)]">
+              Questions? Email <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-bold text-[var(--brand)]">{CONTACT_EMAIL}</a>.
+            </p>
+          </Reveal>
         </div>
       </section>
     </Layout>

@@ -1,26 +1,10 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
-import { OnePractice } from '@/components/banners'
-import { Fade } from '@/components/anim'
-import BottomCta from '@/sections/BottomCta'
+import FinalCta from '@/sections/home/FinalCta'
+import { Reveal } from '@/components/Reveal'
 
-const bring = [
-  ['UX', 'Research, flows, information architecture and the decisions that make complex products understandable.'],
-  ['UI', 'Interfaces designed as systems: hierarchy, states, components and the details that hold up in daily use.'],
-  ['Visual design', 'Art direction, typography and brand carried through the product, not applied on top of it.'],
-  ['Implementation', 'Front-end experience that keeps design grounded in what can actually be built, tested and maintained.'],
-]
-
-const how = [
-  ['Understand', 'The product, users, business goals and constraints, before any screen is drawn.'],
-  ['Define', 'The real problem, stated plainly enough to build against.'],
-  ['Design', 'Flows, interactions, interfaces and the system behind them.'],
-  ['Validate', 'Prototype, test, refine, before anyone commits to build.'],
-  ['Ship', 'Production-ready design and documentation, with implementation support when included.'],
-]
-
-const think = [
+const principles = [
   {
     t: 'Complexity belongs in the design, not with the user',
     d: 'Products can be complicated. The experience doesn’t have to be. Good design absorbs unnecessary complexity through structure, defaults and clear decisions.',
@@ -35,139 +19,80 @@ const think = [
   },
 ]
 
-/** About — hero, experience, how I think, how I work, what I bring, selected work, CTA. */
+/** About — the person, the experience, the working principles. */
 export default function AboutPage() {
   return (
     <Layout>
-{/* 1 · Hero — same banner system as Work/Services: light background + bespoke graphic */}
       <PageHero
-        eyebrow="About"
-        title={
-          <>
-            Product design, from the problem to the <span className="accent-text">final interface</span>
-          </>
-        }
+        label="About"
+        title="Independent product design, led personally"
         lede="I’m Priyankar P, an independent product designer. I work with companies building complex software, taking products from research and UX through UI, visual design and implementation support. You work directly with me on every decision."
+      />
 
-      >
-        <OnePractice />
-      </PageHero>
-      {/* 2 · Experience — what the years bring to a project */}
-      <section className="bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="experience-heading">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
-          <Fade className="md:col-span-4">
-            <p className="rail-label text-[var(--text-muted)]">Experience</p>
-            <h2 id="experience-heading" className="mt-8 text-3xl font-bold !leading-[1.12] tracking-[-0.02em] text-[var(--ink)] md:text-4xl">
-              What two decades of design and digital work bring to a project
-            </h2>
-          </Fade>
-          <Fade delay={0.1} className="md:col-span-8">
-            <div className="max-w-2xl space-y-6 text-base font-normal !leading-relaxed text-[var(--text-secondary)] md:text-lg">
-              <p>
-                The early years were spent across design, digital and
-                front-end development: brands, websites, campaigns and the
-                code behind them. The last ten years have been focused on UX
-                and product design for complex software.
-              </p>
-              <p>
-                That combination matters in practice. Product decisions are
-                made with an understanding of how interfaces are built, so
-                the work doesn’t fall apart between a design file and a
-                shipped screen. Brand and visual craft come from the same
-                hands as the UX, so the product feels considered rather than
-                assembled.
-              </p>
-            </div>
-          </Fade>
+      {/* Experience */}
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="exp-heading">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
+          <div className="md:col-span-4">
+            <Reveal>
+              <p className="s-label"><span className="n">01</span> Experience</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h2 id="exp-heading" className="t-sec mt-6 text-[var(--ink)]">
+                What two decades of design and digital work bring to a project
+              </h2>
+            </Reveal>
+          </div>
+          <div className="md:col-span-8">
+            <Reveal delay={120}>
+              <div className="max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
+                <p>
+                  The early years were spent across design, digital and front-end development: brands, websites, campaigns and the code behind them. The last ten years have been focused on UX and product design for complex software.
+                </p>
+                <p>
+                  That combination matters in practice. Product decisions are made with an understanding of how interfaces are built, so the work doesn’t fall apart between a design file and a shipped screen. Brand and visual craft come from the same hands as the UX, so the product feels considered rather than assembled.
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delay={160}>
+              <dl className="mt-10 grid max-w-2xl grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2">
+                <div className="bg-[var(--bg)] p-6">
+                  <dt className="t-sub text-[var(--brand)]">20+</dt>
+                  <dd className="mt-1 text-sm text-[var(--text-secondary)]">Years across design, digital and front-end</dd>
+                </div>
+                <div className="bg-[var(--bg)] p-6">
+                  <dt className="t-sub text-[var(--brand)]">10+</dt>
+                  <dd className="mt-1 text-sm text-[var(--text-secondary)]">Years in UX and product design</dd>
+                </div>
+              </dl>
+            </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* 3 · How we think — product/UX principles */}
-      <section className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-20" aria-labelledby="think-heading">
-        <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <p className="rail-label text-[var(--text-muted)]">How we think</p>
-            <h2 id="think-heading" className="sr-only">
-              Three principles behind the work
-            </h2>
-          </Fade>
+      {/* How we think */}
+      <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="think-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <p className="s-label"><span className="n">02</span> How we think</p>
+          </Reveal>
+          <h2 id="think-heading" className="sr-only">Three principles behind the work</h2>
           <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
-            {think.map((b, i) => (
-              <Fade key={b.t} delay={i * 0.06} className="bg-white">
-                <div className="flex h-full flex-col p-8 md:p-10">
-                  <span className="index-num text-xl text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</span>
-                  <h3 className="mt-4 text-xl font-bold !leading-[1.25] tracking-[-0.01em] text-[var(--ink)]">
-                    {b.t}
-                  </h3>
-                  <p className="mt-3 text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">
-                    {b.d}
-                  </p>
-                </div>
-              </Fade>
+            {principles.map((p, i) => (
+              <Reveal key={p.t} delay={i * 70} className="bg-[var(--surface)] p-8 md:p-10">
+                <p className="t-meta text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</p>
+                <h3 className="mt-4 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
+              </Reveal>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* 4 · How we work — simple credible process */}
-      <section className="border-t border-[var(--border)] bg-white px-5 py-16 md:px-12 md:py-20" aria-labelledby="how-heading">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 md:grid-cols-12">
-          <Fade className="md:col-span-4">
-            <p className="rail-label text-[var(--text-muted)]">How we work</p>
-            <h2 id="how-heading" className="mt-8 text-3xl font-bold !leading-[1.12] tracking-[-0.02em] text-[var(--ink)] md:text-4xl">
-              Understand. Define. Design. Validate. Ship.
-            </h2>
-            <Link to="/approach" className="u-link mt-8 inline-block text-sm font-semibold text-[var(--brand)]">
-              The approach in detail →
+          <Reveal delay={200}>
+            <Link to="/work" className="u-link mt-10 inline-block text-sm font-bold text-[var(--brand)]">
+              View Work →
             </Link>
-          </Fade>
-          <Fade delay={0.1} className="md:col-span-8">
-            <ol className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
-              {how.map(([t, d], i) => (
-                <li key={t} className="flex items-baseline gap-6 py-5">
-                  <span className="index-num w-10 shrink-0 text-lg text-[var(--text-muted)]">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <span className="w-28 shrink-0 text-base font-bold text-[var(--ink)]">{t}</span>
-                  <span className="text-sm font-normal !leading-relaxed text-[var(--text-secondary)]">{d}</span>
-                </li>
-              ))}
-            </ol>
-          </Fade>
+          </Reveal>
         </div>
       </section>
-
-      {/* 5 · What we bring — UX + UI + visual + implementation */}
-      <section className="border-t border-[var(--border)] bg-[var(--bg-primary)] px-5 py-16 md:px-12 md:py-20" aria-labelledby="bring-heading">
-        <div className="mx-auto max-w-[1400px]">
-          <Fade>
-            <p className="rail-label text-[var(--text-muted)]">What we bring</p>
-            <h2 id="bring-heading" className="sr-only">
-              UX, UI, visual design and implementation understanding
-            </h2>
-          </Fade>
-          <div className="mt-10 grid grid-cols-1 gap-x-12 gap-y-10 md:grid-cols-2">
-            {bring.map(([t, d]) => (
-              <Fade key={t}>
-                <div className="border-t-2 border-[var(--brand)] pt-5">
-                  <h3 className="text-xl font-bold tracking-[-0.01em] text-[var(--ink)]">{t}</h3>
-                  <p className="mt-2.5 max-w-md text-base font-normal !leading-relaxed text-[var(--text-secondary)]">
-                    {d}
-                  </p>
-                </div>
-              </Fade>
-            ))}
-          </div>
-        </div>
-        <Fade className="mx-auto mt-12 max-w-[1400px]">
-          <Link to="/work" className="u-link text-sm font-semibold text-[var(--brand)]">
-            View Work →
-          </Link>
-        </Fade>
-      </section>
-
-      {/* 6 · Closing CTA */}
-      <BottomCta />
+      <FinalCta />
     </Layout>
   )
 }

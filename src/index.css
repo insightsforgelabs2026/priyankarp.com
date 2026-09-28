@@ -4,75 +4,50 @@
 
 @layer base {
   :root {
-    /* ── Brand palette (studio brief) ─────────────────────
-       Cobalt #3155FF — signature brand color (CTA, links, accents)
-       Warm Ivory #F7F5EF — page ground · Carbon #111111 — text
-       Graphite #5F625F — secondary text · White — surfaces
-       Deep Ink #151A22 — dark sections · Pale Cobalt #E9EDFF — soft surfaces
-       Bright Cobalt #8FA3FF — cobalt tint for accents on dark (7:1+) */
+    /* ── Rebuild palette ─────────────────────────────────
+       Cobalt #1717E8 — signature, used strategically
+       Deep navy #0E0E24 — dark surfaces
+       Warm off-white #FAF9F5 — page ground
+       Neutral gray #55565E — secondary text
+       Light gray #EFEFE9 — soft surfaces / borders */
 
-    --brand: #3155ff;              /* cobalt — the signature */
-    --brand-hover: #1f3ad1;        /* deeper cobalt for hover */
-    --brand-subtle: rgba(49, 85, 255, 0.1);
-    --pale-cobalt: #e9edff;
+    --brand: #1717e8;
+    --brand-hover: #0f0fbe;
+    --brand-tint: #ececfe;
+    --brand-on-dark: #8b8bff; /* 5.9:1 on deep navy */
 
-    /* Light-first: warm ivory ground, carbon ink */
-    --text-primary: #111111;
-    --text-secondary: #5f625f;     /* graphite — 5.9:1 on ivory */
-    --text-muted: #5f625f;
+    --ink: #101018;            /* near-black */
+    --text-secondary: #55565e; /* neutral gray — 7.5:1 on off-white */
+    --text-muted: #6b6c75;
 
-    --bg-primary: #f7f5ef;         /* warm ivory */
-    --bg-secondary: #ffffff;       /* white — alternating surfaces */
-    --bg-inverse: #151a22;         /* deep ink — footer / dark sections */
+    --bg: #faf9f5;             /* warm off-white */
+    --surface: #ffffff;
+    --surface-soft: #efefe9;   /* very light gray */
+    --bg-dark: #0e0e24;        /* deep navy */
 
-    --surface: rgba(17, 17, 17, 0.03);
-    --border: #ddd9cf;             /* soft warm gray */
-    --border-strong: rgba(17, 17, 17, 0.35);
+    --border: #e2e1d8;
+    --border-strong: #c9c8bd;
 
-    --focus: #3155ff;
-    --success: #1e8f56;
-    --error: #c81e1e;
+    --on-dark: #f4f4fb;
+    --on-dark-dim: rgba(244, 244, 251, 0.66);
+    --on-dark-line: rgba(244, 244, 251, 0.16);
 
-    /* ── Aliases (legacy names, palette values) ──────────── */
-    --navy: var(--bg-primary);
-    --navy-soft: var(--bg-secondary);
-    --paper: var(--text-primary);
-    --paper-dim: var(--text-secondary);
-    --paper-faint: var(--text-muted);
-    --blue: #3155ff;               /* cobalt — links, rails, markers, focus */
-    --blue-ink: #1f3ad1;
-    --blue-soft: #3155ff;
-    --lav: var(--pale-cobalt);
-    --lav-dim: var(--text-secondary);
-    --line: var(--border);
-    --light-line: #ddd9cf;
-    --ink: #111111;
-    --on-dark: #f7f5ef;
-    --on-dark-dim: rgba(247, 245, 239, 0.68);
-    --on-dark-faint: rgba(247, 245, 239, 0.6);
-    --on-dark-line: rgba(247, 245, 239, 0.18);
-    --lime: #8fa3ff;               /* bright cobalt — accent on dark surfaces */
-  }
-
-  html.lenis,
-  html.lenis body {
-    height: auto;
-  }
-  .lenis.lenis-smooth {
-    scroll-behavior: auto !important;
+    --focus: #1717e8;
   }
 
   body {
-    background: var(--bg-primary);
-    color: var(--text-primary);
-    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Manrope', sans-serif;
     font-size: 17px;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     overflow-x: clip;
   }
 
   h1, h2, h3, h4 {
-    font-family: 'Sora', sans-serif;
+    font-family: 'Manrope', sans-serif;
+    letter-spacing: -0.02em;
   }
 
   ::selection {
@@ -94,165 +69,117 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
-    /* animation pre-states must never hide content */
-    .mask-line > span {
-      transform: none !important;
-    }
-    .hero-fade {
+    .reveal {
       opacity: 1 !important;
+      transform: none !important;
     }
   }
 }
 
 @layer utilities {
-  /* attention: line grows out from under the accent phrase */
-  .draw-line {
-    position: relative;
-    white-space: nowrap;
-  }
-  .draw-line::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: -0.08em;
-    height: 3px;
-    width: 100%;
-    background: var(--brand);
-    transform: scaleX(0);
-    transform-origin: left center;
-    animation: draw-x 0.7s cubic-bezier(0.22, 1, 0.36, 1) 1.5s forwards;
-  }
-  @keyframes draw-x {
-    to {
-      transform: scaleX(1);
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .draw-line::after {
-      animation: none;
-      transform: scaleX(1);
-    }
-  }
-
-  .skip-link {
-    position: fixed;
-    top: 12px;
-    left: 12px;
-    z-index: 100;
-    transform: translateY(-240%);
-    background: var(--brand);
-    color: #ffffff;
-    padding: 10px 18px;
-    border-radius: 999px;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    transition: transform 0.2s ease;
-  }
-  .skip-link:focus-visible {
-    transform: translateY(0);
-    outline: 2px solid #ffffff;
-    outline-offset: 2px;
-  }
-
-  /* ── BOLD EDITORIAL SYSTEM ──────────────────────────────
-     Scale contrast carries hierarchy. Cobalt is structural,
-     not decorative. Fluid type via clamp(). */
-
-  /* Display scale — Sora, editorial, confident.
-     Final audit: hero capped at 80px desktop, 40px mobile (§03/§07). */
-  .display-hero {
-    font-family: 'Sora', sans-serif;
-    font-weight: 700;
-    font-size: clamp(2.375rem, 3.8vw, 4rem); /* 38px → 64px */
-    line-height: 1.06;
+  /* ── Type scale — editorial, measured ───────────────── */
+  .t-hero {
+    font-size: clamp(2.375rem, 4.2vw, 3.75rem); /* 38 → 60px */
+    line-height: 1.08;
+    font-weight: 800;
     letter-spacing: -0.03em;
   }
-  .display-page {
-    font-family: 'Sora', sans-serif;
-    font-weight: 700;
-    font-size: clamp(2.375rem, 3.6vw, 3.75rem); /* 38px → 60px */
-    line-height: 1.06;
-    letter-spacing: -0.025em;
+  .t-page {
+    font-size: clamp(2.125rem, 3.6vw, 3.25rem); /* 34 → 52px */
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -0.028em;
   }
-  .display-sec {
-    font-family: 'Sora', sans-serif;
-    font-weight: 700;
-    font-size: clamp(1.875rem, 2.9vw, 3rem); /* 30px → 48px */
-    line-height: 1.12;
-    letter-spacing: -0.02em;
+  .t-sec {
+    font-size: clamp(1.625rem, 2.6vw, 2.375rem); /* 26 → 38px */
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -0.022em;
   }
-
-  /* Cobalt edge-rail — structural accent on labels */
-  .rail-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.85rem;
-    font-weight: 700;
+  .t-sub {
+    font-size: clamp(1.125rem, 1.6vw, 1.375rem); /* 18 → 22px */
+    line-height: 1.4;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .t-lede {
+    font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+    line-height: 1.65;
+    font-weight: 500;
+  }
+  .t-meta {
     font-size: 0.72rem;
-    letter-spacing: 0.18em;
+    font-weight: 700;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
   }
-  .rail-label::before {
-    content: '';
-    width: 3px;
-    height: 1.05em;
-    background: var(--brand);
-    flex-shrink: 0;
-  }
-  .rail-label-on-dark::before {
-    background: var(--lime);
-  }
 
-  /* Oversized structural section index */
-  .sec-index {
-    font-family: 'Sora', sans-serif;
+  /* Section label — number + rule, editorial metadata */
+  .s-label {
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    font-size: 0.72rem;
     font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .s-label .n {
+    color: var(--brand);
     font-variant-numeric: tabular-nums;
-    line-height: 0.8;
-    letter-spacing: -0.05em;
-    color: transparent;
-    -webkit-text-stroke: 1.5px #5f625f; /* graphite — AA on ivory */
   }
-  .sec-index-on-dark {
-    -webkit-text-stroke: 1.5px rgba(247, 245, 239, 0.4);
+  .s-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+    transform: translateY(-2px);
   }
-
-  /* Word-stagger reveal (JS assigns per-word delays) */
-  .wreveal .w {
-    display: inline-block;
-    opacity: 0;
-    transform: translateY(0.6em);
-    transition: opacity 0.6s cubic-bezier(0.44, 0, 0.56, 1),
-      transform 0.6s cubic-bezier(0.44, 0, 0.56, 1);
-    will-change: opacity, transform;
+  .s-label-on-dark {
+    color: var(--on-dark-dim);
   }
-  .wreveal.in .w {
-    opacity: 1;
-    transform: translateY(0);
+  .s-label-on-dark .n {
+    color: var(--brand-on-dark);
   }
-  @media (prefers-reduced-motion: reduce) {
-    .wreveal .w {
-      opacity: 1 !important;
-      transform: none !important;
-      transition: none !important;
-    }
+  .s-label-on-dark::after {
+    background: var(--on-dark-line);
   }
 
-  /* Editorial rule row — cobalt rail grows on hover, not a field flood */
-  .ed-row {
-    border-top: 1px solid var(--border);
-    position: relative;
-    transition: background 0.18s ease;
+  /* Buttons — rectangular, precise; cobalt reserved for primary */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--brand);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.92rem;
+    padding: 0.85rem 1.6rem;
+    border: 1.5px solid var(--brand);
+    transition: background 0.16s ease, border-color 0.16s ease;
   }
-  .ed-row-dark {
-    border-top: 1px solid var(--on-dark-line);
+  .btn:hover {
+    background: var(--brand-hover);
+    border-color: var(--brand-hover);
   }
-  .ed-row-dark::before {
-    background: var(--lime);
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: transparent;
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 0.92rem;
+    padding: 0.85rem 1.6rem;
+    border: 1.5px solid var(--border-strong);
+    transition: border-color 0.16s ease, color 0.16s ease;
+  }
+  .btn-ghost:hover {
+    border-color: var(--ink);
   }
 
-  /* underline slide for text links */
+  /* Underline-slide text link */
   .u-link {
     position: relative;
     text-decoration: none;
@@ -275,281 +202,50 @@
     transform-origin: left;
   }
 
-  .accent-text {
-    color: var(--brand);
+  /* Scroll reveal — opacity + small translate only */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.7s cubic-bezier(0.33, 0, 0.2, 1),
+      transform 0.7s cubic-bezier(0.33, 0, 0.2, 1);
   }
-  .accent-text-light {
-    color: var(--brand);
-  }
-  .accent-text-on-dark {
-    color: var(--lime); /* bright cobalt — 7:1+ on deep ink */
-  }
-
-  /* Primary action — cobalt pill, white text (brief: radius 999px, ~50px) */
-  .btn-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-    background: var(--brand);
-    color: #ffffff;
-    font-weight: 700;
-    padding: 0.85rem 1.75rem;
-    font-size: 0.95rem;
-    letter-spacing: 0.01em;
-    border-radius: 999px;
-    transition: background 0.18s ease, transform 0.18s ease;
-  }
-  .btn-pill:hover {
-    background: var(--brand-hover);
-    transform: translateY(-1px);
-  }
-  .btn-pill:active {
-    transform: translateY(0);
-  }
-  .btn-pill:disabled,
-  .btn-pill[aria-disabled='true'] {
-    background: var(--surface);
-    color: var(--text-muted);
-    border: 1px solid var(--border);
-    cursor: not-allowed;
+  .reveal.in {
+    opacity: 1;
     transform: none;
   }
 
-  /* Secondary action — pill outline, cobalt on hover */
-  .btn-ghost {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-    border: 1px solid var(--border-strong);
-    color: var(--ink);
-    font-weight: 700;
-    padding: 0.85rem 1.75rem;
-    font-size: 0.95rem;
-    letter-spacing: 0.01em;
-    border-radius: 999px;
-    transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
-  }
-  .btn-ghost:hover {
-    border-color: var(--brand);
-    color: var(--brand);
-    background: var(--brand-subtle);
-  }
-
-  .glass-card {
-    background: var(--surface);
+  /* Product frame — the recurring visual device */
+  .frame {
     border: 1px solid var(--border);
+    background: var(--surface);
+    padding: clamp(10px, 1.4vw, 18px);
   }
-
-  /* Tertiary — text link */
-  .link-tertiary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    color: var(--brand);
-    font-weight: 700;
-    font-size: 0.95rem;
-    text-decoration: underline;
-    text-underline-offset: 4px;
-    text-decoration-color: transparent;
-    transition: text-decoration-color 0.25s ease, color 0.25s ease;
-  }
-  .link-tertiary:hover {
-    text-decoration-color: var(--brand);
-    color: var(--brand-hover);
-  }
-
-  .mask-line {
+  .frame img {
     display: block;
-    overflow: hidden;
-    padding-block: 0.07em; /* room for descenders inside the reveal mask */
-    margin-block: -0.07em; /* keeps overall line rhythm unchanged */
-  }
-  .mask-line > span {
-    display: block;
-    transform: translateY(118%);
-    will-change: transform;
-  }
-
-  @keyframes marquee-x {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-  .marquee-track {
-    display: flex;
-    width: max-content;
-    animation: marquee-x var(--marquee-dur, 32s) linear infinite;
-  }
-
-  @keyframes pulse-dot {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.3; }
-  }
-  .pulse-dot {
-    animation: pulse-dot 1.6s ease-in-out infinite;
-  }
-
-  .eyebrow {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-    font-size: 0.72rem;
-    line-height: 1.5;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-  }
-
-  /* ── Document/index system ──────────────────────────────
-     Sections read like a numbered document: a small marker with
-     a square bullet, ruled rows instead of boxed cards. */
-  .sec-marker {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.6rem;
-    font-weight: 700;
-    font-size: 0.72rem;
-    line-height: 1.5;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-  }
-  .sec-marker::before {
-    content: '';
-    width: 0.5rem;
-    height: 0.5rem;
-    background: var(--brand);
-    border-radius: 999px;
-    flex-shrink: 0;
-    transform: translateY(0.05em);
-  }
-  .sec-marker-on-dark::before {
-    background: var(--lime);
-  }
-
-  /* Ruled index rows — direct children separated by hairlines */
-  .rule-list > * + * {
-    border-top: 1px solid var(--border);
-  }
-  .rule-list-dark > * + * {
-    border-top: 1px solid var(--on-dark-line);
-  }
-
-  /* Oversized index numerals — tabular, tightly tracked */
-  .index-num {
-    font-weight: 800;
-    letter-spacing: -0.045em;
-    line-height: 0.85;
-    font-variant-numeric: tabular-nums;
-  }
-
-  /* Row hover — a quiet pale-cobalt wash; cobalt reserved for the accent */
-  .row-hover {
-    transition: background 0.18s ease, color 0.18s ease;
-  }
-  .row-hover:hover {
-    background: var(--pale-cobalt);
-  }
-  .row-hover:hover .row-hover-dim {
-    color: var(--text-secondary);
-  }
-  .row-hover:hover .row-hover-accent {
-    color: var(--brand);
-  }
-
-  /* Subtle dot-grid texture — monochrome, no blue decoration */
-  .dot-grid {
-    background-image: radial-gradient(rgba(16, 16, 24, 0.09) 1px, transparent 1px);
-    background-size: 26px 26px;
-  }
-  .dot-grid-dark {
-    background-image: radial-gradient(rgba(240, 240, 236, 0.08) 1px, transparent 1px);
-    background-size: 26px 26px;
-  }
-
-  /* Animated nav underline — slides in from left, stays when active */
-  .nav-link {
-    position: relative;
-    padding-bottom: 4px;
-  }
-  .nav-link::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    height: 2px;
     width: 100%;
-    background: var(--blue);
-    transform: scaleX(0);
-    transform-origin: left center;
-    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    height: auto;
   }
-  .nav-link:hover::after,
-  .nav-link[aria-current='page']::after {
-    transform: scaleX(1);
-  }
-  .nav-link[aria-current='page'] {
-    color: var(--brand);
-  }
-  .nav-link[aria-current='page']::after {
-    background: var(--brand);
+  .frame-dark {
+    border-color: var(--on-dark-line);
+    background: rgba(244, 244, 251, 0.04);
   }
 
-  /* Buttons & links — arrow nudge on hover */
-  .btn-pill > span[aria-hidden],
-  .btn-ghost > span[aria-hidden],
-  .link-tertiary > span[aria-hidden] {
-    display: inline-block;
-    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  .btn-pill:hover > span[aria-hidden],
-  .btn-ghost:hover > span[aria-hidden],
-  .link-tertiary:hover > span[aria-hidden] {
-    transform: translateX(4px);
-  }
-
-  /* Fixed hairline header bar — full width, square, no float */
-  .site-header {
+  .skip-link {
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 50;
-    border-bottom: 1px solid transparent;
-    background: rgba(247, 245, 239, 0.92);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    transition: border-color 0.3s ease;
+    top: 12px;
+    left: 12px;
+    z-index: 100;
+    transform: translateY(-240%);
+    background: var(--brand);
+    color: #ffffff;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform 0.2s ease;
   }
-  .site-header[data-scrolled='true'] {
-    border-bottom-color: var(--border);
-  }
-
-  /* Hero scroll cue */
-  @keyframes cue-drop {
-    0% { transform: scaleY(0); transform-origin: top; }
-    45% { transform: scaleY(1); transform-origin: top; }
-    55% { transform: scaleY(1); transform-origin: bottom; }
-    100% { transform: scaleY(0); transform-origin: bottom; }
-  }
-  .scroll-cue {
-    animation: cue-drop 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-  }
-
-  /* ── GradientPlanes: slow band drift (Stripe rhythm) ─────── */
-  @keyframes gp-drift-a {
-    0%, 100% { transform: translateX(0); }
-    50% { transform: translateX(-34px); }
-  }
-  @keyframes gp-drift-b {
-    0%, 100% { transform: translateX(0); }
-    50% { transform: translateX(26px); }
-  }
-  .gp-b1 { animation: gp-drift-a 14s ease-in-out infinite; }
-  .gp-b3 { animation: gp-drift-b 18s ease-in-out infinite; }
-  .gp-bA { animation: gp-drift-a 11s ease-in-out infinite reverse; }
-  .gp-b4 { animation: gp-drift-b 16s ease-in-out infinite reverse; }
-  .gp-b5 { animation: gp-drift-a 20s ease-in-out infinite; }
-
-  @media (prefers-reduced-motion: reduce) {
-    .gp-b1, .gp-b3, .gp-bA, .gp-b4, .gp-b5 {
-      animation: none !important;
-    }
+  .skip-link:focus-visible {
+    transform: translateY(0);
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
   }
 }

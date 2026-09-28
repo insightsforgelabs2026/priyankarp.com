@@ -15,7 +15,6 @@ import TermsPage from '@/pages/TermsPage'
 import SitemapPage from '@/pages/SitemapPage'
 import NotFoundPage from '@/pages/NotFoundPage'
 import { getProject } from '@/data/projects'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 const SITE = 'https://www.priyankarp.com'
 
@@ -28,32 +27,32 @@ const meta: Record<string, RouteMeta> = {
   '/': {
     title: 'Priyankar P — Product Design Studio',
     description:
-      'Independent product design studio for complex digital products, SaaS and enterprise experiences. UX, UI, product strategy and design systems.',
+      'Independent product design studio. We solve complex product problems through design — product design for AI, SaaS and digital products that need to become easier to understand, use and scale.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',
     description:
-      'Product and digital design case studies, documented from problem to shipped result.',
+      'Product and digital design case studies, documented from the original problem to the shipped result.',
   },
   '/services': {
-    title: 'Services — Product, Digital, Brand — Priyankar P',
+    title: 'Services — Product Design, AI, UX Audit, Partnership — Priyankar P',
     description:
-      'Product strategy, UX and UI for complex digital products, with websites and brand identity in support.',
+      'Product design, AI product design, UX audits and design partnerships for complex digital products.',
   },
   '/approach': {
     title: 'Approach — Priyankar P',
     description:
-      'Understand first. Design second. A senior-led method from uncertainty to clarity.',
+      'Understand first. Design second. A senior-led method from uncertainty to clarity: understand, structure, design, validate.',
   },
   '/about': {
     title: 'About — Priyankar P',
     description:
-      'Independent by design. Product design led directly by Priyankar P, with 20+ years across design, digital and front-end development.',
+      'Independent product design, led personally. 20+ years across design, digital and front-end development; 10+ years in UX and product design.',
   },
   '/faq': {
     title: 'FAQ — Priyankar P',
     description:
-      'Honest answers about working with an independent design studio: services, process, timelines and commercials.',
+      'Honest answers about working with an independent design studio: who does the work, how engagements start and what things cost.',
   },
   '/contact': {
     title: 'Start a Project — Priyankar P',
@@ -96,7 +95,7 @@ function routeMeta(pathname: string): RouteMeta {
       }
     }
   }
-  return { title: "Page not found — Priyankar P", description: fallback.description }
+  return { title: 'Page not found — Priyankar P', description: fallback.description }
 }
 
 function setMeta(name: string, content: string, attr: 'name' | 'property' = 'name') {
@@ -134,7 +133,6 @@ function ScrollManager() {
       document.head.appendChild(canonical)
     }
     canonical.href = url
-    requestAnimationFrame(() => ScrollTrigger.refresh())
   }, [pathname, hash])
   return null
 }
@@ -155,7 +153,7 @@ export default function App() {
         <Route path="/process" element={<Navigate to="/approach" replace />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
-        {/* legacy URLs — Insights removed, send visitors to Work */}
+        {/* Insights section removed — redirect old URLs to Work */}
         <Route path="/insights" element={<Navigate to="/work" replace />} />
         <Route path="/insights/:slug" element={<Navigate to="/work" replace />} />
         <Route path="/faq" element={<FaqPage />} />

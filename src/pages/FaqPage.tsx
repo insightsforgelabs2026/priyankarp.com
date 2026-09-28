@@ -1,93 +1,47 @@
-import { useState } from 'react'
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
-import { Fade } from '@/components/anim'
-import { DISPLAY_EMAIL, mailto } from '@/lib/site'
-import { faqGroups as groups, type QA } from '@/data/faq'
+import FinalCta from '@/sections/home/FinalCta'
+import { faqGroups } from '@/data/faq'
+import { Reveal } from '@/components/Reveal'
 
-function Item({ q, a }: QA) {
-  const [open, setOpen] = useState(false)
-  return (
-    <div className="border-t border-[var(--line)] last:border-b">
-      <button
-        onClick={() => setOpen(!open)}
-        aria-expanded={open}
-        className="flex w-full items-center justify-between gap-6 py-6 text-left"
-      >
-        <span className="text-base font-bold text-[var(--ink)] md:text-lg">{q}</span>
-        <span
-          className={`flex h-9 w-9 shrink-0 items-center justify-center border text-lg transition-all duration-300 ${
-            open
-              ? 'rotate-45 border-[var(--border-strong)] text-[var(--text-secondary)]'
-              : 'border-[var(--line)] text-[var(--paper-dim)]'
-          }`}
-          aria-hidden
-        >
-          +
-        </span>
-      </button>
-      <div
-        className="grid transition-[grid-template-rows] duration-400 ease-out"
-        style={{ gridTemplateRows: open ? '1fr' : '0fr' }}
-      >
-        <div className="overflow-hidden">
-          <p className="max-w-3xl pb-7 text-sm font-normal !leading-relaxed text-[var(--paper-dim)] md:text-base">
-            {a}
-          </p>
-        </div>
-      </div>
-    </div>
-  )
-}
-
+/** FAQ — practical and commercial. */
 export default function FaqPage() {
-
   return (
     <Layout>
       <PageHero
-        eyebrow="FAQ"
-        title={
-          <>
-            Questions, <span className="accent-text">answered honestly.</span>
-          </>
-        }
-        lede={
-          <>
-            The things clients actually ask before starting. If yours isn't
-            here, email{' '}
-            <a
-              href={mailto('Question')}
-              className="font-semibold text-[var(--ink)] underline underline-offset-4"
-            >
-              {DISPLAY_EMAIL}
-            </a>{' '}
-            and you'll get a straight answer.
-          </>
-        }
+        label="FAQ"
+        title="Honest answers, before you ask"
+        lede="Working with an independent studio: who does the work, how engagements start, and what things cost."
       />
-
-      <section className="bg-[var(--navy)] px-5 pb-24 md:px-12 md:pb-32">
-        <div className="mx-auto max-w-[1400px]">
-          {groups.map((g, gi) => (
-            <Fade key={g.name} delay={gi * 0.05} className="mt-14 first:mt-0">
-              <h2 className="rail-label">{g.name}</h2>
-              <div className="mt-5">
-                {g.items.map((item) => (
-                  <Item key={item.q} {...item} />
-                ))}
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="Questions and answers">
+        <div className="mx-auto max-w-[1440px] space-y-14">
+          {faqGroups.map((g) => (
+            <div key={g.name} className="grid grid-cols-1 gap-8 md:grid-cols-12">
+              <Reveal className="md:col-span-4">
+                <h2 className="t-sub text-[var(--ink)]">{g.name}</h2>
+              </Reveal>
+              <div className="md:col-span-8">
+                <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+                  {g.items.map((f, i) => (
+                    <Reveal key={f.q} delay={i * 40} className="py-6">
+                      <dt className="text-base font-bold text-[var(--ink)]">{f.q}</dt>
+                      <dd className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</dd>
+                    </Reveal>
+                  ))}
+                </dl>
               </div>
-            </Fade>
+            </div>
           ))}
-
-          <Fade delay={0.1} className="mt-16 text-center">
-            <p className="text-lg font-bold text-[var(--ink)]">Still deciding?</p>
-            <Link to="/contact" className="btn-pill mt-6">
-              Start a project <span aria-hidden>→</span>
-            </Link>
-          </Fade>
+          <Reveal>
+            <p className="max-w-2xl text-base text-[var(--text-secondary)]">
+              Something else on your mind?{' '}
+              <Link to="/contact" className="u-link font-bold text-[var(--brand)]">Ask directly</Link> — you’ll hear back personally.
+            </p>
+          </Reveal>
         </div>
       </section>
+      <FinalCta />
     </Layout>
   )
 }
