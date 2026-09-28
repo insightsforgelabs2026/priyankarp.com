@@ -9,13 +9,6 @@ export default function Hero() {
       <MeshBackground />
       <div className="relative mx-auto max-w-[1440px] pb-20 pt-20 md:pb-32 md:pt-28">
         <div className="max-w-3xl">
-          <Reveal>
-            <p className="t-meta mb-8 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
-              {['SaaS', 'Fintech', 'Health Care'].map((i) => (
-                <span key={i}>{i}</span>
-              ))}
-            </p>
-          </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero">
               Complex products. Clearer experiences.
@@ -24,6 +17,13 @@ export default function Hero() {
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
               Partnering with startups and product teams to solve difficult UX, product, and AI problems—from strategy and workflows to the final interface.
+            </p>
+          </Reveal>
+          <Reveal delay={200}>
+            <p className="t-meta mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
+              {['SaaS', 'Fintech', 'Health Care'].map((i) => (
+                <span key={i}>{i}</span>
+              ))}
             </p>
           </Reveal>
           <Reveal delay={240}>
