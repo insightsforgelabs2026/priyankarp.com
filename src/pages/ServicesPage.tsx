@@ -136,26 +136,6 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* FINAL CTA */}
-      <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="svc-cta">
-        <div className="mx-auto max-w-[1440px]">
-          <Reveal>
-            <h2 id="svc-cta" className="t-hero-sm max-w-2xl">
-              Have a product problem?
-            </h2>
-          </Reveal>
-          <Reveal delay={80}>
-            <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              Let’s understand the problem before jumping into the solution.
-            </p>
-          </Reveal>
-          <Reveal delay={140}>
-            <Link to="/contact" className="btn mt-9">
-              Start a Project →
-            </Link>
-          </Reveal>
-        </div>
-      </section>
     </Layout>
   )
 }

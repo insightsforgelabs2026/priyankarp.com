@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
-import FinalCta from '@/sections/home/FinalCta'
 import { Reveal } from '@/components/Reveal'
 
 const steps = [
@@ -53,7 +52,6 @@ export default function ApproachPage() {
           </p>
         </Reveal>
       </section>
-      <FinalCta />
     </Layout>
   )
 }

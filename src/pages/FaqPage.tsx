@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
-import FinalCta from '@/sections/home/FinalCta'
 import { faqGroups } from '@/data/faq'
 import { Reveal } from '@/components/Reveal'
 
@@ -41,7 +40,6 @@ export default function FaqPage() {
           </Reveal>
         </div>
       </section>
-      <FinalCta />
     </Layout>
   )
 }

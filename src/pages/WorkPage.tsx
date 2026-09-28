@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
-import FinalCta from '@/sections/home/FinalCta'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 
@@ -63,7 +62,6 @@ export default function WorkPage() {
           ))}
         </div>
       </section>
-      <FinalCta />
     </Layout>
   )
 }

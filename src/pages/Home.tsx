@@ -9,7 +9,6 @@ import Credibility from '@/sections/home/Credibility'
 import Approach from '@/sections/home/Approach'
 import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
-import FinalCta from '@/sections/home/FinalCta'
 
 /**
  * Homepage — Hero → Problem/Solution → Selected Work → Product Audit
@@ -29,7 +28,6 @@ export default function Home() {
       <Approach />
       <WaysToWork />
       <Faq />
-      <FinalCta />
     </Layout>
   )
 }

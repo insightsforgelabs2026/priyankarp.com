@@ -1,6 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
-import FinalCta from '@/sections/home/FinalCta'
 import { getProject, projects, type Project } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import Motif from '@/components/Motif'
@@ -84,7 +83,6 @@ export default function CaseStudy() {
           </Link>
         </Reveal>
       </section>
-      <FinalCta />
     </Layout>
   )
 }
