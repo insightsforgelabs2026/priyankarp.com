@@ -40,7 +40,7 @@ export default function Header() {
         scrolled ? 'border-[var(--border)]' : 'border-transparent'
       }`}
     >
-      <div className="mx-auto flex h-16 w-full max-w-[1440px] items-center justify-between px-5 md:h-[72px] md:px-10">
+      <div className="mx-auto flex h-16 w-full max-w-[1520px] items-center justify-between px-5 md:h-[72px] md:px-10 xl:px-10">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-8 w-auto md:h-9" />
           <span className="hidden text-[14px] font-extrabold uppercase tracking-[0.14em] text-[var(--ink)] sm:block">
