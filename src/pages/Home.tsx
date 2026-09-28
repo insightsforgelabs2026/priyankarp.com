@@ -6,7 +6,6 @@ import SelectedWork from '@/sections/home/SelectedWork'
 import Services from '@/sections/home/Services'
 import WhyPriyankar from '@/sections/home/WhyPriyankar'
 import Approach from '@/sections/home/Approach'
-import Testimonials from '@/sections/home/Testimonials'
 import Industries from '@/sections/home/Industries'
 import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
@@ -27,7 +26,6 @@ export default function Home() {
       <Services />
       <WhyPriyankar />
       <Approach />
-      <Testimonials />
       <Industries />
       <WaysToWork />
       <Faq />
