@@ -1,39 +1,157 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
-import PageHero from '@/sections/PageHero'
-import FinalCta from '@/sections/home/FinalCta'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
 
-/** Services — professional offerings, product-first. */
+/**
+ * Services — a landing page that routes visitors to the six service pages.
+ * Hero → "What problem are you trying to solve?" → Not sure? →
+ * From problem to solution → Final CTA.
+ */
 export default function ServicesPage() {
   return (
     <Layout>
-      <PageHero
-        label="Services"
-        title="Design services, scoped around your problem"
-        lede="Product design is the core of the practice; digital, brand, AI and creative work support it. Every engagement starts from the problem, not a package."
-      />
-      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-list-heading">
-        <h2 id="svc-list-heading" className="sr-only">Service categories</h2>
-        <ol className="mx-auto max-w-[1440px] border-t border-[var(--border)]">
-          {services.map((s, i) => (
-            <Reveal as="li" key={s.slug} delay={i * 50} className="border-b border-[var(--border)]">
-              <Link
-                to={`/services/${s.slug}`}
-                className="group grid grid-cols-1 gap-3 py-8 transition-colors md:grid-cols-12 md:items-baseline md:gap-8"
-              >
-                <h3 className="t-sub text-[var(--ink)] transition-colors group-hover:text-[var(--brand)] md:col-span-4">
-                  {s.title}
-                </h3>
-                <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-7">{s.tagline}</p>
-                <span className="text-sm font-bold text-[var(--brand)] md:col-span-1 md:text-right" aria-hidden>→</span>
+      {/* HERO — what I do, who it's for, what to do next */}
+      <section className="border-b border-[var(--border)] px-5 md:px-10" aria-labelledby="svc-hero">
+        <div className="mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+          <Reveal>
+            <p className="s-label">Services</p>
+          </Reveal>
+          <Reveal delay={60}>
+            <h1 id="svc-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
+              Design services for products that need to work.
+            </h1>
+          </Reveal>
+          <Reveal delay={120}>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
+              I help companies solve product, UX, AI and brand problems—from identifying what is wrong to designing
+              what comes next.
+            </p>
+          </Reveal>
+          <Reveal delay={180}>
+            <div className="mt-9 flex flex-wrap gap-4">
+              <Link to="/contact" className="btn">
+                Start a Project →
               </Link>
-            </Reveal>
-          ))}
-        </ol>
+              <Link
+                to="/services/ux-design-audit"
+                className="btn !border-[var(--border-strong)] !bg-transparent !text-[var(--ink)] hover:!border-[var(--brand)] hover:!bg-[var(--brand-tint)] hover:!text-[var(--brand)]"
+              >
+                Request a UX Audit →
+              </Link>
+            </div>
+          </Reveal>
+        </div>
       </section>
-      <FinalCta />
+
+      {/* WHAT PROBLEM ARE YOU TRYING TO SOLVE? — six service blocks */}
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-list-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <h2 id="svc-list-heading" className="t-sec max-w-2xl text-[var(--ink)]">
+              What problem are you trying to solve?
+            </h2>
+          </Reveal>
+          <ol className="mt-12 border-t border-[var(--border)]">
+            {services.map((s, i) => (
+              <Reveal as="li" key={s.slug} delay={i * 40} className="border-b border-[var(--border)]">
+                <article className="grid grid-cols-1 gap-4 py-10 md:grid-cols-12 md:items-start md:gap-8">
+                  <h3 className="text-lg font-extrabold uppercase tracking-[0.04em] text-[var(--ink)] md:col-span-3">
+                    {s.title}
+                  </h3>
+                  <p className="t-sub text-[var(--ink)] md:col-span-5">{s.tagline}</p>
+                  <div className="md:col-span-4 md:text-right">
+                    <Link
+                      to={`/services/${s.slug}`}
+                      className="u-link text-sm font-bold text-[var(--brand)]"
+                      aria-label={`Explore ${s.title}`}
+                    >
+                      Explore {s.title} →
+                    </Link>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* NOT SURE WHAT YOU NEED? */}
+      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="svc-unsure">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-end gap-8 md:grid-cols-12">
+          <div className="md:col-span-8">
+            <Reveal>
+              <h2 id="svc-unsure" className="t-sec max-w-xl">
+                Not sure what you need?
+              </h2>
+            </Reveal>
+            <Reveal delay={60}>
+              <p className="t-lede mt-5 max-w-xl text-[var(--on-dark-dim)]">
+                Tell me what you’re building, what’s not working and where you’re stuck. I’ll help identify the right
+                starting point.
+              </p>
+            </Reveal>
+          </div>
+          <Reveal delay={100} className="md:col-span-4 md:text-right">
+            <Link to="/contact" className="btn">
+              Talk About Your Project →
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* FROM PROBLEM TO SOLUTION */}
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-path">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <h2 id="svc-path" className="t-sec max-w-2xl text-[var(--ink)]">
+              From problem to solution.
+            </h2>
+          </Reveal>
+          <Reveal delay={60}>
+            <ol className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2" aria-label="Problem to solution path">
+              {['Problem', 'Audit', 'Design', 'Validate', 'Build'].map((step, i, arr) => (
+                <li key={step} className="flex items-center gap-3">
+                  <span className="t-meta border border-[var(--border-strong)] px-3 py-1.5 text-[var(--ink)]">
+                    {step}
+                  </span>
+                  {i < arr.length - 1 && (
+                    <span className="text-[var(--brand)]" aria-hidden>
+                      →
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </Reveal>
+          <Reveal delay={120}>
+            <p className="mt-8 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+              Start with an audit, move into design, or bring me in as an ongoing design partner.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* FINAL CTA */}
+      <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="svc-cta">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <h2 id="svc-cta" className="t-hero-sm max-w-2xl">
+              Have a product problem?
+            </h2>
+          </Reveal>
+          <Reveal delay={80}>
+            <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
+              Let’s understand the problem before jumping into the solution.
+            </p>
+          </Reveal>
+          <Reveal delay={140}>
+            <Link to="/contact" className="btn mt-9">
+              Start a Project →
+            </Link>
+          </Reveal>
+        </div>
+      </section>
     </Layout>
   )
 }

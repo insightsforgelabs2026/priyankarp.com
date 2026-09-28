@@ -1,31 +1,48 @@
+export interface ServiceFaq {
+  q: string
+  a: string
+}
+
 export interface Service {
   n: string
-  slug: 'product' | 'digital' | 'brand' | 'ai' | 'creative'
+  slug:
+    | 'ai-ml-experience'
+    | 'product-design'
+    | 'saas-branding'
+    | 'design-systems'
+    | 'ux-design-audit'
+    | 'figma-design-prototyping'
   title: string
-  /** hierarchy tier — product is the core business, digital secondary, brand supporting */
-  tier: 'primary' | 'secondary' | 'supporting' | 'specialization'
   /** unique page banner headline */
   hero: string
+  /** hero sub-headline — who it's for and what happens next */
+  sub: string
   tagline: string
-  /** the client problem this category answers */
-  problem: string
-  /** what the studio actually does */
-  what: string
+  /** primary CTA label — describes the visitor's next action */
+  cta: string
+  /** the client problems this service answers */
+  problems: string[]
+  /** what I solve / offer within the service */
+  solve: string[]
   deliverables: string[]
-  /** typical engagement shape */
+  /** process steps */
+  process: string[]
+  /** "Who this is for" — visitor self-qualification */
+  whoFor: string[]
+  /** how the engagement works */
   engagement: string
-  /** what the client walks away with */
-  outcome: string
-  /** complexity -> clarity chain for the visual system */
+  /** closing CTA line */
+  finalCta: string
+  faqs: ServiceFaq[]
+  /** step chain for the visual system */
   chain: string[]
   /** small system glyph for navigation/menu visuals */
-  mark: 'layers' | 'cursor' | 'swatch' | 'nodes' | 'palette'
+  mark: 'layers' | 'cursor' | 'swatch' | 'nodes' | 'palette' | 'grid' | 'search'
 }
 
 /**
  * Services navigation entries (mega-menu / mobile accordion).
- * The seven public-facing services; every description is drawn from genuine
- * site copy (service taglines, heroes, Ways-to-Work) — nothing invented.
+ * The six public-facing services; every link is a real service page.
  */
 export type NavMark = 'nodes' | 'chart' | 'layers' | 'cursor' | 'search' | 'grid' | 'org'
 
@@ -40,121 +57,355 @@ export const navServices: NavService[] = [
   {
     title: 'AI/ML Experience',
     desc: 'Designing AI features around human intent, trust, feedback and control.',
-    to: '/services/ai',
+    to: '/services/ai-ml-experience',
     mark: 'nodes',
   },
   {
     title: 'Product Design',
     desc: 'Complex products, made clear.',
-    to: '/services/product',
+    to: '/services/product-design',
     mark: 'layers',
   },
   {
     title: 'SaaS Branding',
     desc: 'Brand strategy, identity and guidelines for SaaS and product companies.',
-    to: '/services/brand',
+    to: '/services/saas-branding',
     mark: 'grid',
   },
   {
     title: 'Design System',
     desc: 'Systematized so the hundredth screen is as considered as the first.',
-    to: '/services/product',
+    to: '/services/design-systems',
     mark: 'grid',
   },
   {
     title: 'UI UX Design/Audit',
     desc: 'UX research and UX/UI design for complex software — reviewed, prototyped and validated.',
-    to: '/services/digital',
+    to: '/services/ux-design-audit',
     mark: 'cursor',
   },
   {
     title: 'Figma Design',
     desc: 'Design delivered in Figma, ready for your team to build from directly.',
-    to: '/services/digital',
+    to: '/services/figma-design-prototyping',
     mark: 'layers',
   },
 ]
 
 /**
- * Service architecture — product-first (brief §2/§28).
- * Product is the core business; Digital is secondary; Brand supports.
- * AI and Creative are specializations, not peers — AI folds into Product
- * engagements, Creative extends Brand. Never presented as equal services.
+ * The six services — each one a sales page with its own angle.
+ * No invented metrics, clients or testimonials.
  */
 export const services: Service[] = [
   {
     n: '01',
-    slug: 'product',
-    title: 'Product',
-    mark: 'layers',
-    tier: 'primary',
-    hero: 'Complex products, made clear.',
-    tagline: 'Product design for SaaS, B2B and enterprise software.',
-    problem: 'The product is powerful, but using it feels like work. Every release adds capability and subtracts clarity.',
-    what: 'Product strategy, UX research and UX/UI design for complex software: SaaS, B2B and enterprise products, AI features, dashboards and multi-role workflows. Prototyped and validated before anyone commits to build, and systematized so the hundredth screen is as considered as the first.',
-    deliverables: ['Product strategy', 'UX research', 'UX design', 'UI design', 'Product redesign', 'MVP design', 'Prototyping', 'Design systems', 'Design QA'],
-    engagement: 'Audit, Sprint, Project, Partnership or Embedded, depending on whether you need a diagnosis, a focused fix, an end-to-end redesign or ongoing senior design capacity.',
-    outcome: 'A product experience users can navigate without training, plus a design system that keeps it coherent as it grows.',
-    chain: ['Problem', 'Workflow', 'Interface', 'System'],
+    slug: 'ai-ml-experience',
+    title: 'AI/ML Experience',
+    mark: 'nodes',
+    hero: 'Make AI useful, not confusing.',
+    sub: 'Design AI experiences that help people understand what the system is doing, what they can control and what to do next.',
+    tagline: 'Make AI useful, understandable and trustworthy.',
+    cta: 'Discuss an AI Product',
+    problems: [
+      'Unclear AI behaviour',
+      'Low trust in the output',
+      'Poor feedback and correction loops',
+      'AI disconnected from real workflows',
+      'Too much complexity for the user',
+    ],
+    solve: [
+      'AI UX',
+      'Human-AI workflows',
+      'AI assistants',
+      'AI dashboards',
+      'Recommendations',
+      'Conversational experiences',
+    ],
+    deliverables: [
+      'AI UX strategy',
+      'Human-AI interaction flows',
+      'AI interfaces',
+      'Trust, feedback and control patterns',
+      'Interactive prototypes',
+      'Design documentation',
+    ],
+    process: ['Understand', 'Define', 'Design', 'Validate'],
+    whoFor: [
+      'Product teams adding AI features to an existing product',
+      'Founders building an AI-first product',
+      'Teams whose AI works technically but confuses users',
+    ],
+    engagement:
+      'A focused sprint to make one AI workflow trustworthy, or folded into a broader product engagement. Starts with a short consultation to understand the product.',
+    finalCta: 'Have an AI product problem? Let’s talk',
+    faqs: [
+      {
+        q: 'Do you build the AI models?',
+        a: 'No — I design the experience around them. The intent, context, transparency, feedback and control that make an AI feature usable and trustworthy.',
+      },
+      {
+        q: 'Can you work with our existing AI feature?',
+        a: 'Yes. Most engagements start from something that already works technically and needs to become understandable and controllable for the people using it.',
+      },
+    ],
+    chain: ['User', 'AI', 'Response', 'Human Decision'],
   },
   {
     n: '02',
-    slug: 'digital',
-    title: 'Digital',
-    mark: 'cursor',
-    tier: 'secondary',
-    hero: 'From first click to final interaction.',
-    tagline: 'Websites and digital experiences built to be used.',
-    problem: 'The website gets traffic and returns silence. Visitors arrive, look, and leave without acting.',
-    what: 'Website strategy, design and frontend implementation: structure, interface, interaction and responsive experience carried from the first sitemap to production code. Design and build sit in the same hand, so nothing is lost in translation.',
-    deliverables: ['Website strategy', 'UX/UI', 'SaaS websites', 'Landing pages', 'Web applications', 'Front-end development', 'Design-to-code'],
-    engagement: 'Project-based, or Design + Build when implementation is included.',
-    outcome: 'A fast, accessible digital experience built around your users and your business goals, not a poster.',
-    chain: ['Structure', 'Interface', 'Interaction', 'Experience'],
+    slug: 'product-design',
+    title: 'Product Design',
+    mark: 'layers',
+    hero: 'Turn complicated product problems into clear experiences.',
+    sub: 'From product strategy and user flows to interfaces and prototypes, I help teams design products people can understand and use.',
+    tagline: 'Turn complicated product problems into clear experiences.',
+    cta: 'Start a Product Project',
+    problems: [
+      'Confusing workflows',
+      'Poor navigation',
+      'Feature overload',
+      'Difficult onboarding',
+      'Weak information architecture',
+    ],
+    solve: [
+      'Product strategy and UX research',
+      'User flows and information architecture',
+      'Wireframes, UI and prototypes',
+      'Onboarding and core workflow redesign',
+      'Product redesigns and MVPs',
+    ],
+    deliverables: [
+      'Product strategy',
+      'UX research',
+      'User flows',
+      'Information architecture',
+      'Wireframes',
+      'UI design',
+      'Prototypes',
+    ],
+    process: ['Discover', 'Define', 'Structure', 'Design', 'Validate'],
+    whoFor: [
+      'SaaS and B2B teams whose product has outgrown its original design',
+      'Founders shaping an MVP before development',
+      'Enterprise teams dealing with multi-role, high-density software',
+    ],
+    engagement:
+      'A defined project with a written scope — deliverables, timeline and commercials agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
+    finalCta: 'Let’s solve your product problem',
+    faqs: [
+      {
+        q: 'Do you only design, or also build?',
+        a: 'Both, where it helps. Frontend development supports the product work; if you have an engineering team, the deliverable is design they can build from directly.',
+      },
+      {
+        q: 'How does an engagement start?',
+        a: 'With a conversation, not a proposal template. You describe the problem, you get an honest read on whether the studio is the right fit, and if it is, a written scope.',
+      },
+    ],
+    chain: ['Problem', 'Users', 'Structure', 'Design', 'Prototype'],
   },
   {
     n: '03',
-    slug: 'brand',
-    title: 'Brand',
+    slug: 'saas-branding',
+    title: 'SaaS Branding',
     mark: 'swatch',
-    tier: 'supporting',
-    hero: 'Make the idea recognizable.',
-    tagline: 'Identity that survives contact with every touchpoint.',
-    problem: 'The company has outgrown how it looks. The story is bigger than the identity telling it.',
-    what: 'Brand strategy and identity systems: the thinking, the mark, the typography, the color logic and the rules that keep a hundred applications consistent. Strategy first: the visual identity is the strategy made visible.',
-    deliverables: ['Brand strategy', 'Brand identity', 'Visual identity', 'Product branding', 'Brand guidelines'],
-    engagement: 'Typically a defined project, strategy to guidelines in 4–8 weeks.',
-    outcome: 'An identity system your team can apply without guessing, consistent from the pitch deck to the product.',
-    chain: ['Strategy', 'Identity', 'Expression', 'System'],
+    hero: 'Build a SaaS brand that works beyond the logo.',
+    sub: 'Create a clear identity that connects your positioning, website, product and marketing.',
+    tagline: 'Build a brand that works across product, website and marketing.',
+    cta: 'Start a Branding Project',
+    problems: [
+      'Generic positioning',
+      'Weak visual identity',
+      'Inconsistent brand across touchpoints',
+      'Brand disconnected from the product',
+    ],
+    solve: [
+      'Positioning and brand direction',
+      'Visual identity systems',
+      'Product branding',
+      'Website and marketing expression',
+    ],
+    deliverables: [
+      'Brand direction',
+      'Visual identity',
+      'Logo',
+      'Typography',
+      'Colour',
+      'Guidelines',
+      'Product branding',
+    ],
+    process: ['Position', 'Define', 'Create', 'Apply', 'Systemize'],
+    whoFor: [
+      'SaaS companies whose story has outgrown how they look',
+      'Teams preparing for a launch, a rebrand or a funding round',
+      'Products whose marketing and interface don’t look like the same company',
+    ],
+    engagement:
+      'Typically a defined project, strategy to guidelines in four to eight weeks, with a written scope agreed before anything starts.',
+    finalCta: 'Build your SaaS brand',
+    faqs: [
+      {
+        q: 'Is this just a logo project?',
+        a: 'No. The logo is one output. The work is positioning, identity and the rules that keep a hundred applications consistent — from the pitch deck to the product UI.',
+      },
+      {
+        q: 'Can the identity extend into our product?',
+        a: 'Yes — product branding is a core deliverable, so the identity connects the website, the marketing and the interface instead of stopping at the logo.',
+      },
+    ],
+    chain: ['Positioning', 'Identity', 'Website', 'Product', 'Marketing'],
   },
   {
     n: '04',
-    slug: 'ai',
-    title: 'AI Product Design',
-    mark: 'nodes',
-    tier: 'specialization',
-    hero: 'Make intelligence useful.',
-    tagline: 'Designing AI features around human intent, trust, feedback and control.',
-    problem: 'The AI works, but people don’t trust it. They can’t tell what it did, why, or what happens next.',
-    what: 'AI product design as a serious product-design discipline: intent, context, trust, transparency, feedback and control. Interfaces for AI assistants, workflows and dashboards where the human stays in charge of the decision.',
-    deliverables: ['AI product design', 'AI UX', 'AI interfaces', 'AI assistants', 'AI workflows', 'AI dashboards', 'AI prototypes', 'Human + AI interaction'],
-    engagement: 'Usually folded into a Product engagement, or a focused sprint to make one AI workflow trustworthy.',
-    outcome: 'AI experiences people can verify, correct and rely on. Designed for decision-making, not demos.',
-    chain: ['Intent', 'Context', 'Intelligence', 'Response', 'Decision', 'Action'],
+    slug: 'design-systems',
+    title: 'Design Systems',
+    mark: 'grid',
+    hero: 'One product. One visual language.',
+    sub: 'Build a reusable design foundation that helps product and engineering teams move faster and stay consistent.',
+    tagline: 'Create a consistent product foundation that scales.',
+    cta: 'Build a Design System',
+    problems: [
+      'Inconsistent UI',
+      'Repeated work across teams',
+      'Slow design-to-development',
+      'Accessibility gaps',
+      'Hard-to-maintain interfaces',
+    ],
+    solve: [
+      'Design tokens and foundations',
+      'Component libraries',
+      'Patterns and documentation',
+      'Accessibility foundations',
+      'Figma libraries your team actually uses',
+    ],
+    deliverables: [
+      'Tokens',
+      'Components',
+      'Patterns',
+      'Documentation',
+      'Figma libraries',
+      'Accessibility foundations',
+    ],
+    process: ['Audit', 'Foundations', 'Components', 'Patterns', 'Document', 'Scale'],
+    whoFor: [
+      'Product teams where every new screen is designed from scratch',
+      'Companies scaling from one designer to a team',
+      'Engineering-led teams who need design clarity they can build from',
+    ],
+    engagement:
+      'A defined project that audits what exists, builds the foundations and documents the system — or ongoing system ownership alongside a design partnership.',
+    finalCta: 'Discuss your design system',
+    faqs: [
+      {
+        q: 'We already have a component library. Can you work with it?',
+        a: 'Yes. The audit stage covers what exists — the system is built around what you have, fixing inconsistency rather than starting over for its own sake.',
+      },
+      {
+        q: 'Will developers be able to use it?',
+        a: 'That’s the point. Tokens, documentation and Figma libraries are produced so engineering can build from them directly, without guessing.',
+      },
+    ],
+    chain: ['Tokens', 'Components', 'Patterns', 'Screens'],
   },
   {
     n: '05',
-    slug: 'creative',
-    title: 'Creative',
-    mark: 'palette',
-    tier: 'specialization',
-    hero: 'Give ideas a visual language.',
-    tagline: 'A specialization of brand design, carrying the identity beyond the product.',
-    problem: 'The product looks considered; everything around it doesn’t. Campaigns, launches and social drift off-system.',
-    what: 'Campaign and marketing design in the same visual system as the brand and product: launch assets, presentations and campaign formats that extend the identity instead of improvising around it.',
-    deliverables: ['Campaign design', 'Product launch assets', 'Marketing assets', 'Digital advertising', 'Infographics', 'Presentation design'],
-    engagement: 'Project-based per campaign or launch, or ongoing support alongside a Partnership.',
-    outcome: 'Every public artifact, from a launch post to an investor deck, is recognizably the same company.',
-    chain: ['Idea', 'Story', 'Expression', 'Distribution'],
+    slug: 'ux-design-audit',
+    title: 'UX Design & Audit',
+    mark: 'search',
+    hero: 'Find what’s confusing. Fix what matters.',
+    sub: 'Identify usability problems, workflow friction and missed opportunities before spending more time building the wrong thing.',
+    tagline: 'Find what’s confusing. Fix what matters.',
+    cta: 'Request a UX Audit',
+    problems: [
+      'Users getting stuck',
+      'Too many steps in key flows',
+      'Confusing navigation',
+      'Poor hierarchy',
+      'Inconsistent interactions',
+      'Accessibility issues',
+    ],
+    solve: [
+      'UX audit of your product or website',
+      'Usability and workflow review',
+      'UX/UI design for the fixes that matter',
+      'Improvement roadmap',
+    ],
+    deliverables: [
+      'UX findings',
+      'Prioritized problems',
+      'Annotated screens',
+      'Recommendations',
+      'Improvement roadmap',
+    ],
+    process: ['Explore', 'Identify', 'Prioritize', 'Recommend', 'Review'],
+    whoFor: [
+      'Teams who know something isn’t working but can’t pinpoint what',
+      'Products about to invest in a redesign that should be evidence-based',
+      'Founders who want a senior read before committing budget',
+    ],
+    engagement:
+      'A professional paid service with a defined scope. It starts with a short initial consultation to understand the project, then a focused review ending in a prioritized plan for what to fix first.',
+    finalCta: 'Request a UX Audit',
+    faqs: [
+      {
+        q: 'Is the audit free?',
+        a: 'No — it’s a professional paid service, because the output is real work: findings, prioritized problems, annotated screens and a roadmap. The short initial consultation is simply to understand your project.',
+      },
+      {
+        q: 'What happens after the audit?',
+        a: 'You decide. The roadmap stands on its own — fix it in-house, or continue with the studio into design work. Either way, you know what to fix first and why.',
+      },
+    ],
+    chain: ['Explore', 'Find', 'Prioritize', 'Recommend', 'Improve'],
+  },
+  {
+    n: '06',
+    slug: 'figma-design-prototyping',
+    title: 'Figma Design & Prototyping',
+    mark: 'cursor',
+    hero: 'Turn ideas into experiences people can actually try.',
+    sub: 'Create realistic interfaces and prototypes that help teams test ideas before development.',
+    tagline: 'Turn ideas into realistic experiences before development.',
+    cta: 'Start a Design Project',
+    problems: [
+      'Ideas are difficult to explain',
+      'Teams lack a shared visual direction',
+      'Feedback comes too late',
+      'Developers don’t have enough design clarity',
+    ],
+    solve: [
+      'Wireframes and high-fidelity UI',
+      'Interactive prototypes',
+      'Responsive layouts',
+      'Design systems in Figma',
+      'Developer handoff',
+    ],
+    deliverables: [
+      'Wireframes',
+      'High-fidelity UI',
+      'Interactive prototypes',
+      'Responsive layouts',
+      'Design systems',
+      'Developer handoff',
+    ],
+    process: ['Sketch', 'Structure', 'Design', 'Prototype', 'Test', 'Handoff'],
+    whoFor: [
+      'Founders who need to show, not tell, before raising or building',
+      'Teams who want feedback on a realistic prototype, not a meeting',
+      'Engineering teams who need design clarity before writing code',
+    ],
+    engagement:
+      'A defined project scoped around what you need to test or communicate — from a single flow to a full product prototype, ending in a clean developer handoff.',
+    finalCta: 'Turn your idea into a prototype',
+    faqs: [
+      {
+        q: 'Why prototype before development?',
+        a: 'Because feedback on a realistic prototype costs days, and the same feedback after development costs months. You test the idea while changing it is still cheap.',
+      },
+      {
+        q: 'What do developers receive?',
+        a: 'Organized Figma files with responsive layouts, components and a handoff they can build from directly — no ambiguity about what the design intends.',
+      },
+    ],
+    chain: ['Idea', 'Wireframe', 'UI', 'Prototype', 'Test', 'Handoff'],
   },
 ]

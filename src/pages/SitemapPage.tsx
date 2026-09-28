@@ -24,11 +24,12 @@ const groups: { name: string; links: [string, string][] }[] = [
   {
     name: 'Services',
     links: [
-      ['Product', '/services/product'],
-      ['Digital', '/services/digital'],
-      ['Brand', '/services/brand'],
-      ['AI Product Design', '/services/ai'],
-      ['Creative', '/services/creative'],
+      ['AI/ML Experience', '/services/ai-ml-experience'],
+      ['Product Design', '/services/product-design'],
+      ['SaaS Branding', '/services/saas-branding'],
+      ['Design Systems', '/services/design-systems'],
+      ['UX Design & Audit', '/services/ux-design-audit'],
+      ['Figma Design & Prototyping', '/services/figma-design-prototyping'],
     ],
   },
   {

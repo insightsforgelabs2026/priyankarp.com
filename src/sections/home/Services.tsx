@@ -5,17 +5,17 @@ const services = [
   {
     title: 'Product Experience Audit',
     body: 'Find what’s making your product harder to use.',
-    to: '/services/product',
+    to: '/services/ux-design-audit',
   },
   {
     title: 'Product Design',
     body: 'Turn complex requirements into clear, usable product experiences.',
-    to: '/services/product',
+    to: '/services/product-design',
   },
   {
     title: 'AI Product Design',
     body: 'Design AI experiences that are useful, understandable and trustworthy.',
-    to: '/services/ai',
+    to: '/services/ai-ml-experience',
   },
   {
     title: 'Design Partnership',
