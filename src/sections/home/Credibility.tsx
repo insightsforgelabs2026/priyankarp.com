@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/Reveal'
+import Timeline from '@/sections/home/Timeline'
 
 const facts = [
   { n: '01', v: '20+', l: 'Years across design, digital and front-end development' },
@@ -35,6 +36,9 @@ export default function Credibility() {
             </ol>
           </div>
         </div>
+        <Reveal delay={120}>
+          <Timeline />
+        </Reveal>
       </div>
     </section>
   )

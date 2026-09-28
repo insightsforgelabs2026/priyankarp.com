@@ -1,8 +1,6 @@
 import { Reveal } from '@/components/Reveal'
-
-const industries = [
-  'Industrial', 'Healthcare', 'E-commerce', 'AI', 'Gaming', 'Digital Marketing', 'Automotive', 'Enterprise',
-]
+import { industries } from '@/data/industries'
+import { IndustryMark } from '@/components/IndustryMarks'
 
 /** INDUSTRIES — 20 years of design experience, stated factually. */
 export default function Industries() {
@@ -11,7 +9,7 @@ export default function Industries() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label s-label-on-dark"><span className="n">08</span> Industries</p>
+            <p className="s-label s-label-on-dark"><span className="n">09</span> Industries</p>
           </Reveal>
           <Reveal delay={60}>
             <h2 id="ind-heading" className="t-sec mt-6">
@@ -27,9 +25,14 @@ export default function Industries() {
         <div className="md:col-span-8">
           <ul className="grid grid-cols-1 gap-px border border-[var(--on-dark-line)] bg-[var(--on-dark-line)] sm:grid-cols-2">
             {industries.map((ind, i) => (
-              <Reveal as="li" key={ind} delay={i * 40} className="flex items-baseline gap-4 bg-[var(--bg-dark)] px-7 py-6">
-                <span className="t-meta text-[var(--brand-on-dark)]">{String(i + 1).padStart(2, '0')}</span>
-                <span className="text-lg font-bold tracking-[-0.01em]">{ind}</span>
+              <Reveal as="li" key={ind.name} delay={i * 40} className="flex items-center gap-5 bg-[var(--bg-dark)] px-7 py-6">
+                <span className="flex h-12 w-14 shrink-0 items-center justify-center border border-[var(--on-dark-line)] bg-[var(--bg)]" aria-hidden>
+                  <IndustryMark mark={ind.mark} />
+                </span>
+                <span>
+                  <span className="block text-lg font-bold tracking-[-0.01em]">{ind.name}</span>
+                  <span className="t-meta mt-1 block text-[var(--on-dark-dim)]">{String(i + 1).padStart(2, '0')}</span>
+                </span>
               </Reveal>
             ))}
           </ul>

@@ -44,6 +44,16 @@ export default function SelectedWork() {
                         className="transition-transform duration-500 group-hover:scale-[1.01]"
                       />
                     </div>
+                    <div className="frame mt-4 overflow-hidden md:-mt-10 md:ml-auto md:w-2/3 md:border-4 md:border-[var(--surface)]">
+                      <img
+                        src={`/work/${p.shots[1]}.png`}
+                        alt={`${p.name} — interface detail`}
+                        width={1440}
+                        height={900}
+                        loading="lazy"
+                        className="transition-transform duration-500 group-hover:scale-[1.01]"
+                      />
+                    </div>
                   </Link>
                 </div>
                 <div className={`flex flex-col justify-end md:col-span-4 ${i % 2 ? 'md:order-1' : ''}`}>
