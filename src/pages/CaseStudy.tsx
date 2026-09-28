@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import FinalCta from '@/sections/home/FinalCta'
 import { getProject, projects, type Project } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import Motif from '@/components/Motif'
 
 /**
  * Case study — an editorial product story, not a UX-process template.
@@ -32,6 +33,9 @@ export default function CaseStudy() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{project.overview}</p>
+          </Reveal>
+          <Reveal delay={200}>
+            <Motif className="mt-10" />
           </Reveal>
           <Reveal delay={220}>
             <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--border)] pt-6 text-[13px] sm:grid-cols-4">

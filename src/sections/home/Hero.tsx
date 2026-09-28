@@ -1,10 +1,7 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
-/**
- * 01 — HERO. Editorial, quiet, confident.
- * Left: positioning. Right: the work itself as the only visual material.
- */
+/** 01 — HERO. Editorial, quiet, confident. The work itself is the visual. */
 export default function Hero() {
   return (
     <section className="px-5 md:px-10" aria-labelledby="hero-heading">
@@ -12,17 +9,17 @@ export default function Hero() {
         <div className="md:col-span-7 lg:col-span-6">
           <Reveal>
             <p className="t-meta text-[var(--text-muted)]">
-              <span className="text-[var(--brand)]">Independent product design studio</span>
+              <span className="text-[var(--brand)]">Priyankar P — Independent design studio</span>
             </p>
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-6 max-w-xl text-[var(--ink)]">
-              We solve complex product problems through design.
+              20 years designing digital products and experiences.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-lg text-[var(--text-secondary)]">
-              Product design for AI, SaaS and digital products that need to become easier to understand, use and scale.
+              Product design for companies solving complex problems across AI, SaaS, enterprise and digital products.
             </p>
           </Reveal>
           <Reveal delay={240}>
@@ -45,7 +42,7 @@ export default function Hero() {
                   className="transition-transform duration-500 group-hover:scale-[1.01]"
                 />
               </div>
-              <p className="mt-3 flex items-baseline justify-between text-[13px]">
+              <p className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 text-[13px]">
                 <span className="font-bold text-[var(--ink)]">DawnPulse</span>
                 <span className="text-[var(--text-muted)]">SaaS · Marketing analytics — from dashboard fatigue to a 60-second daily briefing</span>
               </p>

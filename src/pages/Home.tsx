@@ -4,14 +4,18 @@ import Credibility from '@/sections/home/Credibility'
 import Problems from '@/sections/home/Problems'
 import SelectedWork from '@/sections/home/SelectedWork'
 import Services from '@/sections/home/Services'
+import WhyPriyankar from '@/sections/home/WhyPriyankar'
 import Approach from '@/sections/home/Approach'
-import About from '@/sections/home/About'
+import Industries from '@/sections/home/Industries'
+import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
 import FinalCta from '@/sections/home/FinalCta'
 
 /**
- * Homepage — 01 Hero → 02 Credibility → 03 Problems → 04 Selected Work
- * → 05 Services → 06 Approach → 07 About → 08 FAQ → 09 Final CTA.
+ * Homepage — Hero → Credibility → Problems → Work → Services
+ * → Why Priyankar → Approach → Industries → Ways to Work → FAQ → CTA.
+ * (No testimonials section: only genuine proof is ever shown, and there
+ * are no published client testimonials to draw on.)
  */
 export default function Home() {
   return (
@@ -21,8 +25,10 @@ export default function Home() {
       <Problems />
       <SelectedWork />
       <Services />
+      <WhyPriyankar />
       <Approach />
-      <About />
+      <Industries />
+      <WaysToWork />
       <Faq />
       <FinalCta />
     </Layout>

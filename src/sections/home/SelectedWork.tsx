@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import Motif from '@/components/Motif'
 
 /**
  * 04 — SELECTED WORK. Studio-archive presentation: alternating large
@@ -19,7 +20,8 @@ export default function SelectedWork() {
               Documented work, from problem to shipped product
             </h2>
           </Reveal>
-          <Reveal delay={120}>
+          <Reveal delay={120} className="flex flex-col items-start gap-3 md:items-end">
+            <Motif />
             <Link to="/work" className="u-link text-sm font-bold text-[var(--brand)]">
               Full archive →
             </Link>

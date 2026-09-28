@@ -26,7 +26,7 @@ export default function AboutPage() {
       <PageHero
         label="About"
         title="Independent product design, led personally"
-        lede="I’m Priyankar P, an independent product designer. I work with companies building complex software, taking products from research and UX through UI, visual design and implementation support. You work directly with me on every decision."
+        lede="I’m Priyankar P, an independent product designer. 20 years of design experience solving complex digital problems — across industrial, healthcare, e-commerce, AI, gaming, digital marketing, automotive and enterprise. You work directly with me on every decision."
       />
 
       {/* Experience */}
@@ -64,6 +64,12 @@ export default function AboutPage() {
                   <dd className="mt-1 text-sm text-[var(--text-secondary)]">Years in UX and product design</dd>
                 </div>
               </dl>
+            </Reveal>
+            <Reveal delay={200}>
+              <p className="t-meta mt-10 text-[var(--text-muted)]">Industries</p>
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+                Industrial · Healthcare · E-commerce · AI · Gaming · Digital Marketing · Automotive · Enterprise
+              </p>
             </Reveal>
           </div>
         </div>
