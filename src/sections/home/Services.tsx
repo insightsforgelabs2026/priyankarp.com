@@ -3,32 +3,28 @@ import { Reveal } from '@/components/Reveal'
 
 const services = [
   {
-    n: '01',
-    title: 'Product Design',
-    body: 'End-to-end UX and UI for complex software: research, flows, interfaces and the design system behind them — prototyped and validated before anyone commits to build.',
+    title: 'Product Experience Audit',
+    body: 'Find what’s making your product harder to use.',
     to: '/services/product',
   },
   {
-    n: '02',
+    title: 'Product Design',
+    body: 'Turn complex requirements into clear, usable product experiences.',
+    to: '/services/product',
+  },
+  {
     title: 'AI Product Design',
-    body: 'AI capabilities designed as product experiences people can trust: clear about what the AI did, why, and what happens when it’s wrong.',
+    body: 'Design AI experiences that are useful, understandable and trustworthy.',
     to: '/services/ai',
   },
   {
-    n: '03',
-    title: 'UX Audit',
-    body: 'A senior review of what exists: what’s working, what’s quietly costing you users, and a prioritized plan for what to fix first.',
-    to: '/services/product',
-  },
-  {
-    n: '04',
     title: 'Design Partnership',
-    body: 'Ongoing senior design capacity without a hire: continuous product design support, decision-making and delivery, month to month.',
+    body: 'Senior product-design support without adding another full-time layer.',
     to: '/services',
   },
 ]
 
-/** 05 — SERVICES. Professional offerings, not a pricing template. */
+/** SERVICES. How the studio can help — professional offerings, not a pricing template. */
 export default function Services() {
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="services-heading">
@@ -38,13 +34,13 @@ export default function Services() {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="services-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
-            What you can hire
+            How I can help
           </h2>
         </Reveal>
         <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-2">
           {services.map((s, i) => (
-            <Reveal key={s.n} delay={i * 60} className="bg-[var(--bg)] p-8 md:p-10">
-              <h3 className="t-sub mt-4 text-[var(--ink)]">{s.title}</h3>
+            <Reveal key={s.title} delay={i * 60} className="bg-[var(--bg)] p-8 md:p-10">
+              <h3 className="t-sub text-[var(--ink)]">{s.title}</h3>
               <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
               <Link to={s.to} className="u-link mt-6 inline-block text-sm font-bold text-[var(--brand)]">
                 Learn more →

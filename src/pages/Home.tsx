@@ -1,32 +1,31 @@
 import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
-import Credibility from '@/sections/home/Credibility'
 import Problems from '@/sections/home/Problems'
-import Expertise from '@/sections/home/Expertise'
+import SelectedWork from '@/sections/home/SelectedWork'
+import ProductAudit from '@/sections/home/ProductAudit'
 import Services from '@/sections/home/Services'
-import Industries from '@/sections/home/Industries'
 import About from '@/sections/home/About'
+import Credibility from '@/sections/home/Credibility'
 import Approach from '@/sections/home/Approach'
 import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
 import FinalCta from '@/sections/home/FinalCta'
 
 /**
- * Homepage — Hero → Experience → Problems/Solutions → Expertise
- * → Services → Industries → About → Approach → Ways to Work → FAQ → CTA.
- * No projects on Home (the Work page carries the proof).
- * No testimonials/awards/books/blog — never invented.
+ * Homepage — Hero → Problem/Solution → Selected Work → Product Audit
+ * → Services → Philosophy → Experience → Process → Engagement → FAQ → CTA.
+ * Only genuine projects and facts — nothing invented.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
-      <Credibility />
       <Problems />
-      <Expertise />
+      <SelectedWork />
+      <ProductAudit />
       <Services />
-      <Industries />
       <About />
+      <Credibility />
       <Approach />
       <WaysToWork />
       <Faq />

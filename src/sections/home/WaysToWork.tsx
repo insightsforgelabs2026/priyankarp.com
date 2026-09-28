@@ -4,32 +4,32 @@ import { Reveal } from '@/components/Reveal'
 const ways = [
   {
     n: '01',
-    title: 'UX Audit',
-    body: 'A senior review of what exists: what’s working, what’s quietly costing you users, and a prioritized plan for what to fix first. Runs in weeks, ends in decisions.',
+    title: 'Audit',
+    body: 'Understand what’s wrong. A senior review of what exists: what’s working, what’s quietly costing you users, and a prioritized plan for what to fix first.',
   },
   {
     n: '02',
     title: 'Project',
-    body: 'Defined work with a written scope: deliverables, timeline and commercials agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
+    body: 'Design the solution. Defined work with a written scope: deliverables, timeline and commercials agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
   },
   {
     n: '03',
-    title: 'Design Partner',
-    body: 'Ongoing senior design ownership: continuous product design, decision-making and delivery — embedded with your team or alongside it, month to month. Design + Build when implementation is included.',
+    title: 'Partnership',
+    body: 'Keep improving the product. Ongoing senior design ownership: continuous product design, decision-making and delivery — embedded with your team or alongside it, month to month.',
   },
 ]
 
-/** 10 — WAYS TO WORK. The genuine engagement shapes. */
+/** ENGAGEMENT. Choose the level of support needed. */
 export default function WaysToWork() {
   return (
     <section id="ways-to-work" className="scroll-mt-24 px-5 py-16 md:px-10 md:py-24" aria-labelledby="ways-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label">Ways to work</p>
+          <p className="s-label">Engagement</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="ways-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
-            Three ways to engage
+            Choose the level of support you need
           </h2>
         </Reveal>
         <ol className="mt-12 border-t border-[var(--border)]">
@@ -41,8 +41,8 @@ export default function WaysToWork() {
           ))}
         </ol>
         <Reveal delay={160}>
-          <Link to="/contact" className="u-link mt-10 inline-block text-sm font-bold text-[var(--brand)]">
-            Discuss your project →
+          <Link to="/contact" className="btn mt-10">
+            Start a Project
           </Link>
         </Reveal>
       </div>

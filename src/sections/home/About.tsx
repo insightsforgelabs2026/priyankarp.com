@@ -1,37 +1,44 @@
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
-/** 07 — ABOUT. Genuine facts from the existing site. */
+const principles = [
+  {
+    t: 'Looks good. Works better.',
+    d: 'Visual quality matters. So does what happens after launch.',
+  },
+  {
+    t: 'Simple wins.',
+    d: 'If users need instructions for basic tasks, the experience needs work.',
+  },
+  {
+    t: 'Balance matters.',
+    d: 'Good design works for users and the business.',
+  },
+  {
+    t: 'AI is a tool.',
+    d: 'Use AI to move faster. Keep product judgment human.',
+  },
+]
+
+/** PHILOSOPHY. How the studio thinks about design. */
 export default function About() {
   return (
-    <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="about-heading">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
-        <div className="md:col-span-4">
-          <Reveal>
-            <p className="s-label">About</p>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 id="about-heading" className="t-sec mt-6 text-[var(--ink)]">
-              One senior designer. Every decision.
-            </h2>
-          </Reveal>
-        </div>
-        <div className="md:col-span-8">
-          <Reveal delay={120}>
-            <div className="max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
-              <p>
-                Priyankar P is an independent design studio, led personally by Priyankar P. The early years were spent across design, digital and front-end development — brands, websites, campaigns and the code behind them. The last ten years have been focused on UX and product design for complex software.
-              </p>
-              <p>
-                That combination matters in practice: product decisions are made with an understanding of how interfaces are built, so the work doesn’t fall apart between a design file and a shipped screen.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal delay={180}>
-            <Link to="/about" className="u-link mt-7 inline-block text-sm font-bold text-[var(--brand)]">
-              More about the studio →
-            </Link>
-          </Reveal>
+    <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="philosophy-heading">
+      <div className="mx-auto max-w-[1440px]">
+        <Reveal>
+          <p className="s-label">Philosophy</p>
+        </Reveal>
+        <Reveal delay={60}>
+          <h2 id="philosophy-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
+            How I think about design
+          </h2>
+        </Reveal>
+        <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-4">
+          {principles.map((p, i) => (
+            <Reveal key={p.t} delay={i * 70} className="bg-[var(--surface)] p-8 md:p-9">
+              <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

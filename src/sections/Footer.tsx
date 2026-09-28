@@ -12,7 +12,10 @@ export default function Footer() {
               <span className="text-[14px] font-extrabold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Independent product design studio for complex digital products — AI, SaaS and enterprise software that needs to become easier to understand, use and scale.
+              Independent Product Design Studio
+            </p>
+            <p className="mt-2 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
+              Product Strategy · UX Design · AI Product Design · Design Systems
             </p>
           </div>
           <nav className="md:col-span-3" aria-labelledby="f-studio">

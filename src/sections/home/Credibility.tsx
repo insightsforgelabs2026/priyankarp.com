@@ -19,10 +19,10 @@ export default function Credibility() {
         <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-12">
           <Reveal className="md:col-span-5">
             <h2 id="cred-heading" className="t-sec">
-              Senior product design, personally delivered.
+              Experience built around complex products
             </h2>
             <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-              No account layer, no hand-offs, no junior bench. Two decades of design and digital work, applied directly to your product.
+              20+ years across product design, UX, enterprise software, SaaS, AI and complex digital environments — strategy, design, systems and AI, applied directly to your product.
             </p>
           </Reveal>
           <div className="md:col-span-7">
