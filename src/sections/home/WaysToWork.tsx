@@ -22,7 +22,7 @@ const ways = [
 /** 10 — WAYS TO WORK. The genuine engagement shapes. */
 export default function WaysToWork() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="ways-heading">
+    <section id="ways-to-work" className="scroll-mt-24 px-5 py-16 md:px-10 md:py-24" aria-labelledby="ways-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label"><span className="n">09</span> Ways to work</p>

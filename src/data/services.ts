@@ -23,6 +23,65 @@ export interface Service {
 }
 
 /**
+ * Services navigation entries (mega-menu / mobile accordion).
+ * The seven public-facing services; every description is drawn from genuine
+ * site copy (service taglines, heroes, Ways-to-Work) — nothing invented.
+ */
+export type NavMark = 'nodes' | 'chart' | 'layers' | 'cursor' | 'search' | 'grid' | 'org'
+
+export interface NavService {
+  title: string
+  desc: string
+  to: string
+  mark: NavMark
+}
+
+export const navServices: NavService[] = [
+  {
+    title: 'Agentic AI Product Design',
+    desc: 'Designing AI features around human intent, trust, feedback and control.',
+    to: '/services/ai',
+    mark: 'nodes',
+  },
+  {
+    title: 'B2B SaaS Product Design',
+    desc: 'Product design for SaaS, B2B and enterprise software.',
+    to: '/services/product',
+    mark: 'chart',
+  },
+  {
+    title: 'Product Design',
+    desc: 'Complex products, made clear.',
+    to: '/services/product',
+    mark: 'layers',
+  },
+  {
+    title: 'UX/UI Design',
+    desc: 'UX research and UX/UI design for complex software, prototyped and validated.',
+    to: '/services/digital',
+    mark: 'cursor',
+  },
+  {
+    title: 'UX Audit',
+    desc: 'A senior review of what exists, ending in a prioritized plan for what to fix first.',
+    to: '/#ways-to-work',
+    mark: 'search',
+  },
+  {
+    title: 'Design Systems',
+    desc: 'Systematized so the hundredth screen is as considered as the first.',
+    to: '/services/product',
+    mark: 'grid',
+  },
+  {
+    title: 'Design Partnership',
+    desc: 'Ongoing senior design ownership, embedded with your team, month to month.',
+    to: '/#ways-to-work',
+    mark: 'org',
+  },
+]
+
+/**
  * Service architecture — product-first (brief §2/§28).
  * Product is the core business; Digital is secondary; Brand supports.
  * AI and Creative are specializations, not peers — AI folds into Product

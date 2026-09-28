@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
-import { services } from '@/data/services'
+import { navServices } from '@/data/services'
 import { ServiceMark } from '@/components/ServiceMark'
 
 const links = [
@@ -140,11 +140,11 @@ export default function Header() {
                         All services →
                       </Link>
                     </div>
-                    <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
-                      {services.map((s) => (
-                        <li key={s.slug}>
+                    <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                      {navServices.map((s) => (
+                        <li key={s.title}>
                           <Link
-                            to={`/services/${s.slug}`}
+                            to={s.to}
                             onClick={() => setSvcOpen(false)}
                             className="group flex items-start gap-4 rounded-[12px] p-4 transition-colors duration-300 hover:bg-[var(--bg)]"
                           >
@@ -160,7 +160,7 @@ export default function Header() {
                                 </span>
                               </span>
                               <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
-                                {s.tagline}
+                                {s.desc}
                               </span>
                             </span>
                           </Link>
@@ -245,10 +245,10 @@ export default function Header() {
                     }`}
                   >
                     <ul className="overflow-hidden">
-                      {services.map((s) => (
-                        <li key={s.slug}>
+                      {navServices.map((s) => (
+                        <li key={s.title}>
                           <Link
-                            to={`/services/${s.slug}`}
+                            to={s.to}
                             onClick={() => setOpen(false)}
                             className="group flex items-start gap-4 border-b border-[var(--border)] py-4"
                           >
@@ -258,7 +258,7 @@ export default function Header() {
                                 {s.title}
                               </span>
                               <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
-                                {s.tagline}
+                                {s.desc}
                               </span>
                             </span>
                           </Link>
