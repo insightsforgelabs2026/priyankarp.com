@@ -22,7 +22,7 @@ const sections = [
   },
   {
     title: 'Intellectual property',
-    body: 'On full payment, the final approved deliverables for your engagement are assigned to you. The studio retains the right to show the work in its portfolio and case studies unless we agree otherwise in writing. The studio’s pre-existing methods, tools and reusable components remain the studio’s property, licensed to you as part of the deliverables. All content on this website (design, copy, code and case-study material — is the studio’s property and may not be reproduced without permission.',
+    body: 'On full payment, the final approved deliverables for your engagement are assigned to you. The studio retains the right to show the work in its portfolio and case studies unless we agree otherwise in writing. The studio’s pre-existing methods, tools and reusable components remain the studio’s property, licensed to you as part of the deliverables. All content on this website (design, copy, code and case-study material) is the studio’s property and may not be reproduced without permission.',
   },
   {
     title: 'Confidentiality',

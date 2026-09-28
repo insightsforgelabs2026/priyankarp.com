@@ -153,7 +153,7 @@ function ProductBlock({ project }: { project: Project }) {
     [project.shots[1]]:
       project.slug === 'dawnpulse'
         ? 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.'
-        : 'The system is the design: Diagnose → Automate → Manage → Deliver, visible in every page.',
+        : 'The system is the design: Diagnose → Automate → Manage → Deliver, visible on every page.',
     [project.shots[2]]:
       project.slug === 'dawnpulse'
         ? 'Brand, marketing site and product experience shipped as one system: complex data, delivered calmly.'

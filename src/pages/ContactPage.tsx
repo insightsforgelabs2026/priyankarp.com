@@ -86,7 +86,7 @@ export default function ContactPage() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Tell us what you’re building, changing or trying to make clearer. You’ll hear back personally — usually within one working day.
+              Tell me what you’re building, changing or trying to make clearer. You’ll hear back personally — usually within one working day.
             </p>
           </Reveal>
         </div>

@@ -206,7 +206,7 @@ export const projects: Project[] = [
     overview:
       'Framework First Academy teaches analysts and operators the judgment layer most courses skip: when to use each framework. Thirty courses organized across four stages: Diagnose, Automate, Manage, Deliver. The studio designed the brand, the site and the learning experience end to end.',
     challenge:
-      'Online learning is a sea of interchangeable course grids. Framework First\'s real differentiator, sequencing judgment rather than just content, is abstract and hard to communicate in a hero section. The design had to make "a problem enters, delivered value exits" tangible: a system you can see, not a claim you have to believe.',
+      'Online learning is a sea of interchangeable course grids. Framework First’s real differentiator, sequencing judgment rather than just content, is abstract and hard to communicate in a hero section. The design had to make “a problem enters, delivered value exits” tangible: a system you can see, not a claim you have to believe.',
     approach: [
       {
         title: 'The system is the design',
@@ -214,11 +214,11 @@ export const projects: Project[] = [
       },
       {
         title: 'Editorial authority',
-        desc: 'A blueprint-inspired visual language (precision grid, serif italics, engineered blue) positions the academy as a practitioner\'s reference, not another course marketplace.',
+        desc: 'A blueprint-inspired visual language (precision grid, serif italics, engineered blue) positions the academy as a practitioner’s reference, not another course marketplace.',
       },
       {
         title: 'Dual-audience UX',
-        desc: 'Every stage speaks to students and senior operators simultaneously. Content blocks pair "learning your first framework" with "the skill senior job descriptions ask for first."',
+        desc: 'Every stage speaks to students and senior operators simultaneously. Content blocks pair “learning your first framework” with “the skill senior job descriptions ask for first.”',
       },
     ],
     process: [
@@ -230,7 +230,7 @@ export const projects: Project[] = [
       {
         n: '02',
         name: 'Identify',
-        desc: 'Mapped the learner journey from "problem lands on desk" to "delivered value" and identified the two core personas, the student and the senior operator, each needing a different entry point.',
+        desc: 'Mapped the learner journey from “problem lands on desk” to “delivered value” and identified the two core personas, the student and the senior operator, each needing a different entry point.',
       },
       {
         n: '03',

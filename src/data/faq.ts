@@ -30,7 +30,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'Do you use AI in your design process?',
-        a: 'Openly, yes, for exploration: generating variations, pressure-testing copy, summarising research. AI accelerates the wide part of the funnel. Every decision that shapes your product (structure, flows, hierarchy, what ships) is made and owned by the designer, and every deliverable is checked by hand. You get the speed without the genericness.',
+        a: 'Openly, yes, for exploration: generating variations, pressure-testing copy, summarizing research. AI accelerates the wide part of the funnel. Every decision that shapes your product (structure, flows, hierarchy, what ships) is made and owned by the designer, and every deliverable is checked by hand. You get the speed without the genericness.',
       },
     ],
   },
@@ -68,7 +68,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'How long does a typical project take?',
-        a: 'A focused audit or sprint runs in weeks; a brand identity or website typically 4–8 weeks; product design engagements scale with the product. Timelines are agreed in the scope; and progress is visible weekly, not saved for a big reveal.',
+        a: 'A focused audit or sprint runs in weeks; a brand identity or website typically 4–8 weeks; product design engagements scale with the product. Timelines are agreed in the scope, and progress is visible weekly, not saved for a big reveal.',
       },
       {
         q: 'How do the engagement models work?',

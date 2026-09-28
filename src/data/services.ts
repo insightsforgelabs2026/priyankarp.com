@@ -107,7 +107,7 @@ export const services: Service[] = [
     tagline: 'Make AI useful, understandable and trustworthy.',
     cta: 'Discuss an AI Product',
     problems: [
-      'Unclear AI behaviour',
+      'Unclear AI behavior',
       'Low trust in the output',
       'Poor feedback and correction loops',
       'AI disconnected from real workflows',
@@ -229,7 +229,7 @@ export const services: Service[] = [
       'Visual identity',
       'Logo',
       'Typography',
-      'Colour',
+      'Color',
       'Guidelines',
       'Product branding',
     ],

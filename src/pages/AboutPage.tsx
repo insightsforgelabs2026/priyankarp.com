@@ -355,7 +355,7 @@ export default function AboutPage() {
                   Some projects were created inside organizations or under confidentiality restrictions. I won’t
                   publish work I don’t have permission to show.
                 </p>
-                <p>Relevant experience can be discussed privately when it is appropriate.</p>
+                <p>Relevant experience can be discussed privately when appropriate.</p>
               </div>
             </Reveal>
             <Reveal delay={140}>
@@ -452,7 +452,7 @@ export default function AboutPage() {
           <Reveal delay={80}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
               Tell me what you’re building, what’s not working and where you need help. We can start with the
-              problem—not a predefined solution.
+              problem, not a predefined solution.
             </p>
           </Reveal>
           <Reveal delay={140}>

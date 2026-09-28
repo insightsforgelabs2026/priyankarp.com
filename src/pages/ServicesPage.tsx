@@ -28,7 +28,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              I help companies solve product, UX, AI and brand problems—from identifying what is wrong to designing
+              I help companies solve product, UX, AI and brand problems, from identifying what’s wrong to designing
               what comes next.
             </p>
           </Reveal>
