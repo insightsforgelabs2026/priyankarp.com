@@ -79,7 +79,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={320}>
             <p className="t-meta mt-12 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
-              {['Product Strategy', 'UX Design', 'AI Product Design', 'Design Systems'].map((i) => (
+              {['SaaS', 'Fintech', 'Health'].map((i) => (
                 <span key={i}>{i}</span>
               ))}
             </p>
