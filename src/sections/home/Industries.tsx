@@ -9,7 +9,7 @@ export default function Industries() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label s-label-on-dark"><span className="n">09</span> Industries</p>
+            <p className="s-label s-label-on-dark"><span className="n">06</span> Industries</p>
           </Reveal>
           <Reveal delay={60}>
             <h2 id="ind-heading" className="t-sec mt-6">

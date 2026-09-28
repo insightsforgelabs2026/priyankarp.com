@@ -14,7 +14,7 @@ export default function Credibility() {
     <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="cred-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label s-label-on-dark"><span className="n">02</span> Credibility</p>
+          <p className="s-label s-label-on-dark"><span className="n">02</span> Experience</p>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-12">
           <Reveal className="md:col-span-5">

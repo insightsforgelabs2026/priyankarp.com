@@ -33,7 +33,7 @@ export default function Problems() {
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">03</span> Problems we solve</p>
+          <p className="s-label"><span className="n">03</span> Problems → Solutions</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="problems-heading" className="t-sec mt-8 max-w-2xl text-[var(--ink)]">

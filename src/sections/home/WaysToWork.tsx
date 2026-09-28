@@ -25,7 +25,7 @@ export default function WaysToWork() {
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="ways-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">10</span> Ways to work</p>
+          <p className="s-label"><span className="n">09</span> Ways to work</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="ways-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
