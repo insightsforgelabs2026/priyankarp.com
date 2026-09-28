@@ -35,19 +35,19 @@ export default function ServicePage() {
           <div className="space-y-12 md:col-span-8">
             <Reveal>
               <div>
-                <p className="s-label"><span className="n">01</span> The problem it answers</p>
+                <h2 className="s-label"><span className="n">01</span> The problem it answers</h2>
                 <p className="t-sub mt-6 max-w-2xl text-[var(--ink)]">{s.problem}</p>
               </div>
             </Reveal>
             <Reveal>
               <div>
-                <p className="s-label"><span className="n">02</span> What the studio does</p>
+                <h2 className="s-label"><span className="n">02</span> What the studio does</h2>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{s.what}</p>
               </div>
             </Reveal>
             <Reveal>
               <div>
-                <p className="s-label"><span className="n">03</span> What you walk away with</p>
+                <h2 className="s-label"><span className="n">03</span> What you walk away with</h2>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{s.outcome}</p>
               </div>
             </Reveal>
@@ -55,13 +55,13 @@ export default function ServicePage() {
           <aside className="md:col-span-4">
             <Reveal delay={100}>
               <div className="border border-[var(--border)] bg-[var(--surface)] p-7">
-                <p className="t-meta text-[var(--text-muted)]">Deliverables</p>
+                <h3 className="t-meta text-[var(--text-muted)]">Deliverables</h3>
                 <ul className="mt-4 space-y-2 text-sm font-semibold text-[var(--ink)]">
                   {s.deliverables.map((d) => (
                     <li key={d} className="border-b border-[var(--border)] pb-2 last:border-0">{d}</li>
                   ))}
                 </ul>
-                <p className="t-meta mt-8 text-[var(--text-muted)]">Engagement</p>
+                <h3 className="t-meta mt-8 text-[var(--text-muted)]">Engagement</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
                 <Link to="/contact" className="btn mt-8 w-full justify-center">Start a Project</Link>
               </div>

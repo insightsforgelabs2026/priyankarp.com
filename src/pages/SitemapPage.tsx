@@ -46,10 +46,11 @@ export default function SitemapPage() {
       <section className="px-5 py-16 md:px-10 md:py-24">
         <div className="mx-auto max-w-[1440px]">
           <h1 className="t-page text-[var(--ink)]">Site map</h1>
+          <h2 className="sr-only">All pages</h2>
           <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {groups.map((g) => (
               <div key={g.name}>
-                <p className="t-meta text-[var(--text-muted)]">{g.name}</p>
+                <h3 className="t-meta text-[var(--text-muted)]">{g.name}</h3>
                 <ul className="mt-4 space-y-2.5 text-[15px] font-semibold">
                   {g.links.map(([label, to]) => (
                     <li key={to}>

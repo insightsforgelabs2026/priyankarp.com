@@ -15,8 +15,8 @@ export default function Footer() {
               Independent product design studio for complex digital products — AI, SaaS and enterprise software that needs to become easier to understand, use and scale.
             </p>
           </div>
-          <nav className="md:col-span-3" aria-label="Footer">
-            <p className="t-meta text-[var(--on-dark-dim)]">Studio</p>
+          <nav className="md:col-span-3" aria-labelledby="f-studio">
+            <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Studio</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['Work', '/work'],
@@ -35,7 +35,7 @@ export default function Footer() {
             </ul>
           </nav>
           <div className="md:col-span-4">
-            <p className="t-meta text-[var(--on-dark-dim)]">Contact</p>
+            <h4 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h4>
             <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
               {CONTACT_EMAIL}
             </a>
@@ -46,11 +46,12 @@ export default function Footer() {
         </div>
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] pt-6 text-[13px] text-[var(--on-dark-dim)]">
           <p>© {new Date().getFullYear()} Priyankar P. All rights reserved.</p>
-          <p className="flex gap-6">
+          <nav className="flex gap-6" aria-labelledby="f-legal">
+            <h5 id="f-legal" className="sr-only">Legal</h5>
             <Link to="/privacy" className="u-link">Privacy</Link>
             <Link to="/terms" className="u-link">Terms</Link>
             <Link to="/sitemap" className="u-link">Site map</Link>
-          </p>
+          </nav>
         </div>
       </div>
     </footer>

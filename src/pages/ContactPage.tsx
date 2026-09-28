@@ -90,7 +90,8 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="px-5 py-14 md:px-10 md:py-20">
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="contact-form-heading">
+        <h2 id="contact-form-heading" className="sr-only">Project enquiry</h2>
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
             {sent ? (
@@ -151,14 +152,14 @@ export default function ContactPage() {
               </Reveal>
             )}
           </div>
-          <aside className="md:col-span-5">
+          <aside className="md:col-span-5" aria-label="Direct contact and next steps">
             <Reveal delay={100}>
               <div className="border border-[var(--border)] bg-[var(--surface)] p-7 md:p-8">
-                <p className="t-meta text-[var(--text-muted)]">Prefer email?</p>
+                <h3 className="t-meta text-[var(--text-muted)]">Prefer email?</h3>
                 <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block text-base font-bold text-[var(--brand)]">
                   {CONTACT_EMAIL}
                 </a>
-                <p className="t-meta mt-8 text-[var(--text-muted)]">What happens next</p>
+                <h3 className="t-meta mt-8 text-[var(--text-muted)]">What happens next</h3>
                 <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                   <li><strong className="text-[var(--ink)]">01 —</strong> You describe the problem.</li>
                   <li><strong className="text-[var(--ink)]">02 —</strong> You get an honest read on fit, within one working day.</li>

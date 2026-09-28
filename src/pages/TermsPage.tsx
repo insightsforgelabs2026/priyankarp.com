@@ -58,11 +58,12 @@ export default function TermsPage() {
   return (
     <Layout>
       <PageHero label="Terms" title="Terms & conditions" lede="The plain-language basis for using this website and working with the studio." />
-      <section className="px-5 py-14 md:px-10 md:py-20">
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="terms-sections">
+        <h2 id="terms-sections" className="sr-only">Terms sections</h2>
         <div className="mx-auto max-w-[780px] space-y-10">
           {sections.map((s) => (
             <Reveal key={s.title}>
-              <h2 className="t-sub text-[var(--ink)]">{s.title}</h2>
+              <h3 className="t-sub text-[var(--ink)]">{s.title}</h3>
               <p className="mt-3 text-base leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
             </Reveal>
           ))}

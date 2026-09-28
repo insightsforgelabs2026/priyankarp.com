@@ -28,7 +28,8 @@ export default function Expertise() {
               <p className="t-meta text-[var(--brand)]">{e.n}</p>
               <h3 className="mt-3 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{e.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{e.body}</p>
-              <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] font-semibold text-[var(--text-muted)]">
+              <h4 className="t-meta mt-5 text-[var(--text-muted)]">Deliverables</h4>
+              <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] font-semibold text-[var(--text-muted)]">
                 {e.items.map((it) => (
                   <li key={it}>{it}</li>
                 ))}

@@ -92,7 +92,7 @@ export default function Timeline() {
             <div className="mt-4 h-12">
               <Frag kind={e.frag} />
             </div>
-            <span className="mt-4 text-sm font-extrabold tracking-[-0.01em] text-[var(--on-dark)]">{e.era}</span>
+            <h3 className="mt-4 text-sm font-extrabold tracking-[-0.01em] text-[var(--on-dark)]">{e.era}</h3>
             <span className="mt-1 text-[12px] leading-snug text-[var(--on-dark-dim)]">{e.note}</span>
           </li>
         ))}

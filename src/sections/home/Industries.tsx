@@ -29,10 +29,10 @@ export default function Industries() {
                 <span className="flex h-12 w-14 shrink-0 items-center justify-center border border-[var(--on-dark-line)] bg-[var(--bg)]" aria-hidden>
                   <IndustryMark mark={ind.mark} />
                 </span>
-                <span>
-                  <span className="block text-lg font-bold tracking-[-0.01em]">{ind.name}</span>
+                <div>
+                  <h3 className="text-lg font-bold tracking-[-0.01em]">{ind.name}</h3>
                   <span className="t-meta mt-1 block text-[var(--on-dark-dim)]">{String(i + 1).padStart(2, '0')}</span>
-                </span>
+                </div>
               </Reveal>
             ))}
           </ul>

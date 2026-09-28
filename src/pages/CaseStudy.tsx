@@ -118,7 +118,7 @@ function ProblemBlock({ project }: { project: Project }) {
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
-            <p id="cs-problem" className="t-sub max-w-2xl text-[var(--ink)]">{project.challenge}</p>
+            <h2 id="cs-problem" className="t-sub max-w-2xl text-[var(--ink)]">{project.challenge}</h2>
           </Reveal>
         </div>
       </div>
@@ -131,7 +131,7 @@ function DecisionsBlock({ project }: { project: Project }) {
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-decisions">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">03</span> Key decisions</p>
+          <h2 id="cs-decisions" className="s-label"><span className="n">03</span> Key decisions</h2>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
           {project.approach.map((a, i) => (
@@ -162,7 +162,7 @@ function ProductBlock({ project }: { project: Project }) {
     <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-product">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label s-label-on-dark"><span className="n">04</span> Product</p>
+          <h2 id="cs-product" className="s-label s-label-on-dark"><span className="n">04</span> Product</h2>
         </Reveal>
         <div className="mt-10 space-y-12 md:space-y-16">
           {project.shots.slice(1).map((s, i) => (
@@ -194,12 +194,12 @@ function EvidenceBlock({ project }: { project: Project }) {
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-evidence">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label"><span className="n">05</span> Evidence</p>
+          <h2 id="cs-evidence" className="s-label"><span className="n">05</span> Evidence</h2>
         </Reveal>
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
-              <p className="t-sec text-[var(--brand)]">{o.value}</p>
+              <h3 className="t-sec text-[var(--brand)]">{o.value}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{o.label}</p>
             </Reveal>
           ))}

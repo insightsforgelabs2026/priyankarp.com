@@ -66,7 +66,7 @@ export default function AboutPage() {
               </dl>
             </Reveal>
             <Reveal delay={200}>
-              <p className="t-meta mt-10 text-[var(--text-muted)]">Industries</p>
+              <h3 className="t-meta mt-10 text-[var(--text-muted)]">Industries</h3>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
                 Industrial · Healthcare · E-commerce · AI · Gaming · Digital Marketing · Automotive · Enterprise
               </p>

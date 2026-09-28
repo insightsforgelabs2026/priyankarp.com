@@ -42,11 +42,12 @@ export default function PrivacyPage() {
   return (
     <Layout>
       <PageHero label="Privacy" title="Privacy policy" lede="How priyankarp.com handles your information, in plain language." />
-      <section className="px-5 py-14 md:px-10 md:py-20">
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="privacy-sections">
+        <h2 id="privacy-sections" className="sr-only">Policy sections</h2>
         <div className="mx-auto max-w-[780px] space-y-10">
           {sections.map((s) => (
             <Reveal key={s.title}>
-              <h2 className="t-sub text-[var(--ink)]">{s.title}</h2>
+              <h3 className="t-sub text-[var(--ink)]">{s.title}</h3>
               <p className="mt-3 text-base leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
             </Reveal>
           ))}

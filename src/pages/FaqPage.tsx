@@ -22,14 +22,14 @@ export default function FaqPage() {
                 <h2 className="t-sub text-[var(--ink)]">{g.name}</h2>
               </Reveal>
               <div className="md:col-span-8">
-                <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+                <div className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
                   {g.items.map((f, i) => (
                     <Reveal key={f.q} delay={i * 40} className="py-6">
-                      <dt className="text-base font-bold text-[var(--ink)]">{f.q}</dt>
-                      <dd className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</dd>
+                      <h3 className="text-base font-bold text-[var(--ink)]">{f.q}</h3>
+                      <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
                     </Reveal>
                   ))}
-                </dl>
+                </div>
               </div>
             </div>
           ))}

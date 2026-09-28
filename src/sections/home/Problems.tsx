@@ -49,7 +49,7 @@ export default function Problems() {
                 <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.body}</p>
               </div>
               <div className="border-l-2 border-[var(--brand)] pl-5 md:col-span-6">
-                <p className="t-meta text-[var(--text-muted)]">The design answer</p>
+                <h4 className="t-meta text-[var(--text-muted)]">The design answer</h4>
                 <p className="mt-2 text-[15px] font-semibold leading-relaxed text-[var(--ink)]">{p.solution}</p>
               </div>
             </Reveal>
