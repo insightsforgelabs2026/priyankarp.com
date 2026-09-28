@@ -1,5 +1,9 @@
 :{$PORT:80}
 root * .
 encode gzip
-try_files {path} /index.html
+
+# prerendered routes: /about -> /about/index.html
+rewrite /index /index.html
+try_files {path} {path}/index.html /index.html
+
 file_server
