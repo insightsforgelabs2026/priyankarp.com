@@ -76,7 +76,7 @@ export default function Hero() {
               <Link to="/work" className="btn">View Work</Link>
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)]"
+                className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
               >
                 Start a Project
               </Link>
