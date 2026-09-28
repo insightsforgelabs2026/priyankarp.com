@@ -22,11 +22,13 @@ export default function CaseStudy() {
       <section className="border-b border-[var(--border)] px-5 md:px-10">
         <div className="mx-auto max-w-[1440px] pb-12 pt-16 md:pb-16 md:pt-24">
           <Reveal>
-            <p className="t-meta text-[var(--text-muted)]">
-              <Link to="/work" className="u-link text-[var(--brand)]">Work</Link>
-              <span className="mx-2" aria-hidden>/</span>
-              {project.category}
-            </p>
+            <nav className="t-meta text-[var(--text-muted)]" aria-label="Breadcrumb">
+              <ol className="flex items-center">
+                <li><Link to="/work" className="u-link text-[var(--brand)]">Work</Link></li>
+                <li aria-hidden><span className="mx-2">/</span></li>
+                <li aria-current="page">{project.category}</li>
+              </ol>
+            </nav>
           </Reveal>
           <Reveal delay={80}>
             <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{project.name}</h1>
@@ -71,11 +73,11 @@ export default function CaseStudy() {
       <EvidenceBlock project={project} />
 
       {/* Next project */}
-      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20">
+      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-next">
         <Reveal className="mx-auto max-w-[1440px]">
-          <p className="t-meta text-[var(--text-muted)]">Next case study</p>
+          <h2 id="cs-next" className="t-meta text-[var(--text-muted)]">Next case study</h2>
           <Link to={`/work/${next.slug}`} className="group mt-4 block">
-            <h2 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h2>
+            <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h3>
             <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{next.result}.</p>
           </Link>
         </Reveal>

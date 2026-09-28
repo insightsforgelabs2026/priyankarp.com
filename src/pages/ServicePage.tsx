@@ -15,11 +15,13 @@ export default function ServicePage() {
       <section className="border-b border-[var(--border)] px-5 md:px-10">
         <div className="mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
-            <p className="t-meta text-[var(--text-muted)]">
-              <Link to="/services" className="u-link text-[var(--brand)]">Services</Link>
-              <span className="mx-2" aria-hidden>/</span>
-              {s.n}
-            </p>
+            <nav className="t-meta text-[var(--text-muted)]" aria-label="Breadcrumb">
+              <ol className="flex items-center">
+                <li><Link to="/services" className="u-link text-[var(--brand)]">Services</Link></li>
+                <li aria-hidden><span className="mx-2">/</span></li>
+                <li aria-current="page">{s.n}</li>
+              </ol>
+            </nav>
           </Reveal>
           <Reveal delay={80}>
             <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{s.hero}</h1>

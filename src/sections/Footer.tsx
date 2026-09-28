@@ -36,9 +36,11 @@ export default function Footer() {
           </nav>
           <div className="md:col-span-4">
             <h4 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h4>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
-              {CONTACT_EMAIL}
-            </a>
+            <address className="not-italic">
+              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
+                {CONTACT_EMAIL}
+              </a>
+            </address>
             <p className="mt-6 text-sm text-[var(--on-dark-dim)]">
               Remote-first. Working with product teams worldwide.
             </p>
