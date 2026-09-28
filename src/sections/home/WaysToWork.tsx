@@ -5,17 +5,17 @@ const ways = [
   {
     n: '01',
     title: 'Audit',
-    body: 'Understand what’s wrong. A senior review of what exists: what’s working, what’s quietly costing you users, and a prioritized plan for what to fix first.',
+    body: 'Find what is wrong. A senior review of what exists: what’s working, what’s quietly costing you users, and a prioritized plan for what to fix first.',
   },
   {
     n: '02',
     title: 'Project',
-    body: 'Design the solution. Defined work with a written scope: deliverables, timeline and commercials agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
+    body: 'Design what needs to change. Defined work with a written scope: deliverables, timeline and commercials agreed before anything starts.',
   },
   {
     n: '03',
     title: 'Partnership',
-    body: 'Keep improving the product. Ongoing senior design ownership: continuous product design, decision-making and delivery — embedded with your team or alongside it, month to month.',
+    body: 'Ongoing senior design support. Continuous product design, decisions and delivery — embedded with your team or alongside it, month to month.',
   },
 ]
 

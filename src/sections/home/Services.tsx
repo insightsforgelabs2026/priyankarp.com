@@ -3,24 +3,34 @@ import { Reveal } from '@/components/Reveal'
 
 const services = [
   {
-    title: 'Product Experience Audit',
-    body: 'Find what’s making your product harder to use.',
+    title: 'UX Design & Audit',
+    body: 'Find what’s confusing. Fix what matters.',
     to: '/services/ux-design-audit',
   },
   {
     title: 'Product Design',
-    body: 'Turn complex requirements into clear, usable product experiences.',
+    body: 'Make a complicated product easier to use.',
     to: '/services/product-design',
   },
   {
-    title: 'AI Product Design',
-    body: 'Design AI experiences that are useful, understandable and trustworthy.',
+    title: 'AI / ML Experience',
+    body: 'AI that people can actually understand and use.',
     to: '/services/ai-ml-experience',
   },
   {
-    title: 'Design Partnership',
-    body: 'Senior product-design support without adding another full-time layer.',
-    to: '/services',
+    title: 'SaaS Branding',
+    body: 'Build a SaaS brand that works beyond the logo.',
+    to: '/services/saas-branding',
+  },
+  {
+    title: 'Design Systems',
+    body: 'Stop solving the same interface problem again and again.',
+    to: '/services/design-systems',
+  },
+  {
+    title: 'Figma Design & Prototyping',
+    body: 'Make the idea real before you build it.',
+    to: '/services/figma-design-prototyping',
   },
 ]
 
@@ -36,6 +46,9 @@ export default function Services() {
           <h2 id="services-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
             How I can help
           </h2>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            Six services, one starting point: the problem your product has right now.
+          </p>
         </Reveal>
         <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-2">
           {services.map((s, i) => (
@@ -48,6 +61,14 @@ export default function Services() {
             </Reveal>
           ))}
         </div>
+        <Reveal delay={160}>
+          <p className="mt-8 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            Need ongoing senior design support instead of a one-off project?{' '}
+            <Link to="/contact" className="u-link font-bold text-[var(--brand)]">
+              Ask about a design partnership →
+            </Link>
+          </p>
+        </Reveal>
       </div>
     </section>
   )

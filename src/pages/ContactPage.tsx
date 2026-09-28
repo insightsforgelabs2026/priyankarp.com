@@ -82,11 +82,11 @@ export default function ContactPage() {
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">Start a project</h1>
+            <h1 className="t-page mt-5 max-w-3xl">Have a product problem?</h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Tell me what you’re building, changing or trying to make clearer. You’ll hear back personally — usually within one working day.
+              Tell me what you’re building, what’s not working and where you need help. You’ll hear back personally, usually within one working day.
             </p>
           </Reveal>
         </div>
@@ -148,7 +148,7 @@ export default function ContactPage() {
                     </p>
                   )}
                   <button type="submit" className="btn" disabled={sending} aria-disabled={sending}>
-                    {sending ? 'Sending…' : 'Send enquiry'}
+                    {sending ? 'Sending…' : 'Start the Conversation →'}
                   </button>
                 </form>
               </Reveal>

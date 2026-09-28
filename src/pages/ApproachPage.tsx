@@ -32,8 +32,8 @@ export default function ApproachPage() {
     <Layout>
       <PageHero
         label="Approach"
-        title="Understand first. Design second."
-        lede="A senior-led method from uncertainty to clarity. Four stages, no ceremony — each one exists to de-risk the next."
+        title="A clear path from problem to product."
+        lede="Four stages, no ceremony: understand the problem, structure the answer, design the experience, validate it before anyone builds."
       />
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="stages-heading">
         <h2 id="stages-heading" className="sr-only">The four stages</h2>

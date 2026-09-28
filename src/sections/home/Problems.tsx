@@ -2,23 +2,28 @@ import { Reveal } from '@/components/Reveal'
 
 const problems = [
   {
-    title: 'Product clarity',
-    body: 'The product is powerful, but using it feels like work. Every release adds capability and subtracts clarity.',
-    solution: 'Product strategy + UX',
+    title: 'Users get stuck',
+    body: 'Key flows take too many steps, and people drop off before they reach the part that would have convinced them.',
+    solution: 'UX audit and workflow redesign',
   },
   {
-    title: 'AI adoption',
-    body: 'The capability is real, but the experience around it isn’t. Users can’t tell what the AI did, why, or what to do when it’s wrong.',
-    solution: 'Human-AI experience design',
+    title: 'Products become complicated',
+    body: 'Features keep increasing, but nobody is responsible for what the whole thing feels like to use.',
+    solution: 'Product design and information architecture',
   },
   {
-    title: 'SaaS growth',
-    body: 'The product outgrew its original design. Screens accumulate, patterns drift, and every new feature costs more than the last.',
-    solution: 'Product experience audits',
+    title: 'Navigation is unclear',
+    body: 'People can’t find what they came for, so they ask support, or they leave.',
+    solution: 'Structure before screens',
   },
   {
-    title: 'Scaling complexity',
-    body: 'Teams ship fast and the interface can’t keep up. The hundredth screen needs to be as considered as the first.',
+    title: 'AI is hard to understand or trust',
+    body: 'Users can’t tell what the AI did, why, or what to do when it’s wrong.',
+    solution: 'AI/ML experience design',
+  },
+  {
+    title: 'Design drifts as teams scale',
+    body: 'Screens accumulate, patterns diverge, and every new feature costs more than the last.',
     solution: 'Design systems',
   },
 ]
@@ -29,11 +34,11 @@ export default function Problems() {
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label">Problem → Solution</p>
+          <p className="s-label">Problems</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="problems-heading" className="t-sec mt-8 max-w-2xl text-[var(--ink)]">
-            Good products solve problems. Great experiences make them easier to solve.
+            Most product problems look different. They come from the same few causes.
           </h2>
         </Reveal>
         <ol className="mt-12 border-t border-[var(--border)]">
@@ -44,7 +49,7 @@ export default function Problems() {
                 <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.body}</p>
               </div>
               <div className="border-l-2 border-[var(--brand)] pl-5 md:col-span-6">
-                <h4 className="t-meta text-[var(--text-muted)]">The design answer</h4>
+                <h4 className="t-meta text-[var(--text-muted)]">What I do about it</h4>
                 <p className="mt-2 text-[15px] font-semibold leading-relaxed text-[var(--ink)]">{p.solution}</p>
               </div>
             </Reveal>

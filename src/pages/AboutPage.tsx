@@ -49,13 +49,12 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="about-hero" className="t-page mt-5 max-w-3xl">
-              20+ years of designing through change.
+              20+ years. Many products. One approach.
             </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              From websites and digital products to enterprise systems, SaaS and AI experiences, I’ve spent two
-              decades turning complex problems into clearer experiences.
+              Understand the problem. Simplify the complexity. Design what matters.
             </p>
           </Reveal>
           <Reveal delay={180}>
@@ -446,7 +445,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-[1440px]">
           <Reveal>
             <h2 id="about-cta" className="t-hero-sm max-w-2xl">
-              Have a difficult product problem?
+              Have a product problem?
             </h2>
           </Reveal>
           <Reveal delay={80}>

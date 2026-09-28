@@ -12,7 +12,7 @@ export const meta: Record<string, RouteMeta> = {
   '/': {
     title: 'Priyankar P — Product Design Studio',
     description:
-      'Independent product design studio. We solve complex product problems through design — product design for AI, SaaS and digital products that need to become easier to understand, use and scale.',
+      'Independent product design studio. Your product has a problem — let’s find it. Product design, UX design, AI product design, UX audits, SaaS branding and design systems for products that need to work.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',
@@ -27,7 +27,7 @@ export const meta: Record<string, RouteMeta> = {
   '/approach': {
     title: 'Approach — Priyankar P',
     description:
-      'Understand first. Design second. A senior-led method from uncertainty to clarity: understand, structure, design, validate.',
+      'A clear path from problem to product: understand, structure, design, validate.',
   },
   '/about': {
     title: 'About — Priyankar P',
@@ -40,9 +40,9 @@ export const meta: Record<string, RouteMeta> = {
       'Honest answers about working with an independent design studio: who does the work, how engagements start and what things cost.',
   },
   '/contact': {
-    title: 'Start a Project — Priyankar P',
+    title: 'Contact — Priyankar P',
     description:
-      'Tell us what you’re building, changing or trying to make clearer. You’ll hear back personally.',
+      'Have a product problem? Tell me what you’re building, what’s not working and where you need help. You’ll hear back personally.',
   },
   '/privacy': {
     title: 'Privacy Policy — Priyankar P',

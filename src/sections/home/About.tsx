@@ -2,20 +2,20 @@ import { Reveal } from '@/components/Reveal'
 
 const principles = [
   {
-    t: 'Looks good. Works better.',
-    d: 'Visual quality matters. So does what happens after launch.',
+    t: 'I don’t start with the screen. I start with the problem.',
+    d: 'The wrong problem, beautifully designed, is still the wrong problem.',
   },
   {
-    t: 'Simple wins.',
-    d: 'If users need instructions for basic tasks, the experience needs work.',
+    t: 'If the workflow is confusing, better colors won’t fix it.',
+    d: 'Visual quality matters, but it comes after structure.',
   },
   {
-    t: 'Balance matters.',
-    d: 'Good design works for users and the business.',
+    t: 'Good design has to work for the user and the business.',
+    d: 'One without the other doesn’t survive long after launch.',
   },
   {
-    t: 'AI is a tool.',
-    d: 'Use AI to move faster. Keep product judgment human.',
+    t: 'AI is a tool. Product judgment still matters.',
+    d: 'Use AI to move faster. Keep the decisions human.',
   },
 ]
 

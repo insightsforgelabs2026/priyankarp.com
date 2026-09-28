@@ -11,31 +11,41 @@ export default function Hero() {
         <div className="max-w-3xl">
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero">
-              Complex products. Clearer experiences.
+              Your product has a problem. Let’s find it.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              Partnering with startups and product teams to solve difficult UX, product, and AI problems, from strategy and workflows to the final interface.
+              I help product teams uncover UX problems, simplify complicated workflows, and design better digital products.
             </p>
           </Reveal>
           <Reveal delay={200}>
             <p className="t-meta mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
-              {['SaaS', 'Fintech', 'Health Care'].map((i) => (
+              {['20+ years', 'Product Design', 'UX Strategy', 'AI/ML', 'SaaS', 'Enterprise'].map((i) => (
                 <span key={i}>{i}</span>
               ))}
             </p>
           </Reveal>
           <Reveal delay={240}>
             <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/contact" className="btn">Start a Project</Link>
+              <Link to="/contact" className="btn">Start a Project →</Link>
               <Link
-                to="/work"
+                to="/services/ux-design-audit"
                 className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
               >
-                View Selected Work
+                Request a Product Audit →
               </Link>
             </div>
+          </Reveal>
+          <Reveal delay={300}>
+            <p className="t-meta mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 text-[var(--on-dark-dim)]" aria-label="Problem to product">
+              {['Problem', 'Insight', 'Design', 'Product'].map((step, i, arr) => (
+                <span key={step} className="flex items-center gap-3">
+                  <span className="border border-[var(--on-dark-line)] px-3 py-1.5 text-[var(--on-dark)]">{step}</span>
+                  {i < arr.length - 1 && <span className="text-[var(--brand-on-dark)]" aria-hidden>→</span>}
+                </span>
+              ))}
+            </p>
           </Reveal>
         </div>
       </div>

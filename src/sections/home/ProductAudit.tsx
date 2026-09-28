@@ -2,10 +2,10 @@ import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 const deliverables = [
-  { t: 'Key UX problems', d: 'The specific points where the experience is confusing, slow or quietly costing you users.' },
-  { t: 'Priority areas', d: 'What to fix first, ranked by impact — not an endless laundry list.' },
-  { t: 'Practical recommendations', d: 'Concrete design directions your team can act on, not abstract best practices.' },
-  { t: 'Clear next steps', d: 'A decision-ready path forward, whether you fix it in-house or with the studio.' },
+  { t: 'A review of what exists', d: 'Key flows, navigation, hierarchy and the places users get stuck, reviewed screen by screen.' },
+  { t: 'Problems found', d: 'The specific points where the experience is confusing, slow or quietly costing you users.' },
+  { t: 'Priorities', d: 'What to fix first, ranked by impact — not an endless laundry list.' },
+  { t: 'Recommendations and next steps', d: 'Concrete design directions your team can act on, and a decision-ready path forward.' },
 ]
 
 /** PRODUCT AUDIT. The diagnostic offer — no free-audit gimmick. */
@@ -25,11 +25,11 @@ export default function ProductAudit() {
             </Reveal>
             <Reveal delay={120}>
               <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                A focused review of your product to uncover usability problems, confusing workflows and missed opportunities.
+                A senior review of your product that finds what’s confusing, ranks what to fix first, and ends in a plan you can act on — a professional paid engagement, not a sales call in disguise.
               </p>
             </Reveal>
             <Reveal delay={180}>
-              <Link to="/contact" className="btn mt-8">Request a Product Audit</Link>
+              <Link to="/contact" className="btn mt-8">Request a Product Audit →</Link>
             </Reveal>
           </div>
           <div className="md:col-span-7">
