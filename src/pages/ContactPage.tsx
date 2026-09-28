@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import Layout from '@/sections/Layout'
 import { CONTACT_EMAIL, FORM_ENDPOINTS } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
+import MeshBackground from '@/components/MeshBackground'
 
 interface FormState {
   name: string
@@ -72,18 +73,19 @@ export default function ContactPage() {
 
   return (
     <Layout>
-      <section className="border-b border-[var(--border)] px-5 md:px-10">
-        <div className="mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="relative px-5 text-[var(--on-dark)] md:px-10">
+        <MeshBackground />
+        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
-            <p className="t-meta text-[var(--text-muted)]">
-              <span className="text-[var(--brand)]">Contact</span>
+            <p className="t-meta text-[var(--on-dark-dim)]">
+              <span className="text-[var(--brand-on-dark)]">Contact</span>
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">Start a project</h1>
+            <h1 className="t-page mt-5 max-w-3xl">Start a project</h1>
           </Reveal>
           <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
+            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
               Tell us what you’re building, changing or trying to make clearer. You’ll hear back personally — usually within one working day.
             </p>
           </Reveal>

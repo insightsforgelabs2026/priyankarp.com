@@ -1,7 +1,11 @@
 import type { ReactNode } from 'react'
 import { Reveal } from '@/components/Reveal'
+import MeshBackground from '@/components/MeshBackground'
 
-/** Shared page banner — editorial, restrained, identical system on every page. */
+/**
+ * Shared page banner — the home banner's dark technical mesh, applied to
+ * every page. Identical system everywhere: label, h1, lede.
+ */
 export default function PageHero({
   label,
   title,
@@ -14,19 +18,20 @@ export default function PageHero({
   children?: ReactNode
 }) {
   return (
-    <section className="border-b border-[var(--border)] px-5 md:px-10">
-      <div className="mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+    <section className="relative px-5 text-[var(--on-dark)] md:px-10">
+      <MeshBackground />
+      <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
         <Reveal>
-          <p className="t-meta text-[var(--text-muted)]">
-            <span className="text-[var(--brand)]">{label}</span>
+          <p className="t-meta text-[var(--on-dark-dim)]">
+            <span className="text-[var(--brand-on-dark)]">{label}</span>
           </p>
         </Reveal>
         <Reveal delay={80}>
-          <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{title}</h1>
+          <h1 className="t-page mt-5 max-w-3xl">{title}</h1>
         </Reveal>
         {lede && (
           <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{lede}</p>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{lede}</p>
           </Reveal>
         )}
         {children}

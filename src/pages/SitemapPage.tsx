@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
+import MeshBackground from '@/components/MeshBackground'
 
 const groups: { name: string; links: [string, string][] }[] = [
   {
@@ -44,18 +45,19 @@ const groups: { name: string; links: [string, string][] }[] = [
 export default function SitemapPage() {
   return (
     <Layout>
-      <section className="px-5 py-16 md:px-10 md:py-24">
-        <div className="mx-auto max-w-[1440px]">
-          <h1 className="t-page text-[var(--ink)]">Site map</h1>
+      <section className="relative px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24">
+        <MeshBackground />
+        <div className="relative mx-auto max-w-[1440px]">
+          <h1 className="t-page">Site map</h1>
           <h2 className="sr-only">All pages</h2>
           <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {groups.map((g) => (
               <div key={g.name}>
-                <h3 className="t-meta text-[var(--text-muted)]">{g.name}</h3>
+                <h3 className="t-meta text-[var(--on-dark-dim)]">{g.name}</h3>
                 <ul className="mt-4 space-y-2.5 text-[15px] font-semibold">
                   {g.links.map(([label, to]) => (
                     <li key={to}>
-                      <Link to={to} className="u-link text-[var(--ink)]">{label}</Link>
+                      <Link to={to} className="u-link text-[var(--on-dark)]">{label}</Link>
                     </li>
                   ))}
                 </ul>

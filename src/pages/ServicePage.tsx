@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import MeshBackground from '@/components/MeshBackground'
 
 /** Step chain — a simple visual: STEP → STEP → STEP. */
 function Chain({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
@@ -13,7 +14,7 @@ function Chain({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
           <span
             className={`t-meta border px-3 py-1.5 ${
               dark
-                ? 'border-[var(--on-dark-dim)] text-[var(--on-dark)]'
+                ? 'border-[var(--on-dark-line)] text-[var(--on-dark)]'
                 : 'border-[var(--border-strong)] text-[var(--ink)]'
             }`}
           >
@@ -43,13 +44,14 @@ export default function ServicePage() {
   return (
     <Layout>
       {/* 1 — HERO: what I do, who it's for, what to do next */}
-      <section className="border-b border-[var(--border)] px-5 md:px-10">
-        <div className="mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="relative px-5 text-[var(--on-dark)] md:px-10">
+        <MeshBackground />
+        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
-            <nav className="t-meta text-[var(--text-muted)]" aria-label="Breadcrumb">
+            <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
                 <li>
-                  <Link to="/services" className="u-link text-[var(--brand)]">
+                  <Link to="/services" className="u-link text-[var(--brand-on-dark)]">
                     Services
                   </Link>
                 </li>
@@ -61,17 +63,17 @@ export default function ServicePage() {
             </nav>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{s.hero}</h1>
+            <h1 className="t-page mt-5 max-w-3xl">{s.hero}</h1>
           </Reveal>
           <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{s.sub}</p>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{s.sub}</p>
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="btn">
                 {s.cta} →
               </Link>
-              <Chain steps={s.chain} />
+              <Chain steps={s.chain} dark />
             </div>
           </Reveal>
         </div>

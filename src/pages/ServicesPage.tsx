@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
+import MeshBackground from '@/components/MeshBackground'
 
 /**
  * Services — a landing page that routes visitors to the six service pages.
@@ -12,18 +13,21 @@ export default function ServicesPage() {
   return (
     <Layout>
       {/* HERO — what I do, who it's for, what to do next */}
-      <section className="border-b border-[var(--border)] px-5 md:px-10" aria-labelledby="svc-hero">
-        <div className="mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="svc-hero">
+        <MeshBackground />
+        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
-            <p className="s-label">Services</p>
+            <p className="t-meta text-[var(--on-dark-dim)]">
+              <span className="text-[var(--brand-on-dark)]">Services</span>
+            </p>
           </Reveal>
           <Reveal delay={60}>
-            <h1 id="svc-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
+            <h1 id="svc-hero" className="t-page mt-8 max-w-3xl">
               Design services for products that need to work.
             </h1>
           </Reveal>
           <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
+            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
               I help companies solve product, UX, AI and brand problems—from identifying what is wrong to designing
               what comes next.
             </p>
@@ -35,7 +39,7 @@ export default function ServicesPage() {
               </Link>
               <Link
                 to="/services/ux-design-audit"
-                className="btn !border-[var(--border-strong)] !bg-transparent !text-[var(--ink)] hover:!border-[var(--brand)] hover:!bg-[var(--brand-tint)] hover:!text-[var(--brand)]"
+                className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
               >
                 Request a UX Audit →
               </Link>

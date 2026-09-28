@@ -4,6 +4,7 @@ import FinalCta from '@/sections/home/FinalCta'
 import { getProject, projects, type Project } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import Motif from '@/components/Motif'
+import MeshBackground from '@/components/MeshBackground'
 
 /**
  * Case study — an editorial product story, not a UX-process template.
@@ -19,44 +20,45 @@ export default function CaseStudy() {
   return (
     <Layout>
       {/* Masthead */}
-      <section className="border-b border-[var(--border)] px-5 md:px-10">
-        <div className="mx-auto max-w-[1440px] pb-12 pt-16 md:pb-16 md:pt-24">
+      <section className="relative px-5 text-[var(--on-dark)] md:px-10">
+        <MeshBackground />
+        <div className="relative mx-auto max-w-[1440px] pb-12 pt-16 md:pb-16 md:pt-24">
           <Reveal>
-            <nav className="t-meta text-[var(--text-muted)]" aria-label="Breadcrumb">
+            <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
-                <li><Link to="/work" className="u-link text-[var(--brand)]">Work</Link></li>
+                <li><Link to="/work" className="u-link text-[var(--brand-on-dark)]">Work</Link></li>
                 <li aria-hidden><span className="mx-2">/</span></li>
                 <li aria-current="page">{project.category}</li>
               </ol>
             </nav>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{project.name}</h1>
+            <h1 className="t-page mt-5 max-w-3xl">{project.name}</h1>
           </Reveal>
           <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{project.overview}</p>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{project.overview}</p>
           </Reveal>
           <Reveal delay={200}>
-            <Motif className="mt-10" />
+            <Motif onDark className="mt-10" />
           </Reveal>
           <Reveal delay={220}>
-            <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--border)] pt-6 text-[13px] sm:grid-cols-4">
+            <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-4">
               <div>
-                <dt className="font-bold text-[var(--text-muted)]">Role</dt>
-                <dd className="mt-1 text-[var(--ink)]">{project.role}</dd>
+                <dt className="font-bold text-[var(--on-dark-dim)]">Role</dt>
+                <dd className="mt-1 text-[var(--on-dark)]">{project.role}</dd>
               </div>
               <div>
-                <dt className="font-bold text-[var(--text-muted)]">Year</dt>
-                <dd className="mt-1 text-[var(--ink)]">{project.year}</dd>
+                <dt className="font-bold text-[var(--on-dark-dim)]">Year</dt>
+                <dd className="mt-1 text-[var(--on-dark)]">{project.year}</dd>
               </div>
               <div>
-                <dt className="font-bold text-[var(--text-muted)]">Scope</dt>
-                <dd className="mt-1 text-[var(--ink)]">{project.scope.join(', ')}</dd>
+                <dt className="font-bold text-[var(--on-dark-dim)]">Scope</dt>
+                <dd className="mt-1 text-[var(--on-dark)]">{project.scope.join(', ')}</dd>
               </div>
               <div>
-                <dt className="font-bold text-[var(--text-muted)]">Live</dt>
+                <dt className="font-bold text-[var(--on-dark-dim)]">Live</dt>
                 <dd className="mt-1">
-                  <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-bold text-[var(--brand)]">
+                  <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-bold text-[var(--brand-on-dark)]">
                     Visit site ↗
                   </a>
                 </dd>
