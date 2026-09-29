@@ -75,12 +75,6 @@ export default function AboutPage() {
               </Link>
             </div>
           </Reveal>
-          {/* Visual career timeline, not a résumé */}
-          <Reveal delay={300}>
-            <div className="mt-14 border-t border-[var(--on-dark-line)] pt-8">
-              <Steps dark large steps={['2000s', 'Web', 'Mobile', 'SaaS', 'Enterprise', 'AI', 'Now']} />
-            </div>
-          </Reveal>
         </div>
       </section>
 
