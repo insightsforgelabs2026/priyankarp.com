@@ -9,6 +9,7 @@ import Credibility from '@/sections/home/Credibility'
 import Approach from '@/sections/home/Approach'
 import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
+import ToolsHighlight from '@/sections/home/ToolsHighlight'
 
 /**
  * Homepage — Hero → Problem/Solution → Selected Work → Product Audit
@@ -22,6 +23,7 @@ export default function Home() {
       <Problems />
       <SelectedWork />
       <ProductAudit />
+      <ToolsHighlight />
       <Services />
       <About />
       <Credibility />

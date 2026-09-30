@@ -28,6 +28,7 @@ export default function Footer() {
                 ['About', '/about'],
                 ['FAQ', '/faq'],
                 ['Contact', '/contact'],
+                ['Tools', '/tools'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">
@@ -37,7 +38,22 @@ export default function Footer() {
               ))}
             </ul>
           </nav>
-          <div className="md:col-span-4">
+          <nav className="md:col-span-2" aria-labelledby="f-specialized">
+            <h4 id="f-specialized" className="t-meta text-[var(--on-dark-dim)]">Specialized</h4>
+            <ul className="mt-4 space-y-2.5 text-sm font-semibold">
+              {[
+                ['Explainable AI', '/services/ai-trust-ux'],
+                ['Legacy Modernization', '/services/legacy-modernization'],
+              ].map(([label, to]) => (
+                <li key={to}>
+                  <Link to={to} className="u-link text-[var(--on-dark)]">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <div className="md:col-span-2">
             <h4 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h4>
             <address className="not-italic">
               <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">

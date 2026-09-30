@@ -31,6 +31,14 @@ const groups: { name: string; links: [string, string][] }[] = [
       ['Design Systems', '/services/design-systems'],
       ['UX Design & Audit', '/services/ux-design-audit'],
       ['Figma Design & Prototyping', '/services/figma-design-prototyping'],
+      ['Explainable AI (Enterprise)', '/services/ai-trust-ux'],
+      ['Legacy Modernization', '/services/legacy-modernization'],
+    ],
+  },
+  {
+    name: 'Tools',
+    links: [
+      ['Workflow Friction Calculator', '/tools'],
     ],
   },
   {

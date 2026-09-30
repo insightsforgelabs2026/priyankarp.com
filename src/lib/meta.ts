@@ -52,6 +52,21 @@ export const meta: Record<string, RouteMeta> = {
     title: 'Terms & Conditions — Priyankar P',
     description: 'The plain-language basis for using this website and working with the studio.',
   },
+  '/tools': {
+    title: 'Tools — Workflow Friction Calculator — Priyankar P',
+    description:
+      'Put a number on the problem: estimate what abandoned workflows and UX friction cost your product each month.',
+  },
+  '/services/ai-trust-ux': {
+    title: 'Explainable AI for Enterprise — Priyankar P',
+    description:
+      'Explainable AI design for enterprise products: audit trails, visible uncertainty and human-in-the-loop workflows that compliance teams can sign off.',
+  },
+  '/services/legacy-modernization': {
+    title: 'Legacy System Modernization — Complex Workflow & ERP UX — Priyankar P',
+    description:
+      'UX modernization for complex enterprise and ERP software: information architecture, workflow simplification and phased redesign without breaking backend logic.',
+  },
   '/sitemap': {
     title: 'Site Map — Priyankar P',
     description: 'Every page on priyankarp.com, in one place.',
@@ -97,4 +112,7 @@ export const allRoutes: string[] = [
   '/privacy',
   '/terms',
   '/sitemap',
+  '/tools',
+  '/services/ai-trust-ux',
+  '/services/legacy-modernization',
 ]
