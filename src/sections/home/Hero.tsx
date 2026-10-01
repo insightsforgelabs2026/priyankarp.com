@@ -27,16 +27,6 @@ export default function Hero() {
             </p>
           </Reveal>
           <Reveal delay={240}>
-            <p className="t-meta mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 text-[var(--on-dark-dim)]" aria-label="Problem to product">
-              {['Problem', 'Insight', 'Design', 'Product'].map((step, i, arr) => (
-                <span key={step} className="flex items-center gap-3">
-                  <span className="border border-[var(--on-dark-line)] px-3 py-1.5 text-[var(--on-dark)]">{step}</span>
-                  {i < arr.length - 1 && <span className="text-[var(--brand-on-dark)]" aria-hidden>→</span>}
-                </span>
-              ))}
-            </p>
-          </Reveal>
-          <Reveal delay={300}>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link to="/contact" className="btn">Start a Project →</Link>
               <Link

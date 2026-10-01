@@ -8,33 +8,6 @@ const steps = [
   { n: '04', t: 'Validate', d: 'Prototyped and tested, refined until first-time users parse it unaided.' },
 ]
 
-/** Workflow diagram: the four stages as a connected flow. */
-function WorkflowDiagram() {
-  return (
-    <div className="mt-12 hidden md:block" aria-hidden>
-      <svg viewBox="0 0 1200 120" className="w-full" role="presentation">
-        <line x1="60" y1="60" x2="1140" y2="60" stroke="var(--border-strong)" strokeWidth="1.5" />
-        {steps.map((s, i) => {
-          const x = 60 + i * 360
-          return (
-            <g key={s.n}>
-              <rect x={x - 14} y={46} width="28" height="28" rx={i === 3 ? 14 : 4} fill={i === 3 ? 'var(--brand)' : 'var(--surface)'} stroke={i === 3 ? 'var(--brand)' : 'var(--border-strong)'} strokeWidth="1.5" />
-              {i !== 3 && <circle cx={x} cy={60} r="4" fill="var(--brand)" />}
-              {i === 3 && <path d={`M${x - 6} 60 l 4 4 l 8 -8`} fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" />}
-              <text x={x} y={100} textAnchor="middle" fontSize="12" fontWeight="700" letterSpacing="2" fill="var(--text-muted)" fontFamily="Manrope, sans-serif">
-                {s.t.toUpperCase()}
-              </text>
-            </g>
-          )
-        })}
-        {[1, 2, 3].map((i) => (
-          <path key={i} d={`M${60 + i * 360 - 180 + 14} 60 l 10 -5 v 10 z`} fill="var(--border-strong)" transform={`translate(${130 + (i - 1) * 360} 0)`} />
-        ))}
-      </svg>
-    </div>
-  )
-}
-
 /** 07 — APPROACH. One horizontal composition, minimal copy, diagrammed. */
 export default function Approach() {
   return (
@@ -47,9 +20,6 @@ export default function Approach() {
           <h2 id="approach-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
             Understand first. Design second.
           </h2>
-        </Reveal>
-        <Reveal delay={100}>
-          <WorkflowDiagram />
         </Reveal>
         <ol className="mt-8 grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (

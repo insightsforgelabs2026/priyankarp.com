@@ -5,32 +5,6 @@ import { Reveal } from '@/components/Reveal'
 import { projects } from '@/data/projects'
 import { industries } from '@/data/industries'
 
-/** Step chain — horizontal steps with arrows. */
-function Steps({ steps, dark = false, large = false }: { steps: string[]; dark?: boolean; large?: boolean }) {
-  return (
-    <ol className="flex flex-wrap items-center gap-x-3 gap-y-2">
-      {steps.map((step, i) => (
-        <li key={step} className="flex items-center gap-3">
-          <span
-            className={`t-meta border px-3 ${large ? 'py-2.5' : 'py-1.5'} ${
-              dark
-                ? 'border-[var(--on-dark-line)] text-[var(--on-dark)]'
-                : 'border-[var(--border-strong)] text-[var(--ink)]'
-            }`}
-          >
-            {step}
-          </span>
-          {i < steps.length - 1 && (
-            <span className={dark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand)]'} aria-hidden>
-              →
-            </span>
-          )}
-        </li>
-      ))}
-    </ol>
-  )
-}
-
 /**
  * About — a 20+ year design career distilled into a clear story:
  * experience → breadth → thinking → execution → trust → enquiry.
@@ -119,9 +93,7 @@ export default function AboutPage() {
               </ul>
             </Reveal>
             <Reveal delay={220}>
-              <div className="mt-10">
-                <Steps steps={['Web', 'Mobile', 'Enterprise', 'SaaS', 'AI']} />
-              </div>
+              <p className="t-meta mt-10 text-[var(--text-muted)]">Web · Mobile · Enterprise · SaaS · AI</p>
             </Reveal>
           </div>
         </div>
@@ -199,18 +171,12 @@ export default function AboutPage() {
           </div>
           <div className="md:col-span-7">
             <Reveal delay={120}>
-              <ol className="max-w-md">
+              <ol className="max-w-md border-t border-[var(--border)]">
                 {['Problem', 'Research', 'Structure', 'Experience', 'System', 'Validation', 'Delivery'].map(
-                  (step, i, arr) => (
-                    <li key={step}>
-                      <div className="t-meta border border-[var(--border-strong)] bg-[var(--bg)] px-4 py-3 text-[var(--ink)]">
-                        {step}
-                      </div>
-                      {i < arr.length - 1 && (
-                        <div className="py-1 pl-6 text-[var(--brand)]" aria-hidden>
-                          ↓
-                        </div>
-                      )}
+                  (step, i) => (
+                    <li key={step} className="flex items-baseline gap-5 border-b border-[var(--border)] py-4">
+                      <span className="t-meta text-[var(--brand)]">0{i + 1}</span>
+                      <span className="text-base font-bold tracking-[-0.01em] text-[var(--ink)]">{step}</span>
                     </li>
                   ),
                 )}

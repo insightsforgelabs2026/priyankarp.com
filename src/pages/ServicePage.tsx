@@ -5,29 +5,12 @@ import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
-/** Step chain — a simple visual: STEP → STEP → STEP. */
-function Chain({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
+/** Process line — quiet text, no decorative chips. */
+function ProcessLine({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
   return (
-    <ol className="flex flex-wrap items-center gap-x-3 gap-y-2" aria-label="Process">
-      {steps.map((step, i) => (
-        <li key={step} className="flex items-center gap-3">
-          <span
-            className={`t-meta border px-3 py-1.5 ${
-              dark
-                ? 'border-[var(--on-dark-line)] text-[var(--on-dark)]'
-                : 'border-[var(--border-strong)] text-[var(--ink)]'
-            }`}
-          >
-            {step}
-          </span>
-          {i < steps.length - 1 && (
-            <span className={dark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand)]'} aria-hidden>
-              →
-            </span>
-          )}
-        </li>
-      ))}
-    </ol>
+    <p className={`t-meta ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-muted)]'}`}>
+      {steps.join('  ·  ')}
+    </p>
   )
 }
 
@@ -73,7 +56,7 @@ export default function ServicePage() {
               <Link to="/contact" className="btn">
                 {s.cta} →
               </Link>
-              <Chain steps={s.chain} dark />
+              
             </div>
           </Reveal>
         </div>
@@ -163,7 +146,7 @@ export default function ServicePage() {
             </Reveal>
             <Reveal delay={60}>
               <div className="mt-8">
-                <Chain steps={s.process} />
+                <ProcessLine steps={s.process} />
               </div>
             </Reveal>
             <Reveal delay={120}>
@@ -259,12 +242,6 @@ export default function ServicePage() {
             <h2 id="sp-cta" className="t-hero-sm max-w-2xl">
               {s.finalCta} <span className="text-[var(--brand-on-dark)]">→</span>
             </h2>
-          </Reveal>
-          <Reveal delay={80}>
-            <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              A short conversation about what you’re building and what’s not working — then an honest read on the
-              right next step.
-            </p>
           </Reveal>
           <Reveal delay={140}>
             <div className="mt-9 flex flex-wrap items-center gap-5">

@@ -113,20 +113,7 @@ export default function ServicesPage() {
             </h2>
           </Reveal>
           <Reveal delay={60}>
-            <ol className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2" aria-label="Problem to solution path">
-              {['Problem', 'Audit', 'Design', 'Validate', 'Build'].map((step, i, arr) => (
-                <li key={step} className="flex items-center gap-3">
-                  <span className="t-meta border border-[var(--border-strong)] px-3 py-1.5 text-[var(--ink)]">
-                    {step}
-                  </span>
-                  {i < arr.length - 1 && (
-                    <span className="text-[var(--brand)]" aria-hidden>
-                      →
-                    </span>
-                  )}
-                </li>
-              ))}
-            </ol>
+            <p className="t-meta mt-8 text-[var(--text-muted)]">Problem · Audit · Design · Validate · Build</p>
           </Reveal>
           <Reveal delay={120}>
             <p className="mt-8 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
