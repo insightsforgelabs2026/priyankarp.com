@@ -344,7 +344,7 @@ export const services: Service[] = [
     ],
     engagement:
       'A professional paid service with a defined scope. It starts with a short initial consultation to understand the project, then a focused review ending in a prioritized plan for what to fix first.',
-    finalCta: 'Request a UX Audit',
+    finalCta: 'Know something isn’t working? Find out what.',
     faqs: [
       {
         q: 'Is the audit free?',

@@ -9,11 +9,12 @@ import Credibility from '@/sections/home/Credibility'
 import Approach from '@/sections/home/Approach'
 import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
+import FinalCta from '@/sections/home/FinalCta'
 import ToolsHighlight from '@/sections/home/ToolsHighlight'
 
 /**
  * Homepage — Hero → Problem/Solution → Selected Work → Product Audit
- * → Services → Philosophy → Experience → Process → Engagement → FAQ → CTA.
+ * → Services → Philosophy → Experience → Process → Engagement → FAQ → Final CTA.
  * Only genuine projects and facts — nothing invented.
  */
 export default function Home() {
@@ -30,6 +31,7 @@ export default function Home() {
       <Approach />
       <WaysToWork />
       <Faq />
+      <FinalCta />
     </Layout>
   )
 }

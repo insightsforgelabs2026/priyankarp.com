@@ -16,7 +16,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              I help product teams uncover UX problems, simplify complicated workflows, and design better digital products.
+              I help product teams find UX problems, simplify complicated workflows, and design products people can actually use.
             </p>
           </Reveal>
           <Reveal delay={200}>
