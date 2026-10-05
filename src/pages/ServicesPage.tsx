@@ -34,13 +34,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={180}>
             <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/contact" className="btn">
-                Discuss a Project →
-              </Link>
-              <Link
-                to="/services/ux-design-audit"
-                className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
-              >
+              <Link to="/services/ux-design-audit" className="btn">
                 Request a UX Audit →
               </Link>
             </div>

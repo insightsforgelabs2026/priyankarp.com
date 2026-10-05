@@ -1,6 +1,4 @@
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
-import { Rollover } from '@/components/Rollover'
 
 const ways = [
   {
@@ -41,11 +39,6 @@ export default function WaysToWork() {
             </Reveal>
           ))}
         </ol>
-        <Reveal delay={160}>
-          <Link to="/contact" className="btn mt-10">
-            <Rollover text="Discuss a Project" />
-          </Link>
-        </Reveal>
       </div>
     </section>
   )

@@ -29,7 +29,7 @@ export default function ProductAudit() {
               </p>
             </Reveal>
             <Reveal delay={180}>
-              <Link to="/contact" className="btn mt-8">Request a Product Audit →</Link>
+              <Link to="/services/ux-design-audit" className="btn mt-8">Request a Product Audit →</Link>
             </Reveal>
           </div>
           <div className="md:col-span-7">

@@ -51,14 +51,6 @@ export default function ServicePage() {
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{s.sub}</p>
           </Reveal>
-          <Reveal delay={220}>
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="btn">
-                {s.cta} →
-              </Link>
-              
-            </div>
-          </Reveal>
         </div>
       </section>
 
@@ -101,9 +93,6 @@ export default function ServicePage() {
                   </li>
                 ))}
               </ul>
-              <Link to="/contact" className="u-link mt-8 inline-block text-sm font-bold text-[var(--brand)]">
-                {s.cta} →
-              </Link>
             </div>
           </Reveal>
         </div>
@@ -124,14 +113,6 @@ export default function ServicePage() {
               </Reveal>
             ))}
           </div>
-          <Reveal delay={120}>
-            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Not sure this is the right starting point?{' '}
-              <Link to="/contact" className="u-link font-bold text-[var(--on-dark)]">
-                Tell me what you’re working on →
-              </Link>
-            </p>
-          </Reveal>
         </div>
       </section>
 

@@ -105,7 +105,7 @@ export const services: Service[] = [
     hero: 'AI that people can actually understand and use.',
     sub: 'Design AI experiences that help people understand what the system is doing, what they can control and what to do next.',
     tagline: 'Make AI useful, understandable and trustworthy.',
-    cta: 'Discuss a Project',
+    cta: 'Discuss Your AI Feature',
     problems: [
       'Unclear AI behavior',
       'Low trust in the output',
@@ -158,7 +158,7 @@ export const services: Service[] = [
     hero: 'Make a complicated product easier to use.',
     sub: 'From product strategy and user flows to interfaces and prototypes, I help teams design products people can understand and use.',
     tagline: 'Turn complicated product problems into clear experiences.',
-    cta: 'Discuss a Project',
+    cta: 'Discuss Your Product',
     problems: [
       'Confusing workflows',
       'Poor navigation',
@@ -211,7 +211,7 @@ export const services: Service[] = [
     hero: 'Build a SaaS brand that works beyond the logo.',
     sub: 'Create a clear identity that connects your positioning, website, product and marketing.',
     tagline: 'Build a brand that works across product, website and marketing.',
-    cta: 'Discuss a Project',
+    cta: 'Discuss Your Brand & Site',
     problems: [
       'Generic positioning',
       'Weak visual identity',
@@ -262,7 +262,7 @@ export const services: Service[] = [
     hero: 'Stop solving the same interface problem again and again.',
     sub: 'Build a reusable design foundation that helps product and engineering teams move faster and stay consistent.',
     tagline: 'Create a consistent product foundation that scales.',
-    cta: 'Discuss a Project',
+    cta: 'Discuss Your Design System',
     problems: [
       'Inconsistent UI',
       'Repeated work across teams',
@@ -365,7 +365,7 @@ export const services: Service[] = [
     hero: 'Make the idea real before you build it.',
     sub: 'Create realistic interfaces and prototypes that help teams test ideas before development.',
     tagline: 'Turn ideas into realistic experiences before development.',
-    cta: 'Discuss a Project',
+    cta: 'Discuss Your Prototype',
     problems: [
       'Ideas are difficult to explain',
       'Teams lack a shared visual direction',
