@@ -20,7 +20,7 @@ export default function PageHero({
   return (
     <section className="relative px-5 text-[var(--on-dark)] md:px-10">
       <MeshBackground />
-      <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <div className="relative mx-auto max-w-[1440px] pb-16 pt-20 md:pb-24 md:pt-28">
         <Reveal>
           <p className="t-meta text-[var(--on-dark-dim)]">
             <span className="text-[var(--brand-on-dark)]">{label}</span>
