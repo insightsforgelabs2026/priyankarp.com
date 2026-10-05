@@ -9,7 +9,6 @@ import Credibility from '@/sections/home/Credibility'
 import Approach from '@/sections/home/Approach'
 import WaysToWork from '@/sections/home/WaysToWork'
 import Faq from '@/sections/home/Faq'
-import FinalCta from '@/sections/home/FinalCta'
 import ToolsHighlight from '@/sections/home/ToolsHighlight'
 
 /**
@@ -31,7 +30,6 @@ export default function Home() {
       <Approach />
       <WaysToWork />
       <Faq />
-      <FinalCta />
     </Layout>
   )
 }

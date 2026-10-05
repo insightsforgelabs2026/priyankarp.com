@@ -235,26 +235,6 @@ export default function ServicePage() {
         </div>
       </section>
 
-      {/* 7 — FINAL CTA */}
-      <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="sp-cta">
-        <div className="mx-auto max-w-[1440px]">
-          <Reveal>
-            <h2 id="sp-cta" className="t-hero-sm max-w-2xl">
-              {s.finalCta} <span className="text-[var(--brand-on-dark)]">→</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <div className="mt-9 flex flex-wrap items-center gap-5">
-              <Link to="/contact" className="btn">
-                {s.cta} →
-              </Link>
-              <Link to="/services" className="u-link text-sm font-bold text-[var(--on-dark)]">
-                All services →
-              </Link>
-            </div>
-          </Reveal>
-        </div>
-      </section>
     </Layout>
   )
 }

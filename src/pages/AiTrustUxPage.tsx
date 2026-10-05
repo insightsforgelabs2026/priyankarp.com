@@ -130,27 +130,6 @@ export default function AiTrustUxPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="cta-heading">
-        <div className="mx-auto max-w-[1440px]">
-          <Reveal>
-            <h2 id="cta-heading" className="t-sec max-w-2xl text-[var(--ink)]">
-              Start with what users don’t trust.
-            </h2>
-          </Reveal>
-          <Reveal delay={60}>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
-              A focused audit of your AI feature: where trust breaks down, what the interface is hiding, and what to
-              fix first. A professional paid engagement with a defined scope.
-            </p>
-          </Reveal>
-          <Reveal delay={120}>
-            <Link to="/services/ux-design-audit" className="btn mt-8">
-              Request an AI UX Audit →
-            </Link>
-          </Reveal>
-        </div>
-      </section>
     </Layout>
   )
 }

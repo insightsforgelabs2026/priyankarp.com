@@ -400,38 +400,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 12 — FINAL CONVERSION */}
-      <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="about-cta">
-        <div className="mx-auto max-w-[1440px]">
-          <Reveal>
-            <h2 id="about-cta" className="t-hero-sm max-w-2xl">
-              Have a product problem?
-            </h2>
-          </Reveal>
-          <Reveal delay={80}>
-            <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              Tell me what you’re building, what’s not working and where you need help. We can start with the
-              problem, not a predefined solution.
-            </p>
-          </Reveal>
-          <Reveal delay={140}>
-            <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/contact" className="btn">
-                Discuss a Project →
-              </Link>
-              <Link
-                to="/services/ux-design-audit"
-                className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-[var(--on-dark-line)] px-6 py-3 text-[0.92rem] font-bold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)] hover:bg-white/5 active:translate-y-px"
-              >
-                Request a Product Audit →
-              </Link>
-            </div>
-          </Reveal>
-          <Reveal delay={200}>
-            <p className="t-meta mt-8 text-[var(--on-dark-dim)]">No perfect brief required.</p>
-          </Reveal>
-        </div>
-      </section>
     </Layout>
   )
 }

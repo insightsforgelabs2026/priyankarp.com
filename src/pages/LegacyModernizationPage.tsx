@@ -129,27 +129,6 @@ export default function LegacyModernizationPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="cta-heading">
-        <div className="mx-auto max-w-[1440px]">
-          <Reveal>
-            <h2 id="cta-heading" className="t-sec max-w-2xl text-[var(--ink)]">
-              Describe the workflow. I’ll tell you honestly what it needs.
-            </h2>
-          </Reveal>
-          <Reveal delay={60}>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
-              A short conversation about where users get stuck, what the backend constrains, and whether a phased
-              modernization is the right shape for it.
-            </p>
-          </Reveal>
-          <Reveal delay={120}>
-            <Link to="/contact" className="btn mt-8">
-              Discuss Your Workflow →
-            </Link>
-          </Reveal>
-        </div>
-      </section>
     </Layout>
   )
 }
