@@ -23,12 +23,12 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="about-hero" className="t-page mt-5 max-w-3xl">
-              20+ years. Many products. One approach.
+              Experience across design and delivery.
             </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Understand the problem. Simplify the complexity. Design what matters.
+              I’m Priyankar, a designer with experience across UX, product design, visual design and front-end development. I work directly with clients to turn complex requirements into clear digital experiences.
             </p>
           </Reveal>
           <Reveal delay={180}>
@@ -276,11 +276,6 @@ export default function AboutPage() {
               </Reveal>
             ))}
           </div>
-          <Reveal delay={160}>
-            <Link to="/work" className="u-link mt-10 inline-block text-sm font-bold text-[var(--brand)]">
-              View Selected Work →
-            </Link>
-          </Reveal>
         </div>
       </section>
 
@@ -303,11 +298,6 @@ export default function AboutPage() {
                 </p>
                 <p>Relevant experience can be discussed privately when appropriate.</p>
               </div>
-            </Reveal>
-            <Reveal delay={140}>
-              <Link to="/contact" className="u-link mt-8 inline-block text-sm font-bold text-[var(--brand)]">
-                Discuss Relevant Experience →
-              </Link>
             </Reveal>
           </div>
         </div>

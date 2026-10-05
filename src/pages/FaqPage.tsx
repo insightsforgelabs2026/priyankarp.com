@@ -1,4 +1,3 @@
-import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { faqGroups } from '@/data/faq'
@@ -10,8 +9,8 @@ export default function FaqPage() {
     <Layout>
       <PageHero
         label="FAQ"
-        title="Honest answers, before you ask"
-        lede="Working with an independent studio: who does the work, how engagements start, and what things cost."
+        title="Answers before we work together."
+        lede="Information about services, project scope, timelines, deliverables and how collaboration works."
       />
       <section className="px-5 py-14 md:px-10 md:py-20" aria-label="Questions and answers">
         <div className="mx-auto max-w-[1440px] space-y-14">
@@ -35,7 +34,7 @@ export default function FaqPage() {
           <Reveal>
             <p className="max-w-2xl text-base text-[var(--text-secondary)]">
               Something else on your mind?{' '}
-              <Link to="/contact" className="u-link font-bold text-[var(--brand)]">Ask directly</Link> — you’ll hear back personally.
+              Email hello@priyankarp.com — you’ll hear back personally.
             </p>
           </Reveal>
         </div>

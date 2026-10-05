@@ -145,9 +145,6 @@ export default function ServicePage() {
                     </li>
                   ))}
                 </ul>
-                <Link to="/contact" className="btn mt-8 w-full justify-center">
-                  {s.cta} →
-                </Link>
               </div>
             </Reveal>
           </aside>

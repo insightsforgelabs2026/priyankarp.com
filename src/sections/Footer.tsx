@@ -15,16 +15,15 @@ export default function Footer() {
               Independent product design studio — SaaS, fintech and health care products.
             </p>
           </div>
-          <nav className="md:col-span-3" aria-labelledby="f-studio">
+          <nav className="md:col-span-2" aria-labelledby="f-studio">
             <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Studio</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
+                ['About', '/about'],
                 ['Work', '/work'],
                 ['Services', '/services'],
-                ['About', '/about'],
                 ['FAQ', '/faq'],
                 ['Contact', '/contact'],
-                ['Tools', '/tools'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">
@@ -34,12 +33,16 @@ export default function Footer() {
               ))}
             </ul>
           </nav>
-          <nav className="md:col-span-2" aria-labelledby="f-specialized">
-            <h4 id="f-specialized" className="t-meta text-[var(--on-dark-dim)]">Specialized</h4>
+          <nav className="md:col-span-3" aria-labelledby="f-quick">
+            <h4 id="f-quick" className="t-meta text-[var(--on-dark-dim)]">Quick Links</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
-                ['Explainable AI', '/services/ai-trust-ux'],
-                ['Legacy Modernization', '/services/legacy-modernization'],
+                ['Product Design', '/services/product-design'],
+                ['AI Product UX', '/services/ai-ml-experience'],
+                ['UX Audit', '/services/ux-design-audit'],
+                ['Design Systems', '/services/design-systems'],
+                ['Branding', '/services/saas-branding'],
+                ['Website Design', '/services/figma-design-prototyping'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">

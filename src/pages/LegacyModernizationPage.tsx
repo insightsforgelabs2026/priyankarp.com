@@ -40,13 +40,6 @@ export default function LegacyModernizationPage() {
               capability, without breaking what already works.
             </p>
           </Reveal>
-          <Reveal delay={220}>
-            <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/contact" className="btn">
-                Discuss Your Workflow →
-              </Link>
-            </div>
-          </Reveal>
         </div>
       </section>
 

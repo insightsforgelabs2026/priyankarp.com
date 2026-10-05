@@ -1,4 +1,3 @@
-import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import MeshBackground from '@/components/MeshBackground'
 import { Reveal } from '@/components/Reveal'
@@ -55,14 +54,6 @@ export default function ToolsPage() {
             <div className="mt-10 max-w-4xl">
               <WorkflowFrictionCalculator />
             </div>
-          </Reveal>
-          <Reveal delay={180}>
-            <p className="mt-8 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
-              If the number is uncomfortable, the next step is finding where the friction lives.{' '}
-              <Link to="/services/ux-design-audit" className="u-link font-bold text-[var(--brand)]">
-                Request a UX Audit →
-              </Link>
-            </p>
           </Reveal>
         </div>
       </section>

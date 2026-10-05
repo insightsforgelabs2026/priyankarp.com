@@ -61,14 +61,6 @@ export default function Services() {
             </Reveal>
           ))}
         </div>
-        <Reveal delay={160}>
-          <p className="mt-8 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
-            Need ongoing senior design support instead of a one-off project?{' '}
-            <Link to="/contact" className="u-link font-bold text-[var(--brand)]">
-              Ask about a design partnership →
-            </Link>
-          </p>
-        </Reveal>
       </div>
     </section>
   )

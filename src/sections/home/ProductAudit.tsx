@@ -1,4 +1,3 @@
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 const deliverables = [
@@ -27,9 +26,6 @@ export default function ProductAudit() {
               <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
                 A senior review of your product that finds what’s confusing, ranks what to fix first, and ends in a plan you can act on — a professional paid engagement, not a sales call in disguise.
               </p>
-            </Reveal>
-            <Reveal delay={180}>
-              <Link to="/services/ux-design-audit" className="btn mt-8">Request a Product Audit →</Link>
             </Reveal>
           </div>
           <div className="md:col-span-7">

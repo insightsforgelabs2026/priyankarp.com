@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { navServices } from '@/data/services'
 import { ServiceMark } from '@/components/ServiceMark'
-import { Rollover } from '@/components/Rollover'
 
 const links = [
   { label: 'Work', to: '/work' },
@@ -166,9 +165,6 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link to="/contact" className="btn hidden !px-5 !py-2.5 !text-[13px] sm:inline-flex">
-            <Rollover text="Discuss a Project" />
-          </Link>
           <button
             ref={menuBtnRef}
             className="flex h-11 w-11 items-center justify-center rounded-[10px] border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
@@ -260,9 +256,6 @@ export default function Header() {
               ),
             )}
             <li className="pt-3">
-              <NavLink to="/contact" onClick={() => setOpen(false)} className="btn w-full justify-center">
-                Discuss a Project
-              </NavLink>
             </li>
           </ul>
         </nav>

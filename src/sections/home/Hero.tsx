@@ -12,12 +12,12 @@ export default function Hero() {
         <div className="max-w-4xl">
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero">
-              Your product has a problem. Let’s find it.
+              Complex products. Clearer experiences.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              I help product teams find UX problems, simplify complicated workflows, and design products people understand and use.
+              I help SaaS, enterprise and AI product teams simplify complex workflows, solve usability problems and build products people can use with confidence.
             </p>
           </Reveal>
           <Reveal delay={200}>
@@ -27,7 +27,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={240}>
             <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/services/ux-design-audit" className="btn">
+              <Link to="/contact" className="btn">
                 <Rollover text="Request a Product Audit" /> →
               </Link>
             </div>

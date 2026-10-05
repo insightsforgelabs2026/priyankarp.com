@@ -23,21 +23,14 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="svc-hero" className="t-page mt-8 max-w-3xl">
-              Design services for products that need to work.
+              Design services for better digital products.
             </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              I help companies solve product, UX, AI and brand problems, from identifying what’s wrong to designing
-              what comes next.
+              From improving existing products to building new digital experiences, I help teams make complex ideas easier to
+              understand, use and deliver.
             </p>
-          </Reveal>
-          <Reveal delay={180}>
-            <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/services/ux-design-audit" className="btn">
-                Request a UX Audit →
-              </Link>
-            </div>
           </Reveal>
         </div>
       </section>
@@ -74,29 +67,6 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* NOT SURE WHAT YOU NEED? */}
-      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="svc-unsure">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-end gap-8 md:grid-cols-12">
-          <div className="md:col-span-8">
-            <Reveal>
-              <h2 id="svc-unsure" className="t-sec max-w-xl">
-                Not sure what you need?
-              </h2>
-            </Reveal>
-            <Reveal delay={60}>
-              <p className="t-lede mt-5 max-w-xl text-[var(--on-dark-dim)]">
-                Tell me what you’re building, what’s not working and where you’re stuck. I’ll help identify the right
-                starting point.
-              </p>
-            </Reveal>
-          </div>
-          <Reveal delay={100} className="md:col-span-4 md:text-right">
-            <Link to="/contact" className="btn">
-              Talk About Your Project →
-            </Link>
-          </Reveal>
-        </div>
-      </section>
 
       {/* FROM PROBLEM TO SOLUTION */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-path">

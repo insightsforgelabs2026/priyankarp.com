@@ -56,7 +56,7 @@ export const projects: Project[] = [
     url: 'https://www.dawnpulse.org/',
     category: 'Client product · SaaS · Marketing Analytics',
     tagline: 'Plain-English marketing analytics & daily reporting',
-    result: 'From dashboard fatigue to a 60-second daily briefing',
+    result: 'From dashboard fatigue to a morning briefing designed to be read in sixty seconds',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
     cats: ['Brand', 'Digital', 'Product'],
     year: '2025 — Ongoing',
@@ -108,7 +108,7 @@ export const projects: Project[] = [
       },
     ],
     outcomes: [
-      { value: '60s', label: 'Daily read time by design' },
+      { value: '60s', label: 'Read-time design target' },
       { value: '03', label: 'Zero-config ingestion paths' },
       { value: '01', label: 'Paragraph as the whole interface' },
     ],

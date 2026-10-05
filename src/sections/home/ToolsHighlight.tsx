@@ -1,4 +1,3 @@
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 /** TOOLS HIGHLIGHT — the free calculator, surfaced on the homepage. */
@@ -24,11 +23,6 @@ export default function ToolsHighlight() {
             </Reveal>
           </div>
           <div className="flex flex-col justify-end md:col-span-5">
-            <Reveal delay={160}>
-              <Link to="/tools" className="btn w-full justify-center md:w-auto">
-                Try the Calculator →
-              </Link>
-            </Reveal>
             <Reveal delay={200}>
               <p className="t-meta mt-5 text-[var(--text-muted)]">
                 Workflow Friction Calculator — free, no sign-up

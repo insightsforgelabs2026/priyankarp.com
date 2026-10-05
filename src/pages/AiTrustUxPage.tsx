@@ -40,13 +40,6 @@ export default function AiTrustUxPage() {
               inconvenience, it’s a liability.
             </p>
           </Reveal>
-          <Reveal delay={220}>
-            <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/services/ux-design-audit" className="btn">
-                Request an AI UX Audit →
-              </Link>
-            </div>
-          </Reveal>
         </div>
       </section>
 

@@ -10,8 +10,8 @@ export default function WorkPage() {
     <Layout>
       <PageHero
         label="Work"
-        title="Selected work, documented end to end"
-        lede="Product and digital design case studies, each traced from the original problem to the shipped result. No invented metrics — the work speaks in decisions and outcomes."
+        title="Product design, from problem to working experience."
+        lede="Selected projects across analytics and learning products — what needed to be solved, how I approached the work and what I delivered."
       />
       <section className="py-14 md:py-20" aria-label="Case studies">
         <div className="space-y-16 md:space-y-24">

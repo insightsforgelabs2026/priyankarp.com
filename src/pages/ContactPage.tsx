@@ -82,7 +82,7 @@ export default function ContactPage() {
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">Have a product problem?</h1>
+            <h1 className="t-page mt-5 max-w-3xl">Tell me about your project.</h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
