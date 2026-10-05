@@ -81,7 +81,7 @@
   /* ── Type scale — editorial, measured ───────────────── */
   .t-hero {
     font-size: clamp(2.625rem, 5vw, 4.375rem); /* 42 → 70px */
-    line-height: 1.04;
+    line-height: 1.09;
     font-weight: 800;
     letter-spacing: -0.032em;
   }
@@ -93,7 +93,7 @@
   }
   .t-page {
     font-size: clamp(2.25rem, 4vw, 3.625rem); /* 36 → 58px */
-    line-height: 1.05;
+    line-height: 1.08;
     font-weight: 800;
     letter-spacing: -0.028em;
   }
