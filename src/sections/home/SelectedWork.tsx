@@ -25,9 +25,10 @@ export default function SelectedWork() {
                       <img
                         src={`/work/${p.shots[0]}.png`}
                         alt={`${p.name} — ${p.tagline}`}
-                        width={1440}
-                        height={900}
+                        width={2160}
+                        height={1350}
                         loading={i === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={i === 0 ? 'high' : 'auto'}
                         className="rounded-[2px] transition-transform duration-500 img-fade group-hover:scale-[1.01]"
                       />
                     </div>

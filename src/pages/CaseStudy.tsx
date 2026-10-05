@@ -173,8 +173,8 @@ function ProductBlock({ project }: { project: Project }) {
                   <img
                     src={`/work/${s}.png`}
                     alt={`${project.name} — product detail ${i + 1}`}
-                    width={1440}
-                    height={900}
+                    width={2160}
+                    height={1350}
                     loading="lazy"
                   />
                 </div>
