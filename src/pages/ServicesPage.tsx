@@ -35,7 +35,7 @@ export default function ServicesPage() {
           <Reveal delay={180}>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link to="/contact" className="btn">
-                Start a Project →
+                Discuss a Project →
               </Link>
               <Link
                 to="/services/ux-design-audit"

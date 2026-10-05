@@ -26,7 +26,7 @@ export default function FinalCta() {
           <div className="flex flex-col justify-end gap-5 md:col-span-5">
             <Reveal delay={160}>
               <Link to="/contact" className="btn w-full justify-center md:w-auto">
-                Start a Project →
+                Discuss a Project →
               </Link>
             </Reveal>
             <Reveal delay={200}>

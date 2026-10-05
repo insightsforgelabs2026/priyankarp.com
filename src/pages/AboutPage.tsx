@@ -39,7 +39,7 @@ export default function AboutPage() {
           <Reveal delay={240}>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link to="/contact" className="btn">
-                Start a Project →
+                Discuss a Project →
               </Link>
               <Link
                 to="/work"
@@ -417,7 +417,7 @@ export default function AboutPage() {
           <Reveal delay={140}>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link to="/contact" className="btn">
-                Start a Project →
+                Discuss a Project →
               </Link>
               <Link
                 to="/services/ux-design-audit"

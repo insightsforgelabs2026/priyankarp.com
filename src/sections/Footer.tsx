@@ -26,6 +26,7 @@ export default function Footer() {
                 ['Services', '/services'],
                 ['Approach', '/approach'],
                 ['About', '/about'],
+                ['Insights', '/insights'],
                 ['FAQ', '/faq'],
                 ['Contact', '/contact'],
                 ['Tools', '/tools'],

@@ -8,6 +8,7 @@ const links = [
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
   { label: 'About', to: '/about' },
+  { label: 'Insights', to: '/insights' },
   { label: 'FAQ', to: '/faq' },
 ]
 
@@ -80,7 +81,7 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(250,249,245,0.94)] backdrop-blur-sm transition-colors ${
+      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(248,249,252,0.94)] backdrop-blur-sm transition-colors ${
         scrolled || svcOpen ? 'border-[var(--border)]' : 'border-transparent'
       }`}
     >
@@ -261,7 +262,7 @@ export default function Header() {
             )}
             <li className="pt-3">
               <NavLink to="/contact" onClick={() => setOpen(false)} className="btn w-full justify-center">
-                Start a Project
+                Discuss a Project
               </NavLink>
             </li>
           </ul>

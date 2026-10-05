@@ -6,8 +6,8 @@
   :root {
     /* ── Rebuild palette ─────────────────────────────────
        Cobalt #1717E8 — signature, used strategically
-       Deep navy #0E0E24 — dark surfaces
-       Warm off-white #FAF9F5 — page ground
+       Dark navy #101828 — dark surfaces
+       Off-white #F8F9FC — page ground
        Neutral gray #55565E — secondary text
        Light gray #EFEFE9 — soft surfaces / borders */
 
@@ -20,13 +20,13 @@
     --text-secondary: #55565e; /* neutral gray — 7.5:1 on off-white */
     --text-muted: #6b6c75;
 
-    --bg: #faf9f5;             /* warm off-white */
+    --bg: #f8f9fc;             /* off-white */
     --surface: #ffffff;
-    --surface-soft: #efefe9;   /* very light gray */
-    --bg-dark: #0e0e24;        /* deep navy */
+    --surface-soft: #eef0f5;   /* very light gray */
+    --bg-dark: #101828;        /* dark navy */
 
-    --border: #e2e1d8;
-    --border-strong: #c9c8bd;
+    --border: #e2e4ea;
+    --border-strong: #c8ccd6;
 
     --on-dark: #f4f4fb;
     --on-dark-dim: rgba(244, 244, 251, 0.66);

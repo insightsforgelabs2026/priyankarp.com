@@ -42,7 +42,7 @@ export default function WaysToWork() {
         </ol>
         <Reveal delay={160}>
           <Link to="/contact" className="btn mt-10">
-            Start a Project
+            Discuss a Project
           </Link>
         </Reveal>
       </div>
