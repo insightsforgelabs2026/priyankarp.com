@@ -29,11 +29,6 @@ export const meta: Record<string, RouteMeta> = {
     description:
       'Independent product design, led personally. 20+ years across design, digital and front-end development; 10+ years in UX and product design.',
   },
-  '/insights': {
-    title: 'Insights — Priyankar P',
-    description:
-      'Short studio notes on product design: auditing before redesigning, making AI understandable, and modernizing legacy workflows without breaking them.',
-  },
   '/faq': {
     title: 'FAQ — Priyankar P',
     description:
@@ -106,7 +101,6 @@ export const allRoutes: string[] = [
   '/services',
   ...services.map((s) => `/services/${s.slug}`),
   '/about',
-  '/insights',
   '/faq',
   '/contact',
   '/privacy',

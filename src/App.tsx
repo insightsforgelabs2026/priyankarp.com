@@ -11,7 +11,6 @@ import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
 import TermsPage from '@/pages/TermsPage'
 import SitemapPage from '@/pages/SitemapPage'
-import InsightsPage from '@/pages/InsightsPage'
 import NotFoundPage from '@/pages/NotFoundPage'
 import AiTrustUxPage from '@/pages/AiTrustUxPage'
 import LegacyModernizationPage from '@/pages/LegacyModernizationPage'
@@ -76,8 +75,6 @@ export default function App() {
         <Route path="/process" element={<Navigate to="/about" replace />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
-        <Route path="/insights" element={<InsightsPage />} />
-        <Route path="/insights/:slug" element={<Navigate to="/insights" replace />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
