@@ -20,10 +20,13 @@
     --text-secondary: #55565e; /* neutral gray — 7.5:1 on off-white */
     --text-muted: #6b6c75;
 
-    --bg: #f8f9fc;             /* off-white */
+    --bg: #f6f5f0;             /* warm off-white */
     --surface: #ffffff;
     --surface-soft: #eef0f5;   /* very light gray */
-    --bg-dark: #101828;        /* dark navy */
+    --bg-dark: #172033;        /* deep navy */
+    --lavender: #eae4ff;       /* soft lavender — selective accent */
+    --lime: #d8f36a;           /* lime — selective accent */
+    --coral: #ff806e;          /* coral — selective accent */
 
     --border: #e2e4ea;
     --border-strong: #c8ccd6;

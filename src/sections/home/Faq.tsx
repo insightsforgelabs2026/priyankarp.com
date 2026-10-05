@@ -1,31 +1,29 @@
+import { useState } from 'react'
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 const faqs = [
   {
-    q: 'What types of businesses do you work with?',
-    a: 'SaaS and B2B product companies, startups building or improving digital products, enterprise teams dealing with complex workflows, and AI product teams who need their features to be understandable.',
+    q: 'Who does the work?',
+    a: 'The founder — directly. Design, decisions and delivery stay with one person from first conversation to final handoff.',
   },
   {
-    q: 'Can you help improve an existing product?',
-    a: 'Yes — most engagements start from something that already exists. An audit of what is working, what is confusing and what is quietly costing you users comes before any redesign.',
+    q: 'What types of products does the studio work on?',
+    a: 'SaaS and B2B products, startups building digital products, enterprise teams improving complex software, and AI products that need to be understandable.',
   },
   {
-    q: 'Do you offer both design and development?',
-    a: 'Both, where it helps. Frontend development supports the product work; if you have an engineering team, the deliverable is design they can build from directly.',
+    q: 'Can design and development be handled together?',
+    a: 'Yes. Frontend development supports the design work; if you have an engineering team, the deliverable is design they can build from directly.',
   },
   {
-    q: 'Can you work with an in-house product or engineering team?',
-    a: 'Yes. The studio works alongside in-house teams — leading the design, supporting your designers, or embedding with engineering through implementation.',
-  },
-  {
-    q: 'What happens during a product audit?',
-    a: 'A senior review of your key screens and user journeys, ending in prioritised usability findings and practical recommendations. It is a defined professional engagement with a written scope, not a sales call.',
+    q: 'What does a product audit include?',
+    a: 'A focused review of your key screens and journeys, ending in usability findings, prioritised recommendations and practical next steps.',
   },
 ]
 
-/** FAQ — the five questions buyers actually ask before starting. */
+/** FAQ — compact, accessible accordion. */
 export default function Faq() {
+  const [open, setOpen] = useState<number>(0)
   return (
     <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="faq-heading">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
@@ -35,7 +33,7 @@ export default function Faq() {
           </Reveal>
           <Reveal delay={60}>
             <h2 id="faq-heading" className="t-sec mt-8 text-[var(--ink)]">
-              Questions before we begin
+              Before we begin
             </h2>
           </Reveal>
           <Reveal delay={120}>
@@ -45,14 +43,42 @@ export default function Faq() {
           </Reveal>
         </div>
         <div className="md:col-span-8">
-          <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
-            {faqs.map((f, i) => (
-              <Reveal key={f.q} delay={i * 50} className="py-6">
-                <dt className="text-base font-semibold text-[var(--ink)]">{f.q}</dt>
-                <dd className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</dd>
-              </Reveal>
-            ))}
-          </dl>
+          <div className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+            {faqs.map((f, i) => {
+              const expanded = open === i
+              return (
+                <Reveal key={f.q} delay={i * 50}>
+                  <h3>
+                    <button
+                      type="button"
+                      aria-expanded={expanded}
+                      aria-controls={`faq-panel-${i}`}
+                      id={`faq-button-${i}`}
+                      onClick={() => setOpen(expanded ? -1 : i)}
+                      className="flex w-full items-center justify-between gap-6 py-5 text-left text-base font-semibold text-[var(--ink)]"
+                    >
+                      {f.q}
+                      <span
+                        aria-hidden="true"
+                        className={`text-xl font-normal text-[var(--brand)] transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}
+                      >
+                        +
+                      </span>
+                    </button>
+                  </h3>
+                  <div
+                    id={`faq-panel-${i}`}
+                    role="region"
+                    aria-labelledby={`faq-button-${i}`}
+                    hidden={!expanded}
+                    className="pb-6"
+                  >
+                    <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
+                  </div>
+                </Reveal>
+              )
+            })}
+          </div>
         </div>
       </div>
     </section>
