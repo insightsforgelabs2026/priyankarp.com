@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="hero-heading">
       <MeshBackground />
-      <div className="relative mx-auto max-w-[1440px] flex min-h-[92vh] flex-col justify-center pb-24 pt-28 md:pb-36">
+      <div className="relative mx-auto max-w-[1440px] flex min-h-[68vh] flex-col justify-center pb-16 pt-24 md:min-h-[72vh] md:pb-24">
         <div className="max-w-4xl">
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero">

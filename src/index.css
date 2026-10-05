@@ -80,7 +80,7 @@
 @layer utilities {
   /* ── Type scale — editorial, measured ───────────────── */
   .t-hero {
-    font-size: clamp(2.625rem, 5vw, 4.375rem); /* 42 → 70px */
+    font-size: clamp(2.25rem, 4.2vw, 3.625rem); /* 36 → 58px */
     line-height: 1.09;
     font-weight: 800;
     letter-spacing: -0.032em;
