@@ -5,6 +5,7 @@ import { Reveal } from '@/components/Reveal'
 
 type Note = {
   title: string
+  date: string
   standfirst: string
   paragraphs: string[]
 }
@@ -12,6 +13,7 @@ type Note = {
 const notes: Note[] = [
   {
     title: 'Audit before you redesign',
+    date: 'September 2026',
     standfirst: 'Most redesigns fail because they redesign the wrong thing.',
     paragraphs: [
       'A redesign starts with an assumption: that the team knows what is broken. Sometimes that assumption is right. Often it is a guess wearing a roadmap. Screens get redrawn, the navigation gets reshuffled, and six months later the same numbers refuse to move — because the real problem was never on the screens anyone looked at.',
@@ -21,6 +23,7 @@ const notes: Note[] = [
   },
   {
     title: 'AI features fail at the interface, not the model',
+    date: 'September 2026',
     standfirst: 'Users don’t distrust AI because it’s wrong sometimes. They distrust it because they can’t tell when.',
     paragraphs: [
       'Most AI features present every answer with the same confidence. The model was certain, or it was guessing — the interface doesn’t say. So users make their own rule: trust it all, or trust none of it. Neither rule is good for the product.',
@@ -30,6 +33,7 @@ const notes: Note[] = [
   },
   {
     title: 'Legacy software doesn’t need a rewrite. It needs a map.',
+    date: 'September 2026',
     standfirst: 'When users open support tickets to find a screen, the problem isn’t training. It’s structure.',
     paragraphs: [
       'Enterprise and ERP products grow by addition. Every feature made sense when it shipped; together they make a product nobody can hold in their head. The instinct is to redesign everything. The instinct is wrong — the backend can’t be rewritten, the users can’t be retrained overnight, and a big-bang redesign breaks the workflows that do work.',
@@ -55,7 +59,7 @@ export default function InsightsPage() {
             <Reveal key={n.title} delay={i * 40}>
               <article className="grid grid-cols-1 gap-8 border-t border-[var(--border)] py-14 md:grid-cols-12 md:py-16">
                 <div className="md:col-span-4">
-                  <p className="t-meta text-[var(--text-muted)]">{String(i + 1).padStart(2, '0')}</p>
+                  <p className="t-meta text-[var(--text-muted)]">{n.date}</p>
                   <h2 className="t-sub mt-4 text-[var(--ink)]">{n.title}</h2>
                   <p className="mt-4 text-[15px] font-semibold leading-relaxed text-[var(--brand)]">
                     {n.standfirst}
@@ -70,6 +74,7 @@ export default function InsightsPage() {
                       {p}
                     </p>
                   ))}
+                  <p className="t-meta mt-8 text-[var(--text-muted)]">— Priyankar</p>
                 </div>
               </article>
             </Reveal>

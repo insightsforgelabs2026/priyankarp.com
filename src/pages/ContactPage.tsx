@@ -100,7 +100,7 @@ export default function ContactPage() {
               <Reveal className="border border-[var(--border)] bg-[var(--surface)] p-8 md:p-10">
                 <h2 className="t-sub text-[var(--ink)]">Message received.</h2>
                 <p className="mt-3 text-base text-[var(--text-secondary)]">
-                  Thanks, {form.name.split(' ')[0]}. You’ll hear back personally — usually within one working day. If it’s urgent, write directly to{' '}
+                  Thanks, {form.name.split(' ')[0]}. If it’s urgent, write directly to{' '}
                   <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-bold text-[var(--brand)]">{CONTACT_EMAIL}</a>.
                 </p>
               </Reveal>

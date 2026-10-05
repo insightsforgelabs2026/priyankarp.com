@@ -69,8 +69,8 @@ export default function AboutPage() {
             <Reveal delay={100}>
               <div className="max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
                 <p>
-                  I started when digital experiences were very different from what they are today. Over the years,
-                  the tools changed, platforms changed and technology changed.
+                  I started when digital experiences were very different from what they are today. The tools,
+                  platforms and technology all changed.
                 </p>
                 <p className="text-lg font-bold text-[var(--ink)]">The fundamentals didn’t.</p>
               </div>

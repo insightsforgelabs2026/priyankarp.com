@@ -17,14 +17,12 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              I help product teams find UX problems, simplify complicated workflows, and design products people can actually use.
+              I help product teams find UX problems, simplify complicated workflows, and design products people understand and use.
             </p>
           </Reveal>
           <Reveal delay={200}>
-            <p className="t-meta mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[var(--on-dark-dim)]">
-              {['20+ years', 'Product Design', 'UX Strategy', 'AI/ML', 'SaaS', 'Enterprise'].map((i) => (
-                <span key={i}>{i}</span>
-              ))}
+            <p className="t-meta mt-6 text-[var(--on-dark-dim)]">
+              20+ years designing complex software — SaaS, enterprise and AI products
             </p>
           </Reveal>
           <Reveal delay={240}>

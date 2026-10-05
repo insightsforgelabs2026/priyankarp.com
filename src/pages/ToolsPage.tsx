@@ -27,7 +27,7 @@ export default function ToolsPage() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Simple calculators for the questions product teams ask before a redesign: what is friction actually
+              A simple calculator for the question product teams ask before a redesign: what is friction
               costing?
             </p>
           </Reveal>

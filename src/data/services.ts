@@ -105,7 +105,7 @@ export const services: Service[] = [
     hero: 'AI that people can actually understand and use.',
     sub: 'Design AI experiences that help people understand what the system is doing, what they can control and what to do next.',
     tagline: 'Make AI useful, understandable and trustworthy.',
-    cta: 'Discuss an AI Product',
+    cta: 'Discuss a Project',
     problems: [
       'Unclear AI behavior',
       'Low trust in the output',
@@ -137,7 +137,7 @@ export const services: Service[] = [
     ],
     engagement:
       'A focused sprint to make one AI workflow trustworthy, or folded into a broader product engagement. Starts with a short consultation to understand the product.',
-    finalCta: 'Have an AI feature users don’t trust? Let’s talk',
+    finalCta: 'Have an AI feature users don’t trust?',
     faqs: [
       {
         q: 'Do you build the AI models?',
@@ -158,7 +158,7 @@ export const services: Service[] = [
     hero: 'Make a complicated product easier to use.',
     sub: 'From product strategy and user flows to interfaces and prototypes, I help teams design products people can understand and use.',
     tagline: 'Turn complicated product problems into clear experiences.',
-    cta: 'Start a Product Project',
+    cta: 'Discuss a Project',
     problems: [
       'Confusing workflows',
       'Poor navigation',
@@ -211,7 +211,7 @@ export const services: Service[] = [
     hero: 'Build a SaaS brand that works beyond the logo.',
     sub: 'Create a clear identity that connects your positioning, website, product and marketing.',
     tagline: 'Build a brand that works across product, website and marketing.',
-    cta: 'Start a Branding Project',
+    cta: 'Discuss a Project',
     problems: [
       'Generic positioning',
       'Weak visual identity',
@@ -262,7 +262,7 @@ export const services: Service[] = [
     hero: 'Stop solving the same interface problem again and again.',
     sub: 'Build a reusable design foundation that helps product and engineering teams move faster and stay consistent.',
     tagline: 'Create a consistent product foundation that scales.',
-    cta: 'Build a Design System',
+    cta: 'Discuss a Project',
     problems: [
       'Inconsistent UI',
       'Repeated work across teams',
@@ -275,7 +275,7 @@ export const services: Service[] = [
       'Component libraries',
       'Patterns and documentation',
       'Accessibility foundations',
-      'Figma libraries your team actually uses',
+      'Figma libraries your team builds from directly',
     ],
     deliverables: [
       'Tokens',
@@ -293,7 +293,7 @@ export const services: Service[] = [
     ],
     engagement:
       'A defined project that audits what exists, builds the foundations and documents the system — or ongoing system ownership alongside a design partnership.',
-    finalCta: 'Tired of designing the same screen twice? Let’s talk.',
+    finalCta: 'Tired of designing the same screen twice?',
     faqs: [
       {
         q: 'We already have a component library. Can you work with it?',
@@ -365,7 +365,7 @@ export const services: Service[] = [
     hero: 'Make the idea real before you build it.',
     sub: 'Create realistic interfaces and prototypes that help teams test ideas before development.',
     tagline: 'Turn ideas into realistic experiences before development.',
-    cta: 'Start a Design Project',
+    cta: 'Discuss a Project',
     problems: [
       'Ideas are difficult to explain',
       'Teams lack a shared visual direction',

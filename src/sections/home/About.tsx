@@ -25,7 +25,7 @@ export default function About() {
     <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="philosophy-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label">Philosophy</p>
+          <p className="s-label">How I think</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="philosophy-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">

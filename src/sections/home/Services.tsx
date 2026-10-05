@@ -47,7 +47,7 @@ export default function Services() {
             How I can help
           </h2>
           <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
-            Six services, one starting point: the problem your product has right now.
+            Six services, one starting point: the problem your product has.
           </p>
         </Reveal>
         <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-2">

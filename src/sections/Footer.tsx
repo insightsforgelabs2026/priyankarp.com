@@ -12,10 +12,7 @@ export default function Footer() {
               <span className="text-[14px] font-extrabold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Independent Product Design Studio
-            </p>
-            <p className="mt-2 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              SaaS · Fintech · Health Care
+              Independent product design studio — SaaS, fintech and health care products.
             </p>
           </div>
           <nav className="md:col-span-3" aria-labelledby="f-studio">
@@ -62,7 +59,7 @@ export default function Footer() {
               </a>
             </address>
             <p className="mt-6 text-sm text-[var(--on-dark-dim)]">
-              Remote-first. Working with product teams worldwide.
+              Remote-first, working with product teams worldwide.
             </p>
           </div>
         </div>

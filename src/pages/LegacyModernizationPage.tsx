@@ -100,7 +100,7 @@ export default function LegacyModernizationPage() {
             {[
               {
                 t: 'Information architecture first',
-                d: 'Before any screen is redrawn, the whole product is mapped: what exists, what users actually do, and where the structure fights them. The new IA is the deliverable everything else hangs on.',
+                d: 'Before any screen is redrawn, the whole product is mapped: what exists, what users really do, and where the structure fights them. The new IA is the deliverable everything else hangs on.',
               },
               {
                 t: 'Workflow simplification',

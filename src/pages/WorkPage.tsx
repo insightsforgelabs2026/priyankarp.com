@@ -54,7 +54,7 @@ export default function WorkPage() {
                     </div>
                   </dl>
                   <Link to={`/work/${p.slug}`} className="u-link mt-6 inline-block text-sm font-bold text-[var(--brand)]">
-                    View Case Study →
+                    Read the case study →
                   </Link>
                 </div>
               </article>

@@ -40,7 +40,7 @@ export default function SelectedWork() {
                   </h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.tagline}. {p.result}.</p>
                   <Link to={`/work/${p.slug}`} className="u-link mt-6 inline-block text-sm font-bold text-[var(--brand)]">
-                    View Case Study →
+                    Read the case study →
                   </Link>
                 </div>
               </article>
