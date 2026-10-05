@@ -1,16 +1,15 @@
 import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
 import SelectedWork from '@/sections/home/SelectedWork'
-import Problems from '@/sections/home/Problems'
-import ProductAudit from '@/sections/home/ProductAudit'
 import Services from '@/sections/home/Services'
+import HowIWork from '@/sections/home/HowIWork'
 import About from '@/sections/home/About'
-import Approach from '@/sections/home/Approach'
 import Faq from '@/sections/home/Faq'
+import ClosingCta from '@/sections/home/ClosingCta'
 
 /**
- * Homepage — Hero → Selected Work → Problems → Product Audit → Services
- * → What sets the studio apart → Process → FAQ. One promotional CTA, in the hero.
+ * Homepage — Hero → Selected Work → What I do → How I work → Why this studio
+ * → FAQ → Closing CTA. Product visuals carry the proof; two enquiry doors.
  * Only genuine projects and facts — nothing invented.
  */
 export default function Home() {
@@ -18,12 +17,11 @@ export default function Home() {
     <Layout>
       <Hero />
       <SelectedWork />
-      <Problems />
-      <ProductAudit />
       <Services />
+      <HowIWork />
       <About />
-      <Approach />
       <Faq />
+      <ClosingCta />
     </Layout>
   )
 }

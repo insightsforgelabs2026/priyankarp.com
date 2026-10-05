@@ -165,6 +165,12 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
+          <Link
+            to="/contact"
+            className="hidden items-center gap-2 rounded-[6px] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
+          >
+            Discuss a Project
+          </Link>
           <button
             ref={menuBtnRef}
             className="flex h-11 w-11 items-center justify-center rounded-[10px] border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
@@ -256,6 +262,13 @@ export default function Header() {
               ),
             )}
             <li className="pt-3">
+              <Link
+                to="/contact"
+                onClick={() => setOpen(false)}
+                className="btn w-full justify-center"
+              >
+                Discuss a Project →
+              </Link>
             </li>
           </ul>
         </nav>
