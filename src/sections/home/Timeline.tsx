@@ -21,7 +21,7 @@ export default function Timeline() {
             key={e.era}
             className="grid grid-cols-1 gap-1 border-b border-[var(--on-dark-line)] py-5 sm:grid-cols-12 sm:items-baseline sm:gap-6"
           >
-            <h3 className="text-base font-extrabold tracking-[-0.01em] text-[var(--on-dark)] sm:col-span-3">
+            <h3 className="text-base font-semibold tracking-[-0.01em] text-[var(--on-dark)] sm:col-span-3">
               {e.era}
             </h3>
             <span className="text-[14px] leading-relaxed text-[var(--on-dark-dim)] sm:col-span-9">{e.note}</span>

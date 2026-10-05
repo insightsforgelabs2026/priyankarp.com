@@ -18,7 +18,7 @@ const initial: FormState = { name: '', email: '', company: '', type: '', timelin
 
 const fieldCls =
   'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none'
-const labelCls = 'mb-2 block text-[13px] font-bold uppercase tracking-[0.08em] text-[var(--ink)]'
+const labelCls = 'mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]'
 const errCls = 'mt-1.5 text-sm font-semibold text-[#c81e1e]'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
@@ -101,7 +101,7 @@ export default function ContactPage() {
                 <h2 className="t-sub text-[var(--ink)]">Message received.</h2>
                 <p className="mt-3 text-base text-[var(--text-secondary)]">
                   Thanks, {form.name.split(' ')[0]}. If it’s urgent, write directly to{' '}
-                  <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-bold text-[var(--brand)]">{CONTACT_EMAIL}</a>.
+                  <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-semibold text-[var(--brand)]">{CONTACT_EMAIL}</a>.
                 </p>
               </Reveal>
             ) : (
@@ -127,7 +127,7 @@ export default function ContactPage() {
                     <legend className={labelCls}>What do you need?</legend>
                     <div className="flex flex-wrap gap-3">
                       {['Product design', 'AI product design', 'UX audit', 'Design partnership', 'Not sure yet'].map((t) => (
-                        <label key={t} className={`cursor-pointer border px-4 py-2.5 text-sm font-bold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
+                        <label key={t} className={`cursor-pointer border px-4 py-2.5 text-sm font-semibold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
                           <input type="radio" name="project-type" value={t} checked={form.type === t} onChange={set('type')} className="sr-only" />
                           {t}
                         </label>
@@ -158,7 +158,7 @@ export default function ContactPage() {
             <Reveal delay={100}>
               <div className="border border-[var(--border)] bg-[var(--surface)] p-7 md:p-8">
                 <h3 className="t-meta text-[var(--text-muted)]">Prefer email?</h3>
-                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block text-base font-bold text-[var(--brand)]">
+                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block text-base font-semibold text-[var(--brand)]">
                   {CONTACT_EMAIL}
                 </a>
                 <h3 className="t-meta mt-8 text-[var(--text-muted)]">What happens next</h3>

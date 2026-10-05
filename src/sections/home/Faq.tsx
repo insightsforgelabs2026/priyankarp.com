@@ -18,7 +18,7 @@ export default function Faq() {
             </h2>
           </Reveal>
           <Reveal delay={120}>
-            <Link to="/faq" className="u-link mt-6 inline-block text-sm font-bold text-[var(--brand)]">
+            <Link to="/faq" className="u-link mt-6 inline-block text-sm font-semibold text-[var(--brand)]">
               All questions →
             </Link>
           </Reveal>
@@ -27,7 +27,7 @@ export default function Faq() {
           <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
             {picks.map((f, i) => (
               <Reveal key={f.q} delay={i * 50} className="py-6">
-                <dt className="text-base font-bold text-[var(--ink)]">{f.q}</dt>
+                <dt className="text-base font-semibold text-[var(--ink)]">{f.q}</dt>
                 <dd className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</dd>
               </Reveal>
             ))}

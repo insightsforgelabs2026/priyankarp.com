@@ -30,7 +30,7 @@ export default function Industries() {
                   <IndustryMark mark={ind.mark} />
                 </span>
                 <div>
-                  <h3 className="text-lg font-bold tracking-[-0.01em]">{ind.name}</h3>
+                  <h3 className="text-lg font-semibold tracking-[-0.01em]">{ind.name}</h3>
                 </div>
               </Reveal>
             ))}

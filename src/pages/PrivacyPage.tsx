@@ -53,7 +53,7 @@ export default function PrivacyPage() {
           ))}
           <Reveal>
             <p className="text-base text-[var(--text-secondary)]">
-              Questions? Email <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-bold text-[var(--brand)]">{CONTACT_EMAIL}</a>.
+              Questions? Email <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-semibold text-[var(--brand)]">{CONTACT_EMAIL}</a>.
             </p>
           </Reveal>
         </div>

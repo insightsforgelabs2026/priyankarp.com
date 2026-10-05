@@ -55,7 +55,7 @@ export default function Services() {
             <Reveal key={s.title} delay={i * 60} className="bg-[var(--bg)] p-8 md:p-10">
               <h3 className="t-sub text-[var(--ink)]">{s.title}</h3>
               <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
-              <Link to={s.to} className="u-link mt-6 inline-block text-sm font-bold text-[var(--brand)]">
+              <Link to={s.to} className="u-link mt-6 inline-block text-sm font-semibold text-[var(--brand)]">
                 Learn more →
               </Link>
             </Reveal>

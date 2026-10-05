@@ -23,7 +23,7 @@ export default function Approach() {
         <ol className="mt-8 grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <Reveal as="li" key={s.n} delay={i * 70} className="border-t-2 border-[var(--brand)] pt-5">
-              <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{s.t}</h3>
+              <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{s.t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{s.d}</p>
             </Reveal>
           ))}

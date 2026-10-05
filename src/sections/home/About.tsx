@@ -40,7 +40,7 @@ export default function About() {
               delay={i * 60}
               className="grid grid-cols-1 gap-2 border-t border-[var(--border)] py-8 last:border-b md:grid-cols-11 md:gap-8"
             >
-              <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)] md:col-span-6">{p.t}</h3>
+              <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] md:col-span-6">{p.t}</h3>
               <p className="max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-5">{p.d}</p>
             </Reveal>
           ))}

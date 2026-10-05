@@ -25,7 +25,7 @@ export default function Expertise() {
         <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-2 lg:grid-cols-3">
           {expertise.map((e, i) => (
             <Reveal key={e.n} delay={i * 50} className={`bg-[var(--surface)] p-8 md:p-9 ${i === 0 ? 'lg:col-span-2' : ''}`}>
-              <h3 className="mt-3 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{e.title}</h3>
+              <h3 className="mt-3 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{e.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{e.body}</p>
               <h4 className="t-meta mt-5 text-[var(--text-muted)]">Deliverables</h4>
               <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] font-semibold text-[var(--text-muted)]">
@@ -37,7 +37,7 @@ export default function Expertise() {
           ))}
         </div>
         <Reveal delay={120}>
-          <Link to="/services" className="u-link mt-10 inline-block text-sm font-bold text-[var(--brand)]">
+          <Link to="/services" className="u-link mt-10 inline-block text-sm font-semibold text-[var(--brand)]">
             All services →
           </Link>
         </Reveal>

@@ -16,7 +16,7 @@ export default function NotFoundPage() {
           <Link to="/work" className="btn mt-8">View Work</Link>
           <h2 className="t-meta mt-12 text-[var(--on-dark-dim)]">Where to go from here</h2>
           <h3 className="sr-only">Popular pages</h3>
-          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold">
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
             <li><Link to="/work" className="u-link text-[var(--on-dark)]">Work</Link></li>
             <li><Link to="/services" className="u-link text-[var(--on-dark)]">Services</Link></li>
             <li><Link to="/about" className="u-link text-[var(--on-dark)]">About</Link></li>

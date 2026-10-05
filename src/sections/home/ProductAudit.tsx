@@ -32,7 +32,7 @@ export default function ProductAudit() {
             <ul className="grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2">
               {deliverables.map((d, i) => (
                 <Reveal as="li" key={d.t} delay={i * 60} className="bg-[var(--surface)] p-7 md:p-8">
-                  <h3 className="text-base font-extrabold tracking-[-0.01em] text-[var(--ink)]">{d.t}</h3>
+                  <h3 className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)]">{d.t}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{d.d}</p>
                 </Reveal>
               ))}

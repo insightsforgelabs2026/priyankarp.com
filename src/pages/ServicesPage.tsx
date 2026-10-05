@@ -47,14 +47,14 @@ export default function ServicesPage() {
             {services.map((s, i) => (
               <Reveal as="li" key={s.slug} delay={i * 40} className="border-b border-[var(--border)]">
                 <article className="grid grid-cols-1 gap-4 py-10 md:grid-cols-12 md:items-start md:gap-8">
-                  <h3 className="text-lg font-extrabold uppercase tracking-[0.04em] text-[var(--ink)] md:col-span-3">
+                  <h3 className="text-lg font-semibold uppercase tracking-[0.04em] text-[var(--ink)] md:col-span-3">
                     {s.title}
                   </h3>
                   <p className="t-sub text-[var(--ink)] md:col-span-5">{s.tagline}</p>
                   <div className="md:col-span-4 md:text-right">
                     <Link
                       to={`/services/${s.slug}`}
-                      className="u-link text-sm font-bold text-[var(--brand)]"
+                      className="u-link text-sm font-semibold text-[var(--brand)]"
                       aria-label={`Explore ${s.title}`}
                     >
                       Explore {s.title} →

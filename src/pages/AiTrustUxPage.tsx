@@ -105,7 +105,7 @@ export default function AiTrustUxPage() {
               },
             ].map((p, i) => (
               <Reveal as="li" key={p.t} delay={i * 60} className="bg-[var(--bg-dark)] p-7 md:p-9">
-                <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--brand-on-dark)]">{p.t}</h3>
+                <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--brand-on-dark)]">{p.t}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--on-dark-dim)]">{p.d}</p>
               </Reveal>
             ))}
@@ -113,7 +113,7 @@ export default function AiTrustUxPage() {
           <Reveal delay={140}>
             <p className="mt-10 max-w-2xl text-base leading-relaxed text-[var(--on-dark-dim)]">
               This work sits inside the studio’s{' '}
-              <Link to="/services/ai-ml-experience" className="u-link font-bold text-[var(--on-dark)]">
+              <Link to="/services/ai-ml-experience" className="u-link font-semibold text-[var(--on-dark)]">
                 AI/ML Experience
               </Link>{' '}
               practice, applied to the constraints of enterprise: regulated data, audit requirements and users who

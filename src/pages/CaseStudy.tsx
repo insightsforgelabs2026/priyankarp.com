@@ -45,28 +45,28 @@ export default function CaseStudy() {
               One of two products designed end to end for the same client — the other is{' '}
               <Link
                 to={project.slug === 'dawnpulse' ? '/work/framework-first' : '/work/dawnpulse'}
-                className="u-link font-bold text-[var(--brand-on-dark)]"
+                className="u-link font-semibold text-[var(--brand-on-dark)]"
               >
                 {project.slug === 'dawnpulse' ? 'Framework First' : 'DawnPulse'}
               </Link>.
             </p>
             <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-4">
               <div>
-                <dt className="font-bold text-[var(--on-dark-dim)]">Role</dt>
+                <dt className="font-semibold text-[var(--on-dark-dim)]">Role</dt>
                 <dd className="mt-1 text-[var(--on-dark)]">{project.role}</dd>
               </div>
               <div>
-                <dt className="font-bold text-[var(--on-dark-dim)]">Year</dt>
+                <dt className="font-semibold text-[var(--on-dark-dim)]">Year</dt>
                 <dd className="mt-1 text-[var(--on-dark)]">{project.year}</dd>
               </div>
               <div>
-                <dt className="font-bold text-[var(--on-dark-dim)]">Scope</dt>
+                <dt className="font-semibold text-[var(--on-dark-dim)]">Scope</dt>
                 <dd className="mt-1 text-[var(--on-dark)]">{project.scope.join(', ')}</dd>
               </div>
               <div>
-                <dt className="font-bold text-[var(--on-dark-dim)]">Live</dt>
+                <dt className="font-semibold text-[var(--on-dark-dim)]">Live</dt>
                 <dd className="mt-1">
-                  <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-bold text-[var(--brand-on-dark)]">
+                  <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-semibold text-[var(--brand-on-dark)]">
                     Visit site ↗
                   </a>
                 </dd>
@@ -147,7 +147,7 @@ function DecisionsBlock({ project }: { project: Project }) {
         <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
           {project.approach.map((a, i) => (
             <Reveal key={a.title} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
-              <h3 className="mt-4 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{a.title}</h3>
+              <h3 className="mt-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{a.title}</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{a.desc}</p>
             </Reveal>
           ))}

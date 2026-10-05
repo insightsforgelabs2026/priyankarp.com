@@ -66,7 +66,7 @@ export default function ServicePage() {
                 {s.problems.map((p) => (
                   <li
                     key={p}
-                    className="flex items-baseline gap-3 border-b border-[var(--border)] pb-4 text-lg font-bold tracking-[-0.01em] text-[var(--ink)]"
+                    className="flex items-baseline gap-3 border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
                   >
                     <span className="text-[var(--brand)]" aria-hidden>
                       ×
@@ -84,7 +84,7 @@ export default function ServicePage() {
                 {s.solve.map((p) => (
                   <li
                     key={p}
-                    className="flex items-baseline gap-3 border-b border-[var(--border)] pb-4 text-lg font-bold tracking-[-0.01em] text-[var(--ink)]"
+                    className="flex items-baseline gap-3 border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
                   >
                     <span className="text-[var(--brand)]" aria-hidden>
                       ✓
@@ -109,7 +109,7 @@ export default function ServicePage() {
           <div className="mt-10 grid grid-cols-1 gap-px bg-[var(--on-dark-dim)]/25 md:grid-cols-3">
             {s.whoFor.map((w, i) => (
               <Reveal key={w} delay={i * 60} className="bg-[var(--bg-dark)] p-7">
-                <h3 className="text-base font-extrabold leading-snug tracking-[-0.01em]">{w}</h3>
+                <h3 className="text-base font-semibold leading-snug tracking-[-0.01em]">{w}</h3>
               </Reveal>
             ))}
           </div>
@@ -172,7 +172,7 @@ export default function ServicePage() {
                     />
                   </div>
                   <p className="t-meta mt-4 text-[var(--text-muted)]">{p.category}</p>
-                  <h3 className="mt-1.5 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
+                  <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
                     {p.name}
                   </h3>
                   <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
@@ -195,7 +195,7 @@ export default function ServicePage() {
               </h2>
             </Reveal>
             <Reveal delay={60}>
-              <Link to="/faq" className="u-link mt-5 inline-block text-sm font-bold text-[var(--brand)]">
+              <Link to="/faq" className="u-link mt-5 inline-block text-sm font-semibold text-[var(--brand)]">
                 All questions →
               </Link>
             </Reveal>
@@ -204,7 +204,7 @@ export default function ServicePage() {
             {s.faqs.map((f, i) => (
               <Reveal key={f.q} delay={i * 60}>
                 <div className="border-b border-[var(--border)] pb-8">
-                  <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{f.q}</h3>
+                  <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{f.q}</h3>
                   <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
                 </div>
               </Reveal>

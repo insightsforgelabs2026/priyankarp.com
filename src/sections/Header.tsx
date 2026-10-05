@@ -11,7 +11,7 @@ const links = [
 ]
 
 const navCls = (active: boolean) =>
-  `u-link text-[13px] font-bold uppercase tracking-[0.1em] transition-colors ${
+  `u-link text-[13px] font-semibold uppercase tracking-[0.1em] transition-colors ${
     active ? 'text-[var(--brand)]' : 'text-[var(--ink)] hover:text-[var(--brand)]'
   }`
 
@@ -86,7 +86,7 @@ export default function Header() {
       <div className="mx-auto flex h-16 w-full max-w-[1520px] items-center justify-between px-5 md:h-[72px] md:px-10 xl:px-10">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
           <img src="/logo-blue.png" alt="Priyankar P logo" className="h-8 w-auto md:h-9" />
-          <span className="hidden text-[14px] font-extrabold uppercase tracking-[0.14em] text-[var(--ink)] sm:block">
+          <span className="hidden text-[14px] font-semibold uppercase tracking-[0.14em] text-[var(--ink)] sm:block">
             Priyankar P
           </span>
         </Link>
@@ -146,7 +146,7 @@ export default function Header() {
                       <li className="mt-3 border-t border-[var(--border)] pt-3">
                         <Link
                           to="/services"
-                          className="u-link text-[13px] font-bold text-[var(--brand)]"
+                          className="u-link text-[13px] font-semibold text-[var(--brand)]"
                           onClick={() => setSvcOpen(false)}
                         >
                           All services →
@@ -187,7 +187,7 @@ export default function Header() {
                 <li key={l.to}>
                   <button
                     type="button"
-                    className={`flex w-full items-center justify-between border-b border-[var(--border)] py-3.5 text-left text-base font-bold uppercase tracking-[0.06em] ${
+                    className={`flex w-full items-center justify-between border-b border-[var(--border)] py-3.5 text-left text-base font-semibold uppercase tracking-[0.06em] ${
                       servicesActive ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
                     }`}
                     aria-expanded={svcMobile}
@@ -219,7 +219,7 @@ export default function Header() {
                           >
                             <ServiceMark mark={s.mark} />
                             <span>
-                              <span className="block text-[15px] font-extrabold tracking-[-0.01em] text-[var(--ink)]">
+                              <span className="block text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)]">
                                 {s.title}
                               </span>
                               <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
@@ -233,7 +233,7 @@ export default function Header() {
                         <NavLink
                           to="/services"
                           onClick={() => setOpen(false)}
-                          className="block py-3.5 text-[13px] font-bold text-[var(--brand)]"
+                          className="block py-3.5 text-[13px] font-semibold text-[var(--brand)]"
                         >
                           All services →
                         </NavLink>
@@ -246,7 +246,7 @@ export default function Header() {
                   <NavLink
                     to={l.to}
                     onClick={() => setOpen(false)}
-                    className={`block border-b border-[var(--border)] py-3.5 text-base font-bold uppercase tracking-[0.06em] ${
+                    className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold uppercase tracking-[0.06em] ${
                       pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
                     }`}
                   >

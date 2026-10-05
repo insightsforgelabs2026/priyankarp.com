@@ -13,7 +13,7 @@ export default function WorkflowFrictionCalculator() {
 
   const fieldCls =
     'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none'
-  const labelCls = 'mb-2 block text-[13px] font-bold uppercase tracking-[0.08em] text-[var(--ink)]'
+  const labelCls = 'mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]'
 
   const calculate = () => {
     const u = parseFloat(users.replace(/,/g, ''))

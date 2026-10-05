@@ -23,7 +23,7 @@ export default function FaqPage() {
                 <div className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
                   {g.items.map((f, i) => (
                     <Reveal key={f.q} delay={i * 40} className="py-6">
-                      <h3 className="text-base font-bold text-[var(--ink)]">{f.q}</h3>
+                      <h3 className="text-base font-semibold text-[var(--ink)]">{f.q}</h3>
                       <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
                     </Reveal>
                   ))}

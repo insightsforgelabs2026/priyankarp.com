@@ -59,7 +59,7 @@ export default function AboutPage() {
                   I started when digital experiences were very different from what they are today. The tools,
                   platforms and technology all changed.
                 </p>
-                <p className="text-lg font-bold text-[var(--ink)]">The fundamentals didn’t.</p>
+                <p className="text-lg font-semibold text-[var(--ink)]">The fundamentals didn’t.</p>
               </div>
             </Reveal>
             <Reveal delay={160}>
@@ -68,7 +68,7 @@ export default function AboutPage() {
                   (line) => (
                     <li
                       key={line}
-                      className="flex items-baseline gap-3 border-b border-[var(--border)] pb-3 text-xl font-extrabold tracking-[-0.01em] text-[var(--ink)]"
+                      className="flex items-baseline gap-3 border-b border-[var(--border)] pb-3 text-xl font-semibold tracking-[-0.01em] text-[var(--ink)]"
                     >
                       <span className="text-[var(--brand)]" aria-hidden>
                         →
@@ -100,7 +100,7 @@ export default function AboutPage() {
           <div className="mt-12 grid grid-cols-2 gap-px bg-[var(--on-dark-line)] sm:grid-cols-3 lg:grid-cols-4">
             {industries.map((ind, i) => (
               <Reveal key={ind.name} delay={i * 40} className="bg-[var(--bg-dark)] p-7 md:p-9">
-                <h3 className="text-lg font-extrabold tracking-[-0.01em] md:text-xl">{ind.name}</h3>
+                <h3 className="text-lg font-semibold tracking-[-0.01em] md:text-xl">{ind.name}</h3>
               </Reveal>
             ))}
           </div>
@@ -163,7 +163,7 @@ export default function AboutPage() {
                   (step, i) => (
                     <li key={step} className="flex items-baseline gap-5 border-b border-[var(--border)] py-4">
                       <span className="t-meta text-[var(--brand)]">0{i + 1}</span>
-                      <span className="text-base font-bold tracking-[-0.01em] text-[var(--ink)]">{step}</span>
+                      <span className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)]">{step}</span>
                     </li>
                   ),
                 )}
@@ -200,7 +200,7 @@ export default function AboutPage() {
                   to={to}
                   className="group flex h-full flex-col justify-between gap-6 p-7 transition-colors duration-300 hover:bg-[var(--brand-tint)]"
                 >
-                  <h3 className="text-base font-extrabold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
+                  <h3 className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
                     {label}
                   </h3>
                   <span className="t-meta text-[var(--brand)]" aria-hidden>
@@ -234,7 +234,7 @@ export default function AboutPage() {
               ['Deliver', 'Work closely with product and engineering.'],
             ].map(([t, d], i) => (
               <Reveal as="li" key={t} delay={i * 50} className="bg-[var(--bg-dark)] p-7 md:p-8">
-                <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--brand-on-dark)]">{t}</h3>
+                <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--brand-on-dark)]">{t}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--on-dark-dim)]">{d}</p>
               </Reveal>
             ))}
@@ -266,7 +266,7 @@ export default function AboutPage() {
                     />
                   </div>
                   <p className="t-meta mt-4 text-[var(--text-muted)]">{p.category}</p>
-                  <h3 className="mt-1.5 text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
+                  <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
                     {p.name}
                   </h3>
                   <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
@@ -327,7 +327,7 @@ export default function AboutPage() {
               'Hands-on design',
             ].map((f, i) => (
               <Reveal as="li" key={f} delay={i * 40} className="bg-[var(--surface)] p-7">
-                <h3 className="flex items-baseline gap-3 text-base font-extrabold tracking-[-0.01em] text-[var(--ink)]">
+                <h3 className="flex items-baseline gap-3 text-base font-semibold tracking-[-0.01em] text-[var(--ink)]">
                   <span className="text-[var(--brand)]" aria-hidden>
                     ✓
                   </span>

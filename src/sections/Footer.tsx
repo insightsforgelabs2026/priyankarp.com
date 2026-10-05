@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="md:col-span-5">
             <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
               <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
-              <span className="text-[14px] font-extrabold uppercase tracking-[0.14em]">Priyankar P</span>
+              <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
               Independent product design studio — SaaS, fintech and health care products.
@@ -55,7 +55,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <h4 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h4>
             <address className="not-italic">
-              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
+              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
               </a>
             </address>

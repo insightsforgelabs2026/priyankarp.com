@@ -44,21 +44,21 @@ export default function WorkPage() {
                   <div className="md:col-span-5">
                     <dl className="space-y-2.5 border-t border-[var(--border)] pt-5 text-[13px]">
                       <div className="flex gap-3">
-                        <dt className="w-24 shrink-0 font-bold text-[var(--text-muted)]">Role</dt>
+                        <dt className="w-24 shrink-0 font-semibold text-[var(--text-muted)]">Role</dt>
                         <dd className="text-[var(--ink)]">{p.role}</dd>
                       </div>
                       <div className="flex gap-3">
-                        <dt className="w-24 shrink-0 font-bold text-[var(--text-muted)]">Scope</dt>
+                        <dt className="w-24 shrink-0 font-semibold text-[var(--text-muted)]">Scope</dt>
                         <dd className="text-[var(--ink)]">{p.scope.join(', ')}</dd>
                       </div>
                       <div className="flex gap-3">
-                        <dt className="w-24 shrink-0 font-bold text-[var(--text-muted)]">Year</dt>
+                        <dt className="w-24 shrink-0 font-semibold text-[var(--text-muted)]">Year</dt>
                         <dd className="text-[var(--ink)]">{p.year}</dd>
                       </div>
                     </dl>
                   </div>
                   <div className="flex items-end md:col-span-2 md:justify-end">
-                    <Link to={`/work/${p.slug}`} className="u-link inline-block text-sm font-bold text-[var(--brand)]">
+                    <Link to={`/work/${p.slug}`} className="u-link inline-block text-sm font-semibold text-[var(--brand)]">
                       Read the case study →
                     </Link>
                   </div>

@@ -105,7 +105,7 @@ export default function LegacyModernizationPage() {
               },
             ].map((p, i) => (
               <Reveal as="li" key={p.t} delay={i * 60} className="bg-[var(--bg-dark)] p-7 md:p-9">
-                <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--brand-on-dark)]">{p.t}</h3>
+                <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--brand-on-dark)]">{p.t}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--on-dark-dim)]">{p.d}</p>
               </Reveal>
             ))}
@@ -113,7 +113,7 @@ export default function LegacyModernizationPage() {
           <Reveal delay={140}>
             <p className="mt-10 max-w-2xl text-base leading-relaxed text-[var(--on-dark-dim)]">
               This work sits inside the studio’s{' '}
-              <Link to="/services/product-design" className="u-link font-bold text-[var(--on-dark)]">
+              <Link to="/services/product-design" className="u-link font-semibold text-[var(--on-dark)]">
                 Product Design
               </Link>{' '}
               practice, applied to multi-role, high-density software where the backend can’t simply be rewritten.
