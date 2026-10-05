@@ -65,7 +65,6 @@ export default function Hero() {
                   alt=""
                   width={2160}
                   height={1350}
-                  loading="eager"
                   className="rounded-[2px]"
                 />
               </div>
