@@ -214,6 +214,17 @@
     position: relative;
     text-decoration: none;
   }
+  /* Touch: standalone text links get a 44px tap target without disturbing layout */
+  @media (pointer: coarse) {
+    a.u-link,
+    a[class*='font-bold'][class*='text-sm'] {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      margin-top: -10px;
+      margin-bottom: -10px;
+    }
+  }
   .u-link::after {
     content: '';
     position: absolute;
