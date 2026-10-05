@@ -1,10 +1,10 @@
 import { Reveal } from '@/components/Reveal'
 
 const steps = [
-  { n: '01', t: 'Understand', d: 'The product, the users, the business and the constraints — before any screen is drawn.' },
-  { n: '02', t: 'Structure', d: 'The real problem defined, and the information architecture built around it.' },
-  { n: '03', t: 'Design', d: 'Flows, interactions, interfaces and the system behind them.' },
-  { n: '04', t: 'Validate', d: 'Prototyped and tested, refined until first-time users parse it unaided.' },
+  { n: '01', t: 'Understand', d: 'Clarify the product, users, business goals and current challenges.' },
+  { n: '02', t: 'Structure', d: 'Organise information, priorities and user journeys.' },
+  { n: '03', t: 'Design', d: 'Develop and refine the interface, interactions and design system.' },
+  { n: '04', t: 'Prepare for delivery', d: 'Work through implementation details and collaborate on a practical handoff.' },
 ]
 
 /** 07 — APPROACH. One horizontal composition, minimal copy, diagrammed. */
@@ -13,11 +13,11 @@ export default function Approach() {
     <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="approach-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="s-label">Approach</p>
+          <p className="s-label">Process</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="approach-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
-            Understand first. Design second.
+            From complexity to clarity.
           </h2>
         </Reveal>
         <ol className="mt-8 grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">

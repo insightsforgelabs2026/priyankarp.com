@@ -26,6 +26,8 @@ export interface Project {
   url: string
   category: string
   tagline: string
+  /** Homepage card description — approved studio copy */
+  homeDesc: string
   result: string
   scope: string[]
   /** filter categories — from the brief's five service categories */
@@ -56,6 +58,7 @@ export const projects: Project[] = [
     url: 'https://www.dawnpulse.org/',
     category: 'Client product · SaaS · Marketing Analytics',
     tagline: 'Plain-English marketing analytics & daily reporting',
+    homeDesc: 'An analytics briefing experience designed to turn marketing data from multiple sources into a clear, readable daily summary.',
     result: 'From dashboard fatigue to a morning briefing designed to be read in sixty seconds',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
     cats: ['Brand', 'Digital', 'Product'],
@@ -197,6 +200,7 @@ export const projects: Project[] = [
     url: 'https://www.frameworkfirst.site/',
     category: 'Client product · EdTech · Learning Platform',
     tagline: 'Learn when to use each framework, not just how',
+    homeDesc: 'A learning platform organised around 30 courses and four stages, helping learners understand and navigate a structured learning journey.',
     result: '30 courses structured into a four-stage learning system',
     scope: ['Brand Identity', 'UX Architecture', 'Website Design', 'Design System'],
     cats: ['Brand', 'Digital', 'Product'],

@@ -12,8 +12,14 @@ export default function SelectedWork() {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="work-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
-            Selected client work
+            Selected work
           </h2>
+        </Reveal>
+        <Reveal delay={120}>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            A closer look at digital products shaped through design, structure and development. Both projects were
+            designed and built for the same client — two products, one ongoing engagement.
+          </p>
         </Reveal>
         <div className="mt-12 space-y-16 md:space-y-24">
           {projects.map((p, i) => (
@@ -39,7 +45,7 @@ export default function SelectedWork() {
                   <h3 className="t-sub mt-3 text-[var(--ink)]">
                     <Link to={`/work/${p.slug}`} className="u-link">{p.name}</Link>
                   </h3>
-                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.tagline}. {p.result}.</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.homeDesc}</p>
                   <Link to={`/work/${p.slug}`} className="u-link mt-6 inline-block text-sm font-semibold text-[var(--brand)]">
                     Read the case study →
                   </Link>

@@ -2,33 +2,20 @@ import { Reveal } from '@/components/Reveal'
 
 const problems = [
   {
-    title: 'Users get stuck',
-    body: 'Key flows take too many steps, and people drop off before they reach the part that would have convinced them.',
-    solution: 'UX audit and workflow redesign',
+    title: 'Complex workflows',
+    body: 'Make complicated tasks easier to understand and complete.',
   },
   {
-    title: 'Products become complicated',
-    body: 'Features keep increasing, but nobody is responsible for what the whole thing feels like to use.',
-    solution: 'Product design and information architecture',
+    title: 'Disconnected product experiences',
+    body: 'Bring structure and consistency to products that have grown difficult to navigate.',
   },
   {
-    title: 'Navigation is unclear',
-    body: 'People can’t find what they came for, so they ask support, or they leave.',
-    solution: 'Structure before screens',
-  },
-  {
-    title: 'AI is hard to understand or trust',
-    body: 'Users can’t tell what the AI did, why, or what to do when it’s wrong.',
-    solution: 'AI/ML experience design',
-  },
-  {
-    title: 'Design drifts as teams scale',
-    body: 'Screens accumulate, patterns diverge, and every new feature costs more than the last.',
-    solution: 'Design systems',
+    title: 'Unclear digital experiences',
+    body: 'Help people understand products, make decisions and move forward with confidence.',
   },
 ]
 
-/** PROBLEM → SOLUTION. Each problem paired with its design answer. */
+/** PROBLEMS. The three problems the studio solves — brief and specific. */
 export default function Problems() {
   return (
     <section className="px-5 py-20 md:px-10 md:py-32" aria-labelledby="problems-heading">
@@ -38,20 +25,20 @@ export default function Problems() {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="problems-heading" className="t-sec mt-8 max-w-2xl text-[var(--ink)]">
-            Most product problems look different. They come from the same few causes.
+            Good products should not feel complicated.
           </h2>
+        </Reveal>
+        <Reveal delay={120}>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            Complexity gets in the way when people cannot find what they need, understand what to do next or trust
+            the experience in front of them.
+          </p>
         </Reveal>
         <ol className="mt-12 border-t border-[var(--border)]">
           {problems.map((p, i) => (
-            <Reveal as="li" key={p.title} delay={i * 60} className="grid grid-cols-1 gap-4 border-b border-[var(--border)] py-9 md:grid-cols-11 md:gap-8">
-              <div className="md:col-span-5">
-                <h3 className="t-sub text-[var(--ink)]">{p.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.body}</p>
-              </div>
-              <div className="border-l-2 border-[var(--brand)] pl-5 md:col-span-6">
-                <h4 className="t-meta text-[var(--text-muted)]">What I do about it</h4>
-                <p className="mt-2 text-[15px] font-semibold leading-relaxed text-[var(--ink)]">{p.solution}</p>
-              </div>
+            <Reveal as="li" key={p.title} delay={i * 60} className="grid grid-cols-1 gap-2 border-b border-[var(--border)] py-8 md:grid-cols-11 md:gap-8">
+              <h3 className="t-sub text-[var(--ink)] md:col-span-5">{p.title}</h3>
+              <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-6">{p.body}</p>
             </Reveal>
           ))}
         </ol>

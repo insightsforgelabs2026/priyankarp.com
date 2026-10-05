@@ -10,19 +10,24 @@ export default function Hero() {
       <MeshBackground />
       <div className="relative mx-auto max-w-[1440px] flex min-h-[68vh] flex-col justify-center pb-16 pt-24 md:min-h-[72vh] md:pb-24">
         <div className="max-w-4xl">
+          <Reveal>
+            <p className="t-meta text-[var(--brand-on-dark)]">
+              Independent product design studio
+            </p>
+          </Reveal>
           <Reveal delay={80}>
-            <h1 id="hero-heading" className="t-hero">
+            <h1 id="hero-heading" className="t-hero mt-5">
               Complex products. Clearer experiences.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              I help SaaS, enterprise and AI product teams simplify complex workflows, solve usability problems and build products people can use with confidence.
+              I help SaaS, enterprise and AI product teams simplify complex workflows and turn product ideas into clear, usable digital experiences — from product design and UX to brand and frontend development.
             </p>
           </Reveal>
           <Reveal delay={200}>
             <p className="t-meta mt-6 text-[var(--on-dark-dim)]">
-              20+ years designing complex software — SaaS, enterprise and AI products
+              Product strategy · UX/UI design · Branding · Development
             </p>
           </Reveal>
           <Reveal delay={240}>

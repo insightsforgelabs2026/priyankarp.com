@@ -1,10 +1,9 @@
 import { Reveal } from '@/components/Reveal'
 
 const deliverables = [
-  { t: 'A review of what exists', d: 'Key flows, navigation, hierarchy and the places users get stuck, reviewed screen by screen.' },
-  { t: 'Problems found', d: 'The specific points where the experience is confusing, slow or quietly costing you users.' },
-  { t: 'Priorities', d: 'What to fix first, ranked by impact — not an endless laundry list.' },
-  { t: 'Recommendations and next steps', d: 'Concrete design directions your team can act on, and a decision-ready path forward.' },
+  { t: 'Review of key screens and user journeys', d: 'The flows that matter most to your product, examined screen by screen.' },
+  { t: 'Prioritised usability and UX issues', d: 'The specific points where the experience confuses or slows people down, ranked by impact.' },
+  { t: 'Recommendations for practical improvements', d: 'Concrete design directions your team can act on, with a decision-ready path forward.' },
 ]
 
 /** PRODUCT AUDIT. The diagnostic offer — no free-audit gimmick. */
@@ -19,12 +18,12 @@ export default function ProductAudit() {
           <div className="md:col-span-5">
             <Reveal delay={60}>
               <h2 id="audit-heading" className="t-sec max-w-md text-[var(--ink)]">
-                Something isn’t working? Start there.
+                Find out what is holding your product back.
               </h2>
             </Reveal>
             <Reveal delay={120}>
               <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                A senior review of your product that finds what’s confusing, ranks what to fix first, and ends in a plan you can act on — a professional paid engagement, not a sales call in disguise.
+                A focused UX audit identifies usability issues, confusing workflows and opportunities to improve your product experience — a defined professional service, not a sales call in disguise.
               </p>
             </Reveal>
           </div>

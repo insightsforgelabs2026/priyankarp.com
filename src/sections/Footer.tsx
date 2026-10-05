@@ -16,7 +16,7 @@ export default function Footer() {
             </p>
           </div>
           <nav className="md:col-span-2" aria-labelledby="f-studio">
-            <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Studio</h4>
+            <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Explore</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['About', '/about'],
@@ -34,7 +34,7 @@ export default function Footer() {
             </ul>
           </nav>
           <nav className="md:col-span-3" aria-labelledby="f-quick">
-            <h4 id="f-quick" className="t-meta text-[var(--on-dark-dim)]">Quick Links</h4>
+            <h4 id="f-quick" className="t-meta text-[var(--on-dark-dim)]">Services</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['Product Design', '/services/product-design'],
