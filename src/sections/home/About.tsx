@@ -32,14 +32,19 @@ export default function About() {
             How I think about design
           </h2>
         </Reveal>
-        <div className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-12">
           {principles.map((p, i) => (
-            <Reveal key={p.t} delay={i * 70} className="bg-[var(--surface)] p-8 md:p-9">
-              <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
+            <Reveal
+              as="li"
+              key={p.t}
+              delay={i * 60}
+              className="grid grid-cols-1 gap-2 border-t border-[var(--border)] py-8 last:border-b md:grid-cols-11 md:gap-8"
+            >
+              <h3 className="text-lg font-extrabold tracking-[-0.01em] text-[var(--ink)] md:col-span-6">{p.t}</h3>
+              <p className="max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-5">{p.d}</p>
             </Reveal>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   )

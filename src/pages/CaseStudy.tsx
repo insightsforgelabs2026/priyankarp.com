@@ -41,7 +41,16 @@ export default function CaseStudy() {
             <Motif onDark className="mt-10" />
           </Reveal>
           <Reveal delay={220}>
-            <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-4">
+            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
+              One of two products designed end to end for the same client — the other is{' '}
+              <Link
+                to={project.slug === 'dawnpulse' ? '/work/framework-first' : '/work/dawnpulse'}
+                className="u-link font-bold text-[var(--brand-on-dark)]"
+              >
+                {project.slug === 'dawnpulse' ? 'Framework First' : 'DawnPulse'}
+              </Link>.
+            </p>
+            <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-4">
               <div>
                 <dt className="font-bold text-[var(--on-dark-dim)]">Role</dt>
                 <dd className="mt-1 text-[var(--on-dark)]">{project.role}</dd>
@@ -195,7 +204,7 @@ function EvidenceBlock({ project }: { project: Project }) {
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-evidence">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <h2 id="cs-evidence" className="s-label">Evidence</h2>
+          <h2 id="cs-evidence" className="s-label">What was delivered</h2>
         </Reveal>
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3">
           {project.outcomes.map((o, i) => (
@@ -207,7 +216,7 @@ function EvidenceBlock({ project }: { project: Project }) {
         </ol>
         <Reveal delay={120}>
           <p className="mt-6 max-w-2xl text-sm leading-relaxed text-[var(--text-muted)]">
-            Outcomes as designed and delivered — no invented metrics. What was validated with real users is documented in the process itself.
+            These are delivery facts — what the design contains, not business results. The products are live and in use; measurable outcomes will be reported here when the client shares them. What was validated with real users during the process is documented above.
           </p>
         </Reveal>
       </div>

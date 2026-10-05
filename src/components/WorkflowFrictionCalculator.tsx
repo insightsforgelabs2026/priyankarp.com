@@ -77,14 +77,26 @@ export default function WorkflowFrictionCalculator() {
       </button>
       <div className="mt-8 border-t border-[var(--border)] pt-8" aria-live="polite">
         {result !== null ? (
-          <p className="t-sub max-w-2xl text-[var(--ink)]">
-            You are losing approximately{' '}
-            <span className="text-[var(--brand)]">
-              $
-              {result.toLocaleString('en-US', { maximumFractionDigits: 0 })}
-            </span>{' '}
-            per month to workflow friction.
-          </p>
+          <>
+            <p className="t-sub max-w-2xl text-[var(--ink)]">
+              You are losing approximately{' '}
+              <span className="text-[var(--brand)]">
+                $
+                {result.toLocaleString('en-US', { maximumFractionDigits: 0 })}
+              </span>{' '}
+              per month to workflow friction — about{' '}
+              <span className="text-[var(--brand)]">
+                $
+                {(result * 12).toLocaleString('en-US', { maximumFractionDigits: 0 })}
+              </span>{' '}
+              a year.
+            </p>
+            <p className="mt-4 max-w-2xl text-[13px] leading-relaxed text-[var(--text-muted)]">
+              How this estimate works: monthly active users × drop-off rate × average customer value. It assumes every
+              user who abandons the workflow is a lost customer — an upper bound. Treat the number as the size of the
+              question, not the answer: the audit finds how much of it is recoverable.
+            </p>
+          </>
         ) : (
           <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
             Enter the three numbers above to estimate what abandoned workflows cost each month.
