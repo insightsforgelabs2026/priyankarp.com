@@ -11,7 +11,7 @@ const facts = [
 /** 02 — CREDIBILITY. Factual, dark band, editorial grid. */
 export default function Credibility() {
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="cred-heading">
+    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-32" aria-labelledby="cred-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label s-label-on-dark">Experience</p>

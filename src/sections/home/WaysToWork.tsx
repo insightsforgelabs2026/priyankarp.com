@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
+import { Rollover } from '@/components/Rollover'
 
 const ways = [
   {
@@ -22,7 +23,7 @@ const ways = [
 /** ENGAGEMENT. Choose the level of support needed. */
 export default function WaysToWork() {
   return (
-    <section id="ways-to-work" className="scroll-mt-24 px-5 py-16 md:px-10 md:py-24" aria-labelledby="ways-heading">
+    <section id="ways-to-work" className="scroll-mt-24 px-5 py-20 md:px-10 md:py-32" aria-labelledby="ways-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Engagement</p>
@@ -42,7 +43,7 @@ export default function WaysToWork() {
         </ol>
         <Reveal delay={160}>
           <Link to="/contact" className="btn mt-10">
-            Discuss a Project
+            <Rollover text="Discuss a Project" />
           </Link>
         </Reveal>
       </div>

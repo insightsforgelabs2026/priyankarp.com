@@ -1,10 +1,11 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
+import { Rollover } from '@/components/Rollover'
 
 /** 09 — FINAL CTA. The page ends where the site began: the product problem. */
 export default function FinalCta() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="final-cta-heading">
+    <section className="px-5 py-20 md:px-10 md:py-32" aria-labelledby="final-cta-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Get started</p>
@@ -26,7 +27,7 @@ export default function FinalCta() {
           <div className="flex flex-col justify-end gap-5 md:col-span-5">
             <Reveal delay={160}>
               <Link to="/contact" className="btn w-full justify-center md:w-auto">
-                Discuss a Project →
+                <Rollover text="Discuss a Project" /> →
               </Link>
             </Reveal>
             <Reveal delay={200}>

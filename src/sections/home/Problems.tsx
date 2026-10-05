@@ -31,7 +31,7 @@ const problems = [
 /** PROBLEM → SOLUTION. Each problem paired with its design answer. */
 export default function Problems() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="problems-heading">
+    <section className="px-5 py-20 md:px-10 md:py-32" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Problems</p>

@@ -4,7 +4,7 @@ import { Reveal } from '@/components/Reveal'
 /** TOOLS HIGHLIGHT — the free calculator, surfaced on the homepage. */
 export default function ToolsHighlight() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="tools-highlight-heading">
+    <section className="px-5 py-20 md:px-10 md:py-32" aria-labelledby="tools-highlight-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Free tool</p>

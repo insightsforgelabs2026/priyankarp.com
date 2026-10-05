@@ -11,7 +11,7 @@ const steps = [
 /** 07 — APPROACH. One horizontal composition, minimal copy, diagrammed. */
 export default function Approach() {
   return (
-    <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="approach-heading">
+    <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="approach-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Approach</p>

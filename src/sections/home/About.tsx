@@ -22,7 +22,7 @@ const principles = [
 /** PHILOSOPHY. How the studio thinks about design. */
 export default function About() {
   return (
-    <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="philosophy-heading">
+    <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="philosophy-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Philosophy</p>

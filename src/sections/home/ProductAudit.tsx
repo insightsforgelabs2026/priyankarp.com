@@ -11,7 +11,7 @@ const deliverables = [
 /** PRODUCT AUDIT. The diagnostic offer — no free-audit gimmick. */
 export default function ProductAudit() {
   return (
-    <section className="bg-[var(--surface)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="audit-heading">
+    <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="audit-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Product audit</p>

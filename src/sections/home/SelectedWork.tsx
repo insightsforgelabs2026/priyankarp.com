@@ -5,7 +5,7 @@ import { projects } from '@/data/projects'
 /** SELECTED CLIENT WORK. The two documented case studies — nothing invented. */
 export default function SelectedWork() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="work-heading">
+    <section className="px-5 py-20 md:px-10 md:py-32" aria-labelledby="work-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Work</p>
@@ -28,7 +28,7 @@ export default function SelectedWork() {
                         width={1440}
                         height={900}
                         loading={i === 0 ? 'eager' : 'lazy'}
-                        className="transition-transform duration-500 group-hover:scale-[1.01]"
+                        className="rounded-[2px] transition-transform duration-500 img-fade group-hover:scale-[1.01]"
                       />
                     </div>
                   </Link>

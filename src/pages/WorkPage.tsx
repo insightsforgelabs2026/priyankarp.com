@@ -27,7 +27,7 @@ export default function WorkPage() {
                         width={1440}
                         height={900}
                         loading={i === 0 ? 'eager' : 'lazy'}
-                        className="transition-transform duration-500 group-hover:scale-[1.01]"
+                        className="rounded-[2px] transition-transform duration-500 img-fade group-hover:scale-[1.01]"
                       />
                     </div>
                   </Link>

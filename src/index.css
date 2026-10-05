@@ -80,7 +80,7 @@
 @layer utilities {
   /* ── Type scale — editorial, measured ───────────────── */
   .t-hero {
-    font-size: clamp(2.375rem, 4.2vw, 3.75rem); /* 38 → 60px */
+    font-size: clamp(2.625rem, 5vw, 4.375rem); /* 42 → 70px */
     line-height: 1.08;
     font-weight: 800;
     letter-spacing: -0.03em;
@@ -92,13 +92,13 @@
     letter-spacing: -0.028em;
   }
   .t-page {
-    font-size: clamp(2.125rem, 3.6vw, 3.25rem); /* 34 → 52px */
+    font-size: clamp(2.25rem, 4vw, 3.625rem); /* 36 → 58px */
     line-height: 1.1;
     font-weight: 800;
     letter-spacing: -0.028em;
   }
   .t-sec {
-    font-size: clamp(1.625rem, 2.6vw, 2.375rem); /* 26 → 38px */
+    font-size: clamp(1.75rem, 2.8vw, 2.625rem); /* 28 → 42px */
     line-height: 1.15;
     font-weight: 800;
     letter-spacing: -0.022em;
@@ -142,6 +142,16 @@
   .s-label-on-dark {
     color: var(--on-dark-dim);
   }
+  .img-fade {
+    opacity: 0;
+    transform: scale(1.04);
+    transition: opacity 0.7s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .img-fade.in,
+  .reveal.in .img-fade {
+    opacity: 1;
+    transform: scale(1);
+  }
   .s-label-on-dark::after {
     background: var(--on-dark-line);
   }
@@ -157,13 +167,12 @@
     font-size: 0.92rem;
     padding: 0.85rem 1.6rem;
     border: 1.5px solid var(--brand);
-    border-radius: 12px;
-    transition: background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+    border-radius: 6px;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
   }
   .btn:hover {
     background: var(--brand-hover);
     border-color: var(--brand-hover);
-    box-shadow: 0 4px 14px rgba(23, 23, 232, 0.22);
   }
   .btn:active {
     transform: translateY(1px);
@@ -188,7 +197,7 @@
     font-size: 0.92rem;
     padding: 0.85rem 1.6rem;
     border: 1.5px solid var(--border-strong);
-    border-radius: 12px;
+    border-radius: 6px;
     transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease, transform 0.16s ease;
   }
   .btn-ghost:hover {
@@ -268,5 +277,32 @@
     transform: translateY(0);
     outline: 2px solid #ffffff;
     outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  /* Text rollover — two stacked copies, slide on parent hover */
+  .rollover {
+    display: inline-block;
+    overflow: hidden;
+    height: 1.3em;
+    line-height: 1.3;
+    vertical-align: bottom;
+  }
+  .rollover-inner {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s cubic-bezier(0.76, 0, 0.24, 1);
+  }
+  .rollover-inner > span {
+    display: block;
+    height: 1.3em;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  a:hover .rollover-inner,
+  button:hover .rollover-inner,
+  .rollover-parent:hover .rollover-inner {
+    transform: translateY(-50%);
   }
 }

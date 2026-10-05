@@ -37,7 +37,7 @@ const services = [
 /** SERVICES. How the studio can help — professional offerings, not a pricing template. */
 export default function Services() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="services-heading">
+    <section className="px-5 py-20 md:px-10 md:py-32" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label">Services</p>
