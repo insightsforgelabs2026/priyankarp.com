@@ -24,11 +24,6 @@ export const meta: Record<string, RouteMeta> = {
     description:
       'Product design, AI product design, UX audits and design partnerships for complex digital products.',
   },
-  '/approach': {
-    title: 'Approach — Priyankar P',
-    description:
-      'A clear path from problem to product: understand, structure, design, validate.',
-  },
   '/about': {
     title: 'About — Priyankar P',
     description:
@@ -110,7 +105,6 @@ export const allRoutes: string[] = [
   ...projects.map((p) => `/work/${p.slug}`),
   '/services',
   ...services.map((s) => `/services/${s.slug}`),
-  '/approach',
   '/about',
   '/insights',
   '/faq',

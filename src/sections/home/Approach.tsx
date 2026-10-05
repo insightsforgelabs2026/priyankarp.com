@@ -1,4 +1,3 @@
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 const steps = [
@@ -29,11 +28,6 @@ export default function Approach() {
             </Reveal>
           ))}
         </ol>
-        <Reveal delay={200}>
-          <Link to="/approach" className="u-link mt-10 inline-block text-sm font-bold text-[var(--brand)]">
-            The approach in detail →
-          </Link>
-        </Reveal>
       </div>
     </section>
   )

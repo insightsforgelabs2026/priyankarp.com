@@ -5,7 +5,6 @@ import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ServicePage from '@/pages/ServicePage'
-import ApproachPage from '@/pages/ApproachPage'
 import AboutPage from '@/pages/AboutPage'
 import FaqPage from '@/pages/FaqPage'
 import ContactPage from '@/pages/ContactPage'
@@ -73,9 +72,8 @@ export default function App() {
         <Route path="/services/legacy-modernization" element={<LegacyModernizationPage />} />
         <Route path="/tools" element={<ToolsPage />} />
         <Route path="/services/:slug" element={<ServicePage />} />
-        <Route path="/approach" element={<ApproachPage />} />
         {/* legacy URLs — preserved as permanent redirects */}
-        <Route path="/process" element={<Navigate to="/approach" replace />} />
+        <Route path="/process" element={<Navigate to="/about" replace />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/insights" element={<InsightsPage />} />
