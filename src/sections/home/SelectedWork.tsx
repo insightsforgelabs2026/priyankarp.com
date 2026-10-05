@@ -31,8 +31,8 @@ export default function SelectedWork() {
                       <img
                         src={`/work/${p.shots[0]}.png`}
                         alt={`${p.name} — ${p.tagline}`}
-                        width={2160}
-                        height={1350}
+                        width={p.slug === 'dawnpulse' ? 1920 : 2160}
+                        height={p.slug === 'dawnpulse' ? 1080 : 1350}
                         loading={i === 0 ? 'eager' : 'lazy'}
                         fetchPriority={i === 0 ? 'high' : 'auto'}
                         className="rounded-[2px] transition-transform duration-500 img-fade group-hover:scale-[1.01]"

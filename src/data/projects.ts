@@ -57,16 +57,16 @@ export const projects: Project[] = [
     name: 'DawnPulse',
     url: 'https://www.dawnpulse.org/',
     category: 'Client product · SaaS · Marketing Analytics',
-    tagline: 'Plain-English marketing analytics & daily reporting',
-    homeDesc: 'An analytics briefing experience designed to turn marketing data from multiple sources into a clear, readable daily summary.',
-    result: 'From dashboard fatigue to a morning briefing designed to be read in sixty seconds',
+    tagline: 'The independent audit layer for marketing data',
+    homeDesc: 'An independent audit for marketing data — cross-checks ads, email, SEO, analytics, commerce, payments and CRM every night, grades reliability with a Data Health Score, and delivers one plain-English morning briefing.',
+    result: 'From dashboards that grade their own homework to an independent audit with a morning briefing read in sixty seconds',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
     cats: ['Brand', 'Digital', 'Product'],
     year: '2025 — Ongoing',
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'UX research', 'Marketing site', 'Product flows', 'Design system'],
     overview:
-      'DawnPulse turns messy marketing data (Shopify, Mailchimp, GA4, ERP exports) into one plain-English paragraph every morning. No dashboards to configure, no analyst required. The studio designed the brand, the marketing website and the end-to-end product experience.',
+      'DawnPulse is the independent audit layer for marketing data. Every night it cross-checks ads, email, SEO, analytics, commerce, payments, CRM and offline events against each other, grades data reliability A–F with a Data Health Score, and sends one plain-English briefing each morning — what changed, what you can trust, and the one thing to do next. The studio designed the brand, the marketing website and the end-to-end product experience.',
     challenge:
       'Marketing operators drown in dashboards they never asked for. The insight exists in their data, but it is buried behind configuration, filters and chart-junk. DawnPulse needed a brand and product experience that felt like the antithesis of enterprise BI: calm, opinionated and readable in sixty seconds. The design challenge: make an analytics product that people with no analytics background trust at first glance.',
     approach: [
@@ -176,7 +176,7 @@ export const projects: Project[] = [
         ],
       },
       { kind: 'outcomes', n: '11', label: 'Outcome' },
-      { kind: 'image', n: '12', label: 'Final product', shot: 2, alt: 'DawnPulse, product and brand detail', caption: 'Brand, marketing site and product experience shipped as one system: complex data, delivered calmly.' },
+      { kind: 'image', n: '12', label: 'Final product', shot: 2, alt: 'DawnPulse Data Health Score, graded A–F across six layers', caption: 'The Data Health Score grades data reliability layer by layer — attribution honesty, tracking integrity, freshness, completeness, channel efficiency, forecast reliability. Unrated layers are shown, never guessed.' },
       {
         kind: 'text', n: '13', label: 'Reflection', title: 'What this project confirmed',
         body: [

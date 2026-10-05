@@ -24,8 +24,8 @@ export default function WorkPage() {
                     <img
                       src={`/work/${p.shots[0]}.png`}
                       alt={`${p.name} — ${p.tagline}`}
-                      width={2160}
-                      height={1350}
+                      width={p.slug === 'dawnpulse' ? 1920 : 2160}
+                      height={p.slug === 'dawnpulse' ? 1080 : 1350}
                       loading={i === 0 ? 'eager' : 'lazy'}
                       fetchPriority={i === 0 ? 'high' : 'auto'}
                       className="w-full transition-transform duration-700 img-fade group-hover:scale-[1.015]"

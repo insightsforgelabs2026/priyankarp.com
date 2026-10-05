@@ -165,7 +165,7 @@ function ProductBlock({ project }: { project: Project }) {
         : 'The system is the design: Diagnose → Automate → Manage → Deliver, visible on every page.',
     [project.shots[2]]:
       project.slug === 'dawnpulse'
-        ? 'Brand, marketing site and product experience shipped as one system: complex data, delivered calmly.'
+        ? 'The Data Health Score grades data reliability layer by layer — unrated layers are shown, never guessed.'
         : 'Course cards, stage navigation and curriculum templates shipped as one component library.',
   }
   return (
@@ -182,8 +182,8 @@ function ProductBlock({ project }: { project: Project }) {
                   <img
                     src={`/work/${s}.png`}
                     alt={`${project.name} — product detail ${i + 1}`}
-                    width={2160}
-                    height={1350}
+                    width={project.slug === 'dawnpulse' ? 1920 : 2160}
+                    height={project.slug === 'dawnpulse' ? 1080 : 1350}
                     loading="lazy"
                   />
                 </div>
