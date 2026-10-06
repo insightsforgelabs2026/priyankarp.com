@@ -4,16 +4,18 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
 /**
- * 01 — HERO. Editorial, type-led: headline, lede and two CTAs —
- * Discuss a Project, Explore Selected Work. The work follows immediately after.
+ * 01 — HERO. Editorial split: type on the left, authentic work on the right —
+ * a full-frame DawnPulse screenshot with a framed Framework First card
+ * overlapping the corner. The two projects look like the two different
+ * products they are. Two CTAs: Discuss a Project, Explore Selected Work.
  */
 export default function Hero() {
   return (
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <MeshBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="grid grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-12 md:pb-24 md:pt-28 lg:min-h-[72vh] lg:items-center">
-          <div className="md:col-span-9 lg:col-span-8">
+        <div className="grid grid-cols-1 gap-14 pb-16 pt-20 md:grid-cols-12 md:gap-10 md:pb-24 md:pt-28 lg:items-center">
+          <div className="md:col-span-6 lg:col-span-6">
             <Reveal>
               <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
             </Reveal>
@@ -49,11 +51,56 @@ export default function Hero() {
               </p>
             </Reveal>
           </div>
+
+          {/* Authentic work, composed inside the container — both frames link to their case studies */}
+          <div className="md:col-span-6 lg:col-span-6">
+            <Reveal delay={140}>
+              <div className="relative pr-10 pb-14 lg:pr-14">
+                <Link to="/work/dawnpulse" className="group block" aria-label="DawnPulse case study">
+                  <div className="frame frame-dark overflow-hidden">
+                    <img
+                      src="/work/dawnpulse-hero.png"
+                      alt="DawnPulse — the independent audit layer for marketing data, designed and built by the studio"
+                      width={1920}
+                      height={1080}
+                      loading="eager"
+                      fetchPriority="high"
+                      className="rounded-[2px] transition-transform duration-500 group-hover:scale-[1.01]"
+                    />
+                  </div>
+                  <p className="mt-3 text-[13px] text-[var(--on-dark-dim)]">
+                    <span className="font-semibold text-[var(--on-dark)]">DawnPulse</span>
+                    <span aria-hidden="true"> — </span>Marketing data audit, designed and built here
+                  </p>
+                </Link>
+                <Link
+                  to="/work/framework-first"
+                  className="group absolute bottom-0 right-0 hidden w-[44%] md:block"
+                  aria-label="Framework First case study"
+                >
+                  <div className="frame overflow-hidden bg-[var(--surface)] shadow-[0_24px_64px_rgba(7,7,26,0.45)] transition-transform duration-500 group-hover:-translate-y-1">
+                    <img
+                      src="/work/frameworkfirst-hero.png"
+                      alt="Framework First — a structured learning platform, designed and built by the studio"
+                      width={2160}
+                      height={1350}
+                      loading="lazy"
+                      className="aspect-[8/5] w-full object-cover object-top"
+                    />
+                  </div>
+                  <p className="mt-2.5 text-[12px] text-[var(--on-dark-dim)]">
+                    <span className="font-semibold text-[var(--on-dark)]">Framework First</span>
+                    <span aria-hidden="true"> — </span>Learning platform
+                  </p>
+                </Link>
+              </div>
+            </Reveal>
+          </div>
         </div>
 
         {/* Credibility — verifiable facts only, no logos or invented numbers */}
         <Reveal delay={320}>
-          <dl className="grid grid-cols-1 gap-6 border-t border-[var(--on-dark-line)] pb-16 pt-8 sm:grid-cols-3 md:pb-20">
+          <dl className="grid grid-cols-1 gap-6 border-t border-[var(--on-dark-line)] pb-16 pt-10 sm:grid-cols-3 md:pb-20 md:pt-12">
             <div>
               <dt className="t-meta text-[var(--brand-on-dark)]">Experience</dt>
               <dd className="mt-2 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">

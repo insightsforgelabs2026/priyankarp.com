@@ -4,24 +4,16 @@ import { Reveal } from '@/components/Reveal'
 
 const faqs = [
   {
-    q: 'Who does the work?',
-    a: 'The founder — directly. Design, decisions and delivery stay with one person from first conversation to final handoff.',
-  },
-  {
     q: 'What types of products does the studio work on?',
     a: 'SaaS and B2B products, startups building digital products, enterprise teams improving complex software, and AI products that need to be understandable.',
   },
   {
-    q: 'Can design and development be handled together?',
-    a: 'Yes. Frontend development supports the design work; if you have an engineering team, the deliverable is design they can build from directly.',
-  },
-  {
-    q: 'What does a product audit include?',
-    a: 'A focused review of your key screens and journeys, ending in usability findings, prioritised recommendations and practical next steps.',
+    q: 'What does a UX audit include?',
+    a: 'A fixed-scope review of your key screens and journeys over 2–4 weeks — a written report with annotated screens, severity-ranked findings and a prioritised roadmap of what to fix first.',
   },
 ]
 
-/** FAQ — compact, accessible accordion. */
+/** FAQ — two questions not already answered on this page; the rest live on /faq. */
 export default function Faq() {
   const [open, setOpen] = useState<number>(0)
   return (
