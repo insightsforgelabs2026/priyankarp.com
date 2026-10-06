@@ -330,11 +330,11 @@ export const services: Service[] = [
       'Improvement roadmap',
     ],
     deliverables: [
-      'UX findings',
-      'Prioritized problems',
+      'UX findings report',
+      'Severity-ranked problems',
       'Annotated screens',
       'Recommendations',
-      'Improvement roadmap',
+      'Prioritized fix roadmap',
     ],
     process: ['Explore', 'Identify', 'Prioritize', 'Recommend', 'Review'],
     whoFor: [
@@ -343,7 +343,7 @@ export const services: Service[] = [
       'Founders who want a senior read before committing budget',
     ],
     engagement:
-      'A professional paid service with a defined scope. It starts with a short initial consultation to understand the project, then a focused review ending in a prioritized plan for what to fix first.',
+      'A fixed-scope, paid engagement — quoted in writing after a short initial consultation, before anything starts. It runs over two to four weeks depending on the size of the product: a review of your key screens and journeys, then a written report with annotated screens, usability findings ranked by severity, and a prioritized roadmap of what to fix first. The report stands on its own — your team can act on it in-house or continue with the studio into design work.',
     finalCta: 'Know something isn’t working? Find out what.',
     faqs: [
       {

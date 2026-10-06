@@ -23,7 +23,7 @@ const primary = [
     title: 'UX Audit',
     suit: 'Products that need to know what to fix before committing to a rebuild',
     problem: 'Something is off, but the team disagrees on what — or where to start.',
-    work: 'A focused review of key screens and journeys: usability issues, prioritised recommendations, practical next steps.',
+    work: 'A fixed-scope review of key screens and journeys over 2–4 weeks — a written report with annotated screens, severity-ranked findings and a prioritised fix roadmap.',
     to: '/services/ux-design-audit',
   },
 ]
