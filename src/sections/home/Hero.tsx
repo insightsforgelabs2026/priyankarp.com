@@ -13,7 +13,7 @@ export default function Hero() {
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <MeshBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="max-w-3xl pb-20 pt-24 md:pb-28 md:pt-36">
+        <div className="max-w-3xl pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
           </Reveal>

@@ -9,12 +9,12 @@ import { projects } from '@/data/projects'
  */
 export default function FeaturedWork() {
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="featured-work-heading">
+    <section className="px-5 py-16 md:px-10 md:py-20" aria-labelledby="featured-work-heading">
       <div className="mx-auto max-w-[1440px]">
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:items-center">
           <Reveal className="md:col-span-6">
             <p className="s-label">Work</p>
-            <h2 id="featured-work-heading" className="t-sec mt-8 text-[var(--ink)]">
+            <h2 id="featured-work-heading" className="t-sec mt-6 text-[var(--ink)]">
               Selected work
             </h2>
           </Reveal>
