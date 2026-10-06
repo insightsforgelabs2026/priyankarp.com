@@ -4,17 +4,16 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
 /**
- * 01 — HERO. Editorial split: type on the left, one authentic DawnPulse
- * interface panel on the right, deliberately cropped by the viewport edge —
- * the work behind the words. Two CTAs: Discuss a Project, Explore Selected Work.
+ * 01 — HERO. Editorial, type-led: headline, lede and two CTAs —
+ * Discuss a Project, Explore Selected Work. The work follows immediately after.
  */
 export default function Hero() {
   return (
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <MeshBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="grid grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-12 md:items-center md:gap-8 md:pb-24 md:pt-28 lg:min-h-[82vh]">
-          <div className="md:col-span-6 lg:col-span-6">
+        <div className="grid grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-12 md:pb-24 md:pt-28 lg:min-h-[72vh] lg:items-center">
+          <div className="md:col-span-9 lg:col-span-8">
             <Reveal>
               <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
             </Reveal>
@@ -51,28 +50,6 @@ export default function Hero() {
             </Reveal>
           </div>
 
-          {/* One authentic product frame, cropped by the composition — not floating UI */}
-          <div className="relative md:col-span-6 lg:col-span-6">
-            <Reveal delay={140}>
-              <figure>
-                <div className="frame frame-dark overflow-hidden">
-                  <img
-                    src="/work/dawnpulse-hero.png"
-                    alt="DawnPulse — the independent audit layer for marketing data, designed and built by the studio"
-                    width={1920}
-                    height={1080}
-                    loading="eager"
-                    fetchPriority="high"
-                    className="rounded-[2px]"
-                  />
-                </div>
-                <figcaption className="mt-4 flex items-baseline justify-between gap-4 text-[13px] text-[var(--on-dark-dim)]">
-                  <span className="font-semibold text-[var(--on-dark)]">DawnPulse</span>
-                  <span>Marketing data audit — brand, site and product, designed and built here</span>
-                </figcaption>
-              </figure>
-            </Reveal>
-          </div>
         </div>
       </div>
     </section>
