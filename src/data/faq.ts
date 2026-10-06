@@ -39,7 +39,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'Where should we start?',
-        a: 'Usually with the product audit. It finds what’s actually wrong before anyone spends money fixing it, and its roadmap stands on its own whether or not we work together afterwards. If you already know what needs designing, we can start with a project directly.',
+        a: 'Usually with the product audit. It finds what’s actually wrong before anyone spends money fixing it, and its roadmap stands on its own whether or not we work together afterwards. If you already know what needs designing, we can start with a project directly. For a rough sense of the stakes first, the workflow friction calculator on the Tools page estimates what an abandoned workflow costs each month.',
       },
       {
         q: 'Do you only design, or do you also build?',

@@ -12,8 +12,6 @@ import PrivacyPage from '@/pages/PrivacyPage'
 import TermsPage from '@/pages/TermsPage'
 import SitemapPage from '@/pages/SitemapPage'
 import NotFoundPage from '@/pages/NotFoundPage'
-import AiTrustUxPage from '@/pages/AiTrustUxPage'
-import LegacyModernizationPage from '@/pages/LegacyModernizationPage'
 import ToolsPage from '@/pages/ToolsPage'
 import { SITE, routeMeta } from '@/lib/meta'
 
@@ -67,8 +65,6 @@ export default function App() {
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
         <Route path="/services" element={<ServicesPage />} />
         {/* specialized services — registered before the generic :slug route */}
-        <Route path="/services/ai-trust-ux" element={<AiTrustUxPage />} />
-        <Route path="/services/legacy-modernization" element={<LegacyModernizationPage />} />
         <Route path="/tools" element={<ToolsPage />} />
         <Route path="/services/:slug" element={<ServicePage />} />
         {/* legacy URLs — preserved as permanent redirects */}

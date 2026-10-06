@@ -10,6 +10,11 @@ import MeshBackground from '@/components/MeshBackground'
  * From problem to solution → Final CTA.
  */
 export default function ServicesPage() {
+  const core = ['product-design', 'ai-ml-experience', 'ux-design-audit']
+  const order = (slug: string) => {
+    const i = core.indexOf(slug)
+    return i === -1 ? core.length : i
+  }
   return (
     <Layout>
       {/* HERO — what I do, who it's for, what to do next */}
@@ -35,7 +40,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* WHAT PROBLEM ARE YOU TRYING TO SOLVE? — six service blocks */}
+      {/* WHAT PROBLEM ARE YOU TRYING TO SOLVE? — focused offers first, supporting capabilities second */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-list-heading">
         <div className="mx-auto max-w-[1440px]">
           <Reveal>
@@ -44,7 +49,9 @@ export default function ServicesPage() {
             </h2>
           </Reveal>
           <ol className="mt-12 border-t border-[var(--border)]">
-            {services.map((s, i) => (
+            {[...services]
+              .sort((a, b) => order(a.slug) - order(b.slug))
+              .map((s, i) => (
               <Reveal as="li" key={s.slug} delay={i * 40} className="border-b border-[var(--border)]">
                 <article className="grid grid-cols-1 gap-4 py-10 md:grid-cols-12 md:items-start md:gap-8">
                   <h3 className="text-lg font-semibold uppercase tracking-[0.04em] text-[var(--ink)] md:col-span-3">
@@ -64,6 +71,12 @@ export default function ServicesPage() {
               </Reveal>
             ))}
           </ol>
+          <Reveal delay={120}>
+            <p className="t-meta mt-8 text-[var(--text-muted)]">
+              Core offers: Product Design · AI/ML Experience · UX Audit — branding, design systems and website
+              development support them as part of an engagement.
+            </p>
+          </Reveal>
         </div>
       </section>
 
