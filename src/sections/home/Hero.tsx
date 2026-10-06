@@ -49,8 +49,31 @@ export default function Hero() {
               </p>
             </Reveal>
           </div>
-
         </div>
+
+        {/* Credibility — verifiable facts only, no logos or invented numbers */}
+        <Reveal delay={320}>
+          <dl className="grid grid-cols-1 gap-6 border-t border-[var(--on-dark-line)] pb-16 pt-8 sm:grid-cols-3 md:pb-20">
+            <div>
+              <dt className="t-meta text-[var(--brand-on-dark)]">Experience</dt>
+              <dd className="mt-2 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+                20+ years across design and front-end development — 10+ in UX and product design.
+              </dd>
+            </div>
+            <div>
+              <dt className="t-meta text-[var(--brand-on-dark)]">Who you work with</dt>
+              <dd className="mt-2 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+                The founder, directly — from first conversation to final handoff.
+              </dd>
+            </div>
+            <div>
+              <dt className="t-meta text-[var(--brand-on-dark)]">How it ends</dt>
+              <dd className="mt-2 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+                Design files, a working frontend, or both — documented for your team.
+              </dd>
+            </div>
+          </dl>
+        </Reveal>
       </div>
     </section>
   )

@@ -9,6 +9,12 @@ redir /services/brand /services/saas-branding 301
 redir /services/digital /services/ux-design-audit 301
 redir /services/creative /services/figma-design-prototyping 301
 
+# legacy/alias page URLs -> canonical pages (server-side, avoids SPA duplicate render)
+redir /work/frameworkfirst /work/framework-first 301
+redir /process /about 301
+redir /studio /about 301
+redir /insights /work 301
+
 # prerendered routes: /about -> /about/index.html
 rewrite /index /index.html
 try_files {path} {path}/index.html /index.html

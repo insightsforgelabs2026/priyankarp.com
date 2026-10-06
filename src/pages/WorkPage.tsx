@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
+import ClosingBand from '@/sections/ClosingBand'
 import PageHero from '@/sections/PageHero'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
@@ -68,6 +69,7 @@ export default function WorkPage() {
           ))}
         </div>
       </section>
+          <ClosingBand />
     </Layout>
   )
 }

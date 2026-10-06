@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
 import { getProject, projects, type Project } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import { Rollover } from '@/components/Rollover'
 import Motif from '@/components/Motif'
 import MeshBackground from '@/components/MeshBackground'
 
@@ -89,6 +90,22 @@ export default function CaseStudy() {
           <Link to={`/work/${next.slug}`} className="group mt-4 block">
             <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h3>
             <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{next.result}.</p>
+          </Link>
+        </Reveal>
+      </section>
+
+      {/* Enquiry door — every case study ends with a direct next step */}
+      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-cta">
+        <Reveal className="mx-auto flex max-w-[1440px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-2xl">
+            <h2 id="cs-cta" className="t-sec">Working on something similar?</h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+              Tell me what you're building and where it's stuck. You'll get an honest read on whether I can
+              help — and what working together would look like.
+            </p>
+          </div>
+          <Link to="/contact" className="btn shrink-0">
+            <Rollover text="Discuss a Project" /> →
           </Link>
         </Reveal>
       </section>
