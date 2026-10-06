@@ -164,7 +164,6 @@ function DecisionsBlock({ project }: { project: Project }) {
         <div className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] md:grid-cols-3">
           {project.approach.map((a, i) => (
             <Reveal key={a.title} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
-              <p className="t-meta font-bold tabular-nums text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</p>
               <h3 className="mt-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{a.title}</h3>
               <p className="mt-3 text-[15px] text-[var(--text-secondary)]">{a.desc}</p>
             </Reveal>
@@ -227,7 +226,7 @@ function EvidenceBlock({ project }: { project: Project }) {
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
-              <h3 className="t-sec tabular-nums text-[var(--brand)]">{o.value}</h3>
+              <h3 className="t-sec text-[var(--brand)]">{o.value}</h3>
               <p className="mt-2 text-sm text-[var(--text-secondary)]">{o.label}</p>
             </Reveal>
           ))}
