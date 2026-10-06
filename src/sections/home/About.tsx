@@ -42,8 +42,7 @@ export default function About() {
         <ol className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8">
           {differentiators.map((p, i) => (
             <Reveal as="li" key={p.t} delay={i * 60} className="border-t-2 border-[var(--ink)] pt-6">
-              <span className="block text-4xl font-bold tracking-[-0.03em] text-[var(--brand)]">0{i + 1}</span>
-              <h3 className="mt-5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
+              <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
               <p className="mt-2 max-w-sm text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
             </Reveal>
           ))}

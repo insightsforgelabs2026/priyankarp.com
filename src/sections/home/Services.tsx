@@ -54,12 +54,9 @@ export default function Services() {
           {primary.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
               <div className="grid grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-8 md:py-12">
-                <div className="flex items-baseline gap-4 md:col-span-4">
-                  <span className="text-sm font-bold tracking-[0.08em] text-[var(--brand-on-dark)]">{s.n}</span>
-                  <div>
-                    <h3 className="text-xl font-semibold tracking-[-0.015em] md:text-2xl">{s.title}</h3>
-                    <p className="mt-2 text-[13px] uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">{s.suit}</p>
-                  </div>
+                <div className="md:col-span-4">
+                  <h3 className="text-xl font-semibold tracking-[-0.015em] md:text-2xl">{s.title}</h3>
+                  <p className="mt-2 text-[13px] uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">{s.suit}</p>
                 </div>
                 <div className="md:col-span-3">
                   <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">The problem</p>

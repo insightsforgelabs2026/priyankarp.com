@@ -129,8 +129,7 @@ export default function AboutPage() {
             ].map((lesson, i) => (
               <Reveal as="li" key={lesson} delay={i * 60} className="border-b border-[var(--border)]">
                 <div className="grid grid-cols-1 gap-2 py-8 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <span className="t-meta text-[var(--brand)] md:col-span-2">0{i + 1}</span>
-                  <h3 className="t-sub text-[var(--ink)] md:col-span-10">{lesson}</h3>
+                  <h3 className="t-sub text-[var(--ink)] md:col-span-12">{lesson}</h3>
                 </div>
               </Reveal>
             ))}
@@ -161,9 +160,8 @@ export default function AboutPage() {
             <Reveal delay={120}>
               <ol className="max-w-md border-t border-[var(--border)]">
                 {['Problem', 'Research', 'Structure', 'Experience', 'System', 'Validation', 'Delivery'].map(
-                  (step, i) => (
-                    <li key={step} className="flex items-baseline gap-5 border-b border-[var(--border)] py-4">
-                      <span className="t-meta text-[var(--brand)]">0{i + 1}</span>
+                  (step) => (
+                    <li key={step} className="border-b border-[var(--border)] py-4">
                       <span className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)]">{step}</span>
                     </li>
                   ),
