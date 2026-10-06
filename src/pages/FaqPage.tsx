@@ -1,5 +1,4 @@
 import Layout from '@/sections/Layout'
-import ClosingBand from '@/sections/ClosingBand'
 import PageHero from '@/sections/PageHero'
 import { faqGroups } from '@/data/faq'
 import { Reveal } from '@/components/Reveal'
@@ -40,7 +39,6 @@ export default function FaqPage() {
           </Reveal>
         </div>
       </section>
-          <ClosingBand />
     </Layout>
   )
 }

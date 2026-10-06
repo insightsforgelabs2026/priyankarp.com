@@ -1,6 +1,5 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
-import ClosingBand from '@/sections/ClosingBand'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
@@ -88,7 +87,6 @@ export default function ServicesPage() {
         </div>
       </section>
 
-          <ClosingBand />
     </Layout>
   )
 }
