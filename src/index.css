@@ -50,6 +50,7 @@
   h1, h2, h3, h4 {
     font-family: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     letter-spacing: -0.02em;
+    line-height: 1.25; /* default for ad-hoc headings; type-scale classes set their own */
   }
 
   ::selection {
@@ -82,20 +83,20 @@
 @layer utilities {
   /* ── Type scale — editorial, measured ───────────────── */
   .t-hero {
-    font-size: clamp(2.375rem, 4.2vw, 3.75rem); /* 38 → 60px */
-    line-height: 1.1;
+    font-size: clamp(2.25rem, 3.6vw, 3.25rem); /* 36 → 52px */
+    line-height: 1.14;
     font-weight: 700;
     letter-spacing: -0.03em;
   }
   .t-hero-sm {
     font-size: clamp(1.75rem, 3vw, 2.75rem); /* 28 → 44px */
-    line-height: 1.12;
+    line-height: 1.15;
     font-weight: 700;
     letter-spacing: -0.025em;
   }
   .t-page {
     font-size: clamp(2.125rem, 3.4vw, 3rem); /* 34 → 48px */
-    line-height: 1.12;
+    line-height: 1.15;
     font-weight: 700;
     letter-spacing: -0.025em;
   }
@@ -118,6 +119,7 @@
   }
   .t-meta {
     font-size: 0.72rem;
+    line-height: 1.5;
     font-weight: 600;
     letter-spacing: 0.16em;
     text-transform: uppercase;
