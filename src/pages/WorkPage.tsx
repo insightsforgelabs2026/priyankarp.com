@@ -32,16 +32,19 @@ export default function WorkPage() {
                     />
                   </div>
                 </Link>
-                {/* Metadata row — editorial, under the poster */}
+                {/* Metadata row — editorial index, under the poster */}
                 <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-6 px-5 pt-8 md:grid-cols-12 md:gap-10 md:px-10 md:pt-10">
-                  <div className="md:col-span-5">
-                    <p className="t-meta text-[var(--brand)]">{p.category}</p>
-                    <h2 className="t-sec mt-3 text-[var(--ink)]">
-                      <Link to={`/work/${p.slug}`} className="u-link">{p.name}</Link>
+                  <div className="md:col-span-6">
+                    <p className="t-meta flex items-baseline gap-4 text-[var(--text-muted)]">
+                      <span className="font-bold tabular-nums text-[var(--brand)]">{String(i + 1).padStart(2, '0')}</span>
+                      {p.category}
+                    </p>
+                    <h2 className="mt-4 font-bold leading-[1.05] tracking-[-0.03em] text-[var(--ink)] text-[clamp(2rem,3.4vw,3rem)]">
+                      <Link to={`/work/${p.slug}`} className="transition-colors hover:text-[var(--brand)]">{p.name}</Link>
                     </h2>
-                    <p className="mt-3 max-w-md text-[15px] text-[var(--text-secondary)]">{p.result}.</p>
+                    <p className="mt-4 max-w-md text-[15px] text-[var(--text-secondary)]">{p.result}.</p>
                   </div>
-                  <div className="md:col-span-5">
+                  <div className="md:col-span-4">
                     <dl className="space-y-2.5 border-t border-[var(--border)] pt-5 text-[13px]">
                       <div className="flex gap-3">
                         <dt className="w-24 shrink-0 font-semibold text-[var(--text-muted)]">Role</dt>
