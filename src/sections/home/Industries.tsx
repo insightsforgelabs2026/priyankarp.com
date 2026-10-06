@@ -17,7 +17,7 @@ export default function Industries() {
             </h2>
           </Reveal>
           <Reveal delay={120}>
-            <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-5 max-w-sm text-[15px] text-[var(--on-dark-dim)]">
               Complex problems repeat across domains. The context changes; the discipline of making complicated products clear does not.
             </p>
           </Reveal>

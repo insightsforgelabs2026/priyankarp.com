@@ -50,7 +50,18 @@
   h1, h2, h3, h4 {
     font-family: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     letter-spacing: -0.02em;
-    line-height: 1.25; /* default for ad-hoc headings; type-scale classes set their own */
+  }
+
+  /* Central line-height defaults — type-scale classes and component
+     leading-* utilities take precedence via layer order */
+  h1, h2, h3 {
+    line-height: 1.3;
+  }
+  h4, h5 {
+    line-height: 1.4;
+  }
+  p {
+    line-height: 1.6;
   }
 
   ::selection {
@@ -81,6 +92,19 @@
 }
 
 @layer utilities {
+  /* Neutralize the line-height Tailwind bakes into font-size utilities —
+     central base rules (headings 1.3/1.4, paragraphs 1.6) own line-height,
+     so a text-lg heading and a text-lg paragraph no longer share one value */
+  :where(h1, h2, h3):is(.text-xs, .text-sm, .text-base, .text-lg, .text-xl, .text-2xl, .text-3xl, .text-4xl, .text-5xl) {
+    line-height: 1.3;
+  }
+  :where(h4, h5):is(.text-xs, .text-sm, .text-base, .text-lg, .text-xl, .text-2xl) {
+    line-height: 1.4;
+  }
+  :where(p):is(.text-xs, .text-sm, .text-base, .text-lg, .text-xl) {
+    line-height: 1.6;
+  }
+
   /* ── Type scale — editorial, measured ───────────────── */
   .t-hero {
     font-size: clamp(2.25rem, 3.6vw, 3.25rem); /* 36 → 52px */
@@ -108,7 +132,7 @@
   }
   .t-sub {
     font-size: clamp(1.125rem, 1.6vw, 1.375rem); /* 18 → 22px */
-    line-height: 1.35;
+    line-height: 1.4;
     font-weight: 600;
     letter-spacing: -0.01em;
   }

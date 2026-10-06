@@ -11,7 +11,7 @@ export default function Footer() {
               <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
               <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-5 max-w-sm text-sm text-[var(--on-dark-dim)]">
               Independent product design studio — SaaS, fintech and health care products.
             </p>
           </div>

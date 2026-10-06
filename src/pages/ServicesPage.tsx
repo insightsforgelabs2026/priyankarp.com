@@ -93,7 +93,7 @@ export default function ServicesPage() {
             <p className="t-meta mt-8 text-[var(--text-muted)]">Problem · Audit · Design · Validate · Build</p>
           </Reveal>
           <Reveal delay={120}>
-            <p className="mt-8 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+            <p className="mt-8 max-w-2xl text-base text-[var(--text-secondary)]">
               Start with an audit, move into design, or bring me in as an ongoing design partner.
             </p>
           </Reveal>

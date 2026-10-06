@@ -45,7 +45,7 @@ export default function ToolsPage() {
             </h2>
           </Reveal>
           <Reveal delay={100}>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+            <p className="mt-5 max-w-2xl text-base text-[var(--text-secondary)]">
               Users who drop out of a key workflow rarely come back to complain — they just don’t convert, renew or
               expand. Three numbers give you the size of that leak.
             </p>

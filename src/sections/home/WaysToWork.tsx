@@ -35,7 +35,7 @@ export default function WaysToWork() {
           {ways.map((w, i) => (
             <Reveal as="li" key={w.n} delay={i * 50} className="grid grid-cols-1 gap-3 border-b border-[var(--border)] py-8 md:grid-cols-11 md:gap-8">
               <h3 className="t-sub text-[var(--ink)] md:col-span-4">{w.title}</h3>
-              <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-7">{w.body}</p>
+              <p className="max-w-2xl text-[15px] text-[var(--text-secondary)] md:col-span-7">{w.body}</p>
             </Reveal>
           ))}
         </ol>

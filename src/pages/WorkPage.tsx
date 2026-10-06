@@ -39,7 +39,7 @@ export default function WorkPage() {
                     <h2 className="t-sec mt-3 text-[var(--ink)]">
                       <Link to={`/work/${p.slug}`} className="u-link">{p.name}</Link>
                     </h2>
-                    <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.result}.</p>
+                    <p className="mt-3 max-w-md text-[15px] text-[var(--text-secondary)]">{p.result}.</p>
                   </div>
                   <div className="md:col-span-5">
                     <dl className="space-y-2.5 border-t border-[var(--border)] pt-5 text-[13px]">

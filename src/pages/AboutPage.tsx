@@ -149,7 +149,7 @@ export default function AboutPage() {
               </h2>
             </Reveal>
             <Reveal delay={120}>
-              <p className="mt-6 max-w-md text-base leading-relaxed text-[var(--text-secondary)]">
+              <p className="mt-6 max-w-md text-base text-[var(--text-secondary)]">
                 My role can begin with a vague business problem and end with a product experience the team can
                 actually build.
               </p>
@@ -233,7 +233,7 @@ export default function AboutPage() {
             ].map(([t, d], i) => (
               <Reveal as="li" key={t} delay={i * 50} className="bg-[var(--bg-dark)] p-7 md:p-8">
                 <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--brand-on-dark)]">{t}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--on-dark-dim)]">{d}</p>
+                <p className="mt-2 text-sm text-[var(--on-dark-dim)]">{d}</p>
               </Reveal>
             ))}
           </ol>
@@ -267,7 +267,7 @@ export default function AboutPage() {
                   <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
                     {p.name}
                   </h3>
-                  <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  <p className="mt-1 text-sm text-[var(--text-secondary)]">
                     {p.tagline}. {p.result}.
                   </p>
                 </Link>
@@ -350,7 +350,7 @@ export default function AboutPage() {
               </h2>
             </Reveal>
             <Reveal delay={120}>
-              <p className="mt-6 max-w-md text-base leading-relaxed text-[var(--text-secondary)]">
+              <p className="mt-6 max-w-md text-base text-[var(--text-secondary)]">
                 Technology is changing quickly. My focus is using that change to create products that are easier to
                 understand, use and build.
               </p>

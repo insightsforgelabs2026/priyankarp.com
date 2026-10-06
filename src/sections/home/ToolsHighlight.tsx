@@ -16,7 +16,7 @@ export default function ToolsHighlight() {
               </h2>
             </Reveal>
             <Reveal delay={120}>
-              <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+              <p className="mt-5 max-w-xl text-[15px] text-[var(--text-secondary)]">
                 Users who drop out of a key workflow don’t complain — they don’t convert, renew or expand. Three
                 numbers estimate the size of that leak, per month.
               </p>

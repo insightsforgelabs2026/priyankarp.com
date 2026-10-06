@@ -33,7 +33,7 @@ export default function About() {
             </h2>
           </Reveal>
           <Reveal delay={120} className="md:col-span-6">
-            <p className="max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            <p className="max-w-xl text-[15px] text-[var(--text-secondary)]">
               Good design requires more than attractive screens. It takes product understanding, sound decisions and
               attention to how the experience works in practice.
             </p>
@@ -43,7 +43,7 @@ export default function About() {
           {differentiators.map((p, i) => (
             <Reveal as="li" key={p.t} delay={i * 60} className="border-t-2 border-[var(--ink)] pt-6">
               <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{p.t}</h3>
-              <p className="mt-2 max-w-sm text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
+              <p className="mt-2 max-w-sm text-[15px] text-[var(--text-secondary)]">{p.d}</p>
             </Reveal>
           ))}
         </ol>

@@ -91,14 +91,14 @@ export default function WorkflowFrictionCalculator() {
               </span>{' '}
               a year.
             </p>
-            <p className="mt-4 max-w-2xl text-[13px] leading-relaxed text-[var(--text-muted)]">
+            <p className="mt-4 max-w-2xl text-[13px] text-[var(--text-muted)]">
               How this estimate works: monthly active users × drop-off rate × average customer value. It assumes every
               user who abandons the workflow is a lost customer — an upper bound. Treat the number as the size of the
               question, not the answer: the audit finds how much of it is recoverable.
             </p>
           </>
         ) : (
-          <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+          <p className="max-w-2xl text-[15px] text-[var(--text-secondary)]">
             Enter the three numbers above to estimate what abandoned workflows cost each month.
           </p>
         )}

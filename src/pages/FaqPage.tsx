@@ -24,7 +24,7 @@ export default function FaqPage() {
                   {g.items.map((f, i) => (
                     <Reveal key={f.q} delay={i * 40} className="py-6">
                       <h3 className="text-base font-semibold text-[var(--ink)]">{f.q}</h3>
-                      <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
+                      <p className="mt-2 max-w-2xl text-[15px] text-[var(--text-secondary)]">{f.a}</p>
                     </Reveal>
                   ))}
                 </div>

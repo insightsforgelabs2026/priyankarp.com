@@ -48,7 +48,7 @@ export default function PrivacyPage() {
           {sections.map((s) => (
             <Reveal key={s.title}>
               <h3 className="t-sub text-[var(--ink)]">{s.title}</h3>
-              <p className="mt-3 text-base leading-relaxed text-[var(--text-secondary)]">{s.body}</p>
+              <p className="mt-3 text-base text-[var(--text-secondary)]">{s.body}</p>
             </Reveal>
           ))}
           <Reveal>

@@ -42,7 +42,7 @@ export default function CaseStudy() {
             <Motif onDark className="mt-10" />
           </Reveal>
           <Reveal delay={220}>
-            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-8 max-w-2xl text-sm text-[var(--on-dark-dim)]">
               One of two products designed end to end for the same client — the other is{' '}
               <Link
                 to={project.slug === 'dawnpulse' ? '/work/framework-first' : '/work/dawnpulse'}
@@ -99,7 +99,7 @@ export default function CaseStudy() {
         <Reveal className="mx-auto flex max-w-[1440px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <h2 id="cs-cta" className="t-sec">Working on something similar?</h2>
-            <p className="mt-4 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-4 text-[15px] text-[var(--on-dark-dim)]">
               Tell me what you're building and where it's stuck. You'll get an honest read on whether I can
               help — and what working together would look like.
             </p>
@@ -125,7 +125,7 @@ function ContextBlock({ project }: { project: Project }) {
         <div className="md:col-span-8">
           <Reveal delay={80}>
             <h2 id="cs-context" className="t-sub max-w-2xl text-[var(--ink)]">{project.tagline}.</h2>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+            <p className="mt-4 max-w-2xl text-base text-[var(--text-secondary)]">
               Deliverables: {project.deliverables.join(', ')}.
             </p>
           </Reveal>
@@ -165,7 +165,7 @@ function DecisionsBlock({ project }: { project: Project }) {
           {project.approach.map((a, i) => (
             <Reveal key={a.title} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
               <h3 className="mt-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{a.title}</h3>
-              <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{a.desc}</p>
+              <p className="mt-3 text-[15px] text-[var(--text-secondary)]">{a.desc}</p>
             </Reveal>
           ))}
         </div>
@@ -227,12 +227,12 @@ function EvidenceBlock({ project }: { project: Project }) {
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
               <h3 className="t-sec text-[var(--brand)]">{o.value}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{o.label}</p>
+              <p className="mt-2 text-sm text-[var(--text-secondary)]">{o.label}</p>
             </Reveal>
           ))}
         </ol>
         <Reveal delay={120}>
-          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-[var(--text-muted)]">
+          <p className="mt-6 max-w-2xl text-sm text-[var(--text-muted)]">
             These are delivery facts — what the design contains, not business results. The products are live and in use; measurable outcomes will be reported here when the client shares them. What was validated with real users during the process is documented above.
           </p>
         </Reveal>

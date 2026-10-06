@@ -21,7 +21,7 @@ export default function SelectedWork() {
             </h2>
           </Reveal>
           <Reveal delay={120} className="md:col-span-6">
-            <p className="max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:ml-auto">
+            <p className="max-w-xl text-[15px] text-[var(--text-secondary)] md:ml-auto">
               Digital experiences shaped through product thinking, design and implementation. Both projects were
               designed and built for the same client — two products, one ongoing engagement.
             </p>
@@ -56,7 +56,7 @@ export default function SelectedWork() {
                 </h3>
               </div>
               <div className="md:col-span-5">
-                <p className="text-[15px] leading-relaxed text-[var(--text-secondary)]">{dawnpulse.homeDesc}</p>
+                <p className="text-[15px] text-[var(--text-secondary)]">{dawnpulse.homeDesc}</p>
               <p className="mt-3 text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">
                 Brand · UX · Marketing site · Product flows — designed and built by the studio
               </p>
@@ -80,7 +80,7 @@ export default function SelectedWork() {
                   {frameworkfirst.name}
                 </Link>
               </h3>
-              <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
+              <p className="mt-3 max-w-md text-[15px] text-[var(--text-secondary)]">
                 {frameworkfirst.homeDesc}
               </p>
               <p className="mt-3 text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">

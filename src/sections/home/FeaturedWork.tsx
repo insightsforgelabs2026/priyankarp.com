@@ -19,7 +19,7 @@ export default function FeaturedWork() {
             </h2>
           </Reveal>
           <Reveal delay={120} className="md:col-span-6">
-            <p className="max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:ml-auto">
+            <p className="max-w-xl text-[15px] text-[var(--text-secondary)] md:ml-auto">
               Two products, designed and built end to end by the studio for the same client — one ongoing
               engagement. Each case study documents the problem, the decisions and what was delivered.
             </p>
@@ -49,7 +49,7 @@ export default function FeaturedWork() {
                 <h3 className="mt-2 text-[1.35rem] font-semibold tracking-[-0.01em] text-[var(--ink)]">
                   {p.name}
                 </h3>
-                <p className="mt-2 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
+                <p className="mt-2 max-w-md text-[15px] text-[var(--text-secondary)]">
                   {p.homeDesc}
                 </p>
                 <p className="t-meta mt-4 text-[var(--text-secondary)]">

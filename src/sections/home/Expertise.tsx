@@ -26,7 +26,7 @@ export default function Expertise() {
           {expertise.map((e, i) => (
             <Reveal key={e.n} delay={i * 50} className={`bg-[var(--surface)] p-8 md:p-9 ${i === 0 ? 'lg:col-span-2' : ''}`}>
               <h3 className="mt-3 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{e.title}</h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">{e.body}</p>
+              <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{e.body}</p>
               <h4 className="t-meta mt-5 text-[var(--text-muted)]">Deliverables</h4>
               <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] font-semibold text-[var(--text-muted)]">
                 {e.items.map((it) => (

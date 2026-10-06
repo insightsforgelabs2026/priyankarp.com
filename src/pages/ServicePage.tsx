@@ -131,11 +131,11 @@ export default function ServicePage() {
               </div>
             </Reveal>
             <Reveal delay={120}>
-              <p className="mt-8 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
+              <p className="mt-8 max-w-xl text-base text-[var(--text-secondary)]">{s.engagement}</p>
             </Reveal>
             {s.slug === 'ux-design-audit' && (
               <Reveal delay={160}>
-                <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">
+                <p className="mt-6 max-w-xl text-base text-[var(--text-secondary)]">
                   Want a rough number first?{' '}
                   <Link to="/tools" className="u-link font-semibold text-[var(--brand)]">
                     Estimate what workflow friction costs each month →
@@ -185,7 +185,7 @@ export default function ServicePage() {
                   <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
                     {p.name}
                   </h3>
-                  <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  <p className="mt-1 text-sm text-[var(--text-secondary)]">
                     {p.tagline}. {p.result}.
                   </p>
                 </Link>
@@ -215,7 +215,7 @@ export default function ServicePage() {
               <Reveal key={f.q} delay={i * 60}>
                 <div className="border-b border-[var(--border)] pb-8">
                   <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{f.q}</h3>
-                  <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
+                  <p className="mt-3 max-w-2xl text-base text-[var(--text-secondary)]">{f.a}</p>
                 </div>
               </Reveal>
             ))}

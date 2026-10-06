@@ -40,7 +40,7 @@ export default function HowIWork() {
           {steps.map((s, i) => (
             <Reveal as="li" key={s.n} delay={i * 70}>
               <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{s.t}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{s.d}</p>
+              <p className="mt-2 text-sm text-[var(--text-secondary)]">{s.d}</p>
             </Reveal>
           ))}
         </ol>

@@ -60,11 +60,11 @@ export default function Services() {
                 </div>
                 <div className="md:col-span-3">
                   <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">The problem</p>
-                  <p className="mt-2 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.problem}</p>
+                  <p className="mt-2 text-[15px] text-[var(--on-dark-dim)]">{s.problem}</p>
                 </div>
                 <div className="md:col-span-3">
                   <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">The work</p>
-                  <p className="mt-2 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.work}</p>
+                  <p className="mt-2 text-[15px] text-[var(--on-dark-dim)]">{s.work}</p>
                 </div>
                 <div className="flex items-end md:col-span-2 md:justify-end">
                   <Link
@@ -79,7 +79,7 @@ export default function Services() {
           ))}
         </ol>
         <Reveal delay={180}>
-          <p className="mt-10 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+          <p className="mt-10 text-[15px] text-[var(--on-dark-dim)]">
             <span className="t-meta mr-4 text-[var(--on-dark-dim)]">Supporting capabilities</span>
             {supporting.map((s, i) => (
               <span key={s.title}>

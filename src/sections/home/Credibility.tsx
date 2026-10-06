@@ -21,7 +21,7 @@ export default function Credibility() {
             <h2 id="cred-heading" className="t-sec">
               20+ years of solving different kinds of digital problems.
             </h2>
-            <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-5 max-w-md text-[15px] text-[var(--on-dark-dim)]">
               More than two decades across digital and design, with 10+ years focused on UX and product design for complex software — enterprise systems, SaaS and AI products included.
             </p>
           </Reveal>
@@ -30,7 +30,7 @@ export default function Credibility() {
               {facts.map((f, i) => (
                 <Reveal as="li" key={f.v} delay={i * 70} className="bg-[var(--bg-dark)] p-7 md:p-8">
                   <p className="t-sub text-[var(--brand-on-dark)]">{f.v}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--on-dark-dim)]">{f.l}</p>
+                  <p className="mt-2 text-sm text-[var(--on-dark-dim)]">{f.l}</p>
                 </Reveal>
               ))}
             </ol>
