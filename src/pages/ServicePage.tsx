@@ -204,11 +204,6 @@ export default function ServicePage() {
                 Questions, answered
               </h2>
             </Reveal>
-            <Reveal delay={60}>
-              <Link to="/faq" className="u-link mt-5 inline-block text-sm font-semibold text-[var(--brand)]">
-                All questions →
-              </Link>
-            </Reveal>
           </div>
           <div className="space-y-8 md:col-span-8">
             {s.faqs.map((f, i) => (

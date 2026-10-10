@@ -22,7 +22,6 @@ export default function Footer() {
                 ['About', '/about'],
                 ['Work', '/work'],
                 ['Services', '/services'],
-                ['FAQ', '/faq'],
                 ['Contact', '/contact'],
               ].map(([label, to]) => (
                 <li key={to}>

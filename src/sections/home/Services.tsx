@@ -4,34 +4,27 @@ import { Reveal } from '@/components/Reveal'
 const primary = [
   {
     n: '01',
+    title: 'Website Design',
+    suit: 'Companies whose website should be winning work, not just existing',
+    problem: 'The site doesn’t explain the product clearly, doesn’t build trust, and doesn’t turn visitors into enquiries.',
+    work: 'Messaging structure, page design, real interface visuals and a built, fast website — designed and developed by the same hands.',
+    to: '/services/figma-design-prototyping',
+  },
+  {
+    n: '02',
     title: 'Product Design',
     suit: 'SaaS and B2B product teams whose workflows have grown complicated',
     problem: 'Important tasks take too long, and users get lost between screens.',
     work: 'User journeys, workflow simplification, interface design and the design system behind them.',
     to: '/services/product-design',
   },
-  {
-    n: '02',
-    title: 'AI Product UX',
-    suit: 'Teams shipping AI features that users need to understand and trust',
-    problem: 'AI behaviour feels opaque — users can’t tell what it did, why, or what happens next.',
-    work: 'Clear feedback states, meaningful controls and appropriate user oversight, designed into the flows.',
-    to: '/services/ai-ml-experience',
-  },
-  {
-    n: '03',
-    title: 'UX Audit',
-    suit: 'Products that need to know what to fix before committing to a rebuild',
-    problem: 'Something is off, but the team disagrees on what — or where to start.',
-    work: 'A fixed-scope review of key screens and journeys over 2–4 weeks — a written report with annotated screens, severity-ranked findings and a prioritised fix roadmap.',
-    to: '/services/ux-design-audit',
-  },
 ]
 
 const supporting = [
+  { title: 'AI Product UX', to: '/services/ai-ml-experience' },
+  { title: 'UX Audit', to: '/services/ux-design-audit' },
   { title: 'Design Systems', to: '/services/design-systems' },
   { title: 'Branding', to: '/services/saas-branding' },
-  { title: 'Website Design and Development', to: '/services/figma-design-prototyping' },
 ]
 
 /**

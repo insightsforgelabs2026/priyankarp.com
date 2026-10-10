@@ -3,23 +3,23 @@ import { Reveal } from '@/components/Reveal'
 const steps = [
   {
     n: '01',
-    t: 'Start with a conversation',
+    t: 'Discover',
     d: 'A short call about the product, the problem and what success looks like. If it’s not a fit, I say so.',
   },
   {
     n: '02',
-    t: 'Scope the work precisely',
-    d: 'A written proposal with deliverables, timeline and price — no open-ended retainers by default.',
+    t: 'Define',
+    d: 'A written scope with deliverables, timeline and price — agreed before anything starts, no open-ended retainers.',
   },
   {
     n: '03',
-    t: 'Design in weekly cycles',
-    d: 'You see work in progress every week and steer it — no big reveal at the end.',
+    t: 'Structure',
+    d: 'User journeys, information architecture and wireframes — the shape of the product, reviewed with you weekly.',
   },
   {
     n: '04',
-    t: 'Deliver something usable',
-    d: 'Design files, a working frontend, or both — documented so your team can carry it forward.',
+    t: 'Design',
+    d: 'Final interfaces, a working frontend, or both — documented so your team can carry it forward.',
   },
 ]
 

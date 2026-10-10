@@ -7,7 +7,7 @@ const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
   { label: 'About', to: '/about' },
-  { label: 'FAQ', to: '/faq' },
+  { label: 'Contact', to: '/contact' },
 ]
 
 const navCls = (active: boolean) =>
@@ -169,7 +169,7 @@ export default function Header() {
             to="/contact"
             className="hidden items-center gap-2 rounded-[6px] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
-            Discuss a Project
+            Start a Project
           </Link>
           <button
             ref={menuBtnRef}
@@ -267,7 +267,7 @@ export default function Header() {
                 onClick={() => setOpen(false)}
                 className="btn w-full justify-center"
               >
-                Discuss a Project →
+                Start a Project →
               </Link>
             </li>
           </ul>

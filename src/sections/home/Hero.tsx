@@ -4,9 +4,9 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
 /**
- * 01 — HERO. Focused editorial hero: eyebrow, headline, one supporting
- * sentence, two CTAs and a small service line. Nothing else — the work
- * section directly below carries the proof.
+ * 01 — HERO. Focused editorial hero: eyebrow, headline, one business-focused
+ * supporting sentence, two CTAs and a small service line. Nothing else —
+ * the work section directly below carries the proof.
  */
 export default function Hero() {
   return (
@@ -26,21 +26,25 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              I help SaaS, enterprise and AI teams turn complex workflows into intuitive digital products.
+              I design websites and digital products for SaaS, enterprise and AI teams — turning complex
+              workflows into experiences users understand and businesses can ship.
             </p>
           </Reveal>
           <Reveal delay={200}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
+              <Link to="/contact" className="btn">
+                <Rollover text="Start a Project" /> →
+              </Link>
               <Link
                 to="/work"
                 className="inline-flex items-center gap-2 rounded-[6px] border-[1.5px] border-[var(--on-dark-line)] px-6 py-[0.85rem] text-[0.95rem] font-semibold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)]"
               >
-                <Rollover text="Explore Selected Work" />
+                <Rollover text="Explore Our Work" />
               </Link>
             </div>
           </Reveal>
           <Reveal delay={260}>
-            <p className="t-meta mt-10 text-[var(--on-dark-dim)]">Product Design · AI Product UX · UX Audits</p>
+            <p className="t-meta mt-10 text-[var(--on-dark-dim)]">Website Design · Product Design</p>
           </Reveal>
         </div>
       </div>

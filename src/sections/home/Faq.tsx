@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 const faqs = [
@@ -13,7 +12,7 @@ const faqs = [
   },
 ]
 
-/** FAQ — two questions not already answered on this page; the rest live on /faq. */
+/** FAQ — two questions not already answered on this page. */
 export default function Faq() {
   const [open, setOpen] = useState<number>(0)
   return (
@@ -27,11 +26,6 @@ export default function Faq() {
             <h2 id="faq-heading" className="t-sec mt-8 text-[var(--ink)]">
               Before we begin
             </h2>
-          </Reveal>
-          <Reveal delay={120}>
-            <Link to="/faq" className="u-link mt-6 inline-block text-sm font-semibold text-[var(--brand)]">
-              All questions →
-            </Link>
           </Reveal>
         </div>
         <div className="md:col-span-8">

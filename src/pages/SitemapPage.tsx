@@ -10,7 +10,6 @@ const groups: { name: string; links: [string, string][] }[] = [
       ['Work', '/work'],
       ['Services', '/services'],
       ['About', '/about'],
-      ['FAQ', '/faq'],
       ['Contact', '/contact'],
     ],
   },

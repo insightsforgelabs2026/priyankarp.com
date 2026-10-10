@@ -16,6 +16,7 @@ redir /work/frameworkfirst /work/framework-first 301
 redir /process /about 301
 redir /studio /about 301
 redir /insights /work 301
+redir /faq /about 301
 
 # prerendered routes: /about -> /about/index.html
 rewrite /index /index.html

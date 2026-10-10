@@ -30,7 +30,7 @@ export default function ContactPage() {
   const [sendError, setSendError] = useState(false)
   const [honey, setHoney] = useState('')
 
-  const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
+  const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setForm({ ...form, [k]: e.target.value })
 
   const validate = () => {
@@ -126,7 +126,7 @@ export default function ContactPage() {
                   <fieldset>
                     <legend className={labelCls}>What do you need?</legend>
                     <div className="flex flex-wrap gap-3">
-                      {['Product design', 'AI product design', 'UX audit', 'Design partnership', 'Not sure yet'].map((t) => (
+                      {['Website design', 'Product design', 'AI product UX', 'UX audit', 'Not sure yet'].map((t) => (
                         <label key={t} className={`cursor-pointer border px-4 py-2.5 text-sm font-semibold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
                           <input type="radio" name="project-type" value={t} checked={form.type === t} onChange={set('type')} className="sr-only" />
                           {t}
@@ -134,6 +134,16 @@ export default function ContactPage() {
                       ))}
                     </div>
                   </fieldset>
+                  <div>
+                    <label htmlFor="f-budget" className={labelCls}>Budget range (optional)</label>
+                    <select id="f-budget" className={fieldCls} value={form.budget} onChange={set('budget')}>
+                      <option value="">Prefer not to say</option>
+                      <option value="Under $5k">Under $5k</option>
+                      <option value="$5k – $15k">$5k – $15k</option>
+                      <option value="$15k – $40k">$15k – $40k</option>
+                      <option value="$40k+">$40k+</option>
+                    </select>
+                  </div>
                   <div>
                     <label htmlFor="f-message" className={labelCls}>The problem, in your words *</label>
                     <textarea id="f-message" rows={5} className={fieldCls} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'e-message' : undefined} placeholder="What are you building, what’s hard about it, and what would success look like?" />
