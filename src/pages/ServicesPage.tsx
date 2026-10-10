@@ -10,7 +10,7 @@ import MeshBackground from '@/components/MeshBackground'
  * From problem to solution → Final CTA.
  */
 export default function ServicesPage() {
-  const core = ['product-design', 'ai-ml-experience', 'ux-design-audit']
+  const core = ['product-design', 'website-design-development', 'ai-ml-experience', 'ux-design-audit']
   const order = (slug: string) => {
     const i = core.indexOf(slug)
     return i === -1 ? core.length : i
@@ -28,7 +28,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="svc-hero" className="t-page mt-8 max-w-3xl">
-              Design services for better digital products.
+              Design for complex products — and the websites that sell them.
             </h1>
           </Reveal>
           <Reveal delay={120}>
@@ -73,8 +73,8 @@ export default function ServicesPage() {
           </ol>
           <Reveal delay={120}>
             <p className="t-meta mt-8 text-[var(--text-muted)]">
-              Core offers: Product Design · AI/ML Experience · UX Audit — branding, design systems and website
-              development support them as part of an engagement.
+              Core offers: Product Design · Website Design & Development · AI/ML Experience · UX Design & Audit —
+              branding and design systems support them as part of an engagement.
             </p>
           </Reveal>
         </div>

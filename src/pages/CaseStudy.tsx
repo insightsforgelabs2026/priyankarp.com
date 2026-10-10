@@ -79,6 +79,7 @@ export default function CaseStudy() {
 
       <ContextBlock project={project} />
       <ProblemBlock project={project} />
+      <ProcessBlock project={project} />
       <DecisionsBlock project={project} />
       <ProductBlock project={project} />
       <EvidenceBlock project={project} />
@@ -149,6 +150,30 @@ function ProblemBlock({ project }: { project: Project }) {
             <h2 id="cs-problem" className="t-sub max-w-2xl text-[var(--ink)]">{project.challenge}</h2>
           </Reveal>
         </div>
+      </div>
+    </section>
+  )
+}
+
+function ProcessBlock({ project }: { project: Project }) {
+  return (
+    <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-process">
+      <div className="mx-auto max-w-[1440px]">
+        <Reveal>
+          <h2 id="cs-process" className="s-label">Process</h2>
+        </Reveal>
+        <ol className="mt-10 border-t border-[var(--border)]">
+          {project.process.map((step, i) => (
+            <Reveal as="li" key={step.n} delay={i * 50} className="border-b border-[var(--border)]">
+              <div className="grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:gap-8">
+                <p className="t-meta text-[var(--brand)] md:col-span-2">{step.name}</p>
+                <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-10">
+                  {step.desc}
+                </p>
+              </div>
+            </Reveal>
+          ))}
+        </ol>
       </div>
     </section>
   )

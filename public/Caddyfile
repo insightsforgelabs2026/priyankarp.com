@@ -11,7 +11,8 @@ redir /services/ai /services/ai-ml-experience 301
 redir /services/product /services/product-design 301
 redir /services/brand /services/saas-branding 301
 redir /services/digital /services/ux-design-audit 301
-redir /services/creative /services/figma-design-prototyping 301
+redir /services/creative /services/website-design-development 301
+redir /services/figma-design-prototyping /services/website-design-development 301
 redir /services/ai-trust-ux /services/ai-ml-experience 301
 redir /services/legacy-modernization /services 301
 

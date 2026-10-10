@@ -35,7 +35,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'What services does the studio offer?',
-        a: 'Six, each with its own page on this site: AI/ML Experience, Product Design, SaaS Branding, Design Systems, UX Design & Audit, and Figma Design & Prototyping. Most engagements blend more than one; the scope defines exactly which.',
+        a: 'Six, each with its own page on this site: AI/ML Experience, Product Design, SaaS Branding, Design Systems, UX Design & Audit, and Website Design & Development. Most engagements blend more than one; the scope defines exactly which.',
       },
       {
         q: 'Where should we start?',

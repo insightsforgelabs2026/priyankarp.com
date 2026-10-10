@@ -191,7 +191,7 @@ export default function AboutPage() {
               ['SaaS Branding', '/services/saas-branding'],
               ['Design Systems', '/services/design-systems'],
               ['UX Audit', '/services/ux-design-audit'],
-              ['Figma Design & Prototyping', '/services/figma-design-prototyping'],
+              ['Website Design & Development', '/services/website-design-development'],
             ].map(([label, to], i) => (
               <Reveal as="li" key={label + i} delay={i * 40} className="bg-[var(--bg)]">
                 <Link

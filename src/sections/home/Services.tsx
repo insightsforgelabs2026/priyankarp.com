@@ -4,11 +4,11 @@ import { Reveal } from '@/components/Reveal'
 const primary = [
   {
     n: '01',
-    title: 'Website Design',
+    title: 'Website Design & Development',
     suit: 'Companies whose website should be winning work, not just existing',
     problem: 'The site doesn’t explain the product clearly, doesn’t build trust, and doesn’t turn visitors into enquiries.',
     work: 'Messaging structure, page design, real interface visuals and a built, fast website — designed and developed by the same hands.',
-    to: '/services/figma-design-prototyping',
+    to: '/services/website-design-development',
   },
   {
     n: '02',

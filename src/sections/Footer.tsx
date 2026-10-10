@@ -12,7 +12,7 @@ export default function Footer() {
               <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-sm text-sm text-[var(--on-dark-dim)]">
-              Independent product design studio — SaaS, fintech and health care products.
+              Independent product design studio — SaaS, enterprise and AI products.
             </p>
           </div>
           <nav className="md:col-span-2" aria-labelledby="f-studio">
@@ -37,11 +37,11 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['Product Design', '/services/product-design'],
-                ['AI Product UX', '/services/ai-ml-experience'],
-                ['UX Audit', '/services/ux-design-audit'],
+                ['AI/ML Experience', '/services/ai-ml-experience'],
+                ['UX Design & Audit', '/services/ux-design-audit'],
                 ['Design Systems', '/services/design-systems'],
-                ['Branding', '/services/saas-branding'],
-                ['Website Design', '/services/figma-design-prototyping'],
+                ['SaaS Branding', '/services/saas-branding'],
+                ['Website Design & Development', '/services/website-design-development'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">

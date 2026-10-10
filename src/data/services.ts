@@ -11,7 +11,7 @@ export interface Service {
     | 'saas-branding'
     | 'design-systems'
     | 'ux-design-audit'
-    | 'figma-design-prototyping'
+    | 'website-design-development'
   title: string
   /** unique page banner headline */
   hero: string
@@ -73,21 +73,21 @@ export const navServices: NavService[] = [
     mark: 'grid',
   },
   {
-    title: 'Design System',
+    title: 'Design Systems',
     desc: 'Systematized so the hundredth screen is as considered as the first.',
     to: '/services/design-systems',
     mark: 'grid',
   },
   {
-    title: 'UI UX Design/Audit',
+    title: 'UX Design & Audit',
     desc: 'UX research and UX/UI design for complex software — reviewed, prototyped and validated.',
     to: '/services/ux-design-audit',
     mark: 'cursor',
   },
   {
-    title: 'Website Design',
-    desc: 'Design delivered in Figma, ready for your team to build from directly.',
-    to: '/services/figma-design-prototyping',
+    title: 'Website Design & Development',
+    desc: 'Complete website design and frontend development, from structure to launch.',
+    to: '/services/website-design-development',
     mark: 'layers',
   },
 ]
@@ -359,53 +359,54 @@ export const services: Service[] = [
   },
   {
     n: '06',
-    slug: 'figma-design-prototyping',
+    slug: 'website-design-development',
     title: 'Website Design & Development',
     mark: 'cursor',
     hero: 'Websites that communicate your value.',
-    sub: 'Thoughtful website design and development that explain what you offer, guide visitors through your content and make information easy to find.',
+    sub: 'Complete website design and frontend development — messaging structure, page design and a fast, accessible, responsive build, delivered by the same hands.',
     tagline: 'Websites designed and built to communicate clearly.',
     cta: 'Discuss Your Website',
     problems: [
-      'Ideas are difficult to explain',
-      'Teams lack a shared visual direction',
-      'Feedback comes too late',
-      'Developers don’t have enough design clarity',
+      'The site doesn’t explain the product clearly',
+      'Visitors don’t become enquiries',
+      'The website lags behind the business it represents',
+      'Pages are slow, fragile or hard to update',
+      'What gets designed never matches what ships',
     ],
     solve: [
-      'Wireframes and high-fidelity UI',
-      'Interactive prototypes',
-      'Responsive layouts',
-      'Design systems in Figma',
-      'Developer handoff',
+      'Messaging and page structure',
+      'Website UX and high-fidelity UI design',
+      'Responsive frontend development',
+      'Performance and accessibility',
+      'Launch support and handoff',
     ],
     deliverables: [
+      'Site architecture',
       'Wireframes',
-      'High-fidelity UI',
-      'Interactive prototypes',
-      'Responsive layouts',
-      'Design systems',
-      'Developer handoff',
+      'High-fidelity UI design',
+      'Responsive frontend build',
+      'Performance & accessibility pass',
+      'Launch & handoff documentation',
     ],
-    process: ['Sketch', 'Structure', 'Design', 'Prototype', 'Test', 'Handoff'],
+    process: ['Discover', 'Structure', 'Design', 'Build', 'Launch'],
     whoFor: [
-      'Founders who need to show, not tell, before raising or building',
-      'Teams who want feedback on a realistic prototype, not a meeting',
-      'Engineering teams who need design clarity before writing code',
+      'Companies whose website should be winning work, not just existing',
+      'Founders launching a new product or repositioning an existing one',
+      'Teams whose site has fallen behind the product it sells',
     ],
     engagement:
-      'A defined project scoped around what you need to test or communicate — from a single flow to a full product prototype, ending in a clean developer handoff.',
-    finalCta: 'Show me the idea. I’ll show you what it could feel like.',
+      'A defined project with a written scope — design and frontend development by the same hands, so what gets designed is exactly what ships. Deliverables, timeline and commercials agreed before anything starts.',
+    finalCta: 'Your website should be winning work. Let’s make it.',
     faqs: [
       {
-        q: 'Why prototype before development?',
-        a: 'Because feedback on a realistic prototype costs days, and the same feedback after development costs months. You test the idea while changing it is still cheap.',
+        q: 'Do you only design, or also build?',
+        a: 'Both. This service covers the complete website — structure, design and the frontend build — so there is no gap between the approved design and the shipped site. If you have your own developers, the design handoff stands on its own.',
       },
       {
-        q: 'What do developers receive?',
-        a: 'Organized Figma files with responsive layouts, components and a handoff they can build from directly — no ambiguity about what the design intends.',
+        q: 'How is this different from product design?',
+        a: 'Product design covers your application — the workflows, features and interfaces your users work in. This service covers the website that sells it. Many engagements blend both; the written scope defines exactly which.',
       },
     ],
-    chain: ['Idea', 'Wireframe', 'UI', 'Prototype', 'Test', 'Handoff'],
+    chain: ['Message', 'Structure', 'Design', 'Build', 'Launch'],
   },
 ]
