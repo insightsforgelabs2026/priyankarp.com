@@ -5,7 +5,7 @@ import MeshBackground from '@/components/MeshBackground'
 
 /**
  * 01 — HERO. Focused editorial hero: eyebrow, headline, one business-focused
- * supporting sentence, two CTAs and a small service line. Nothing else —
+ * supporting sentence, one CTA and a small service line. Nothing else —
  * the work section directly below carries the proof.
  */
 export default function Hero() {
@@ -32,9 +32,6 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={200}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="btn">
-                <Rollover text="Start a Project" /> →
-              </Link>
               <Link
                 to="/work"
                 className="inline-flex items-center gap-2 rounded-[6px] border-[1.5px] border-[var(--on-dark-line)] px-6 py-[0.85rem] text-[0.95rem] font-semibold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)]"
