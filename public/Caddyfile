@@ -2,6 +2,10 @@
 root * .
 encode gzip
 
+# canonical host: www — apex redirects permanently
+@apex host priyankarp.com
+redir @apex https://www.priyankarp.com{uri} 301
+
 # legacy service URLs -> renamed pages
 redir /services/ai /services/ai-ml-experience 301
 redir /services/product /services/product-design 301
