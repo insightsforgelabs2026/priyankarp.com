@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { navServices } from '@/data/services'
+import { BOOKING_URL, trackBookingClick } from '@/lib/site'
 import { ServiceMark } from '@/components/ServiceMark'
 
 const links = [
@@ -166,10 +167,11 @@ export default function Header() {
 
         <div className="flex items-center gap-3">
           <Link
-            to="/contact"
+            to={BOOKING_URL}
+            onClick={() => trackBookingClick('header')}
             className="hidden items-center gap-2 rounded-[6px] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
-            Let's Talk
+            Book a call
           </Link>
           <button
             ref={menuBtnRef}
@@ -263,11 +265,11 @@ export default function Header() {
             )}
             <li className="pt-3">
               <Link
-                to="/contact"
-                onClick={() => setOpen(false)}
+                to={BOOKING_URL}
+                onClick={() => { trackBookingClick('header-mobile'); setOpen(false) }}
                 className="btn w-full justify-center"
               >
-                Let's Talk →
+                Book a call →
               </Link>
             </li>
           </ul>

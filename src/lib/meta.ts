@@ -10,9 +10,9 @@ export interface RouteMeta {
 
 export const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Product Design Studio for SaaS, Enterprise & AI Teams — Priyankar P',
+    title: 'Product Design Studio for B2B SaaS Teams | Priyankar P',
     description:
-      'Independent product design studio. I help SaaS, enterprise and AI teams turn complex workflows into intuitive digital products — product design, AI product UX and UX audits, from design through development.',
+      'I redesign confusing B2B SaaS workflows so users finish tasks faster. Fixed scope, fixed price, founder-led. Book a 20-min call.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',
@@ -27,7 +27,7 @@ export const meta: Record<string, RouteMeta> = {
   '/about': {
     title: 'About — Priyankar P',
     description:
-      'Independent product design, led personally. 20+ years across design, digital and front-end development; 10+ years in UX and product design.',
+      'Founder-led product design. The person you talk to is the person who does the work. Based in India, working with teams in the US and UAE.',
   },
   '/contact': {
     title: 'Contact — Priyankar P',

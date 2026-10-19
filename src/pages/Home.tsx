@@ -3,22 +3,27 @@ import Hero from '@/sections/home/Hero'
 import FeaturedWork from '@/sections/home/FeaturedWork'
 import Services from '@/sections/home/Services'
 import HowIWork from '@/sections/home/HowIWork'
-import About from '@/sections/home/About'
 import Faq from '@/sections/home/Faq'
+import { ProofStrip, ThreePoints, LowRisk, PricingLine, FinalCta } from '@/sections/home/Conversion'
 
 /**
- * Homepage — Hero → Featured work → What I do → How I work → Why this
- * studio → FAQ. Only genuine projects and facts — nothing invented.
+ * Homepage — Hero → Proof → Three points → Results → Low-risk →
+ * What I do → How I work → Pricing → FAQ → Final CTA.
+ * Only genuine projects and facts — nothing invented.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
+      <ProofStrip />
+      <ThreePoints />
       <FeaturedWork />
+      <LowRisk />
       <Services />
       <HowIWork />
-      <About />
+      <PricingLine />
       <Faq />
+      <FinalCta />
     </Layout>
   )
 }

@@ -55,28 +55,16 @@ export interface NavService {
 
 export const navServices: NavService[] = [
   {
-    title: 'AI/ML Experience',
-    desc: 'Designing AI features around human intent, trust, feedback and control.',
-    to: '/services/ai-ml-experience',
-    mark: 'nodes',
-  },
-  {
     title: 'Product Design',
     desc: 'Complex products, made clear.',
     to: '/services/product-design',
     mark: 'layers',
   },
   {
-    title: 'SaaS Branding',
-    desc: 'Brand strategy, identity and guidelines for SaaS and product companies.',
-    to: '/services/saas-branding',
-    mark: 'grid',
-  },
-  {
-    title: 'Design Systems',
-    desc: 'Systematized so the hundredth screen is as considered as the first.',
-    to: '/services/design-systems',
-    mark: 'grid',
+    title: 'Website Design & Development',
+    desc: 'Complete website design and frontend development, from structure to launch.',
+    to: '/services/website-design-development',
+    mark: 'layers',
   },
   {
     title: 'UX Design & Audit',
@@ -85,10 +73,22 @@ export const navServices: NavService[] = [
     mark: 'cursor',
   },
   {
-    title: 'Website Design & Development',
-    desc: 'Complete website design and frontend development, from structure to launch.',
-    to: '/services/website-design-development',
-    mark: 'layers',
+    title: 'AI/ML Experience',
+    desc: 'Designing AI features around human intent, trust, feedback and control.',
+    to: '/services/ai-ml-experience',
+    mark: 'nodes',
+  },
+  {
+    title: 'Design Systems',
+    desc: 'Systematized so the hundredth screen is as considered as the first.',
+    to: '/services/design-systems',
+    mark: 'grid',
+  },
+  {
+    title: 'SaaS Branding',
+    desc: 'Brand strategy, identity and guidelines for SaaS and product companies.',
+    to: '/services/saas-branding',
+    mark: 'grid',
   },
 ]
 

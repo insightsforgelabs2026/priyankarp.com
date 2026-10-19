@@ -3,28 +3,19 @@ import { Reveal } from '@/components/Reveal'
 import { projects } from '@/data/projects'
 
 /**
- * 02 — FEATURED WORK. Compact, editorial proof: one authentic frame per
- * project, the problem it solves, the studio's involvement, and a direct
- * path to the case study. Nothing decorative, nothing invented.
+ * 04 — RESULTS. Two case study cards: a result headline, one line on the
+ * problem, and a direct path to how it was done. Nothing invented.
  */
 export default function FeaturedWork() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-20" aria-labelledby="featured-work-heading">
+    <section className="px-5 py-16 md:px-10 md:py-20" aria-labelledby="results-heading">
       <div className="mx-auto max-w-[1440px]">
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:items-center">
-          <Reveal className="md:col-span-6">
-            <p className="s-label">Work</p>
-            <h2 id="featured-work-heading" className="t-sec mt-6 text-[var(--ink)]">
-              Selected work
-            </h2>
-          </Reveal>
-          <Reveal delay={120} className="md:col-span-6">
-            <p className="max-w-xl text-[15px] text-[var(--text-secondary)] md:ml-auto">
-              Two products, designed and built end to end by the studio for the same client — one ongoing
-              engagement. Each case study documents the problem, the decisions and what was delivered.
-            </p>
-          </Reveal>
-        </div>
+        <Reveal>
+          <p className="s-label">Results</p>
+          <h2 id="results-heading" className="t-sec mt-6 text-[var(--ink)]">
+            Results
+          </h2>
+        </Reveal>
 
         <div className="mt-14 grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2">
           {projects.map((p, i) => (
@@ -40,21 +31,15 @@ export default function FeaturedWork() {
                     className="aspect-video w-full rounded-[2px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.01]"
                   />
                 </div>
-                <div className="mt-6 flex items-baseline justify-between gap-4">
-                  <p className="t-meta text-[var(--brand)]">{p.category}</p>
-                  <span className="u-link shrink-0 text-[13px] font-semibold text-[var(--brand)]">
-                    Read the case study →
-                  </span>
-                </div>
-                <h3 className="mt-2 text-[1.35rem] font-semibold tracking-[-0.01em] text-[var(--ink)]">
-                  {p.name}
+                <h3 className="mt-6 text-[1.35rem] font-semibold tracking-[-0.01em] text-[var(--ink)]">
+                  {p.name}: {p.result}
                 </h3>
                 <p className="mt-2 max-w-md text-[15px] text-[var(--text-secondary)]">
                   {p.homeDesc}
                 </p>
-                <p className="t-meta mt-4 text-[var(--text-secondary)]">
-                  {p.scope.join(' · ')} — designed and built by the studio
-                </p>
+                <span className="u-link mt-4 inline-block text-[13px] font-semibold text-[var(--brand)]">
+                  See how it was done →
+                </span>
               </Link>
             </Reveal>
           ))}
