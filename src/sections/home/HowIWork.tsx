@@ -4,22 +4,22 @@ const steps = [
   {
     n: '01',
     t: 'Discover',
-    d: 'A short call. If it’s not a fit, I’ll say so.',
+    d: 'A short call about the product, the problem and what success looks like. If it’s not a fit, I say so.',
   },
   {
     n: '02',
     t: 'Define',
-    d: 'Written scope, timeline and price before work starts.',
+    d: 'A written scope with deliverables, timeline and price — agreed before anything starts, no open-ended retainers.',
   },
   {
     n: '03',
     t: 'Structure',
-    d: 'Journeys, IA, wireframes, reviewed weekly.',
+    d: 'User journeys, information architecture and wireframes — the shape of the product, reviewed with you weekly.',
   },
   {
     n: '04',
     t: 'Design',
-    d: 'Final interfaces and a working frontend, documented for your team.',
+    d: 'Final interfaces, a working frontend, or both — documented so your team can carry it forward.',
   },
 ]
 

@@ -1,6 +1,5 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
-import { BookCall } from '@/components/BookCall'
 
 const primary = [
   {
@@ -64,9 +63,8 @@ export default function Services() {
                   <Link
                     to={s.to}
                     className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]"
-                    aria-label={`Explore ${s.title}`}
                   >
-                    Explore {s.title} →
+                    Learn more →
                   </Link>
                 </div>
               </div>
@@ -75,7 +73,7 @@ export default function Services() {
         </ol>
         <Reveal delay={180}>
           <p className="mt-10 text-[15px] text-[var(--on-dark-dim)]">
-            <span className="t-meta mr-4 text-[var(--on-dark-dim)]">Also available</span>
+            <span className="t-meta mr-4 text-[var(--on-dark-dim)]">Supporting capabilities</span>
             {supporting.map((s, i) => (
               <span key={s.title}>
                 {i > 0 && <span className="mx-2 text-[var(--on-dark-dim)]">·</span>}
@@ -85,11 +83,6 @@ export default function Services() {
               </span>
             ))}
           </p>
-        </Reveal>
-        <Reveal delay={220}>
-          <div className="mt-10">
-            <BookCall source="home-services" />
-          </div>
         </Reveal>
       </div>
     </section>

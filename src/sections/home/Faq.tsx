@@ -1,42 +1,20 @@
+import { useState } from 'react'
 import { Reveal } from '@/components/Reveal'
 
 const faqs = [
   {
-    q: 'How much does it cost?',
-    a: 'Audits from [[REPLACE: $]]. Projects from [[REPLACE: $]]. Every quote is built from a written scope and agreed before work begins — no open-ended retainers, no surprises.',
-  },
-  {
-    q: 'How long does it take?',
-    a: 'Projects typically run [[REPLACE: weeks]] weeks, depending on scope. A focused audit is shorter. The timeline is written into the scope, and progress is visible weekly — not saved for a big reveal.',
-  },
-  {
-    q: 'Do you work with early-stage startups?',
-    a: 'Yes. Fixed scope and fixed price suit early teams: you know exactly what you’re buying and what it costs before anything starts. If the timing or fit isn’t right, I’ll say so on the first call.',
-  },
-  {
-    q: 'Who does the work?',
-    a: 'I do — personally, from the first conversation to the final deliverable. No juniors, no account managers, no handoffs.',
-  },
-  {
-    q: 'What happens if scope changes?',
-    a: 'We pause and re-scope in writing. New work gets a written change to the scope, timeline and price before it starts — the original agreement is never quietly stretched.',
-  },
-  {
-    q: 'What should I prepare for the call?',
-    a: 'Nothing formal. If you can show the product or the workflow that’s causing trouble, that helps. Twenty minutes is enough for me to give you an honest read on fit.',
-  },
-  {
-    q: 'What types of products do you work on?',
-    a: 'B2B SaaS products with workflows that have grown complicated — dashboards, internal tools, multi-role software — plus the websites that sell them.',
+    q: 'What types of products does the studio work on?',
+    a: 'SaaS and B2B products, startups building digital products, enterprise teams improving complex software, and AI products that need to be understandable.',
   },
   {
     q: 'What does a UX audit include?',
-    a: 'A fixed-scope review of your key screens and journeys — a written report with annotated screens, severity-ranked findings and a prioritised roadmap of what to fix first.',
+    a: 'A fixed-scope review of your key screens and journeys over 2–4 weeks — a written report with annotated screens, severity-ranked findings and a prioritised roadmap of what to fix first.',
   },
 ]
 
-/** FAQ — every answer visible, no accordion. */
+/** FAQ — two questions not already answered on this page. */
 export default function Faq() {
+  const [open, setOpen] = useState<number>(0)
   return (
     <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="faq-heading">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
@@ -51,14 +29,42 @@ export default function Faq() {
           </Reveal>
         </div>
         <div className="md:col-span-8">
-          <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
-            {faqs.map((f, i) => (
-              <Reveal key={f.q} delay={i * 40} className="py-6">
-                <dt className="text-base font-semibold text-[var(--ink)]">{f.q}</dt>
-                <dd className="mt-2 max-w-2xl text-[15px] text-[var(--text-secondary)]">{f.a}</dd>
-              </Reveal>
-            ))}
-          </dl>
+          <div className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+            {faqs.map((f, i) => {
+              const expanded = open === i
+              return (
+                <Reveal key={f.q} delay={i * 50}>
+                  <h3>
+                    <button
+                      type="button"
+                      aria-expanded={expanded}
+                      aria-controls={`faq-panel-${i}`}
+                      id={`faq-button-${i}`}
+                      onClick={() => setOpen(expanded ? -1 : i)}
+                      className="flex w-full items-center justify-between gap-6 py-5 text-left text-base font-semibold text-[var(--ink)]"
+                    >
+                      {f.q}
+                      <span
+                        aria-hidden="true"
+                        className={`text-xl font-normal text-[var(--brand)] transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}
+                      >
+                        +
+                      </span>
+                    </button>
+                  </h3>
+                  <div
+                    id={`faq-panel-${i}`}
+                    role="region"
+                    aria-labelledby={`faq-button-${i}`}
+                    hidden={!expanded}
+                    className="pb-6"
+                  >
+                    <p className="max-w-2xl text-[15px] text-[var(--text-secondary)]">{f.a}</p>
+                  </div>
+                </Reveal>
+              )
+            })}
+          </div>
         </div>
       </div>
     </section>

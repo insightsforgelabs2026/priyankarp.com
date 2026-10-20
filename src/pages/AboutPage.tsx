@@ -1,16 +1,18 @@
+import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import MeshBackground from '@/components/MeshBackground'
 import { Reveal } from '@/components/Reveal'
-import { BookCall } from '@/components/BookCall'
+import { projects } from '@/data/projects'
+import { industries } from '@/data/industries'
 
 /**
- * About — the founder, plainly: photo, short bio, who does the work,
- * relevant experience, location, and a direct next step.
+ * About — a 20+ year design career distilled into a clear story:
+ * experience → breadth → thinking → execution → trust → enquiry.
  */
 export default function AboutPage() {
   return (
     <Layout>
-      {/* HERO */}
+      {/* 01 — HERO */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
         <MeshBackground />
         <div className="relative mx-auto max-w-[1440px] pb-16 pt-16 md:pb-24 md:pt-24">
@@ -21,109 +23,358 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="about-hero" className="t-page mt-5 max-w-3xl">
-              Hi, I’m Priyankar.
+              Experience across design and delivery.
             </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              A product designer who has worked across UX, product design, visual design and front-end
-              development. I turn complex B2B SaaS workflows into experiences users can finish.
+              I’m Priyankar, a designer with experience across UX, product design, visual design and front-end development. I work directly with clients to turn complex requirements into clear digital experiences.
+            </p>
+          </Reveal>
+          <Reveal delay={180}>
+            <p className="t-meta mt-6 text-[var(--on-dark-dim)]">
+              Priyankar P — Senior Product Designer · UX Strategist · Founder
             </p>
           </Reveal>
         </div>
       </section>
 
-      {/* PHOTO + BIO */}
-      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="bio-heading">
+      {/* 02 — THE STORY */}
+      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="story-heading">
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal>
-              {/* [[REPLACE: headshot]] — founder photo goes here when supplied */}
-              <div className="frame flex aspect-[4/5] max-w-sm items-center justify-center bg-[var(--surface)] p-8">
-                <p className="t-meta text-center text-[var(--text-muted)]">[[REPLACE: headshot]]</p>
+              <p className="s-label">The story</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h2 id="story-heading" className="t-sec mt-6 text-[var(--ink)]">
+                I’ve worked through several generations of digital products.
+              </h2>
+            </Reveal>
+          </div>
+          <div className="md:col-span-7">
+            <Reveal delay={100}>
+              <div className="max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
+                <p>
+                  I started when digital experiences were very different from what they are today. The tools,
+                  platforms and technology all changed.
+                </p>
+                <p className="text-lg font-semibold text-[var(--ink)]">The fundamentals didn’t.</p>
               </div>
-              <p className="t-meta mt-4 text-[var(--text-muted)]">
-                Hi, I’m Priyankar. I lead every project personally.
+            </Reveal>
+            <Reveal delay={160}>
+              <ul className="mt-8 max-w-2xl space-y-3">
+                {['Understand the problem.', 'Understand the people.', 'Simplify the complexity.', 'Design what matters.'].map(
+                  (line) => (
+                    <li
+                      key={line}
+                      className="flex items-baseline gap-3 border-b border-[var(--border)] pb-3 text-xl font-semibold tracking-[-0.01em] text-[var(--ink)]"
+                    >
+                      <span className="text-[var(--brand)]" aria-hidden>
+                        →
+                      </span>
+                      {line}
+                    </li>
+                  ),
+                )}
+              </ul>
+            </Reveal>
+            <Reveal delay={220}>
+              <p className="t-meta mt-10 text-[var(--text-muted)]">Web · Mobile · Enterprise · SaaS · AI</p>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 03 — EXPERIENCE ACROSS DOMAINS */}
+      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="domains-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <p className="s-label !text-[var(--brand-on-dark)]">Experience across domains</p>
+          </Reveal>
+          <Reveal delay={60}>
+            <h2 id="domains-heading" className="t-sec mt-6 max-w-3xl">
+              Different industries. The same design challenge: make complexity understandable.
+            </h2>
+          </Reveal>
+          <div className="mt-12 grid grid-cols-2 gap-px bg-[var(--on-dark-line)] sm:grid-cols-3 lg:grid-cols-4">
+            {industries.map((ind, i) => (
+              <Reveal key={ind.name} delay={i * 40} className="bg-[var(--bg-dark)] p-7 md:p-9">
+                <h3 className="text-lg font-semibold tracking-[-0.01em] md:text-xl">{ind.name}</h3>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 04 — WHAT 20+ YEARS TAUGHT ME */}
+      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="lessons-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <p className="s-label">What 20+ years taught me</p>
+          </Reveal>
+          <Reveal delay={60}>
+            <h2 id="lessons-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
+              Experience changes how you solve problems.
+            </h2>
+          </Reveal>
+          <ol className="mt-12 border-t border-[var(--border)]">
+            {[
+              'I question the problem before designing the solution.',
+              'I simplify before adding features.',
+              'I think about users and business together.',
+              'I design with technology, not against it.',
+              'I care about what happens after the design is handed off.',
+            ].map((lesson, i) => (
+              <Reveal as="li" key={lesson} delay={i * 60} className="border-b border-[var(--border)]">
+                <div className="grid grid-cols-1 gap-2 py-8 md:grid-cols-12 md:items-baseline md:gap-8">
+                  <h3 className="t-sub text-[var(--ink)] md:col-span-12">{lesson}</h3>
+                </div>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 05 — FROM PROBLEM TO PRODUCT */}
+      <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-24" aria-labelledby="system-heading">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
+          <div className="md:col-span-5">
+            <Reveal>
+              <p className="s-label">From problem to product</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h2 id="system-heading" className="t-sec mt-6 text-[var(--ink)]">
+                I don’t just design screens.
+              </h2>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="mt-6 max-w-md text-base text-[var(--text-secondary)]">
+                My role can begin with a vague business problem and end with a product experience the team can
+                actually build.
               </p>
             </Reveal>
           </div>
           <div className="md:col-span-7">
-            <Reveal>
-              <h2 id="bio-heading" className="s-label">The short version</h2>
+            <Reveal delay={120}>
+              <ol className="max-w-md border-t border-[var(--border)]">
+                {['Problem', 'Research', 'Structure', 'Experience', 'System', 'Validation', 'Delivery'].map(
+                  (step) => (
+                    <li key={step} className="border-b border-[var(--border)] py-4">
+                      <span className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)]">{step}</span>
+                    </li>
+                  ),
+                )}
+              </ol>
             </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 06 — WHAT I CAN BRING TO A TEAM */}
+      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="bring-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <p className="s-label">What I can bring to a team</p>
+          </Reveal>
+          <Reveal delay={60}>
+            <h2 id="bring-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
+              One senior designer. Multiple perspectives.
+            </h2>
+          </Reveal>
+          <ul className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ['Product Strategy', '/services/product-design'],
+              ['UX Strategy', '/services/ux-design-audit'],
+              ['Product Design', '/services/product-design'],
+              ['AI / ML Experience', '/services/ai-ml-experience'],
+              ['SaaS Branding', '/services/saas-branding'],
+              ['Design Systems', '/services/design-systems'],
+              ['UX Audit', '/services/ux-design-audit'],
+              ['Website Design & Development', '/services/website-design-development'],
+            ].map(([label, to], i) => (
+              <Reveal as="li" key={label + i} delay={i * 40} className="bg-[var(--bg)]">
+                <Link
+                  to={to}
+                  className="group flex h-full flex-col justify-between gap-6 p-7 transition-colors duration-300 hover:bg-[var(--brand-tint)]"
+                >
+                  <h3 className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
+                    {label}
+                  </h3>
+                  <span className="t-meta text-[var(--brand)]" aria-hidden>
+                    →
+                  </span>
+                </Link>
+              </Reveal>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 07 — HOW I WORK */}
+      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="how-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <p className="s-label !text-[var(--brand-on-dark)]">How I work</p>
+          </Reveal>
+          <Reveal delay={60}>
+            <h2 id="how-heading" className="t-sec mt-6 max-w-2xl">
+              Senior thinking. Hands-on work.
+            </h2>
+          </Reveal>
+          <ol className="mt-12 grid grid-cols-1 gap-px bg-[var(--on-dark-line)] sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              ['Understand', 'Find the real problem.'],
+              ['Challenge', 'Question assumptions.'],
+              ['Structure', 'Make complexity easier to navigate.'],
+              ['Design', 'Turn decisions into usable experiences.'],
+              ['Validate', 'Test before calling it finished.'],
+              ['Deliver', 'Work closely with product and engineering.'],
+            ].map(([t, d], i) => (
+              <Reveal as="li" key={t} delay={i * 50} className="bg-[var(--bg-dark)] p-7 md:p-8">
+                <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--brand-on-dark)]">{t}</h3>
+                <p className="mt-2 text-sm text-[var(--on-dark-dim)]">{d}</p>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 08 — SELECTED WORK */}
+      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="about-work-heading">
+        <div className="mx-auto max-w-[1440px]">
+          <Reveal>
+            <p className="s-label">Selected work</p>
+          </Reveal>
+          <Reveal delay={60}>
+            <h2 id="about-work-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
+              Different problems. Different environments.
+            </h2>
+          </Reveal>
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+            {projects.map((p, i) => (
+              <Reveal key={p.slug} delay={i * 80}>
+                <Link to={`/work/${p.slug}`} className="group block">
+                  <div className="frame overflow-hidden">
+                    <img
+                      src={`/work/${p.shots[0]}.png`}
+                      alt={`${p.name} — ${p.category}`}
+                      className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="t-meta mt-4 text-[var(--text-muted)]">{p.category}</p>
+                  <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
+                    {p.name}
+                  </h3>
+                  <p className="mt-1 text-sm text-[var(--text-secondary)]">
+                    {p.tagline}. {p.result}.
+                  </p>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 09 — WORK THAT CAN'T BE SHOWN */}
+      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-24" aria-labelledby="private-heading">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12 md:gap-16">
+          <div className="md:col-span-6">
+            <Reveal>
+              <h2 id="private-heading" className="t-sec max-w-xl text-[var(--ink)]">
+                Not everything I’ve worked on can be published.
+              </h2>
+            </Reveal>
+          </div>
+          <div className="md:col-span-6">
             <Reveal delay={80}>
-              <div className="mt-6 max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
+              <div className="max-w-xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
                 <p>
-                  I’ve spent my career inside digital products — designing them, structuring them and building
-                  the frontends that ship them.
+                  Some projects were created inside organizations or under confidentiality restrictions. I won’t
+                  publish work I don’t have permission to show.
                 </p>
-                <p>
-                  I work independently, which means the person you talk to is the person who does the work and
-                  stands behind it.
-                </p>
-                <p>
-                  My focus is B2B SaaS: products where the workflows have grown complicated and the interface
-                  hasn’t kept up.
-                </p>
+                <p>Relevant experience can be discussed privately when appropriate.</p>
               </div>
             </Reveal>
           </div>
         </div>
       </section>
 
-      {/* WHO DOES THE WORK */}
-      <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-24" aria-labelledby="who-heading">
+      {/* 10 — WHY WORK WITH ME */}
+      <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-24" aria-labelledby="why-heading">
         <div className="mx-auto max-w-[1440px]">
           <Reveal>
-            <h2 id="who-heading" className="t-sec max-w-2xl text-[var(--ink)]">
-              Who does the work: me.
+            <h2 id="why-heading" className="t-sec max-w-2xl text-[var(--ink)]">
+              Why bring in an experienced designer?
             </h2>
           </Reveal>
-          <Reveal delay={80}>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
-              No juniors, no account managers, no handoffs. Every engagement is founder-led from the first call
-              to the final deliverable — that’s the point of working with an independent designer.
+          <Reveal delay={60}>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
+              Complex problems don’t need more decoration. They need better questions, clearer decisions and
+              disciplined execution.
             </p>
           </Reveal>
+          <ul className="mt-12 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              '20+ years of experience',
+              'Cross-domain perspective',
+              'Strategy + execution',
+              'Direct collaboration',
+              'Product + UX thinking',
+              'Hands-on design',
+            ].map((f, i) => (
+              <Reveal as="li" key={f} delay={i * 40} className="bg-[var(--surface)] p-7">
+                <h3 className="flex items-baseline gap-3 text-base font-semibold tracking-[-0.01em] text-[var(--ink)]">
+                  <span className="text-[var(--brand)]" aria-hidden>
+                    ✓
+                  </span>
+                  {f}
+                </h3>
+              </Reveal>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* RELEVANT EXPERIENCE */}
-      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="exp-heading">
-        <div className="mx-auto max-w-[1440px]">
-          <Reveal>
-            <h2 id="exp-heading" className="s-label">Relevant experience</h2>
-          </Reveal>
-          <Reveal delay={80}>
-            <div className="mt-8 max-w-2xl">
-              <p className="t-meta border border-dashed border-[var(--border-strong)] px-4 py-3 text-[var(--text-muted)]">
-                [[REPLACE: relevant experience — roles, companies, domains]]
+      {/* 11 — CURRENT FOCUS */}
+      <section className="px-5 py-14 md:px-10 md:py-24" aria-labelledby="focus-heading">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12 md:gap-16">
+          <div className="md:col-span-5">
+            <Reveal>
+              <p className="s-label">Current focus</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h2 id="focus-heading" className="t-sec mt-6 text-[var(--ink)]">
+                What I’m focused on now.
+              </h2>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="mt-6 max-w-md text-base text-[var(--text-secondary)]">
+                Technology is changing quickly. My focus is using that change to create products that are easier to
+                understand, use and build.
               </p>
-            </div>
-          </Reveal>
+            </Reveal>
+          </div>
+          <div className="md:col-span-7">
+            <Reveal delay={120}>
+              <ul className="flex flex-wrap gap-3">
+                {['Product Design', 'AI / ML Experiences', 'UX Strategy', 'Design Systems', 'Digital Products', 'SaaS'].map(
+                  (f) => (
+                    <li
+                      key={f}
+                      className="t-meta border border-[var(--border-strong)] px-4 py-2.5 text-[var(--ink)]"
+                    >
+                      {f}
+                    </li>
+                  ),
+                )}
+              </ul>
+            </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* LOCATION */}
-      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-label="Location">
-        <Reveal className="mx-auto max-w-[1440px]">
-          <p className="text-base text-[var(--text-secondary)]">
-            <span className="font-semibold text-[var(--ink)]">Location.</span>{' '}
-            Based in India, working with teams in the US and UAE.
-          </p>
-        </Reveal>
-      </section>
-
-      {/* CTA */}
-      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="about-cta">
-        <Reveal className="mx-auto flex max-w-[1440px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl">
-            <h2 id="about-cta" className="t-sec">Tell me about your project.</h2>
-            <p className="mt-4 text-[15px] text-[var(--on-dark-dim)]">I reply within 24 hours.</p>
-          </div>
-          <BookCall source="about" className="btn shrink-0" />
-        </Reveal>
-      </section>
     </Layout>
   )
 }
