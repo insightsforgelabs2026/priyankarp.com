@@ -33,7 +33,7 @@ export default function HowIWork() {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="how-heading" className="t-sec mt-8 max-w-xl text-[var(--ink)]">
-            A clear engagement, from first call to handoff.
+            How engagements work.
           </h2>
         </Reveal>
         <ol className="mt-12 grid grid-cols-1 gap-x-8 gap-y-10 border-t border-[var(--border)] pt-12 sm:grid-cols-2 lg:grid-cols-4">
