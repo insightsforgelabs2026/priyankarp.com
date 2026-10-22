@@ -92,8 +92,9 @@ export default function AuditPage() {
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
               Send me a page from your site and the one thing it’s supposed to achieve. I read it myself —
-              the way a real visitor would — and send back a one-page audit: the single problem that’s most
-              in the way, and what to do about it. No automated report, no sales pitch buried inside it.
+              the way a real visitor would — and send the one-page audit to your email: the single problem
+              that’s most in the way, and what to do about it. No automated report, no sales pitch buried
+              inside it. Leave a work email and the audit lands in your inbox, not on a landing page.
             </p>
           </Reveal>
         </div>
@@ -123,13 +124,30 @@ export default function AuditPage() {
             <Reveal delay={120}>
               <p className="mt-10 text-[15px] leading-relaxed text-[var(--text-muted)]">
                 What it can’t do: see your analytics, your drop-off numbers, or what your sales calls
-                surface. An outside-in audit ends at your data — and I’ll say so where it does. If you’d
-                rather skip the audit and talk through the problem directly,{' '}
-                <Link to="/contact" className="u-link font-semibold text-[var(--brand)]">
-                  send an enquiry instead
-                </Link>
-                .
+                surface. An outside-in audit ends at your data — and I’ll say so where it does.
               </p>
+              <div className="mt-8 border border-[var(--border-strong)] bg-[var(--surface)] p-6">
+                <h3 className="text-base font-bold text-[var(--ink)]">If the audit earns the work.</h3>
+                <ul className="mt-4 space-y-3 text-[15px] leading-relaxed text-[var(--text-muted)]">
+                  {[
+                    'One senior designer, end to end — the person who wrote your audit is the person who fixes it. No handoff, no telephone game.',
+                    'Design through development — the fix ships as a working page, not a PDF of recommendations your team has to interpret.',
+                    'You own the reasoning — every change comes with the “why” your team can defend internally long after the engagement.',
+                  ].map((line) => (
+                    <li key={line} className="flex gap-3">
+                      <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--brand)]" />
+                      <span>{line}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-[15px] leading-relaxed text-[var(--text-muted)]">
+                  Rather talk it through first?{' '}
+                  <Link to="/contact" className="u-link font-semibold text-[var(--brand)]">
+                    Send an enquiry
+                  </Link>
+                  .
+                </p>
+              </div>
             </Reveal>
           </div>
 
@@ -157,8 +175,9 @@ export default function AuditPage() {
                       {errors.name && <p id="a-e-name" className={errCls}>{errors.name}</p>}
                     </div>
                     <div>
-                      <label htmlFor="a-email" className={labelCls}>Email</label>
-                      <input id="a-email" type="email" className={fieldCls} value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? 'a-e-email' : undefined} autoComplete="email" />
+                      <label htmlFor="a-email" className={labelCls}>Work email — where the audit is sent</label>
+                      <input id="a-email" type="email" className={fieldCls} value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? 'a-e-email' : 'a-hint-email'} autoComplete="email" />
+                      <p id="a-hint-email" className="mt-1.5 text-sm text-[var(--text-muted)]">Required — the audit is delivered to this inbox, personally written.</p>
                       {errors.email && <p id="a-e-email" className={errCls}>{errors.email}</p>}
                     </div>
                   </div>
