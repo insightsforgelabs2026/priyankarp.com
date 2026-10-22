@@ -12,7 +12,6 @@ import TermsPage from '@/pages/TermsPage'
 import SitemapPage from '@/pages/SitemapPage'
 import NotFoundPage from '@/pages/NotFoundPage'
 import ToolsPage from '@/pages/ToolsPage'
-import AuditPage from '@/pages/AuditPage'
 import { SITE, routeMeta } from '@/lib/meta'
 
 function setMeta(name: string, content: string, attr: 'name' | 'property' = 'name') {
@@ -72,7 +71,6 @@ export default function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/contact" element={<ContactPage />} />
-        <Route path="/audit" element={<AuditPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
         <Route path="/terms" element={<TermsPage />} />
         <Route path="/sitemap" element={<SitemapPage />} />

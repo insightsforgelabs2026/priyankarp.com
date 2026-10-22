@@ -34,11 +34,6 @@ export const meta: Record<string, RouteMeta> = {
     description:
       'Have a product problem? Tell me what you’re building, what’s not working and where you need help. You’ll hear back personally.',
   },
-  '/audit': {
-    title: 'Free Website Audit — One Page, One Problem — Priyankar P',
-    description:
-      'Request a free one-page website audit: the single problem most in the way of your page’s goal, read personally — not an automated report.',
-  },
   '/privacy': {
     title: 'Privacy Policy — Priyankar P',
     description: 'How priyankarp.com handles your information, in plain language.',
@@ -92,7 +87,6 @@ export const allRoutes: string[] = [
   ...services.map((s) => `/services/${s.slug}`),
   '/about',
   '/contact',
-  '/audit',
   '/privacy',
   '/terms',
   '/sitemap',
