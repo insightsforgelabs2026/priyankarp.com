@@ -23,6 +23,7 @@ export default function Footer() {
                 ['Work', '/work'],
                 ['Services', '/services'],
                 ['Contact', '/contact'],
+                ['Free Audit', '/audit'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">

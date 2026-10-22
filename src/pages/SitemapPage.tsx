@@ -11,6 +11,7 @@ const groups: { name: string; links: [string, string][] }[] = [
       ['Services', '/services'],
       ['About', '/about'],
       ['Contact', '/contact'],
+      ['Free Audit', '/audit'],
     ],
   },
   {
