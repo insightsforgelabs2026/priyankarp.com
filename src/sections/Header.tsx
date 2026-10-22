@@ -98,13 +98,13 @@ export default function Header() {
               <div
                 key={l.to}
                 ref={svcWrapRef}
-                className="relative"
+                className="relative self-stretch"
                 onMouseEnter={openSvc}
                 onMouseLeave={queueCloseSvc}
               >
                 <button
                   type="button"
-                  className={`${navCls(servicesActive)} inline-flex items-center gap-1.5`}
+                  className={`${navCls(servicesActive)} flex h-full items-center gap-1.5`}
                   aria-expanded={svcOpen}
                   aria-controls="services-menu"
                   onClick={() => setSvcOpen(!svcOpen)}
@@ -112,7 +112,7 @@ export default function Header() {
                   Services
                   <svg
                     viewBox="0 0 10 6"
-                    className={`h-1.5 w-2.5 transition-transform duration-300 ${svcOpen ? 'rotate-180' : ''}`}
+                    className={`block h-1.5 w-2.5 shrink-0 self-center transition-transform duration-300 ${svcOpen ? 'rotate-180' : ''}`}
                     aria-hidden
                   >
                     <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
@@ -122,7 +122,7 @@ export default function Header() {
                 {/* Mega-menu panel */}
                 <div
                   id="services-menu"
-                  className={`absolute left-1/2 top-full z-50 pt-4 transition-all duration-300 ease-out ${
+                  className={`absolute left-1/2 top-full z-50 pt-4 text-base leading-normal transition-all duration-300 ease-out ${
                     svcOpen
                       ? 'visible -translate-x-1/2 translate-y-0 opacity-100'
                       : 'invisible -translate-x-1/2 translate-y-2 opacity-0'
