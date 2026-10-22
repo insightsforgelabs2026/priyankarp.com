@@ -13,12 +13,12 @@ const steps = [
   },
   {
     n: '03',
-    t: 'Structure',
-    d: 'User journeys, information architecture and wireframes — the shape of the product, reviewed with you weekly.',
+    t: 'Design',
+    d: 'User journeys, wireframes and refined interfaces — reviewed with you weekly, so direction is corrected early.',
   },
   {
     n: '04',
-    t: 'Design',
+    t: 'Deliver',
     d: 'Final interfaces, a working frontend, or both — documented so your team can carry it forward.',
   },
 ]

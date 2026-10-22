@@ -50,7 +50,9 @@ export default function ContactPage() {
     setSendError(false)
     try {
       const payload = { ...form, _subject: `Project enquiry — ${form.name}` }
-      const results = await Promise.allSettled(
+      // Resolve success on the first endpoint that accepts — a slow secondary
+      // endpoint must never leave the visitor stuck on "Sending…".
+      await Promise.any(
         FORM_ENDPOINTS.map((ep) =>
           fetch(ep, {
             method: 'POST',
@@ -59,11 +61,7 @@ export default function ContactPage() {
           }).then((r) => (r.ok ? r : Promise.reject(r.status))),
         ),
       )
-      if (results.some((r) => r.status === 'fulfilled')) {
-        setSent(true)
-      } else {
-        setSendError(true)
-      }
+      setSent(true)
     } catch {
       setSendError(true)
     } finally {

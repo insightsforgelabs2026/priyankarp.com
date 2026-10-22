@@ -4,9 +4,8 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
 /**
- * 01 — HERO. Focused editorial hero: eyebrow, headline, one business-focused
- * supporting sentence, one CTA and a small service line. Nothing else —
- * the work section directly below carries the proof.
+ * 01 — HERO. Editorial hero: eyebrow, headline, business-focused supporting
+ * copy, one primary conversion CTA and a secondary case-study path.
  */
 export default function Hero() {
   return (
@@ -19,24 +18,26 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-5">
-              Complex products.
-              <br />
-              Clearer experiences.
+              Better experiences for complex digital products.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              I design websites and digital products for SaaS, enterprise and AI teams — turning complex
-              workflows into experiences users understand and businesses can ship.
+              We help SaaS and AI teams simplify complex workflows and design digital products that are
+              easier to understand and use. Product strategy, UX/UI design, design systems, and website
+              design and development — delivered through direct collaboration.
             </p>
           </Reveal>
           <Reveal delay={200}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
+              <Link to="/contact" className="btn">
+                <Rollover text="Discuss Your Project" />
+              </Link>
               <Link
                 to="/work"
                 className="inline-flex items-center gap-2 rounded-[6px] border-[1.5px] border-[var(--on-dark-line)] px-6 py-[0.85rem] text-[0.95rem] font-semibold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)]"
               >
-                <Rollover text="Explore Our Work" />
+                <Rollover text="Explore Case Studies" />
               </Link>
             </div>
           </Reveal>

@@ -10,6 +10,22 @@ const faqs = [
     q: 'What does a UX audit include?',
     a: 'A fixed-scope review of your key screens and journeys over 2–4 weeks — a written report with annotated screens, severity-ranked findings and a prioritised roadmap of what to fix first.',
   },
+  {
+    q: 'Can you work with our existing product team?',
+    a: 'Yes — that’s the usual setup. Work is reviewed with your team weekly, and everything is documented so your designers and developers can carry it forward after the engagement.',
+  },
+  {
+    q: 'Do you offer development as well as design?',
+    a: 'Where the scope includes it, yes — final interfaces can be delivered together with a working frontend. Every engagement states clearly in the written scope whether development is included.',
+  },
+  {
+    q: 'What determines project cost and timeline?',
+    a: 'Scope. After a short discovery call you receive a written scope with deliverables, timeline and price — agreed before anything starts, with no open-ended retainers.',
+  },
+  {
+    q: 'How does the enquiry process work?',
+    a: 'You describe the problem through the contact form. You get an honest read on fit, usually within one working day. If it fits, a written scope follows before any commitment.',
+  },
 ]
 
 /** FAQ — two questions not already answered on this page. */
