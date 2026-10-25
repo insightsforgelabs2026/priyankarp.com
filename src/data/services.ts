@@ -12,6 +12,7 @@ export interface Service {
     | 'design-systems'
     | 'ux-design-audit'
     | 'website-design-development'
+    | 'ux-diagnostic'
   title: string
   /** unique page banner headline */
   hero: string
@@ -83,6 +84,12 @@ export const navServices: NavService[] = [
     desc: 'UX research and UX/UI design for complex software — reviewed, prototyped and validated.',
     to: '/services/ux-design-audit',
     mark: 'cursor',
+  },
+  {
+    title: '2-Week UX Diagnostic',
+    desc: 'A fixed two-week diagnostic of your core workflows, with a prioritized roadmap.',
+    to: '/services/ux-diagnostic',
+    mark: 'search',
   },
   {
     title: 'Website Design & Development',
@@ -356,6 +363,62 @@ export const services: Service[] = [
       },
     ],
     chain: ['Explore', 'Find', 'Prioritize', 'Recommend', 'Improve'],
+  },
+  {
+    n: '07',
+    slug: 'ux-diagnostic',
+    title: '2-Week SaaS UX Diagnostic',
+    mark: 'search',
+    hero: 'A senior read on your product, in two weeks.',
+    sub: 'A fixed-scope diagnostic of your SaaS product’s key workflows — usability findings, prioritized recommendations and an improvement roadmap you can act on immediately.',
+    tagline: 'Two weeks. One clear picture of what to fix first.',
+    cta: 'Request a 2-Week UX Diagnostic',
+    problems: [
+      'Activation or onboarding drop-off you can’t explain',
+      'Users not reaching the product’s core value',
+      'Key workflows taking too many steps',
+      'A redesign being planned without evidence of what’s actually broken',
+      'Conflicting internal opinions about what to fix first',
+    ],
+    solve: [
+      'Workflow review of your core user journeys',
+      'Heuristic and usability evaluation of key screens',
+      'Accessibility and consistency checks',
+      'Prioritized recommendations ranked by impact and effort',
+      'An improvement roadmap your team can execute',
+    ],
+    deliverables: [
+      'Written diagnostic report',
+      'Annotated screens of the key workflows',
+      'Severity-ranked usability findings',
+      'Prioritized recommendations',
+      'A phased improvement roadmap',
+      'A walkthrough call covering every finding',
+    ],
+    process: ['Scope the journeys', 'Review the workflows', 'Rank the findings', 'Roadmap', 'Walkthrough'],
+    whoFor: [
+      'SaaS founders who want a senior outside read before investing in a redesign',
+      'Heads of Product who need evidence to settle what to fix first',
+      'Teams with a working product and an activation or usability problem they can’t pin down',
+    ],
+    engagement:
+      'A defined two-week engagement. Week one: we agree the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own — act on it in-house or continue with the studio into design work.',
+    finalCta: 'Want to know what to fix first?',
+    faqs: [
+      {
+        q: 'How is this different from the UX audit?',
+        a: 'The diagnostic is the fixed two-week format: agreed workflows, a defined timeline and a roadmap at the end. The broader audit service covers larger products or ongoing review needs and is scoped accordingly.',
+      },
+      {
+        q: 'What do you need from us?',
+        a: 'Access to the product (a demo account is enough), a short call to agree the workflows in scope, and one stakeholder available for the walkthrough at the end.',
+      },
+      {
+        q: 'Are the findings tied to business outcomes?',
+        a: 'Findings are tied to the workflows you care about — activation, onboarding, task completion. I don’t invent impact numbers; the report shows what’s blocking users and what to fix first, and your own metrics tell you what that’s worth.',
+      },
+    ],
+    chain: ['Scope', 'Review', 'Rank', 'Roadmap', 'Walkthrough'],
   },
   {
     n: '06',

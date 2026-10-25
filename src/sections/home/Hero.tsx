@@ -4,8 +4,8 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
 /**
- * 01 — HERO. Editorial hero: eyebrow, headline, business-focused supporting
- * copy, one primary conversion CTA and a secondary case-study path.
+ * 01 — HERO. Five-second clarity: what the studio does, who it helps, and
+ * the two ways to engage — a strategy call or the 2-week UX diagnostic.
  */
 export default function Hero() {
   return (
@@ -14,35 +14,36 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="max-w-3xl pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
+            <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio · SaaS · AI</p>
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-5">
-              Better experiences for complex digital products.
+              Product design for complex SaaS &amp; AI products.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-xl text-[var(--on-dark-dim)]">
-              We help SaaS and AI teams simplify complex workflows and design digital products that are
-              easier to understand and use. Product strategy, UX/UI design, design systems, and website
-              design and development — delivered through direct collaboration.
+              I help SaaS founders and product teams turn complex workflows into intuitive user
+              experiences, scalable design systems, and developer-ready interfaces.
             </p>
           </Reveal>
           <Reveal delay={200}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="btn">
-                <Rollover text="Discuss Your Project" />
+                <Rollover text="Book a Strategy Call" />
               </Link>
               <Link
-                to="/work"
+                to="/services/ux-diagnostic"
                 className="inline-flex items-center gap-2 rounded-[6px] border-[1.5px] border-[var(--on-dark-line)] px-6 py-[0.85rem] text-[0.95rem] font-semibold text-[var(--on-dark)] transition-colors hover:border-[var(--on-dark)]"
               >
-                <Rollover text="Explore Case Studies" />
+                <Rollover text="Request a 2-Week UX Diagnostic" />
               </Link>
             </div>
           </Reveal>
           <Reveal delay={260}>
-            <p className="t-meta mt-10 text-[var(--on-dark-dim)]">Website Design · Product Design</p>
+            <p className="t-meta mt-10 text-[var(--on-dark-dim)]">
+              Principal-led · Direct collaboration · No account managers
+            </p>
           </Reveal>
         </div>
       </div>

@@ -18,7 +18,7 @@ export default function FinalCta() {
         </Reveal>
         <Reveal delay={120}>
           <Link to="/contact" className="btn shrink-0">
-            <Rollover text="Discuss Your Project" /> →
+            <Rollover text="Book a Strategy Call" /> →
           </Link>
         </Reveal>
       </div>

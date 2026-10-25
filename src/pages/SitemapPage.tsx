@@ -11,6 +11,7 @@ const groups: { name: string; links: [string, string][] }[] = [
       ['Services', '/services'],
       ['About', '/about'],
       ['Contact', '/contact'],
+      ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
     ],
   },
   {

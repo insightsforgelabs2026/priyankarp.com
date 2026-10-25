@@ -1,6 +1,7 @@
 import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
 import FeaturedWork from '@/sections/home/FeaturedWork'
+import Diagnostic from '@/sections/home/Diagnostic'
 import Services from '@/sections/home/Services'
 import Problems from '@/sections/home/Problems'
 import HowIWork from '@/sections/home/HowIWork'
@@ -9,14 +10,15 @@ import Faq from '@/sections/home/Faq'
 import FinalCta from '@/sections/home/FinalCta'
 
 /**
- * Homepage — Hero → Selected work → Services → Problems → Process →
- * About → FAQ → Final CTA. Only genuine projects and facts.
+ * Homepage — Hero → Selected work → 2-Week Diagnostic → Services →
+ * Problems → Process → About → FAQ → Final CTA. Only genuine facts.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
       <FeaturedWork />
+      <Diagnostic />
       <Services />
       <Problems />
       <HowIWork />

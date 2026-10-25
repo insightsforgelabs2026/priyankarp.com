@@ -46,7 +46,7 @@ export default function Problems() {
           <Reveal delay={200}>
             <p className="mt-10 text-[15px] text-[var(--text-secondary)]">
               <Link to="/contact" className="u-link font-semibold text-[var(--brand)]">
-                Discuss Your Project →
+                Book a Strategy Call →
               </Link>
             </p>
           </Reveal>

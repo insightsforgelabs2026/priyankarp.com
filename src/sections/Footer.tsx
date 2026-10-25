@@ -12,8 +12,12 @@ export default function Footer() {
               <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-sm text-sm text-[var(--on-dark-dim)]">
-              Independent product design studio — SaaS, enterprise and AI products.
+              Independent product design studio — SaaS, enterprise and AI products. Principal-led:
+              you work directly with the person doing the design.
             </p>
+            <Link to="/contact" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
+              Book a Strategy Call →
+            </Link>
           </div>
           <nav className="md:col-span-2" aria-labelledby="f-studio">
             <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Explore</h4>
@@ -39,6 +43,7 @@ export default function Footer() {
                 ['Product Design', '/services/product-design'],
                 ['AI/ML Experience', '/services/ai-ml-experience'],
                 ['UX Design & Audit', '/services/ux-design-audit'],
+                ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
                 ['Design Systems', '/services/design-systems'],
                 ['SaaS Branding', '/services/saas-branding'],
                 ['Website Design & Development', '/services/website-design-development'],

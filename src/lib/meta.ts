@@ -12,7 +12,7 @@ export const meta: Record<string, RouteMeta> = {
   '/': {
     title: 'Product Design Studio for SaaS, Enterprise & AI Teams — Priyankar P',
     description:
-      'Independent product design studio. We help SaaS and AI teams simplify complex workflows and design digital products that are easier to understand and use — product strategy, UX/UI, design systems, and website design and development.',
+      'Independent product design studio. I help SaaS founders and product teams turn complex workflows into intuitive user experiences, scalable design systems, and developer-ready interfaces.',
   },
   '/work': {
     title: 'Selected Work — Priyankar P',

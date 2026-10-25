@@ -23,6 +23,22 @@ const faqs = [
     a: 'Scope. After a short discovery call you receive a written scope with deliverables, timeline and price — agreed before anything starts, with no open-ended retainers.',
   },
   {
+    q: 'What does the 2-Week UX Diagnostic include?',
+    a: 'A fixed two-week review of your core workflows: a written report with annotated screens, severity-ranked findings, prioritized recommendations, a phased improvement roadmap and a walkthrough call. The scope is fixed; the proposal is tailored to your product.',
+  },
+  {
+    q: 'Do you work with international clients?',
+    a: 'Yes — the studio is remote-first and works with product teams in India and internationally. Reviews and walkthroughs run over calls; everything else is documented in writing.',
+  },
+  {
+    q: 'How do you handle timelines and feedback?',
+    a: 'Timeline is part of the written scope agreed before anything starts. Work is reviewed with you weekly, so direction is corrected early rather than at the end.',
+  },
+  {
+    q: 'How does an engagement begin?',
+    a: 'With a short strategy call about the product, the problem and what success looks like. If it’s a fit, you receive a written scope with deliverables, timeline and price before anything starts.',
+  },
+  {
     q: 'How does the enquiry process work?',
     a: 'You describe the problem through the contact form. You get an honest read on fit, usually within one working day. If it fits, a written scope follows before any commitment.',
   },

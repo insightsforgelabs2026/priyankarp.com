@@ -80,11 +80,13 @@ export default function ContactPage() {
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">Tell me about your project.</h1>
+            <h1 className="t-page mt-5 max-w-3xl">Tell me about your product.</h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Tell me what you’re building, what’s not working and where you need help. You’ll hear back personally, usually within one working day.
+              Tell me what you’re building, what’s not working and where you need help — whether that’s a
+              strategy call about a broader engagement or the fixed 2-Week UX Diagnostic. You’ll hear
+              back personally, usually within one working day.
             </p>
           </Reveal>
         </div>
@@ -124,7 +126,7 @@ export default function ContactPage() {
                   <fieldset>
                     <legend className={labelCls}>What do you need?</legend>
                     <div className="flex flex-wrap gap-3">
-                      {['Product & UX Design', 'AI Product Design', 'Website Design & Development', 'Branding & Creative', 'UX Audit', 'Other'].map((t) => (
+                      {['Product & UX Design', 'AI Product Design', 'Website Design & Development', 'Branding & Creative', 'UX Audit', '2-Week UX Diagnostic', 'Other'].map((t) => (
                         <label key={t} className={`cursor-pointer border px-4 py-2.5 text-sm font-semibold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
                           <input type="radio" name="project-type" value={t} checked={form.type === t} onChange={set('type')} className="sr-only" />
                           {t}
