@@ -36,15 +36,12 @@ export default function Problems() {
         </div>
         <div className="md:col-span-8">
           <ol className="border-t border-[var(--border-strong)]">
-            {problems.map((p, i) => (
+            {problems.map((p) => (
               <Reveal
                 as="li"
                 key={p}
-                className="grid grid-cols-[2.75rem_1fr] items-baseline gap-4 border-b border-[var(--border)] py-5"
+                className="border-b border-[var(--border)] py-5"
               >
-                <span aria-hidden className="t-meta text-[var(--brand)]">
-                  {String(i + 1).padStart(2, '0')}
-                </span>
                 <span className="t-sub max-w-xl text-[var(--ink)]">{p}</span>
               </Reveal>
             ))}

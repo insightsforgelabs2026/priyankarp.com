@@ -83,11 +83,8 @@ export default function Diagnostic() {
                     'Prioritized recommendations',
                     'Phased improvement roadmap',
                     'Findings walkthrough call',
-                  ].map((d, i) => (
-                    <li key={d} className="flex gap-3 text-[14.5px] text-[var(--ink)]">
-                      <span aria-hidden="true" className="t-meta pt-0.5 text-[var(--brand)]">
-                        {String(i + 1).padStart(2, '0')}
-                      </span>
+                  ].map((d) => (
+                    <li key={d} className="text-[14.5px] text-[var(--ink)]">
                       {d}
                     </li>
                   ))}

@@ -48,11 +48,8 @@ export default function About() {
                   as="li"
                   key={p.t}
                   delay={i * 60}
-                  className="grid grid-cols-[3.5rem_1fr] gap-5 border-b border-[var(--border)] py-7 md:grid-cols-[5rem_1fr] md:gap-8"
+                  className="border-b border-[var(--border)] py-7"
                 >
-                  <span aria-hidden className="t-sub text-[var(--brand)]">
-                    {p.n}
-                  </span>
                   <div>
                     <h3 className="t-sub text-[var(--ink)]">{p.t}</h3>
                     <p className="mt-2 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.d}</p>

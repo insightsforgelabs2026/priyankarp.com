@@ -35,15 +35,7 @@ export default function FeaturedWork() {
                 aria-label={`${p.name} case study`}
               >
                 {/* Image plate — offset column, alternates sides */}
-                <div className={`relative mt-14 md:mt-[5.5rem] md:col-span-8 ${i % 2 === 1 ? 'md:order-2' : ''}`}>
-                  <span
-                    aria-hidden
-                    className={`idx pointer-events-none absolute z-10 text-[6rem] md:text-[9rem] ${
-                      i % 2 === 1 ? '-top-12 right-0 md:-top-[5.5rem] md:right-2' : '-top-12 left-0 md:-top-[5.5rem] md:left-2'
-                    }`}
-                  >
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
+                <div className={`relative md:col-span-8 ${i % 2 === 1 ? 'md:order-2' : ''}`}>
                   <div className="frame overflow-hidden bg-[var(--bg-dark)] p-2.5 md:p-3">
                     <img
                       src={`/work/${p.shots[0]}.png`}

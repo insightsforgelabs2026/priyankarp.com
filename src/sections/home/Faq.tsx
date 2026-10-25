@@ -80,12 +80,7 @@ export default function Faq() {
                       onClick={() => setOpen(expanded ? -1 : i)}
                       className="flex w-full items-baseline justify-between gap-6 py-6 text-left"
                     >
-                      <span className="flex items-baseline gap-5">
-                        <span aria-hidden className="t-meta shrink-0 text-[var(--brand)]">
-                          {String(i + 1).padStart(2, '0')}
-                        </span>
-                        <span className="t-sub text-[var(--ink)]">{f.q}</span>
-                      </span>
+                      <span className="t-sub text-[var(--ink)]">{f.q}</span>
                       <span
                         aria-hidden="true"
                         className={`f-sans shrink-0 text-xl font-normal text-[var(--brand)] transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}

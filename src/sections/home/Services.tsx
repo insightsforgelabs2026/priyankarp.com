@@ -52,10 +52,7 @@ export default function Services() {
           {primary.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
               <div className="grid grid-cols-1 gap-6 py-10 md:grid-cols-12 md:gap-8 md:py-14">
-                <div className="flex gap-6 md:col-span-5">
-                  <span aria-hidden className="idx idx-dark hidden text-[5.5rem] md:block md:text-[7rem]">
-                    {s.n}
-                  </span>
+                <div className="md:col-span-5">
                   <div>
                     <h3 className="t-sub">{s.title}</h3>
                     <p className="mt-3 max-w-sm text-[13px] uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">
