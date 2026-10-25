@@ -28,43 +28,55 @@ const supporting = [
 ]
 
 /**
- * WHAT I DO. Three core services, each with client fit, the problem, the work
- * and a next step — typographic rows on navy. Supporting capabilities stay secondary.
+ * WHAT I DO. Editorial index on navy — oversized serif numerals, service
+ * titles set in display type, and problem/work columns as quiet metadata.
  */
 export default function Services() {
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-32" aria-labelledby="services-heading">
+    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1440px]">
-        <Reveal>
-          <p className="s-label s-label-on-dark">What I do</p>
-        </Reveal>
-        <Reveal delay={60}>
-          <h2 id="services-heading" className="t-sec mt-8 max-w-2xl">
-            Product design, from the problem to the working interface.
-          </h2>
-        </Reveal>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
+          <Reveal className="md:col-span-8">
+            <p className="s-label s-label-on-dark">What I do</p>
+            <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
+              Product design, from the problem to the working interface.
+            </h2>
+          </Reveal>
+          <Reveal delay={120} className="md:col-span-4">
+            <p className="max-w-sm text-[15px] text-[var(--on-dark-dim)] md:ml-auto">
+              Two core engagements, scoped in writing before anything starts. Everything else supports them.
+            </p>
+          </Reveal>
+        </div>
         <ol className="mt-14 border-t border-[var(--on-dark-line)]">
           {primary.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
-              <div className="grid grid-cols-1 gap-4 py-9 md:grid-cols-12 md:gap-8 md:py-12">
-                <div className="md:col-span-4">
-                  <h3 className="text-xl font-semibold tracking-[-0.015em] md:text-2xl">{s.title}</h3>
-                  <p className="mt-2 text-[13px] uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">{s.suit}</p>
+              <div className="grid grid-cols-1 gap-6 py-10 md:grid-cols-12 md:gap-8 md:py-14">
+                <div className="flex gap-6 md:col-span-5">
+                  <span aria-hidden className="idx idx-dark hidden text-[5.5rem] md:block md:text-[7rem]">
+                    {s.n}
+                  </span>
+                  <div>
+                    <h3 className="t-sub">{s.title}</h3>
+                    <p className="mt-3 max-w-sm text-[13px] uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">
+                      {s.suit}
+                    </p>
+                  </div>
                 </div>
                 <div className="md:col-span-3">
-                  <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">The problem</p>
-                  <p className="mt-2 text-[15px] text-[var(--on-dark-dim)]">{s.problem}</p>
+                  <p className="t-meta text-[var(--on-dark-dim)]">The problem</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.problem}</p>
                 </div>
                 <div className="md:col-span-3">
-                  <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">The work</p>
-                  <p className="mt-2 text-[15px] text-[var(--on-dark-dim)]">{s.work}</p>
+                  <p className="t-meta text-[var(--on-dark-dim)]">The work</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.work}</p>
                 </div>
-                <div className="flex items-end md:col-span-2 md:justify-end">
+                <div className="flex items-end md:col-span-1 md:justify-end">
                   <Link
                     to={s.to}
                     className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]"
                   >
-                    Learn more →
+                    More →
                   </Link>
                 </div>
               </div>

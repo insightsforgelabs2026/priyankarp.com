@@ -4,43 +4,46 @@
 
 @layer base {
   :root {
-    /* ── Rebuild palette ─────────────────────────────────
+    /* ── Editorial rebuild palette ───────────────────────
        Cobalt #1717E8 — signature, used strategically
-       Dark navy #101828 — dark surfaces
-       Off-white #F8F9FC — page ground
-       Neutral gray #55565E — secondary text
-       Light gray #EFEFE9 — soft surfaces / borders */
+       Deep navy #172033 — dark surfaces
+       Warm off-white #F6F5F0 — page ground
+       Lavender #EAE4FF — selective accent
+       Ink #141410 — near-black with warmth */
 
     --brand: #1717e8;
     --brand-hover: #0f0fbe;
     --brand-tint: #ececfe;
     --brand-on-dark: #8b8bff; /* 5.9:1 on deep navy */
 
-    --ink: #101018;            /* near-black */
-    --text-secondary: #55565e; /* neutral gray — 7.5:1 on off-white */
-    --text-muted: #6b6c75;
+    --ink: #141410;            /* warm near-black */
+    --text-secondary: #4f4f48; /* 8:1 on off-white */
+    --text-muted: #6e6e66;
 
     --bg: #f6f5f0;             /* warm off-white */
     --surface: #ffffff;
-    --surface-soft: #eef0f5;   /* very light gray */
+    --surface-soft: #efeee6;   /* slightly darker warm surface */
     --bg-dark: #172033;        /* deep navy */
     --lavender: #eae4ff;       /* soft lavender — selective accent */
     --coral: #ff806e;          /* coral — selective accent */
 
-    --border: #e2e4ea;
-    --border-strong: #c8ccd6;
+    --border: #dddbd0;         /* warm hairline */
+    --border-strong: #b8b6a9;
 
     --on-dark: #f4f4fb;
     --on-dark-dim: rgba(244, 244, 251, 0.66);
     --on-dark-line: rgba(244, 244, 251, 0.16);
 
     --focus: #1717e8;
+
+    --font-text: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --font-display: 'Fraunces', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
   }
 
   body {
     background: var(--bg);
     color: var(--ink);
-    font-family: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    font-family: var(--font-text);
     font-size: 16px;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
@@ -48,17 +51,17 @@
   }
 
   h1, h2, h3, h4 {
-    font-family: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-    letter-spacing: -0.02em;
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: 0;
+    font-variation-settings: 'opsz' 144;
   }
 
-  /* Central line-height defaults — type-scale classes and component
-     leading-* utilities take precedence via layer order */
   h1, h2, h3 {
-    line-height: 1.3;
+    line-height: 1.08;
   }
   h4, h5 {
-    line-height: 1.4;
+    line-height: 1.25;
   }
   p {
     line-height: 1.6;
@@ -72,7 +75,7 @@
   :focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: 3px;
-    border-radius: 4px;
+    border-radius: 2px;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -93,60 +96,68 @@
 
 @layer utilities {
   /* Neutralize the line-height Tailwind bakes into font-size utilities —
-     central base rules (headings 1.3/1.4, paragraphs 1.6) own line-height,
-     so a text-lg heading and a text-lg paragraph no longer share one value */
+     central base rules own line-height */
   :where(h1, h2, h3):is(.text-xs, .text-sm, .text-base, .text-lg, .text-xl, .text-2xl, .text-3xl, .text-4xl, .text-5xl) {
-    line-height: 1.3;
+    line-height: 1.08;
   }
   :where(h4, h5):is(.text-xs, .text-sm, .text-base, .text-lg, .text-xl, .text-2xl) {
-    line-height: 1.4;
+    line-height: 1.25;
   }
   :where(p):is(.text-xs, .text-sm, .text-base, .text-lg, .text-xl) {
     line-height: 1.6;
   }
 
-  /* ── Type scale — editorial, measured ───────────────── */
+  /* ── Type scale — editorial display ─────────────────── */
   .t-hero {
-    font-size: clamp(2.25rem, 3.6vw, 3.25rem); /* 36 → 52px */
-    line-height: 1.14;
-    font-weight: 700;
-    letter-spacing: -0.03em;
-  }
-  .t-hero-sm {
-    font-size: clamp(1.75rem, 3vw, 2.75rem); /* 28 → 44px */
-    line-height: 1.15;
-    font-weight: 700;
-    letter-spacing: -0.025em;
-  }
-  .t-page {
-    font-size: clamp(2.125rem, 3.4vw, 3rem); /* 34 → 48px */
-    line-height: 1.15;
-    font-weight: 700;
-    letter-spacing: -0.025em;
-  }
-  .t-sec {
-    font-size: clamp(1.75rem, 2.6vw, 2.25rem); /* 28 → 36px */
-    line-height: 1.22;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-  }
-  .t-sub {
-    font-size: clamp(1.125rem, 1.6vw, 1.375rem); /* 18 → 22px */
-    line-height: 1.4;
-    font-weight: 600;
+    font-family: var(--font-display);
+    font-size: clamp(2.9rem, 6.4vw, 5.6rem); /* 46 → 90px */
+    line-height: 1.02;
+    font-weight: 500;
     letter-spacing: -0.01em;
   }
+  .t-hero-sm {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 4.6vw, 4rem); /* 35 → 64px */
+    line-height: 1.05;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  .t-page {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 5.2vw, 4.5rem); /* 40 → 72px */
+    line-height: 1.04;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  .t-sec {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.6vw, 3.1rem); /* 32 → 50px */
+    line-height: 1.08;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+  }
+  .t-sub {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 1.9vw, 1.65rem); /* 21 → 26px */
+    line-height: 1.25;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
   .t-lede {
-    font-size: clamp(1.125rem, 1.4vw, 1.25rem); /* 18 → 20px */
-    line-height: 1.6;
+    font-size: clamp(1.1rem, 1.35vw, 1.25rem); /* 18 → 20px */
+    line-height: 1.62;
     font-weight: 400;
   }
   .t-meta {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     line-height: 1.5;
     font-weight: 600;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
+  }
+  /* Sans-serif headings where the design needs them (small UI headings) */
+  .f-sans {
+    font-family: var(--font-text);
   }
 
   /* Section label — number + rule, editorial metadata */
@@ -154,9 +165,9 @@
     display: flex;
     align-items: baseline;
     gap: 0.9rem;
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 600;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--text-muted);
   }
@@ -170,6 +181,23 @@
   .s-label-on-dark {
     color: var(--on-dark-dim);
   }
+  .s-label-on-dark::after {
+    background: var(--on-dark-line);
+  }
+
+  /* Oversized editorial index numeral — background device */
+  .idx {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.8;
+    color: transparent;
+    -webkit-text-stroke: 1px var(--border-strong);
+    user-select: none;
+  }
+  .idx-dark {
+    -webkit-text-stroke: 1px rgba(244, 244, 251, 0.28);
+  }
+
   .img-fade {
     opacity: 0;
     transform: scale(1.04);
@@ -180,11 +208,8 @@
     opacity: 1;
     transform: scale(1);
   }
-  .s-label-on-dark::after {
-    background: var(--on-dark-line);
-  }
 
-  /* Buttons — rectangular, precise; cobalt reserved for primary */
+  /* Buttons — sharp rectangles, editorial; cobalt for primary */
   .btn {
     display: inline-flex;
     align-items: center;
@@ -194,9 +219,9 @@
     font-weight: 600;
     font-size: 0.95rem;
     letter-spacing: 0.01em;
-    padding: 0.85rem 1.7rem;
+    padding: 0.9rem 1.8rem;
     border: 1.5px solid var(--brand);
-    border-radius: 6px;
+    border-radius: 0;
     transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
   }
   .btn:hover {
@@ -224,14 +249,14 @@
     color: var(--ink);
     font-weight: 600;
     font-size: 0.95rem;
-    padding: 0.85rem 1.6rem;
+    padding: 0.9rem 1.7rem;
     border: 1.5px solid var(--border-strong);
-    border-radius: 6px;
+    border-radius: 0;
     transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease, transform 0.16s ease;
   }
   .btn-ghost:hover {
     border-color: var(--ink);
-    background: rgba(16, 16, 24, 0.03);
+    background: rgba(20, 20, 16, 0.03);
   }
   .btn-ghost:active {
     transform: translateY(1px);
@@ -242,7 +267,6 @@
     position: relative;
     text-decoration: none;
   }
-  /* Touch: standalone text links get a 44px tap target without disturbing layout */
   @media (pointer: coarse) {
     a.u-link,
     a[class*='font-semibold'][class*='text-sm'] {
@@ -283,12 +307,12 @@
     transform: none;
   }
 
-  /* Product frame — the recurring visual device */
+  /* Product frame — sharp editorial plate with caption edge */
   .frame {
-    border: 1px solid var(--border);
+    border: 1px solid var(--border-strong);
     background: var(--surface);
-    padding: clamp(10px, 1.4vw, 18px);
-    border-radius: 12px;
+    padding: clamp(8px, 1.1vw, 14px);
+    border-radius: 0;
   }
   .frame img {
     display: block;
@@ -298,6 +322,20 @@
   .frame-dark {
     border-color: var(--on-dark-line);
     background: rgba(244, 244, 251, 0.04);
+  }
+
+  /* Editorial hairline rules */
+  .rule {
+    border: 0;
+    border-top: 1px solid var(--border);
+  }
+  .rule-strong {
+    border: 0;
+    border-top: 1.5px solid var(--ink);
+  }
+  .rule-dark {
+    border: 0;
+    border-top: 1px solid var(--on-dark-line);
   }
 
   .skip-link {

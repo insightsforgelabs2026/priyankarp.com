@@ -4,20 +4,30 @@ import { CONTACT_EMAIL } from '@/lib/site'
 export default function Footer() {
   return (
     <footer className="bg-[var(--bg-dark)] text-[var(--on-dark)]">
-      <div className="mx-auto max-w-[1440px] px-5 py-14 md:px-10 md:py-16">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
+      <div className="mx-auto max-w-[1440px] px-5 pt-16 md:px-10 md:pt-20">
+        {/* Colophon — oversized wordmark as the deliberate conclusion */}
+        <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
+          <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
+          <Link to="/contact" className="group mt-6 block" aria-label="Book a Strategy Call">
+            <p className="t-page max-w-4xl transition-colors group-hover:text-[var(--brand-on-dark)]">
+              Let’s make your product easier to use.
+            </p>
+            <p className="u-link mt-6 inline-block text-sm font-semibold text-[var(--on-dark)]">
+              Book a Strategy Call →
+            </p>
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-10 py-12 md:grid-cols-12 md:py-14">
           <div className="md:col-span-5">
             <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
               <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
               <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
-            <p className="mt-5 max-w-sm text-sm text-[var(--on-dark-dim)]">
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
               Independent product design studio — SaaS, enterprise and AI products. Principal-led:
               you work directly with the person doing the design.
             </p>
-            <Link to="/contact" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--on-dark)]">
-              Book a Strategy Call →
-            </Link>
           </div>
           <nav className="md:col-span-2" aria-labelledby="f-studio">
             <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Explore</h4>
@@ -68,7 +78,7 @@ export default function Footer() {
             </p>
           </div>
         </div>
-        <div className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] pt-6 text-[13px] text-[var(--on-dark-dim)] md:mt-20">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] py-6 text-[13px] text-[var(--on-dark-dim)]">
           <p>© {new Date().getFullYear()} Priyankar P. All rights reserved.</p>
           <nav className="flex gap-6" aria-labelledby="f-legal">
             <h5 id="f-legal" className="sr-only">Legal</h5>

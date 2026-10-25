@@ -48,16 +48,21 @@ const faqs = [
 export default function Faq() {
   const [open, setOpen] = useState<number>(0)
   return (
-    <section className="bg-[var(--surface)] px-5 py-20 md:px-10 md:py-32" aria-labelledby="faq-heading">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
+    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="faq-heading">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 border-t-[1.5px] border-[var(--ink)] pt-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
-            <p className="s-label">FAQ</p>
+            <p className="t-meta text-[var(--brand)]">FAQ</p>
           </Reveal>
           <Reveal delay={60}>
-            <h2 id="faq-heading" className="t-sec mt-8 text-[var(--ink)]">
+            <h2 id="faq-heading" className="t-sec mt-6 text-[var(--ink)]">
               Before we begin
             </h2>
+          </Reveal>
+          <Reveal delay={120}>
+            <p className="mt-6 max-w-xs text-[15px] leading-relaxed text-[var(--text-secondary)]">
+              The questions teams usually ask before the first call. Anything else, ask directly.
+            </p>
           </Reveal>
         </div>
         <div className="md:col-span-8">
@@ -73,12 +78,17 @@ export default function Faq() {
                       aria-controls={`faq-panel-${i}`}
                       id={`faq-button-${i}`}
                       onClick={() => setOpen(expanded ? -1 : i)}
-                      className="flex w-full items-center justify-between gap-6 py-5 text-left text-base font-semibold text-[var(--ink)]"
+                      className="flex w-full items-baseline justify-between gap-6 py-6 text-left"
                     >
-                      {f.q}
+                      <span className="flex items-baseline gap-5">
+                        <span aria-hidden className="t-meta shrink-0 text-[var(--brand)]">
+                          {String(i + 1).padStart(2, '0')}
+                        </span>
+                        <span className="t-sub text-[var(--ink)]">{f.q}</span>
+                      </span>
                       <span
                         aria-hidden="true"
-                        className={`text-xl font-normal text-[var(--brand)] transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}
+                        className={`f-sans shrink-0 text-xl font-normal text-[var(--brand)] transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}
                       >
                         +
                       </span>
@@ -89,9 +99,9 @@ export default function Faq() {
                     role="region"
                     aria-labelledby={`faq-button-${i}`}
                     hidden={!expanded}
-                    className="pb-6"
+                    className="pb-7 pl-0 md:pl-[2.6rem]"
                   >
-                    <p className="max-w-2xl text-[15px] text-[var(--text-secondary)]">{f.a}</p>
+                    <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
                   </div>
                 </Reveal>
               )

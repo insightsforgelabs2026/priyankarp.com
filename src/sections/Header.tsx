@@ -79,7 +79,7 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(248,249,252,0.94)] backdrop-blur-sm transition-colors ${
+      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(246,245,240,0.94)] backdrop-blur-sm transition-colors ${
         scrolled || svcOpen ? 'border-[var(--border)]' : 'border-transparent'
       }`}
     >
@@ -128,7 +128,7 @@ export default function Header() {
                       : 'invisible -translate-x-1/2 translate-y-2 opacity-0'
                   }`}
                 >
-                  <div className="w-[min(320px,calc(100vw-3rem))] rounded-[14px] border border-[var(--border)] bg-[var(--surface)] px-6 py-5 shadow-[0_24px_64px_rgba(16,16,24,0.14)]">
+                  <div className="w-[min(320px,calc(100vw-3rem))] border border-[var(--border-strong)] bg-[var(--surface)] px-6 py-5 shadow-[0_24px_64px_rgba(20,20,16,0.14)]">
                     <ul>
                       {navServices.map((s, i) => (
                         <li key={s.title}>
@@ -167,13 +167,13 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <Link
             to="/contact"
-            className="hidden items-center gap-2 rounded-[6px] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
+            className="hidden items-center gap-2 bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
             Book a Strategy Call
           </Link>
           <button
             ref={menuBtnRef}
-            className="flex h-11 w-11 items-center justify-center rounded-[10px] border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
+            className="flex h-11 w-11 items-center justify-center border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-nav"

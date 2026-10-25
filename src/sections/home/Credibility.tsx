@@ -8,10 +8,11 @@ const facts = [
   { v: 'End-to-end', l: 'Research, UX, UI, visual design and front-end implementation support' },
 ]
 
-/** 02 — CREDIBILITY. Factual, dark band, editorial grid. */
+/** CREDIBILITY. Fact table on navy — oversized display figures with quiet
+ * labels, plus the principal-led trust message. */
 export default function Credibility() {
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-32" aria-labelledby="cred-heading">
+    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="cred-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label s-label-on-dark">Experience</p>
@@ -21,16 +22,27 @@ export default function Credibility() {
             <h2 id="cred-heading" className="t-sec">
               20+ years of solving different kinds of digital problems.
             </h2>
-            <p className="mt-5 max-w-md text-[15px] text-[var(--on-dark-dim)]">
-              More than two decades across digital and design, with 10+ years focused on UX and product design for complex software — enterprise systems, SaaS and AI products included.
+            <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+              More than two decades across digital and design, with 10+ years focused on UX and product
+              design for complex software — enterprise systems, SaaS and AI products included.
+            </p>
+            <p className="mt-8 max-w-md border-l-2 border-[var(--brand-on-dark)] pl-5 text-[15px] leading-relaxed text-[var(--on-dark)]">
+              Direct principal access — senior strategy and execution on every project, with zero junior
+              handoffs. Delivered with clean Figma design systems and, where the scope includes it,
+              production-ready front-end code.
             </p>
           </Reveal>
           <div className="md:col-span-7">
-            <ol className="grid grid-cols-1 gap-px border border-[var(--on-dark-line)] bg-[var(--on-dark-line)] sm:grid-cols-2">
+            <ol className="border-t border-[var(--on-dark-line)]">
               {facts.map((f, i) => (
-                <Reveal as="li" key={f.v} delay={i * 70} className="bg-[var(--bg-dark)] p-7 md:p-8">
+                <Reveal
+                  as="li"
+                  key={f.v}
+                  delay={i * 70}
+                  className="grid grid-cols-1 gap-1 border-b border-[var(--on-dark-line)] py-6 sm:grid-cols-[11rem_1fr] sm:items-baseline sm:gap-8"
+                >
                   <p className="t-sub text-[var(--brand-on-dark)]">{f.v}</p>
-                  <p className="mt-2 text-sm text-[var(--on-dark-dim)]">{f.l}</p>
+                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{f.l}</p>
                 </Reveal>
               ))}
             </ol>
