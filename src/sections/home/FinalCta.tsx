@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import { Rollover } from '@/components/Rollover'
 import { Reveal } from '@/components/Reveal'
 
-/** FINAL CTA — a typographic full-stop: oversized serif question, one action. */
+/** FINAL CTA — a typographic full-stop: oversized headline question, one action. */
 export default function FinalCta() {
   return (
     <section className="bg-[var(--bg-dark)] px-5 py-24 text-[var(--on-dark)] md:px-10 md:py-36" aria-labelledby="final-cta-heading">

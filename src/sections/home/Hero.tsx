@@ -4,7 +4,7 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
 /**
- * 01 — HERO. Editorial masthead: oversized serif headline across the full
+ * 01 — HERO. Editorial masthead: oversized headline across the full
  * measure, a rule separating it from the supporting column, and the two
  * engagement paths. Five-second clarity, deliberately art-directed.
  */

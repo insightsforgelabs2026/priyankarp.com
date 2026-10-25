@@ -28,7 +28,7 @@ const supporting = [
 ]
 
 /**
- * WHAT I DO. Editorial index on navy — oversized serif numerals, service
+ * WHAT I DO. Editorial index on navy — oversized outlined numerals, service
  * titles set in display type, and problem/work columns as quiet metadata.
  */
 export default function Services() {
