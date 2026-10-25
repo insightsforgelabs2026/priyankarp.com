@@ -25,7 +25,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="about-hero" className="t-page mt-5 max-w-3xl">
-              The designer you hire is the designer you work with.
+              One designer, start to finish — no handoffs.
             </h1>
           </Reveal>
           <Reveal delay={120}>
@@ -207,7 +207,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h2 id="domains-heading" className="t-sec mt-6 max-w-3xl text-[var(--ink)]">
-              Different industries. The same design challenge: make complexity understandable.
+              Industrial software, healthcare, e-commerce, AI — the brief is always the same: dense products people can actually use.
             </h2>
           </Reveal>
           <div className="mt-12 grid grid-cols-2 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3 lg:grid-cols-4">
@@ -322,7 +322,7 @@ export default function AboutPage() {
             <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
               <div className="max-w-2xl">
                 <h2 id="about-cta-heading" className="t-sec text-[var(--ink)]">
-                  Sound like the way you want to work?
+                  If this sounds right, the next step is a short call.
                 </h2>
                 <p className="t-lede mt-6 text-[var(--text-secondary)]">
                   Tell me about your product and what’s not working. If it’s a fit, you get a written scope with

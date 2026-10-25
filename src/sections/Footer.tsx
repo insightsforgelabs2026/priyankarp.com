@@ -10,7 +10,7 @@ export default function Footer() {
           <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
           <Link to="/contact" className="group mt-6 block" aria-label="Book a Strategy Call">
             <p className="t-page max-w-4xl transition-colors group-hover:text-[var(--brand-on-dark)]">
-              Let’s make your product easier to use.
+              One senior designer. Your product, easier to use.
             </p>
             <p className="u-link mt-6 inline-block text-sm font-semibold text-[var(--on-dark)]">
               Book a Strategy Call →

@@ -12,7 +12,7 @@ export default function FinalCta() {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-page mt-8 max-w-4xl">
-            Have a product or website that needs work?
+            Tell me what your product gets wrong today.
           </h2>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-8 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12 md:items-end">

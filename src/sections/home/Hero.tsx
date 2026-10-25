@@ -17,7 +17,7 @@ export default function Hero() {
           <Reveal>
             <div className="flex items-baseline justify-between gap-6 border-b border-[var(--on-dark-line)] pb-5">
               <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio · SaaS · AI</p>
-              <p className="t-meta hidden text-[var(--on-dark-dim)] md:block">Priyankar P — Est. studio practice</p>
+              <p className="t-meta hidden text-[var(--on-dark-dim)] md:block">Priyankar P — Principal designer</p>
             </div>
           </Reveal>
           <Reveal delay={80}>
@@ -28,8 +28,8 @@ export default function Hero() {
           <div className="mt-10 grid grid-cols-1 gap-8 md:mt-14 md:grid-cols-12 md:items-end">
             <Reveal delay={160} className="md:col-span-5">
               <p className="t-lede max-w-md text-[var(--on-dark-dim)]">
-                I help SaaS founders and product teams turn complex workflows into intuitive user
-                experiences, scalable design systems, and developer-ready interfaces.
+                For SaaS founders and product teams: I review the workflows users struggle with,
+                redesign them, and hand your engineers interfaces they can build directly.
               </p>
               <p className="t-meta mt-6 text-[var(--on-dark-dim)]">
                 Principal-led · Direct collaboration · No account managers
