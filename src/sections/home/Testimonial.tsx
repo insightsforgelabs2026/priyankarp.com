@@ -41,7 +41,7 @@ export default function Testimonial() {
             <div className="relative grid grid-cols-1 gap-10 md:grid-cols-12">
               <div className="md:col-span-8">
                 <blockquote>
-                  <p className="max-w-3xl text-[22px] font-semibold leading-[1.45] tracking-[-0.01em] text-[var(--on-dark)] md:text-[27px] md:leading-[1.4]">
+                  <p className="max-w-3xl text-[18px] font-medium leading-[1.6] tracking-normal text-[var(--on-dark)]">
                     Priyankar took the time to understand our ideas and what we wanted to achieve. He
                     helped us turn those ideas into simple, user-friendly designs for both DawnPulse
                     and FrameworkFirst. He was easy to work with, listened to our requirements, and
