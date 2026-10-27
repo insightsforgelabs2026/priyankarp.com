@@ -108,7 +108,7 @@ function Glyph({ kind }: { kind: Mark }) {
 
 export function ServiceMark({ mark }: { mark: Mark }) {
   return (
-    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--bg)] transition-colors duration-300 group-hover:border-[var(--brand)] group-hover:bg-[var(--brand-tint)]">
+    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[var(--r-lg)] border border-[var(--border)] bg-[var(--bg)] transition-colors duration-300 group-hover:border-[var(--brand)] group-hover:bg-[var(--brand-tint)]">
       <Glyph kind={mark} />
     </span>
   )

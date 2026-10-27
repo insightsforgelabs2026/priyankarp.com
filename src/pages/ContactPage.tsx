@@ -17,7 +17,7 @@ interface FormState {
 const initial: FormState = { name: '', email: '', company: '', type: '', timeline: '', budget: '', message: '' }
 
 const fieldCls =
-  'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none'
+  'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none rounded-[var(--r-md)]'
 const labelCls = 'mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]'
 const errCls = 'mt-1.5 text-sm font-semibold text-[#c81e1e]'
 
@@ -97,7 +97,7 @@ export default function ContactPage() {
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
             {sent ? (
-              <Reveal className="border border-[var(--border)] bg-[var(--surface)] p-8 md:p-10">
+              <Reveal className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-8 md:p-10">
                 <h2 className="t-sub text-[var(--ink)]">Message received.</h2>
                 <p className="mt-3 text-base text-[var(--text-secondary)]">
                   Thanks, {form.name.split(' ')[0]}. If it’s urgent, write directly to{' '}
@@ -127,7 +127,7 @@ export default function ContactPage() {
                     <legend className={labelCls}>What do you need?</legend>
                     <div className="flex flex-wrap gap-3">
                       {['Product Design', 'AI Product Design', 'Websites & Brand Design', 'UX Audit', '2-Week UX Diagnostic', 'Other'].map((t) => (
-                        <label key={t} className={`cursor-pointer border px-4 py-2.5 text-sm font-semibold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
+                        <label key={t} className={`cursor-pointer rounded-[var(--r-md)] border px-4 py-2.5 text-sm font-semibold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
                           <input type="radio" name="project-type" value={t} checked={form.type === t} onChange={set('type')} className="sr-only" />
                           {t}
                         </label>
@@ -152,7 +152,7 @@ export default function ContactPage() {
                   {/* spam trap — invisible to humans */}
                   <input type="text" value={honey} onChange={(e) => setHoney(e.target.value)} className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                   {sendError && (
-                    <p role="alert" className="border border-[#c81e1e] bg-[#fdf2f2] p-4 text-sm font-semibold text-[#c81e1e]">
+                    <p role="alert" className="rounded-[var(--r-md)] border border-[#c81e1e] bg-[#fdf2f2] p-4 text-sm font-semibold text-[#c81e1e]">
                       The message couldn’t be sent. Please email{' '}
                       <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a> directly.
                     </p>
@@ -166,7 +166,7 @@ export default function ContactPage() {
           </div>
           <aside className="md:col-span-5" aria-label="Direct contact and next steps">
             <Reveal delay={100}>
-              <div className="border border-[var(--border)] bg-[var(--surface)] p-7 md:p-8">
+              <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7 md:p-8">
                 <h3 className="t-meta text-[var(--text-muted)]">Prefer email?</h3>
                 <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block text-base font-semibold text-[var(--brand)]">
                   {CONTACT_EMAIL}

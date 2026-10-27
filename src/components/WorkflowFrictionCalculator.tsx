@@ -12,7 +12,7 @@ export default function WorkflowFrictionCalculator() {
   const [result, setResult] = useState<number | null>(null)
 
   const fieldCls =
-    'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none'
+    'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none rounded-[var(--r-md)]'
   const labelCls = 'mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]'
 
   const calculate = () => {
@@ -27,7 +27,7 @@ export default function WorkflowFrictionCalculator() {
   }
 
   return (
-    <div className="border border-[var(--border)] bg-[var(--surface)] p-7 md:p-10">
+    <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7 md:p-10">
       <div className="grid grid-cols-1 gap-7 sm:grid-cols-3">
         <div>
           <label htmlFor="wf-users" className={labelCls}>

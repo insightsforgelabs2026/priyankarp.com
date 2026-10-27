@@ -128,7 +128,7 @@ export default function Header() {
                       : 'invisible -translate-x-1/2 translate-y-2 opacity-0'
                   }`}
                 >
-                  <div className="w-[min(320px,calc(100vw-3rem))] border border-[var(--border-strong)] bg-[var(--surface)] px-6 py-5 shadow-[0_24px_64px_rgba(20,20,16,0.14)]">
+                  <div className="w-[min(320px,calc(100vw-3rem))] rounded-[var(--r-xl)] border border-[var(--border-strong)] bg-[var(--surface)] px-6 py-5 shadow-[0_24px_64px_rgba(20,20,16,0.14)]">
                     <ul>
                       {navServices.map((s, i) => (
                         <li key={s.title}>
@@ -173,7 +173,7 @@ export default function Header() {
           </Link>
           <button
             ref={menuBtnRef}
-            className="flex h-11 w-11 items-center justify-center border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-[var(--r-md)] border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-nav"

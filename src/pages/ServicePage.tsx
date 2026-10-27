@@ -146,7 +146,7 @@ export default function ServicePage() {
           </div>
           <aside className="md:col-span-5">
             <Reveal delay={100}>
-              <div className="border border-[var(--border)] bg-[var(--surface)] p-7">
+              <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7">
                 <h2 className="t-meta text-[var(--text-muted)]">Deliverables</h2>
                 <ul className="mt-4 space-y-2 text-sm font-semibold text-[var(--ink)]">
                   {s.deliverables.map((d) => (

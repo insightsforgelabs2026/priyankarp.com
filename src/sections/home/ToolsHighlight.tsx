@@ -8,7 +8,7 @@ export default function ToolsHighlight() {
         <Reveal>
           <p className="s-label">Free tool</p>
         </Reveal>
-        <div className="mt-8 grid grid-cols-1 gap-10 border border-[var(--border)] bg-[var(--surface)] p-8 md:grid-cols-12 md:p-12">
+        <div className="mt-8 grid grid-cols-1 gap-10 rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-8 md:grid-cols-12 md:p-12">
           <div className="md:col-span-7">
             <Reveal delay={60}>
               <h2 id="tools-highlight-heading" className="t-sec text-[var(--ink)]">

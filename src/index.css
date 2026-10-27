@@ -38,6 +38,17 @@
 
     --font-text: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     --font-display: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+
+    /* ── Corner-radius scale — consistent UI shapes ──────
+       sm 4px · md 8px (inputs, small controls) · lg 12px (buttons)
+       xl 16px (cards, panels, popovers) · section 20px (feature panels)
+       full 999px (intentional pills only) */
+    --r-sm: 4px;
+    --r-md: 8px;
+    --r-lg: 12px;
+    --r-xl: 16px;
+    --r-section: 20px;
+    --r-full: 999px;
   }
 
   body {
@@ -74,7 +85,7 @@
   :focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: 3px;
-    border-radius: 2px;
+    border-radius: var(--r-sm);
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -208,7 +219,7 @@
     transform: scale(1);
   }
 
-  /* Buttons — sharp rectangles, editorial; cobalt for primary */
+  /* Buttons — 12px radius, cobalt for primary */
   .btn {
     display: inline-flex;
     align-items: center;
@@ -220,7 +231,7 @@
     letter-spacing: 0.01em;
     padding: 0.9rem 1.8rem;
     border: 1.5px solid var(--brand);
-    border-radius: 0;
+    border-radius: var(--r-lg);
     transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
   }
   .btn:hover {
@@ -250,7 +261,7 @@
     font-size: 0.95rem;
     padding: 0.9rem 1.7rem;
     border: 1.5px solid var(--border-strong);
-    border-radius: 0;
+    border-radius: var(--r-lg);
     transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease, transform 0.16s ease;
   }
   .btn-ghost:hover {
@@ -306,17 +317,18 @@
     transform: none;
   }
 
-  /* Product frame — sharp editorial plate with caption edge */
+  /* Product frame — card plate with caption edge */
   .frame {
     border: 1px solid var(--border-strong);
     background: var(--surface);
     padding: clamp(8px, 1.1vw, 14px);
-    border-radius: 0;
+    border-radius: var(--r-xl);
   }
   .frame img {
     display: block;
     width: 100%;
     height: auto;
+    border-radius: var(--r-md);
   }
   .frame-dark {
     border-color: var(--on-dark-line);
@@ -439,6 +451,7 @@
     padding: 10px 18px;
     font-size: 13px;
     font-weight: 700;
+    border-radius: var(--r-lg);
     transition: transform 0.2s ease;
   }
   .skip-link:focus-visible {
