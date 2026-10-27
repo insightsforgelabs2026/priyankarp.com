@@ -55,7 +55,10 @@ export const meta: Record<string, RouteMeta> = {
 
 const fallback: RouteMeta = meta['/']
 
-export function routeMeta(pathname: string): RouteMeta {
+export function routeMeta(rawPathname: string): RouteMeta {
+  // normalise: strip trailing slashes (except root) so /work and /work/ resolve identically
+  const stripped = rawPathname.replace(/\/+$/, '')
+  const pathname = stripped === '' ? '/' : stripped
   if (meta[pathname]) return meta[pathname]
   if (pathname.startsWith('/services/')) {
     const s = services.find((x) => x.slug === pathname.split('/')[2])

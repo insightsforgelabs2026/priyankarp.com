@@ -175,7 +175,7 @@ export default function ServicePage() {
                 <Link to={`/work/${p.slug}`} className="group block">
                   <div className="frame overflow-hidden">
                     <img
-                      src={`/work/${p.shots[0]}.png`}
+                      src={`/work/${p.shots[0]}.webp`}
                       alt={`${p.name} — ${p.category}`}
                       className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                       loading="lazy"

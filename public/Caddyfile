@@ -31,6 +31,12 @@ redir /faq /about 301
 
 # prerendered routes: /about -> /about/index.html
 rewrite /index /index.html
-try_files {path} {path}/index.html /index.html
+handle {
+	try_files {path} {path}/index.html
+	error 404
+}
 
-file_server
+handle_errors {
+	rewrite * /404.html
+	file_server
+}

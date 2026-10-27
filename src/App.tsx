@@ -36,7 +36,9 @@ function ScrollManager() {
       window.scrollTo(0, 0)
     }
     const m = routeMeta(pathname)
-    const url = `${SITE}${pathname}`
+    const stripped = pathname.replace(/\/+$/, '')
+    const canonicalPath = stripped === '' ? '/' : stripped
+    const url = `${SITE}${canonicalPath}`
     document.title = m.title
     setMeta('description', m.description)
     setMeta('og:title', m.title, 'property')

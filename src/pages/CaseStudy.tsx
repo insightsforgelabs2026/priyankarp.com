@@ -222,7 +222,7 @@ function ProductBlock({ project }: { project: Project }) {
               <figure>
                 <div className="frame frame-dark">
                   <img
-                    src={`/work/${s}.png`}
+                    src={`/work/${s}.webp`}
                     alt={`${project.name} — product detail ${i + 1}`}
                     width={project.slug === 'dawnpulse' ? 1920 : 2160}
                     height={project.slug === 'dawnpulse' ? 1080 : 1350}

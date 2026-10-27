@@ -22,7 +22,7 @@ export default function WorkPage() {
                 <Link to={`/work/${p.slug}`} className="group block" aria-label={`${p.name} case study`}>
                   <div className="overflow-hidden">
                     <img
-                      src={`/work/${p.shots[0]}.png`}
+                      src={`/work/${p.shots[0]}.webp`}
                       alt={`${p.name} — ${p.tagline}`}
                       width={p.slug === 'dawnpulse' ? 1920 : 2160}
                       height={p.slug === 'dawnpulse' ? 1080 : 1350}
