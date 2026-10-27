@@ -24,7 +24,7 @@ export default function About() {
   return (
     <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="apart-heading">
       <div className="mx-auto max-w-[1440px]">
-        <div className="grid grid-cols-1 gap-10 border-t-[1.5px] border-[var(--ink)] pt-10 md:grid-cols-12">
+        <div className="grid grid-cols-1 gap-10 pt-10 md:grid-cols-12">
           <div className="md:col-span-5">
             <Reveal>
               <p className="t-meta text-[var(--brand)]">The studio</p>

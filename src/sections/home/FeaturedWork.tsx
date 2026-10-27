@@ -10,7 +10,7 @@ export default function FeaturedWork() {
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="featured-work-heading">
       <div className="mx-auto max-w-[1440px]">
-        <Reveal className="border-t-[0] border-[var(--ink)] pt-8">
+        <Reveal className="pt-8">
           <p className="s-label">Work</p>
           <h2 id="featured-work-heading" className="t-sec mt-6 text-[var(--ink)]">
             Selected work

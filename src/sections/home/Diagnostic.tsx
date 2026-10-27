@@ -62,7 +62,7 @@ export default function Diagnostic() {
               </Reveal>
             </div>
             <div className="md:col-span-6">
-              <ol className="border-t-[1.5px] border-[var(--ink)]">
+              <ol>
                 {weeks.map((w, i) => (
                   <Reveal as="li" key={w.w} delay={i * 100} className="grid grid-cols-[5.5rem_1fr] gap-5 border-b border-[rgba(20,20,16,0.14)] py-6">
                     <p className="t-meta pt-1 text-[var(--brand)]">{w.w}</p>

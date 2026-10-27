@@ -59,13 +59,13 @@ export default function ServiceFlow() {
               as="li"
               key={s.t}
               delay={i * 70}
-              className="relative border-t-[1.5px] border-[var(--ink)] pt-6 lg:pr-7"
+              className="relative pt-6 lg:pr-7"
             >
               {/* connector arrow between stages on desktop */}
               {i < stages.length - 1 && (
                 <span
                   aria-hidden
-                  className="absolute -right-2 top-[-7px] hidden text-[13px] font-bold text-[var(--brand)] lg:block"
+                  className="absolute right-4 top-[7px] hidden text-[13px] font-bold text-[var(--brand)] lg:block"
                 >
                   →
                 </span>
