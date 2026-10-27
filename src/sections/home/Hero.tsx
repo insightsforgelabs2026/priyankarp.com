@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { Rollover } from '@/components/Rollover'
 import { Reveal } from '@/components/Reveal'
-import MeshBackground from '@/components/MeshBackground'
+import HeroBackground from '@/components/HeroBackground'
 
 /**
  * 01 — HERO. Dark typographic masthead: eyebrow, two-tone headline,
@@ -11,7 +11,7 @@ import MeshBackground from '@/components/MeshBackground'
 export default function Hero() {
   return (
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
-      <MeshBackground />
+      <HeroBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-14 pt-16 md:pb-20 md:pt-28">
           <Reveal>
