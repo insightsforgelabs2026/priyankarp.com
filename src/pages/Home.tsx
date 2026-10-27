@@ -2,6 +2,7 @@ import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
 import FeaturedWork from '@/sections/home/FeaturedWork'
 import Credibility from '@/sections/home/Credibility'
+import Testimonial from '@/sections/home/Testimonial'
 import Diagnostic from '@/sections/home/Diagnostic'
 import Services from '@/sections/home/Services'
 import Problems from '@/sections/home/Problems'
@@ -20,6 +21,7 @@ export default function Home() {
       <Hero />
       <FeaturedWork />
       <Credibility />
+      <Testimonial />
       <Diagnostic />
       <Services />
       <Problems />
