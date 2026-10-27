@@ -213,7 +213,7 @@ export default function AboutPage() {
           <div className="mt-12 grid grid-cols-2 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3 lg:grid-cols-4">
             {industries.map((ind, i) => (
               <Reveal key={ind.name} delay={i * 40} className="bg-[var(--bg)] p-7 md:p-9">
-                <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] md:text-xl">{ind.name}</h3>
+                <h3 className="break-words text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] md:text-xl">{ind.name}</h3>
               </Reveal>
             ))}
           </div>

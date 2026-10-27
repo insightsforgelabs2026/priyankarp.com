@@ -62,14 +62,14 @@ export default function Faq() {
                       aria-controls={`faq-panel-${i}`}
                       id={`faq-button-${i}`}
                       onClick={() => setOpen(expanded ? -1 : i)}
-                      className="flex w-full items-baseline justify-between gap-6 py-6 text-left"
+                      className="flex w-full items-center justify-between gap-6 py-6 text-left"
                     >
-                      <span className="t-sub text-[var(--ink)]">{f.q}</span>
+                      <span className="t-sub min-w-0 flex-1 break-words text-[var(--ink)]">{f.q}</span>
                       <span
                         aria-hidden="true"
-                        className={`f-sans shrink-0 text-xl font-normal text-[var(--brand)] transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}
+                        className="flex h-5 w-5 shrink-0 items-center justify-center text-xl font-normal leading-none text-[var(--brand)]"
                       >
-                        +
+                        <span className={`transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}>+</span>
                       </span>
                     </button>
                   </h3>
