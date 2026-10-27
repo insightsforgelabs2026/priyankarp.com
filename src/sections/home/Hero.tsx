@@ -18,8 +18,8 @@ export default function Hero() {
           <Reveal>
             <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio · SaaS · AI</p>
           </Reveal>
-          <div className="mt-8 grid grid-cols-1 items-center gap-12 md:mt-12 md:grid-cols-12 md:gap-10">
-            <div className="md:col-span-6">
+          <div className="mt-8 md:mt-12">
+            <div className="md:max-w-3xl">
               <Reveal delay={80}>
                 <h1 id="hero-heading" className="t-hero">
                   Complex products.
@@ -28,7 +28,7 @@ export default function Hero() {
                 </h1>
               </Reveal>
               <Reveal delay={160}>
-                <p className="mt-7 max-w-md text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
+                <p className="mt-7 max-w-2xl text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
                   I help SaaS, enterprise, and AI product teams simplify complex workflows and build
                   usable digital products.
                 </p>
@@ -47,27 +47,6 @@ export default function Hero() {
                 </div>
               </Reveal>
             </div>
-            <Reveal delay={180} className="md:col-span-6">
-              <div className="relative">
-                {/* restrained ambient light behind the plate — separates it from the background */}
-                <div
-                  className="pointer-events-none absolute -inset-10 rounded-full"
-                  aria-hidden
-                  style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.28), transparent)' }}
-                />
-                <div className="frame-dark frame relative p-2 md:p-2.5">
-                  <img
-                    src="/hero-dashboard.webp"
-                    alt="Dashboard concept — analytics interface with AI insights and design system panels"
-                    width={1290}
-                    height={1057}
-                    loading="eager"
-                    className="aspect-[1290/1057] w-full object-cover"
-                  />
-                </div>
-                <p className="t-meta mt-4 text-[var(--on-dark-dim)]">Product visual — dashboard concept</p>
-              </div>
-            </Reveal>
           </div>
           <Reveal delay={260}>
             <dl className="mt-14 grid grid-cols-3 gap-6 border-t border-[var(--on-dark-line)] pt-8 md:mt-16">
