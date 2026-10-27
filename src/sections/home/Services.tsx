@@ -4,27 +4,33 @@ import { Reveal } from '@/components/Reveal'
 const primary = [
   {
     n: '01',
-    title: 'Website Design & Development',
-    suit: 'Companies whose website should be winning work, not just existing',
-    problem: 'The site doesn’t explain the product clearly, doesn’t build trust, and doesn’t turn visitors into enquiries.',
-    work: 'Messaging structure, page design, real interface visuals and a built, fast website — designed and developed by the same hands.',
-    to: '/services/website-design-development',
-  },
-  {
-    n: '02',
     title: 'Product Design',
     suit: 'SaaS and B2B product teams whose workflows have grown complicated',
     problem: 'Important tasks take too long, and users get lost between screens.',
-    work: 'User journeys, workflow simplification, interface design and the design system behind them.',
+    work: 'UX research, workflow analysis, information architecture, user flows, interface design and the design system behind them — through to developer handoff.',
     to: '/services/product-design',
+  },
+  {
+    n: '02',
+    title: 'AI Product Design',
+    suit: 'Teams shipping AI features users need to understand, trust and control',
+    problem: 'The AI works technically, but users can’t tell what it did, why, or how to correct it.',
+    work: 'AI interaction design, output presentation, human review and approval, and error, uncertainty and recovery states — control stays with the user.',
+    to: '/services/ai-ml-experience',
+  },
+  {
+    n: '03',
+    title: 'Websites & Brand Design',
+    suit: 'Companies whose website should be winning work, not just existing',
+    problem: 'The site doesn’t explain the product clearly, doesn’t build trust, and doesn’t turn visitors into enquiries.',
+    work: 'Brand identity, website strategy, UX and UI, responsive design and frontend implementation — designed and built by the same hands.',
+    to: '/services/website-design-development',
   },
 ]
 
 const supporting = [
-  { title: 'AI Product UX', to: '/services/ai-ml-experience' },
   { title: 'UX Audit', to: '/services/ux-design-audit' },
-  { title: 'Design Systems', to: '/services/design-systems' },
-  { title: 'Branding', to: '/services/saas-branding' },
+  { title: '2-Week UX Diagnostic', to: '/services/ux-diagnostic' },
 ]
 
 /**
@@ -44,7 +50,7 @@ export default function Services() {
           </Reveal>
           <Reveal delay={120} className="md:col-span-4">
             <p className="max-w-sm text-[15px] text-[var(--on-dark-dim)] md:ml-auto">
-              Two core engagements, scoped in writing before anything starts. Everything else supports them.
+              Three service categories, scoped in writing before anything starts. Everything else supports them.
             </p>
           </Reveal>
         </div>

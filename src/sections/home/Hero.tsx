@@ -22,7 +22,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-10 max-w-5xl md:mt-14">
-              Product design for complex SaaS &amp; AI products.
+              Complex products. Clearer experiences.
             </h1>
           </Reveal>
           <div className="mt-10 grid grid-cols-1 gap-8 md:mt-14 md:grid-cols-12 md:items-end">

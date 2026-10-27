@@ -73,7 +73,7 @@ export default function ServicesPage() {
           </ol>
           <Reveal delay={120}>
             <p className="t-meta mt-8 text-[var(--text-muted)]">
-              Core offers: Product Design · Website Design & Development · AI/ML Experience · UX Design & Audit —
+              Core offers: Product Design · AI Product Design · Websites & Brand Design · UX Design & Audit —
               branding and design systems support them as part of an engagement.
             </p>
           </Reveal>

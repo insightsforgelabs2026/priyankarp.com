@@ -126,7 +126,7 @@ export default function ContactPage() {
                   <fieldset>
                     <legend className={labelCls}>What do you need?</legend>
                     <div className="flex flex-wrap gap-3">
-                      {['Product & UX Design', 'AI Product Design', 'Website Design & Development', 'Branding & Creative', 'UX Audit', '2-Week UX Diagnostic', 'Other'].map((t) => (
+                      {['Product Design', 'AI Product Design', 'Websites & Brand Design', 'UX Audit', '2-Week UX Diagnostic', 'Other'].map((t) => (
                         <label key={t} className={`cursor-pointer border px-4 py-2.5 text-sm font-semibold transition-colors ${form.type === t ? 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]' : 'border-[var(--border-strong)] text-[var(--ink)]'}`}>
                           <input type="radio" name="project-type" value={t} checked={form.type === t} onChange={set('type')} className="sr-only" />
                           {t}

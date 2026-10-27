@@ -35,7 +35,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'What services does the studio offer?',
-        a: 'Six, each with its own page on this site: AI/ML Experience, Product Design, SaaS Branding, Design Systems, UX Design & Audit, and Website Design & Development. Most engagements blend more than one; the scope defines exactly which.',
+        a: 'Three categories: Product Design (UX research, workflows, interfaces, design systems, developer handoff), AI Product Design (AI interaction, output presentation, human review and control), and Websites & Brand Design (brand identity, website UX/UI and frontend implementation). A UX audit or the 2-Week UX Diagnostic is available as a separate, clearly scoped service. Most engagements blend more than one; the scope defines exactly which.',
       },
       {
         q: 'Where should we start?',

@@ -8,11 +8,11 @@ export interface Service {
   slug:
     | 'ai-ml-experience'
     | 'product-design'
-    | 'saas-branding'
-    | 'design-systems'
     | 'ux-design-audit'
     | 'website-design-development'
     | 'ux-diagnostic'
+    | 'ai-product-design'
+    | 'websites-and-brand-design'
   title: string
   /** unique page banner headline */
   hero: string
@@ -56,7 +56,7 @@ export interface NavService {
 
 export const navServices: NavService[] = [
   {
-    title: 'AI/ML Experience',
+    title: 'AI Product Design',
     desc: 'Designing AI features around human intent, trust, feedback and control.',
     to: '/services/ai-ml-experience',
     mark: 'nodes',
@@ -66,18 +66,6 @@ export const navServices: NavService[] = [
     desc: 'Complex products, made clear.',
     to: '/services/product-design',
     mark: 'layers',
-  },
-  {
-    title: 'SaaS Branding',
-    desc: 'Brand strategy, identity and guidelines for SaaS and product companies.',
-    to: '/services/saas-branding',
-    mark: 'grid',
-  },
-  {
-    title: 'Design Systems',
-    desc: 'Systematized so the hundredth screen is as considered as the first.',
-    to: '/services/design-systems',
-    mark: 'grid',
   },
   {
     title: 'UX Design & Audit',
@@ -92,8 +80,8 @@ export const navServices: NavService[] = [
     mark: 'search',
   },
   {
-    title: 'Website Design & Development',
-    desc: 'Complete website design and frontend development, from structure to launch.',
+    title: 'Websites & Brand Design',
+    desc: 'Brand identity, website UX and UI, and frontend implementation — from structure to launch.',
     to: '/services/website-design-development',
     mark: 'layers',
   },
@@ -107,7 +95,7 @@ export const services: Service[] = [
   {
     n: '01',
     slug: 'ai-ml-experience',
-    title: 'AI/ML Experience',
+    title: 'AI Product Design',
     mark: 'nodes',
     hero: 'AI that people can actually understand and use.',
     sub: 'I design interfaces that help people understand results, review suggestions and stay in control when working with AI-powered products.',
@@ -121,12 +109,12 @@ export const services: Service[] = [
       'Too much complexity for the user',
     ],
     solve: [
-      'AI UX',
-      'Human-AI workflows',
-      'AI assistants',
-      'AI dashboards',
-      'Recommendations',
-      'Conversational experiences',
+      'AI interaction design',
+      'AI output presentation',
+      'Human review and approval',
+      'AI-assisted workflows',
+      'Error, uncertainty and recovery states',
+      'Human control over AI-assisted actions',
     ],
     deliverables: [
       'AI UX strategy',
@@ -212,109 +200,6 @@ export const services: Service[] = [
   },
   {
     n: '03',
-    slug: 'saas-branding',
-    title: 'SaaS Branding',
-    mark: 'swatch',
-    hero: 'A clear identity for your business.',
-    sub: 'Visual identities and brand assets that help businesses communicate consistently across digital and printed materials.',
-    tagline: 'Build a brand that works across product, website and marketing.',
-    cta: 'Discuss Your Brand & Site',
-    problems: [
-      'Generic positioning',
-      'Weak visual identity',
-      'Inconsistent brand across touchpoints',
-      'Brand disconnected from the product',
-    ],
-    solve: [
-      'Positioning and brand direction',
-      'Visual identity systems',
-      'Product branding',
-      'Website and marketing expression',
-    ],
-    deliverables: [
-      'Brand direction',
-      'Visual identity',
-      'Logo',
-      'Typography',
-      'Color',
-      'Guidelines',
-      'Product branding',
-    ],
-    process: ['Position', 'Define', 'Create', 'Apply', 'Systemize'],
-    whoFor: [
-      'SaaS companies whose story has outgrown how they look',
-      'Teams preparing for a launch, a rebrand or a funding round',
-      'Products whose marketing and interface don’t look like the same company',
-    ],
-    engagement:
-      'Typically a defined project, strategy to guidelines in four to eight weeks, with a written scope agreed before anything starts.',
-    finalCta: 'If the brand no longer matches the product, it’s time.',
-    faqs: [
-      {
-        q: 'Is this just a logo project?',
-        a: 'No. The logo is one output. The work is positioning, identity and the rules that keep a hundred applications consistent — from the pitch deck to the product UI.',
-      },
-      {
-        q: 'Can the identity extend into our product?',
-        a: 'Yes — product branding is a core deliverable, so the identity connects the website, the marketing and the interface instead of stopping at the logo.',
-      },
-    ],
-    chain: ['Positioning', 'Identity', 'Website', 'Product', 'Marketing'],
-  },
-  {
-    n: '04',
-    slug: 'design-systems',
-    title: 'Design Systems',
-    mark: 'grid',
-    hero: 'Consistency across every screen.',
-    sub: 'Reusable components, interface patterns and design guidelines that help teams build consistent products and maintain them over time.',
-    tagline: 'Create a consistent product foundation that scales.',
-    cta: 'Discuss Your Design System',
-    problems: [
-      'Inconsistent UI',
-      'Repeated work across teams',
-      'Slow design-to-development',
-      'Accessibility gaps',
-      'Hard-to-maintain interfaces',
-    ],
-    solve: [
-      'Design tokens and foundations',
-      'Component libraries',
-      'Patterns and documentation',
-      'Accessibility foundations',
-      'Figma libraries your team builds from directly',
-    ],
-    deliverables: [
-      'Tokens',
-      'Components',
-      'Patterns',
-      'Documentation',
-      'Figma libraries',
-      'Accessibility foundations',
-    ],
-    process: ['Audit', 'Foundations', 'Components', 'Patterns', 'Document', 'Scale'],
-    whoFor: [
-      'Product teams where every new screen is designed from scratch',
-      'Companies scaling from one designer to a team',
-      'Engineering-led teams who need design clarity they can build from',
-    ],
-    engagement:
-      'A defined project that audits what exists, builds the foundations and documents the system — or ongoing system ownership alongside a design partnership.',
-    finalCta: 'Tired of designing the same screen twice?',
-    faqs: [
-      {
-        q: 'We already have a component library. Can you work with it?',
-        a: 'Yes. The audit stage covers what exists — the system is built around what you have, fixing inconsistency rather than starting over for its own sake.',
-      },
-      {
-        q: 'Will developers be able to use it?',
-        a: 'That’s the point. Tokens, documentation and Figma libraries are produced so engineering can build from them directly, without guessing.',
-      },
-    ],
-    chain: ['Tokens', 'Components', 'Patterns', 'Screens', 'Product'],
-  },
-  {
-    n: '05',
     slug: 'ux-design-audit',
     title: 'UX Design & Audit',
     mark: 'search',
@@ -365,7 +250,7 @@ export const services: Service[] = [
     chain: ['Explore', 'Find', 'Prioritize', 'Recommend', 'Improve'],
   },
   {
-    n: '07',
+    n: '04',
     slug: 'ux-diagnostic',
     title: '2-Week SaaS UX Diagnostic',
     mark: 'search',
@@ -421,9 +306,9 @@ export const services: Service[] = [
     chain: ['Scope', 'Review', 'Rank', 'Roadmap', 'Walkthrough'],
   },
   {
-    n: '06',
+    n: '05',
     slug: 'website-design-development',
-    title: 'Website Design & Development',
+    title: 'Websites & Brand Design',
     mark: 'cursor',
     hero: 'Websites that communicate your value.',
     sub: 'Complete website design and frontend development — messaging structure, page design and a fast, accessible, responsive build, delivered by the same hands.',

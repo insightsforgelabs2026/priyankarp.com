@@ -13,13 +13,13 @@ const steps = [
   },
   {
     n: '03',
-    t: 'Design',
-    d: 'User journeys, wireframes and refined interfaces — reviewed with you weekly, so direction is corrected early.',
+    t: 'Structure',
+    d: 'Information architecture and user flows — the shape of the product agreed before pixels are drawn.',
   },
   {
     n: '04',
-    t: 'Deliver',
-    d: 'Final interfaces, a working frontend, or both — documented so your team can carry it forward.',
+    t: 'Design',
+    d: 'Refined interfaces and the design system behind them — reviewed with you weekly, and documented so your team can build and carry it forward.',
   },
 ]
 

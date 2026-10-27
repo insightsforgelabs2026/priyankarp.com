@@ -16,6 +16,12 @@ redir /services/figma-design-prototyping /services/website-design-development 30
 redir /services/ai-trust-ux /services/ai-ml-experience 301
 redir /services/legacy-modernization /services 301
 
+# merged service pages -> three categories
+redir /services/saas-branding /services/website-design-development 301
+redir /services/design-systems /services/product-design 301
+redir /services/ai-product-design /services/ai-ml-experience 301
+redir /services/websites-and-brand-design /services/website-design-development 301
+
 # legacy/alias page URLs -> canonical pages (server-side, avoids SPA duplicate render)
 redir /work/frameworkfirst /work/framework-first 301
 redir /process /about 301

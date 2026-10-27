@@ -51,12 +51,10 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['Product Design', '/services/product-design'],
-                ['AI/ML Experience', '/services/ai-ml-experience'],
+                ['AI Product Design', '/services/ai-ml-experience'],
                 ['UX Design & Audit', '/services/ux-design-audit'],
                 ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
-                ['Design Systems', '/services/design-systems'],
-                ['SaaS Branding', '/services/saas-branding'],
-                ['Website Design & Development', '/services/website-design-development'],
+                ['Websites & Brand Design', '/services/website-design-development'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">
