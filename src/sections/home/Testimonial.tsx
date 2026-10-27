@@ -23,12 +23,12 @@ export default function Testimonial() {
             <div
               aria-hidden
               className="pointer-events-none absolute -right-32 -top-32 h-[420px] w-[420px] rounded-full"
-              style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.30), transparent)' }}
+              style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.18), transparent)' }}
             />
             <div
               aria-hidden
               className="pointer-events-none absolute -bottom-40 -left-24 h-[380px] w-[380px] rounded-full"
-              style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.16), transparent)' }}
+              style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.10), transparent)' }}
             />
             {/* oversized quote mark */}
             <span
