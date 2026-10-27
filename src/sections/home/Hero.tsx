@@ -47,20 +47,6 @@ export default function Hero() {
               </Reveal>
             </div>
           </div>
-          <Reveal delay={260}>
-            <dl className="mt-14 grid grid-cols-3 gap-6 border-t border-[var(--on-dark-line)] pt-8 md:mt-16">
-              {[
-                ['20+', 'Years of experience'],
-                ['01', 'Senior designer on every project'],
-                ['Global', 'Remote-first, worldwide'],
-              ].map(([v, l]) => (
-                <div key={l}>
-                  <dt className="order-2 t-meta mt-2 text-[var(--on-dark-dim)]">{l}</dt>
-                  <dd className="order-1 text-[1.75rem] font-bold tracking-[-0.02em] md:text-[2.25rem]">{v}</dd>
-                </div>
-              ))}
-            </dl>
-          </Reveal>
         </div>
       </div>
     </section>
