@@ -3,52 +3,35 @@ import { Reveal } from '@/components/Reveal'
 import { projects } from '@/data/projects'
 
 /**
- * 02 — FEATURED WORK. Editorial plates: oversized index numerals, large
- * authentic screenshots with deliberate offsets, and metadata set like
- * captions. Composition alternates so no two plates share one rhythm.
+ * 02 — FEATURED WORK. Two case-study plates side by side, each with a large
+ * authentic screenshot and metadata set like a caption.
  */
 export default function FeaturedWork() {
   return (
     <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="featured-work-heading">
       <div className="mx-auto max-w-[1440px]">
-        <div className="grid grid-cols-1 gap-6 border-t-[1.5px] border-[var(--ink)] pt-8 md:grid-cols-12 md:items-end">
-          <Reveal className="md:col-span-7">
-            <p className="s-label">Work</p>
-            <h2 id="featured-work-heading" className="t-sec mt-6 text-[var(--ink)]">
-              Selected work
-            </h2>
-          </Reveal>
-          <Reveal delay={120} className="md:col-span-5">
-            <p className="max-w-xl text-[15px] text-[var(--text-secondary)] md:ml-auto">
-              Two products, designed and built end to end by the studio for the same client — one ongoing
-              engagement. Each case study documents the problem, the decisions and what was delivered.
-            </p>
-          </Reveal>
-        </div>
+        <Reveal className="border-t-[1.5px] border-[var(--ink)] pt-8">
+          <p className="s-label">Work</p>
+          <h2 id="featured-work-heading" className="t-sec mt-6 text-[var(--ink)]">
+            Selected work
+          </h2>
+        </Reveal>
 
-        <div className="mt-16 space-y-20 md:mt-24 md:space-y-28">
+        <div className="mt-16 grid grid-cols-1 gap-12 md:mt-20 md:grid-cols-2 md:gap-10">
           {projects.map((p, i) => (
-            <Reveal key={p.slug}>
-              <Link
-                to={`/work/${p.slug}`}
-                className="group grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-10"
-                aria-label={`${p.name} case study`}
-              >
-                {/* Image plate — offset column, alternates sides */}
-                <div className={`relative md:col-span-8 ${i % 2 === 1 ? 'md:order-2' : ''}`}>
-                  <div className="frame overflow-hidden bg-[var(--bg-dark)] p-2.5 md:p-3">
-                    <img
-                      src={`/work/${p.shots[0]}.png`}
-                      alt={`${p.name} — ${p.tagline}`}
-                      width={p.slug === 'dawnpulse' ? 1920 : 2160}
-                      height={p.slug === 'dawnpulse' ? 1080 : 1350}
-                      loading={i === 0 ? 'eager' : 'lazy'}
-                      className="aspect-video w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.01]"
-                    />
-                  </div>
+            <Reveal key={p.slug} delay={i * 100}>
+              <Link to={`/work/${p.slug}`} className="group block" aria-label={`${p.name} case study`}>
+                <div className="frame overflow-hidden bg-[var(--bg-dark)] p-2.5 md:p-3">
+                  <img
+                    src={`/work/${p.shots[0]}.png`}
+                    alt={`${p.name} — ${p.tagline}`}
+                    width={p.slug === 'dawnpulse' ? 1920 : 2160}
+                    height={p.slug === 'dawnpulse' ? 1080 : 1350}
+                    loading={i === 0 ? 'eager' : 'lazy'}
+                    className="aspect-video w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.01]"
+                  />
                 </div>
-                {/* Caption column */}
-                <div className={`flex flex-col justify-end md:col-span-4 ${i % 2 === 1 ? 'md:order-1' : ''}`}>
+                <div className="mt-6">
                   <p className="t-meta text-[var(--brand)]">{p.category}</p>
                   <h3 className="t-sub mt-3 text-[var(--ink)]">{p.name}</h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.homeDesc}</p>
