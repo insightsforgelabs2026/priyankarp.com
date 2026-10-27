@@ -61,7 +61,7 @@ export default function HeroBackground() {
       {/* B. fine technical grid — slow seamless drift + pointer parallax */}
       <div
         ref={gridRef}
-        className="hero-grid absolute -inset-14 opacity-[0.32]"
+        className="hero-grid absolute -inset-14 opacity-[0.18]"
       >
         <svg className="h-full w-full">
           <defs>
@@ -106,7 +106,7 @@ export default function HeroBackground() {
             top: p.top,
             width: p.size,
             height: p.size,
-            opacity: p.opacity,
+            opacity: p.opacity * 0.6,
             animationDuration: `${p.dur}s`,
             animationDelay: `${p.delay}s`,
           }}
