@@ -94,7 +94,7 @@ export default function Header() {
           : 'border-[var(--border)] bg-[rgba(246,245,240,0.94)] backdrop-blur-sm'
       }`}
     >
-      <div className="mx-auto flex h-16 w-full max-w-[1520px] items-center justify-between px-5 md:h-[72px] md:px-10 xl:px-10">
+      <div className="mx-auto flex h-16 w-full max-w-[1440px] items-center justify-between px-5 md:h-[72px] md:px-10">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
           <img
             src={onDark ? '/logo-white.png' : '/logo-blue.png'}
