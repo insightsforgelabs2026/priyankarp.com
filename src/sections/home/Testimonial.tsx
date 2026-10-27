@@ -9,7 +9,7 @@ const projects = [
  * attribution and the projects covered, on the warm off-white ground. */
 export default function Testimonial() {
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="testimonial-heading">
+    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="testimonial-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="s-label" id="testimonial-heading">

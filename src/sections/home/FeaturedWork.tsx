@@ -8,7 +8,7 @@ import { projects } from '@/data/projects'
  */
 export default function FeaturedWork() {
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="featured-work-heading">
+    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="featured-work-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal className="border-t-[1.5px] border-[var(--ink)] pt-8">
           <p className="s-label">Work</p>

@@ -48,7 +48,7 @@ const faqs = [
 export default function Faq() {
   const [open, setOpen] = useState<number>(0)
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="faq-heading">
+    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="faq-heading">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 border-t-[1.5px] border-[var(--ink)] pt-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>

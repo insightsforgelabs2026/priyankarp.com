@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/Reveal'
+import { Link } from 'react-router'
 
 const steps = [
   {
@@ -13,20 +14,20 @@ const steps = [
   },
   {
     n: '03',
-    t: 'Structure',
-    d: 'Information architecture and user flows — the shape of the product agreed before pixels are drawn.',
+    t: 'Design',
+    d: 'Information architecture, user flows and refined interfaces — reviewed with you weekly as they take shape.',
   },
   {
     n: '04',
-    t: 'Design',
-    d: 'Refined interfaces and the design system behind them — reviewed with you weekly, and documented so your team can build and carry it forward.',
+    t: 'Deliver',
+    d: 'A documented design system and developer-ready handoff, so your team can build and carry it forward.',
   },
 ]
 
 /** HOW I WORK. Editorial steps — display numerals over hairline rules. */
 export default function HowIWork() {
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="how-heading">
+    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="how-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="t-meta text-[var(--brand)]">How I work</p>
@@ -44,6 +45,13 @@ export default function HowIWork() {
             </Reveal>
           ))}
         </ol>
+        <Reveal delay={200}>
+          <p className="mt-10 text-[15px] text-[var(--text-secondary)]">
+            <Link to="/about" className="u-link font-semibold text-[var(--brand)]">
+              More about the process →
+            </Link>
+          </p>
+        </Reveal>
       </div>
     </section>
   )
