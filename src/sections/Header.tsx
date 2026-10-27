@@ -10,12 +10,19 @@ const links = [
   { label: 'Contact', to: '/contact' },
 ]
 
-const navCls = (active: boolean) =>
+const navCls = (active: boolean, onDark: boolean) =>
   `u-link text-[13px] font-semibold uppercase tracking-[0.1em] transition-colors ${
-    active ? 'text-[var(--brand)]' : 'text-[var(--ink)] hover:text-[var(--brand)]'
+    active
+      ? onDark
+        ? 'text-[var(--brand-on-dark)]'
+        : 'text-[var(--brand)]'
+      : onDark
+        ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)]'
+        : 'text-[var(--ink)] hover:text-[var(--brand)]'
   }`
 
-/** Header — primary nav with a rich Services mega-menu (desktop) / accordion (mobile). */
+/** Header — primary nav with a rich Services mega-menu (desktop) / accordion (mobile).
+ *  On the homepage the header merges with the dark hero until the visitor scrolls. */
 export default function Header() {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false) // mobile menu
@@ -27,6 +34,8 @@ export default function Header() {
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   const servicesActive = pathname.startsWith('/services')
+  // dark-transparent header only over the homepage hero, before scrolling
+  const onDark = pathname === '/' && !scrolled && !open
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
@@ -79,14 +88,24 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b bg-[rgba(246,245,240,0.94)] backdrop-blur-sm transition-colors ${
-        scrolled || svcOpen ? 'border-[var(--border)]' : 'border-transparent'
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
+        onDark
+          ? 'border-transparent bg-transparent'
+          : 'border-[var(--border)] bg-[rgba(246,245,240,0.94)] backdrop-blur-sm'
       }`}
     >
       <div className="mx-auto flex h-16 w-full max-w-[1520px] items-center justify-between px-5 md:h-[72px] md:px-10 xl:px-10">
         <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
-          <img src="/logo-blue.png" alt="Priyankar P logo" className="h-8 w-auto md:h-9" />
-          <span className="hidden text-[14px] font-semibold uppercase tracking-[0.14em] text-[var(--ink)] sm:block">
+          <img
+            src={onDark ? '/logo-white.png' : '/logo-blue.png'}
+            alt="Priyankar P logo"
+            className="h-8 w-auto md:h-9"
+          />
+          <span
+            className={`hidden text-[14px] font-semibold uppercase tracking-[0.14em] sm:block ${
+              onDark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'
+            }`}
+          >
             Priyankar P
           </span>
         </Link>
@@ -104,7 +123,7 @@ export default function Header() {
               >
                 <button
                   type="button"
-                  className={`${navCls(servicesActive)} flex h-full items-center gap-1.5`}
+                  className={`${navCls(servicesActive, onDark)} flex h-full items-center gap-1.5`}
                   aria-expanded={svcOpen}
                   aria-controls="services-menu"
                   onClick={() => setSvcOpen(!svcOpen)}
@@ -157,7 +176,7 @@ export default function Header() {
                 </div>
               </div>
             ) : (
-              <NavLink key={l.to} to={l.to} className={navCls(pathname.startsWith(l.to))}>
+              <NavLink key={l.to} to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
                 {l.label}
               </NavLink>
             ),
@@ -167,13 +186,17 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <Link
             to="/contact"
-            className="hidden items-center gap-2 bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
+            className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
             Book a Strategy Call
           </Link>
           <button
             ref={menuBtnRef}
-            className="flex h-11 w-11 items-center justify-center rounded-[var(--r-md)] border border-[var(--border-strong)] text-[var(--ink)] lg:hidden"
+            className={`flex h-11 w-11 items-center justify-center rounded-[var(--r-md)] border lg:hidden ${
+              onDark
+                ? 'border-[var(--on-dark-line)] text-[var(--on-dark)]'
+                : 'border-[var(--border-strong)] text-[var(--ink)]'
+            }`}
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-nav"
