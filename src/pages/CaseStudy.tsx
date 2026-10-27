@@ -5,6 +5,7 @@ import { Reveal } from '@/components/Reveal'
 import { Rollover } from '@/components/Rollover'
 import Motif from '@/components/Motif'
 import MeshBackground from '@/components/MeshBackground'
+import { StoryExtras } from '@/pages/CaseStudyExtras'
 
 /**
  * Case study — an editorial product story, not a UX-process template.
@@ -82,6 +83,9 @@ export default function CaseStudy() {
       <ProcessBlock project={project} />
       <DecisionsBlock project={project} />
       <ProductBlock project={project} />
+      {/* story sections the main blocks don't cover — Key insights,
+          Validation, Reflection (skipped automatically if already rendered) */}
+      <StoryExtras project={project} />
       <EvidenceBlock project={project} />
 
       {/* Next project */}
