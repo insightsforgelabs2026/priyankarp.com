@@ -13,18 +13,20 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-10 py-12 md:grid-cols-12 md:py-14">
-          <div className="md:col-span-5">
+        <div className="grid grid-cols-1 gap-x-10 gap-y-12 py-12 sm:grid-cols-2 md:py-14 lg:grid-cols-4">
+          {/* Brand */}
+          <div>
             <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
               <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
               <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[var(--on-dark-dim)]">
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
               Independent product design studio — SaaS, enterprise and AI products. Principal-led:
               you work directly with the person doing the design.
             </p>
           </div>
-          <nav className="md:col-span-2" aria-labelledby="f-studio">
+          {/* Explore */}
+          <nav aria-labelledby="f-studio">
             <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Explore</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
@@ -41,7 +43,8 @@ export default function Footer() {
               ))}
             </ul>
           </nav>
-          <nav className="md:col-span-3" aria-labelledby="f-quick">
+          {/* Services */}
+          <nav aria-labelledby="f-quick">
             <h4 id="f-quick" className="t-meta text-[var(--on-dark-dim)]">Services</h4>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
@@ -59,14 +62,15 @@ export default function Footer() {
               ))}
             </ul>
           </nav>
-          <div className="md:col-span-2">
+          {/* Contact */}
+          <div>
             <h4 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h4>
             <address className="not-italic">
               <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
               </a>
             </address>
-            <p className="mt-6 text-sm text-[var(--on-dark-dim)]">
+            <p className="mt-6 text-sm leading-relaxed text-[var(--on-dark-dim)]">
               Remote-first, working with product teams worldwide.
             </p>
           </div>
