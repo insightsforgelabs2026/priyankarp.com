@@ -5,17 +5,12 @@ export default function Footer() {
   return (
     <footer className="bg-[var(--bg-dark)] text-[var(--on-dark)]">
       <div className="mx-auto max-w-[1440px] px-5 pt-16 md:px-10 md:pt-20">
-        {/* Colophon — oversized wordmark as the deliberate conclusion */}
+        {/* Colophon — quiet brand statement, not a second CTA */}
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
           <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
-          <Link to="/contact" className="group mt-6 block" aria-label="Book a Strategy Call">
-            <p className="t-page max-w-4xl transition-colors group-hover:text-[var(--brand-on-dark)]">
-              One senior designer. Your product, easier to use.
-            </p>
-            <p className="u-link mt-6 inline-block text-sm font-semibold text-[var(--on-dark)]">
-              Book a Strategy Call →
-            </p>
-          </Link>
+          <p className="t-page mt-6 max-w-4xl">
+            One senior designer. Your product, easier to use.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-10 py-12 md:grid-cols-12 md:py-14">

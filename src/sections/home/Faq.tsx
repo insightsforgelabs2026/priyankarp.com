@@ -3,24 +3,12 @@ import { Reveal } from '@/components/Reveal'
 
 const faqs = [
   {
-    q: 'What types of products does the studio work on?',
-    a: 'SaaS and B2B products, startups building digital products, enterprise teams improving complex software, and AI products that need to be understandable.',
-  },
-  {
-    q: 'What does a UX audit include?',
-    a: 'A fixed-scope review of your key screens and journeys over 2–4 weeks — a written report with annotated screens, severity-ranked findings and a prioritised roadmap of what to fix first.',
-  },
-  {
     q: 'Can you work with our existing product team?',
     a: 'Yes — that’s the usual setup. Work is reviewed with your team weekly, and everything is documented so your designers and developers can carry it forward after the engagement.',
   },
   {
     q: 'Do you offer development as well as design?',
     a: 'Where the scope includes it, yes — final interfaces can be delivered together with a working frontend. Every engagement states clearly in the written scope whether development is included.',
-  },
-  {
-    q: 'What determines project cost and timeline?',
-    a: 'Scope. After a short discovery call you receive a written scope with deliverables, timeline and price — agreed before anything starts, with no open-ended retainers.',
   },
   {
     q: 'What does the 2-Week UX Diagnostic include?',
@@ -33,10 +21,6 @@ const faqs = [
   {
     q: 'How do you handle timelines and feedback?',
     a: 'Timeline is part of the written scope agreed before anything starts. Work is reviewed with you weekly, so direction is corrected early rather than at the end.',
-  },
-  {
-    q: 'How does an engagement begin?',
-    a: 'With a short strategy call about the product, the problem and what success looks like. If it’s a fit, you receive a written scope with deliverables, timeline and price before anything starts.',
   },
   {
     q: 'How does the enquiry process work?',

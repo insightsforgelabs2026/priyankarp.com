@@ -5,9 +5,8 @@ import HeroBackground from '@/components/HeroBackground'
 
 /**
  * 01 — HERO. Dark masthead over the animated background: eyebrow, two-tone
- * headline, lede and enquiry paths on the left; a composed product visual
- * (a real DawnPulse interface on a CSS device plate, with restrained ambient
- * light) on the right. Fact bar along the bottom edge — verifiable facts only.
+ * headline, lede and enquiry paths. One fact bar along the bottom edge —
+ * verifiable facts only.
  */
 export default function Hero() {
   return (
@@ -61,12 +60,6 @@ export default function Hero() {
                 </div>
               ))}
             </dl>
-          </Reveal>
-          <Reveal delay={300}>
-            <p className="t-meta mt-10 flex items-center justify-between text-[var(--on-dark-dim)]">
-              <span>Featured work — DawnPulse / Framework First</span>
-              <span className="hidden md:block">Scroll to explore ↓</span>
-            </p>
           </Reveal>
         </div>
       </div>
