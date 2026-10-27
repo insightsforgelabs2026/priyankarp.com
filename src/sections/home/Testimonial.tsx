@@ -19,17 +19,6 @@ export default function Testimonial() {
         </Reveal>
         <Reveal delay={100}>
           <figure className="relative mt-10 overflow-hidden rounded-[var(--r-section)] bg-[var(--bg-dark)] px-6 py-10 md:mt-12 md:px-14 md:py-16">
-            {/* ambient cobalt light, echoing the hero */}
-            <div
-              aria-hidden
-              className="pointer-events-none absolute -right-32 -top-32 h-[420px] w-[420px] rounded-full"
-              style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.18), transparent)' }}
-            />
-            <div
-              aria-hidden
-              className="pointer-events-none absolute -bottom-40 -left-24 h-[380px] w-[380px] rounded-full"
-              style={{ background: 'radial-gradient(closest-side, rgba(23,23,232,0.10), transparent)' }}
-            />
             {/* oversized quote mark */}
             <span
               aria-hidden
