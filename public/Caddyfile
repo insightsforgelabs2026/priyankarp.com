@@ -31,11 +31,11 @@ redir /faq /about 301
 
 # prerendered routes: /about -> /about/index.html
 rewrite /index /index.html
-handle {
-	try_files {path} {path}/index.html
-	error 404
-}
+try_files {path} {path}/index.html
+file_server
 
+# unknown URLs: file_server emits 404, handled below — the prerendered
+# 404 page is served with a real 404 status (no SPA soft-404 fallback)
 handle_errors {
 	rewrite * /404.html
 	file_server
