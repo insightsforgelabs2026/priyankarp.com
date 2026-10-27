@@ -5,17 +5,14 @@ import HeroBackground from '@/components/HeroBackground'
 
 /**
  * 01 — HERO. One-stop positioning over the quiet animated background:
- * headline, lede and enquiry paths on the left; a composed pair of genuine
- * project interfaces on the right — the Framework First website and the
- * DawnPulse product — captioned as real client work.
+ * eyebrow, headline, lede and enquiry paths. Text-only per owner's direction.
  */
 export default function Hero() {
   return (
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <HeroBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="grid grid-cols-1 items-center gap-14 pb-20 pt-32 md:grid-cols-12 md:gap-10 md:pb-28 md:pt-44">
-          <div className="md:col-span-6">
+        <div className="max-w-3xl pb-16 pt-32 md:pb-24 md:pt-44">
             <Reveal>
               <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio · SaaS · AI</p>
             </Reveal>
@@ -45,39 +42,6 @@ export default function Hero() {
                 </Link>
               </div>
             </Reveal>
-          </div>
-
-          {/* Genuine project work — one composed scene, clearly captioned */}
-          <Reveal delay={180} className="md:col-span-6">
-            <div className="relative mx-auto max-w-[560px]">
-              {/* website — Framework First (real project) */}
-              <div className="frame frame-dark relative ml-auto w-[78%] p-2">
-                <img
-                  src="/work/frameworkfirst-1.webp"
-                  alt="Framework First — website designed and built by the studio"
-                  width={1080}
-                  height={675}
-                  loading="eager"
-                  className="aspect-[8/5] w-full object-cover object-top"
-                />
-              </div>
-              {/* product — DawnPulse (real project), overlapping to show range */}
-              <div className="frame frame-dark relative z-10 -mt-8 w-[72%] p-2 md:-mt-12">
-                <img
-                  src="/work/dawnpulse-1.webp"
-                  alt="DawnPulse — product interface designed and built by the studio"
-                  width={1280}
-                  height={720}
-                  loading="eager"
-                  className="aspect-video w-full object-cover object-top"
-                />
-              </div>
-              <p className="t-meta mt-4 flex justify-between text-[9px] text-[var(--on-dark-dim)]">
-                <span>Product UX — DawnPulse</span>
-                <span>Website — Framework First</span>
-              </p>
-            </div>
-          </Reveal>
         </div>
       </div>
     </section>
