@@ -28,7 +28,7 @@ export default function PageHero({
       <BannerAccent variant={accent} />
       <div className="relative mx-auto max-w-[1440px] pb-16 pt-20 md:pb-24 md:pt-28">
         <Reveal>
-          <p className="t-meta border-b border-[var(--on-dark-line)] pb-5">
+          <p className="t-meta border-[var(--on-dark-line)] pb-5">
             <span className="text-[var(--brand-on-dark)]">{label}</span>
           </p>
         </Reveal>
