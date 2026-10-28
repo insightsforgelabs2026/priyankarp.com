@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import MeshBackground from '@/components/MeshBackground'
+import BannerAccent from '@/components/BannerAccent'
 import { Reveal } from '@/components/Reveal'
 import { projects } from '@/data/projects'
 import { industries } from '@/data/industries'
@@ -17,6 +18,7 @@ export default function AboutPage() {
       {/* 01 — HERO */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
         <MeshBackground />
+        <BannerAccent variant="about" />
         <div className="relative mx-auto max-w-[1440px] pb-16 pt-16 md:pb-24 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">

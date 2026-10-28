@@ -1,5 +1,6 @@
 import Layout from '@/sections/Layout'
 import MeshBackground from '@/components/MeshBackground'
+import BannerAccent from '@/components/BannerAccent'
 import { Reveal } from '@/components/Reveal'
 import WorkflowFrictionCalculator from '@/components/WorkflowFrictionCalculator'
 
@@ -13,6 +14,7 @@ export default function ToolsPage() {
       {/* HERO */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="tools-heading">
         <MeshBackground />
+        <BannerAccent variant="tools" />
         <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">

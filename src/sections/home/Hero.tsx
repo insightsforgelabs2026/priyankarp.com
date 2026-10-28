@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { Rollover } from '@/components/Rollover'
 import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
+import BannerAccent from '@/components/BannerAccent'
 
 /**
  * 01 — HERO. Core positioning over the quiet animated background: eyebrow,
@@ -11,6 +12,7 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <HeroBackground />
+      <BannerAccent variant="home" />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="max-w-3xl pb-16 pt-32 md:pb-24 md:pt-44">
           <Reveal>
