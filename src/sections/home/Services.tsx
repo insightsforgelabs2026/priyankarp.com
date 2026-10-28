@@ -10,9 +10,12 @@ const primary = [
     work: 'UX research, workflow analysis, information architecture, user flows, interface design and the design system behind them — through to developer handoff.',
     to: '/services/product-design',
   },
+]
+
+const specialisations = [
   {
     n: '02',
-    title: 'AI Product Design',
+    title: 'AI Product UX',
     suit: 'Teams shipping AI features users need to understand, trust and control',
     problem: 'The AI works technically, but users can’t tell what it did, why, or how to correct it.',
     work: 'AI interaction design, output presentation, human review and approval, and error, uncertainty and recovery states — control stays with the user.',
@@ -20,16 +23,16 @@ const primary = [
   },
   {
     n: '03',
-    title: 'Websites & Brand Design',
-    suit: 'Companies whose website should be winning work, not just existing',
-    problem: 'The site doesn’t explain the product clearly, doesn’t build trust, and doesn’t turn visitors into enquiries.',
-    work: 'Brand identity, website strategy, UX and UI, responsive design and frontend implementation — designed and built by the same hands.',
-    to: '/services/website-design-development',
+    title: 'UX Audit',
+    suit: 'Product teams who suspect the interface is costing them, but can’t prove where',
+    problem: 'Usability problems are felt in support tickets and churn long before they’re seen in the product.',
+    work: 'A focused review of navigation, workflows and interface usability — findings and practical recommendations you can act on immediately.',
+    to: '/services/ux-design-audit',
   },
 ]
 
 const supporting = [
-  { title: 'UX Audit', to: '/services/ux-design-audit' },
+  { title: 'Websites & Brand Design', to: '/services/website-design-development' },
   { title: '2-Week UX Diagnostic', to: '/services/ux-diagnostic' },
 ]
 
@@ -50,12 +53,48 @@ export default function Services() {
           </Reveal>
           <Reveal delay={120} className="md:col-span-4">
             <p className="max-w-sm text-[15px] text-[var(--on-dark-dim)] md:ml-auto">
-              Three service categories, scoped in writing before anything starts. Everything else supports them.
+              Product design for complex software — with two specialisations.
+              Supporting capabilities around it, scoped in writing before anything starts.
             </p>
           </Reveal>
         </div>
         <ol className="mt-14 border-t border-[var(--on-dark-line)]">
           {primary.map((s, i) => (
+            <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
+              <div className="grid grid-cols-1 gap-6 py-10 md:grid-cols-12 md:gap-8 md:py-14">
+                <div className="md:col-span-5">
+                  <div>
+                    <h3 className="t-sec">{s.title}</h3>
+                    <p className="mt-4 max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+                      {s.suit}
+                    </p>
+                  </div>
+                </div>
+                <div className="md:col-span-3">
+                  <p className="t-meta text-[var(--on-dark-dim)]">The problem</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.problem}</p>
+                </div>
+                <div className="md:col-span-3">
+                  <p className="t-meta text-[var(--on-dark-dim)]">The work</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.work}</p>
+                </div>
+                <div className="flex items-end md:col-span-1 md:justify-end">
+                  <Link
+                    to={s.to}
+                    className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]"
+                  >
+                    More →
+                  </Link>
+                </div>
+              </div>
+            </Reveal>
+          ))}
+        </ol>
+        <Reveal delay={80}>
+          <p className="t-meta mt-12 text-[var(--on-dark-dim)]">Specialisations</p>
+        </Reveal>
+        <ol className="mt-2 border-t border-[var(--on-dark-line)]">
+          {specialisations.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
               <div className="grid grid-cols-1 gap-6 py-10 md:grid-cols-12 md:gap-8 md:py-14">
                 <div className="md:col-span-5">
