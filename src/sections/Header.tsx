@@ -94,7 +94,7 @@ export default function Header() {
           : 'border-[var(--border)] bg-[rgba(246,245,240,0.94)] backdrop-blur-sm'
       }`}
     >
-      <div className="mx-auto grid h-16 w-full max-w-[1440px] grid-cols-[1fr_auto_1fr] items-center px-5 md:h-[72px] md:px-10">
+      <div className="mx-auto grid h-16 w-full max-w-[1440px] grid-cols-[1fr_auto] items-center px-5 md:h-[72px] md:px-10">
         <Link to="/" className="flex items-center gap-3 justify-self-start" aria-label="Priyankar P — home">
           <img
             src={onDark ? '/logo-white.png' : '/logo-blue.png'}
@@ -111,7 +111,9 @@ export default function Header() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-8 justify-self-center lg:flex" aria-label="Primary">
+        {/* Right cluster: nav + CTA aligned to the right */}
+        <div className="flex items-center gap-8 justify-self-end">
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
           {links.map((l) =>
             l.to === '/services' ? (
               <div
@@ -183,7 +185,7 @@ export default function Header() {
           )}
         </nav>
 
-        <div className="flex items-center gap-3 justify-self-end">
+        <div className="flex items-center gap-3">
           <Link
             to="/contact"
             className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
@@ -204,6 +206,7 @@ export default function Header() {
           >
             {open ? '✕' : '☰'}
           </button>
+        </div>
         </div>
       </div>
 
