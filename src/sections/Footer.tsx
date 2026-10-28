@@ -27,7 +27,7 @@ export default function Footer() {
           </div>
           {/* Explore */}
           <nav aria-labelledby="f-studio">
-            <h4 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Explore</h4>
+            <h2 id="f-studio" className="t-meta text-[var(--on-dark-dim)]">Explore</h2>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['About', '/about'],
@@ -45,7 +45,7 @@ export default function Footer() {
           </nav>
           {/* Services */}
           <nav aria-labelledby="f-quick">
-            <h4 id="f-quick" className="t-meta text-[var(--on-dark-dim)]">Services</h4>
+            <h2 id="f-quick" className="t-meta text-[var(--on-dark-dim)]">Services</h2>
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['Product Design', '/services/product-design'],
@@ -64,7 +64,7 @@ export default function Footer() {
           </nav>
           {/* Contact */}
           <div>
-            <h4 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h4>
+            <h2 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h2>
             <address className="not-italic">
               <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
@@ -78,7 +78,7 @@ export default function Footer() {
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] py-6 text-[13px] text-[var(--on-dark-dim)]">
           <p>© {new Date().getFullYear()} Priyankar P. All rights reserved.</p>
           <nav className="flex gap-6" aria-labelledby="f-legal">
-            <h5 id="f-legal" className="sr-only">Legal</h5>
+            <h2 id="f-legal" className="sr-only">Legal</h2>
             <Link to="/privacy" className="u-link">Privacy</Link>
             <Link to="/terms" className="u-link">Terms</Link>
             <Link to="/sitemap" className="u-link">Site map</Link>

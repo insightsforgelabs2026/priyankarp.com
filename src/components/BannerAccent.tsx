@@ -28,6 +28,9 @@ export default function BannerAccent({ variant }: { variant: Variant }) {
           viewBox="0 0 320 400"
           fill="none"
         >
+          {/* Untangling echo — three still-scattered fragments beside the
+              ordered mark, telling "complexity → clarity" on every page. */}
+          <Echo />
           {variant === 'home' && <Home />}
           {variant === 'services' && <Services />}
           {variant === 'product-design' && <ProductDesign />}
@@ -49,6 +52,18 @@ export default function BannerAccent({ variant }: { variant: Variant }) {
 const stroke = 'rgba(139,139,255,0.28)'
 const cobalt = '#1717E8'
 const faint = 'rgba(139,139,255,0.14)'
+
+/* Fragments that never settled — the "before" state of the untangling,
+   kept deliberately faint so the ordered mark stays the subject. */
+function Echo() {
+  return (
+    <g opacity="0.55">
+      <rect x="18" y="52" width="74" height="46" rx="3" stroke={faint} transform="rotate(-11 55 75)" />
+      <line x1="30" y1="330" x2="104" y2="318" stroke={faint} strokeWidth="2" transform="rotate(7 67 324)" />
+      <circle cx="46" cy="212" r="4" fill={cobalt} opacity="0.6" />
+    </g>
+  )
+}
 
 /* Architectural grid lines converging right-to-left to a single point —
    complexity resolved to clarity. */

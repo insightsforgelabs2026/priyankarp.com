@@ -396,3 +396,29 @@
     transform: translateY(-50%);
   }
 }
+
+/* ─── THE UNTANGLING — signature hero interaction ───
+   Fragments interpolate scattered → resolved via --untangle (0→1),
+   driven by scroll progress in Untangling.tsx. Pure CSS calc mixing. */
+.untangle-frag {
+  transform-box: view-box;
+  transform-origin: center;
+  transform:
+    translate(
+      calc(var(--sx) + (var(--gx) - var(--sx)) * var(--untangle, 0)),
+      calc(var(--sy) + (var(--gy) - var(--sy)) * var(--untangle, 0))
+    )
+    rotate(calc(var(--sr) * (1 - var(--untangle, 0))));
+  opacity: calc(0.35 + 0.65 * var(--untangle, 0));
+}
+
+.untangle-frame {
+  opacity: calc(var(--untangle, 0) * var(--untangle, 0));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Meaning survives without motion: render already resolved. */
+  .untangle {
+    --untangle: 1 !important;
+  }
+}
