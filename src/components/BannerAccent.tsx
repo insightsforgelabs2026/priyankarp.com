@@ -161,15 +161,40 @@ function Diagnostic() {
 }
 
 /* Editorial masthead — oversized letterform + column rules (brand + website). */
+/* Websites & Brand Design — a page being built: scattered wireframe parts
+   behind, one resolved browser window in front. */
 function Brand() {
   return (
     <g>
-      <text x="40" y="240" fill={stroke} fontSize="200" fontWeight="800" fontFamily="Manrope, sans-serif">P</text>
-      <line x1="230" y1="120" x2="300" y2="120" stroke={stroke} strokeWidth="3" />
-      <line x1="230" y1="145" x2="290" y2="145" stroke={faint} strokeWidth="2" />
-      <line x1="230" y1="165" x2="295" y2="165" stroke={faint} strokeWidth="2" />
-      <line x1="230" y1="185" x2="280" y2="185" stroke={faint} strokeWidth="2" />
-      <circle cx="230" cy="220" r="4" fill={cobalt} />
+      {/* unresolved wireframe, tilted behind */}
+      <g opacity="0.75" transform="rotate(-8 90 130)">
+        <rect x="26" y="72" width="150" height="104" rx="4" stroke={faint} />
+        <line x1="40" y1="96" x2="110" y2="96" stroke={faint} strokeWidth="3" />
+        <line x1="40" y1="112" x2="140" y2="112" stroke={faint} strokeWidth="2" />
+        <line x1="40" y1="126" x2="128" y2="126" stroke={faint} strokeWidth="2" />
+        <rect x="40" y="142" width="34" height="12" rx="6" stroke={faint} />
+      </g>
+      {/* resolved browser window */}
+      <g>
+        <rect x="92" y="150" width="212" height="176" rx="6" stroke={stroke} fill="rgba(7,7,26,0.55)" />
+        {/* chrome bar */}
+        <line x1="92" y1="176" x2="304" y2="176" stroke={stroke} />
+        <circle cx="108" cy="163" r="3" fill={faint} />
+        <circle cx="120" cy="163" r="3" fill={faint} />
+        <circle cx="132" cy="163" r="3" fill={faint} />
+        <rect x="148" y="158" width="96" height="10" rx="5" stroke={faint} />
+        {/* masthead */}
+        <line x1="112" y1="202" x2="212" y2="202" stroke={stroke} strokeWidth="4" />
+        <line x1="112" y1="216" x2="188" y2="216" stroke={stroke} strokeWidth="4" />
+        <line x1="112" y1="232" x2="240" y2="232" stroke={faint} strokeWidth="2" />
+        <line x1="112" y1="243" x2="226" y2="243" stroke={faint} strokeWidth="2" />
+        {/* CTA button */}
+        <rect x="112" y="260" width="58" height="18" rx="9" fill={cobalt} />
+        {/* content blocks */}
+        <rect x="196" y="258" width="40" height="30" rx="3" stroke={faint} />
+        <rect x="244" y="258" width="40" height="30" rx="3" stroke={faint} />
+        <line x1="112" y1="306" x2="284" y2="306" stroke={faint} strokeWidth="2" strokeDasharray="10 8" />
+      </g>
     </g>
   )
 }
