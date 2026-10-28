@@ -1,8 +1,13 @@
 /**
- * Per-page banner accents — restrained, typographic/structural SVG
- * compositions that reinforce each page's purpose. One cobalt accent,
- * hairline strokes, no glows, no stock graphics, no animation.
+ * Per-page banner accents — restrained, structural SVG compositions that
+ * reinforce each page's purpose. One cobalt accent, hairline strokes,
+ * no glows, no stock graphics, no animation.
  * All aria-hidden and pointer-events-none; purely decorative.
+ *
+ * Shared craft rules (consistency contract):
+ *  - Composition centre ~ (165, 200); elements stay inside x 50–280, y 80–320
+ *  - Strokes use `stroke` / `faint`; cobalt fills only for the single accent
+ *  - No text elements, no dark backing fills (ghost-outline language only)
  */
 
 type Variant =
@@ -24,7 +29,7 @@ export default function BannerAccent({ variant }: { variant: Variant }) {
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
       <div className="relative mx-auto h-full max-w-[1440px]">
         <svg
-          className="absolute right-5 top-1/2 hidden h-[130%] w-auto -translate-y-1/2 opacity-[0.5] md:block lg:right-10"
+          className="absolute right-5 top-1/2 hidden h-[130%] w-auto -translate-y-1/2 opacity-[0.75] md:block lg:right-10"
           viewBox="0 0 320 400"
           fill="none"
         >
@@ -49,18 +54,19 @@ export default function BannerAccent({ variant }: { variant: Variant }) {
   )
 }
 
-const stroke = 'rgba(139,139,255,0.28)'
+const stroke = 'rgba(139,139,255,0.38)'
 const cobalt = '#1717E8'
-const faint = 'rgba(139,139,255,0.14)'
+const faint = 'rgba(139,139,255,0.2)'
 
 /* Fragments that never settled — the "before" state of the untangling,
-   kept deliberately faint so the ordered mark stays the subject. */
+   kept deliberately faint so the ordered mark stays the subject.
+   Placed high and to the left, away from each composition. */
 function Echo() {
   return (
     <g opacity="0.55">
-      <rect x="18" y="52" width="74" height="46" rx="3" stroke={faint} transform="rotate(-11 55 75)" />
-      <line x1="30" y1="330" x2="104" y2="318" stroke={faint} strokeWidth="2" transform="rotate(7 67 324)" />
-      <circle cx="46" cy="212" r="4" fill={cobalt} opacity="0.6" />
+      <rect x="60" y="32" width="62" height="38" rx="3" stroke={faint} transform="rotate(-9 91 51)" />
+      <line x1="66" y1="78" x2="128" y2="70" stroke={faint} strokeWidth="2" transform="rotate(6 97 74)" />
+      <circle cx="146" cy="46" r="4" fill={cobalt} opacity="0.6" />
     </g>
   )
 }
@@ -93,69 +99,77 @@ function Services() {
 
 /* Scattered small blocks flowing into one ordered column —
    complexity organised into a clear experience. */
+/* Scattered small blocks flowing into one ordered column —
+   complexity organised into a clear experience. */
 function ProductDesign() {
   return (
     <g>
-      {[[20, 300], [70, 260], [40, 200], [90, 160], [60, 110]].map(([x, y], i) => (
+      {[[60, 292], [104, 252], [76, 204], [122, 158], [92, 108]].map(([x, y], i) => (
         <rect key={i} x={x} y={y} width="26" height="18" stroke={faint} fill="none" />
       ))}
+      <path d="M108 200 C 150 200, 160 200, 186 200" stroke={faint} fill="none" />
       {[0, 1, 2, 3].map((i) => (
-        <rect key={i} x="220" y={140 + i * 40} width="80" height="26" stroke={stroke} fill="none" />
+        <rect key={i} x="186" y={136 + i * 40} width="80" height="26" stroke={stroke} fill="none" />
       ))}
-      <line x1="120" y1="200" x2="220" y2="200" stroke={cobalt} strokeWidth="1" />
-      <rect x="220" y="140" width="80" height="26" fill="none" stroke={cobalt} strokeWidth="1.5" />
+      <rect x="186" y="136" width="80" height="26" fill="none" stroke={cobalt} strokeWidth="1.5" />
     </g>
   )
 }
 
 /* Generated output → human review (eye) → approved — control stays human. */
+/* Generated output → human review → approved — control stays human. */
 function AI() {
   return (
     <g>
       {[0, 1, 2].map((i) => (
-        <rect key={i} x="30" y={120 + i * 44} width="90" height="28" stroke={faint} fill="none" strokeDasharray={i === 1 ? '3 3' : '0'} />
+        <rect key={i} x="62" y={130 + i * 40} width="84" height="24" stroke={faint} fill="none" strokeDasharray={i === 1 ? '3 3' : '0'} />
       ))}
-      <line x1="120" y1="164" x2="190" y2="164" stroke={stroke} />
-      {/* review: a simple eye / checkpoint */}
-      <circle cx="215" cy="164" r="16" stroke={stroke} fill="none" />
-      <circle cx="215" cy="164" r="5" fill={cobalt} />
-      <line x1="231" y1="164" x2="270" y2="164" stroke={stroke} />
+      <line x1="146" y1="170" x2="196" y2="170" stroke={stroke} />
+      {/* review: checkpoint */}
+      <circle cx="216" cy="170" r="15" stroke={stroke} fill="none" />
+      <circle cx="216" cy="170" r="5" fill={cobalt} />
+      <line x1="231" y1="170" x2="250" y2="170" stroke={stroke} />
       {/* approved */}
-      <rect x="270" y="148" width="40" height="32" stroke={cobalt} strokeWidth="1.5" fill="none" />
-      <path d="M278 164 l7 7 l14 -14" stroke={cobalt} strokeWidth="1.5" fill="none" />
+      <rect x="250" y="156" width="36" height="28" stroke={cobalt} strokeWidth="1.5" fill="none" />
+      <path d="M257 170 l6 6 l12 -12" stroke={cobalt} strokeWidth="1.5" fill="none" />
     </g>
   )
 }
 
 /* A hierarchy under inspection — annotation markers on headline/body lines. */
+/* A hierarchy under inspection — annotation marker on the headline. */
 function Audit() {
   return (
     <g>
       {/* content lines */}
-      <line x1="60" y1="140" x2="240" y2="140" stroke={stroke} strokeWidth="3" />
-      <line x1="60" y1="170" x2="200" y2="170" stroke={faint} strokeWidth="2" />
-      <line x1="60" y1="190" x2="220" y2="190" stroke={faint} strokeWidth="2" />
-      <line x1="60" y1="210" x2="180" y2="210" stroke={faint} strokeWidth="2" />
-      {/* annotation: cobalt flag on the heading + marker */}
-      <circle cx="250" cy="140" r="7" stroke={cobalt} strokeWidth="1.5" fill="none" />
-      <line x1="250" y1="147" x2="250" y2="180" stroke={cobalt} strokeWidth="1" strokeDasharray="2 3" />
-      <text x="240" y="200" fill={cobalt} fontSize="11" fontFamily="monospace">1</text>
+      <line x1="70" y1="150" x2="230" y2="150" stroke={stroke} strokeWidth="3" />
+      <line x1="70" y1="180" x2="200" y2="180" stroke={faint} strokeWidth="2" />
+      <line x1="70" y1="200" x2="220" y2="200" stroke={faint} strokeWidth="2" />
+      <line x1="70" y1="220" x2="180" y2="220" stroke={faint} strokeWidth="2" />
+      <line x1="70" y1="240" x2="206" y2="240" stroke={faint} strokeWidth="2" />
+      {/* annotation: cobalt flag on the heading */}
+      <circle cx="244" cy="150" r="7" stroke={cobalt} strokeWidth="1.5" fill="none" />
+      <circle cx="244" cy="150" r="2" fill={cobalt} />
+      <line x1="244" y1="157" x2="244" y2="188" stroke={cobalt} strokeWidth="1" strokeDasharray="2 3" />
     </g>
   )
 }
 
 /* A prioritised findings roadmap — ordered, ranked steps to a goal. */
+/* A prioritised findings roadmap — rising steps, the goal step in cobalt. */
 function Diagnostic() {
   return (
     <g>
       {[0, 1, 2].map((i) => (
         <g key={i}>
-          <rect x={40 + i * 90} y={240 - i * 60} width="64" height="40" stroke={i === 2 ? cobalt : stroke} strokeWidth={i === 2 ? 1.5 : 1} fill="none" />
-          <text x={40 + i * 90 + 8} y={240 - i * 60 + 16} fill={i === 2 ? cobalt : stroke} fontSize="11" fontFamily="monospace">{`0${i + 1}`}</text>
+          <rect x={70 + i * 70} y={250 - i * 55} width="60" height="36" stroke={i === 2 ? cobalt : stroke} strokeWidth={i === 2 ? 1.5 : 1} fill="none" />
+          {/* rank tick — small bar instead of a digit */}
+          <line x1={70 + i * 70 + 10} y1={250 - i * 55 + 12} x2={70 + i * 70 + 10 + 12 + i * 8} y2={250 - i * 55 + 12} stroke={i === 2 ? cobalt : faint} strokeWidth="2" />
+          <line x1={70 + i * 70 + 10} y1={250 - i * 55 + 20} x2={70 + i * 70 + 10 + 24} y2={250 - i * 55 + 20} stroke={faint} strokeWidth="2" />
         </g>
       ))}
-      <line x1="104" y1="240" x2="130" y2="180" stroke={faint} />
-      <line x1="194" y1="180" x2="220" y2="120" stroke={faint} />
+      <line x1="130" y1="256" x2="140" y2="206" stroke={faint} />
+      <line x1="200" y1="201" x2="210" y2="151" stroke={faint} />
     </g>
   )
 }
@@ -176,49 +190,63 @@ function Brand() {
       </g>
       {/* resolved browser window */}
       <g>
-        <rect x="92" y="150" width="212" height="176" rx="6" stroke={stroke} fill="rgba(7,7,26,0.55)" />
+        <rect x="104" y="130" width="176" height="146" rx="6" stroke={stroke} fill="none" />
         {/* chrome bar */}
-        <line x1="92" y1="176" x2="304" y2="176" stroke={stroke} />
-        <circle cx="108" cy="163" r="3" fill={faint} />
-        <circle cx="120" cy="163" r="3" fill={faint} />
-        <circle cx="132" cy="163" r="3" fill={faint} />
-        <rect x="148" y="158" width="96" height="10" rx="5" stroke={faint} />
+        <line x1="104" y1="152" x2="280" y2="152" stroke={stroke} />
+        <circle cx="118" cy="141" r="2.5" fill={faint} />
+        <circle cx="129" cy="141" r="2.5" fill={faint} />
+        <circle cx="140" cy="141" r="2.5" fill={faint} />
+        <rect x="156" y="136" width="80" height="10" rx="5" stroke={faint} />
         {/* masthead */}
-        <line x1="112" y1="202" x2="212" y2="202" stroke={stroke} strokeWidth="4" />
-        <line x1="112" y1="216" x2="188" y2="216" stroke={stroke} strokeWidth="4" />
-        <line x1="112" y1="232" x2="240" y2="232" stroke={faint} strokeWidth="2" />
-        <line x1="112" y1="243" x2="226" y2="243" stroke={faint} strokeWidth="2" />
+        <line x1="122" y1="176" x2="212" y2="176" stroke={stroke} strokeWidth="4" />
+        <line x1="122" y1="189" x2="192" y2="189" stroke={stroke} strokeWidth="4" />
+        <line x1="122" y1="205" x2="240" y2="205" stroke={faint} strokeWidth="2" />
+        <line x1="122" y1="215" x2="228" y2="215" stroke={faint} strokeWidth="2" />
         {/* CTA button */}
-        <rect x="112" y="260" width="58" height="18" rx="9" fill={cobalt} />
+        <rect x="122" y="231" width="54" height="17" rx="8.5" fill={cobalt} />
         {/* content blocks */}
-        <rect x="196" y="258" width="40" height="30" rx="3" stroke={faint} />
-        <rect x="244" y="258" width="40" height="30" rx="3" stroke={faint} />
-        <line x1="112" y1="306" x2="284" y2="306" stroke={faint} strokeWidth="2" strokeDasharray="10 8" />
+        <rect x="194" y="230" width="32" height="24" rx="3" stroke={faint} />
+        <rect x="234" y="230" width="32" height="24" rx="3" stroke={faint} />
       </g>
     </g>
   )
 }
 
-/* Two framed panels — the two real projects. */
+/* Two framed project panels — the two real projects, linked. */
 function Work() {
   return (
     <g>
-      <rect x="40" y="130" width="110" height="150" stroke={stroke} fill="none" />
-      <rect x="170" y="110" width="110" height="150" stroke={stroke} fill="none" />
-      <line x1="52" y1="150" x2="138" y2="150" stroke={faint} strokeWidth="3" />
-      <line x1="182" y1="130" x2="268" y2="130" stroke={faint} strokeWidth="3" />
-      <line x1="150" y1="205" x2="170" y2="185" stroke={cobalt} strokeWidth="1" />
+      <rect x="56" y="140" width="104" height="140" stroke={stroke} fill="none" />
+      <rect x="176" y="122" width="104" height="140" stroke={stroke} fill="none" />
+      {/* inner content: masthead + lines, same rhythm as the brand window */}
+      <line x1="68" y1="160" x2="134" y2="160" stroke={stroke} strokeWidth="3" />
+      <line x1="68" y1="174" x2="122" y2="174" stroke={faint} strokeWidth="2" />
+      <line x1="68" y1="186" x2="128" y2="186" stroke={faint} strokeWidth="2" />
+      <rect x="68" y="236" width="34" height="12" rx="6" fill={cobalt} />
+      <line x1="188" y1="142" x2="254" y2="142" stroke={stroke} strokeWidth="3" />
+      <line x1="188" y1="156" x2="242" y2="156" stroke={faint} strokeWidth="2" />
+      <line x1="188" y1="168" x2="248" y2="168" stroke={faint} strokeWidth="2" />
+      <rect x="188" y="214" width="34" height="12" rx="6" stroke={faint} fill="none" />
+      {/* link between the two projects */}
+      <line x1="160" y1="210" x2="176" y2="196" stroke={cobalt} strokeWidth="1" />
     </g>
   )
 }
 
-/* Single monogram mark + editorial rule — personal, credible. */
+/* About — one continuous line through three states: a rough loop
+   (the mess), a steady run (the work), resolving to a single point.
+   No monogram; personal and editorial without display type. */
 function About() {
   return (
     <g>
-      <circle cx="160" cy="200" r="70" stroke={stroke} fill="none" />
-      <text x="160" y="228" fill={cobalt} fontSize="64" fontWeight="800" textAnchor="middle" fontFamily="Manrope, sans-serif">P</text>
-      <line x1="60" y1="310" x2="260" y2="310" stroke={stroke} />
+      <path
+        d="M60 210 C 70 160, 110 160, 105 195 C 100 225, 75 225, 85 200 C 95 175, 130 185, 150 200 L 240 200"
+        stroke={stroke}
+        fill="none"
+      />
+      <circle cx="252" cy="200" r="6" stroke={cobalt} strokeWidth="1.5" fill="none" />
+      <circle cx="252" cy="200" r="2" fill={cobalt} />
+      <line x1="110" y1="260" x2="240" y2="260" stroke={faint} />
     </g>
   )
 }
@@ -230,7 +258,6 @@ function Contact() {
       <path d="M40 300 C 120 300, 120 200, 220 200 S 260 160, 280 160" stroke={stroke} fill="none" />
       <circle cx="280" cy="160" r="8" stroke={cobalt} strokeWidth="1.5" fill="none" />
       <circle cx="280" cy="160" r="3" fill={cobalt} />
-      <text x="30" y="320" fill={faint} fontSize="12" fontFamily="monospace">hello@</text>
     </g>
   )
 }
