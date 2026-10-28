@@ -2,11 +2,12 @@ import { Link } from 'react-router'
 import { Rollover } from '@/components/Rollover'
 import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
+import HeroVisual from '@/components/HeroVisual'
 import Untangling from '@/components/Untangling'
 
 /**
  * 01 — HERO. Editorial split: positioning + enquiry paths on the left,
- * a real shipped interface (DawnPulse case study) framed on the right.
+ * an original abstract product-design composition on the right.
  * The Untangling sits behind as the signature backdrop.
  */
 export default function Hero() {
@@ -39,38 +40,16 @@ export default function Hero() {
                   <Rollover text="Discuss a Project" />
                 </Link>
                 <Link
-                  to="/work"
+                  to="/services"
                   className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]"
                 >
-                  Explore Selected Work →
+                  Explore Services →
                 </Link>
               </div>
             </Reveal>
           </div>
           <Reveal delay={260} className="lg:col-span-5">
-            <Link
-              to="/work/dawnpulse"
-              className="group relative block"
-              aria-label="DawnPulse case study — a shipped marketing analytics product"
-            >
-              <div className="overflow-hidden rounded-[var(--r-lg)] border border-[var(--on-dark-line)] shadow-[0_32px_80px_rgba(0,0,0,0.45)]">
-                <img
-                  src="/work/dawnpulse-hero.webp"
-                  alt="DawnPulse — a marketing analytics product designed by the studio, showing a daily briefing interface"
-                  width="1920"
-                  height="1080"
-                  loading="eager"
-                  fetchPriority="high"
-                  className="aspect-video w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
-                />
-              </div>
-              <p className="t-meta mt-4 flex items-center justify-between text-[var(--on-dark-dim)]">
-                <span>
-                  <span className="text-[var(--brand-on-dark)]">Shipped work</span> — DawnPulse, marketing analytics
-                </span>
-                <span className="u-link font-semibold text-[var(--on-dark)]">Case study →</span>
-              </p>
-            </Link>
+            <HeroVisual />
           </Reveal>
         </div>
       </div>

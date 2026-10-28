@@ -30,22 +30,29 @@ const stages = [
     name: 'Design',
     title: 'High-fidelity interfaces your engineers can build from.',
     body: 'Visual design, interaction details and a component system, delivered developer-ready. I stay involved through the build so what ships matches what was designed.',
-    points: ['High-fidelity UI design', 'Design system components', 'Build support to launch'],
+    points: ['High-fidelity UI design', 'Design system components', 'Interaction and state details'],
+  },
+  {
+    n: '05',
+    name: 'Deliver',
+    title: 'Ship it, check it, and leave the team self-sufficient.',
+    body: 'I stay involved through the build so what ships matches what was designed. After launch we review the result against the success criteria agreed in Define — and you keep a documented system your team can extend without me.',
+    points: ['Build support to launch', 'Post-launch review vs. success criteria', 'Handover documentation'],
   },
 ]
 
-/** Process — how an engagement runs, in four stages. Static, legible, no theatre. */
+/** Process — how an engagement runs, in five stages. Static, legible, no theatre. */
 export default function ProcessPage() {
   return (
     <Layout>
       <PageHero
         label="Process"
         title="A clear process is what makes the work predictable."
-        lede="Every engagement runs through the same four stages — so you always know what happens next, what you’ll receive, and when."
+        lede="Every engagement runs through the same five stages — so you always know what happens next, what you’ll receive, and when."
         accent="process"
       />
 
-      <section className="px-5 py-14 md:px-10 md:py-24" aria-label="The four stages">
+      <section className="px-5 py-14 md:px-10 md:py-24" aria-label="The five stages">
         <div className="mx-auto max-w-[1440px]">
           <ol className="space-y-0">
             {stages.map((s, i) => (

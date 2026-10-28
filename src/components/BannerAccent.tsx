@@ -22,7 +22,7 @@ type Variant =
   | 'about'          // single portrait/monogram mark + editorial rule
   | 'contact'        // one purposeful element: an open channel
   | 'tools'          // calibrated gauge / measurement marks
-  | 'process'        // four stages converging into one resolved flow
+  | 'process'        // five stages converging into one resolved flow
   | 'plain'          // quiet grid only (privacy, terms, sitemap, 404)
 
 export default function BannerAccent({ variant }: { variant: Variant }) {
@@ -304,14 +304,15 @@ function Tools() {
 function Process() {
   return (
     <g>
-      <path d="M60 280 C 110 260, 120 230, 140 215 S 180 185, 200 165 S 240 130, 258 118" stroke={stroke} fill="none" />
-      {[0, 1, 2, 3].map((i) => {
-        const pts = [[60, 280], [140, 215], [200, 165], [258, 118]][i]
+      <path d="M56 290 C 96 268, 108 244, 128 228 S 168 196, 188 178 S 228 146, 246 132 S 266 114, 276 106" stroke={stroke} fill="none" />
+      {[0, 1, 2, 3, 4].map((i) => {
+        const pts = [[56, 290], [128, 228], [188, 178], [246, 132], [276, 106]][i]
+        const last = i === 4
         return (
           <g key={i}>
-            <circle cx={pts[0]} cy={pts[1]} r={i === 3 ? 7 : 5} stroke={i === 3 ? cobalt : stroke} strokeWidth="1.5" fill="none" />
-            {i === 3 && <circle cx={pts[0]} cy={pts[1]} r="2.5" fill={cobalt} />}
-            <line x1={pts[0] - 10} y1={pts[1] + 22} x2={pts[0] + 10 + i * 6} y2={pts[1] + 22} stroke={i === 3 ? cobalt : faint} strokeWidth="2" />
+            <circle cx={pts[0]} cy={pts[1]} r={last ? 7 : 5} stroke={last ? cobalt : stroke} strokeWidth="1.5" fill="none" />
+            {last && <circle cx={pts[0]} cy={pts[1]} r="2.5" fill={cobalt} />}
+            <line x1={pts[0] - 10} y1={pts[1] + 22} x2={pts[0] + 10 + i * 5} y2={pts[1] + 22} stroke={last ? cobalt : faint} strokeWidth="2" />
           </g>
         )
       })}
