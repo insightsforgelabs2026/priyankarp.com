@@ -58,10 +58,15 @@ export default function WorkPage() {
                       </div>
                     </dl>
                   </div>
-                  <div className="flex items-end md:col-span-2 md:justify-end">
+                  <div className="flex items-end gap-5 md:col-span-2 md:justify-end">
                     <Link to={`/work/${p.slug}`} className="u-link inline-block text-sm font-semibold text-[var(--brand)]">
                       Read the case study →
                     </Link>
+                    {p.liveUrl && (
+                      <a href={p.liveUrl} target="_blank" rel="noreferrer" className="u-link inline-block text-sm font-semibold text-[var(--ink)]">
+                        View it live ↗
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>

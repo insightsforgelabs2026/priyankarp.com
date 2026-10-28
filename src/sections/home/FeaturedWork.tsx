@@ -38,10 +38,21 @@ export default function FeaturedWork() {
                   <p className="t-meta mt-5 text-[var(--text-muted)]">
                     {p.scope.join(' · ')}
                   </p>
-                  <p className="mt-6 border-t border-[var(--border)] pt-5">
+                  <p className="mt-6 flex items-center gap-5 border-t border-[var(--border)] pt-5">
                     <span className="u-link text-[14px] font-semibold text-[var(--brand)]">
                       Read the case study →
                     </span>
+                    {p.liveUrl && (
+                      <span
+                        role="link"
+                        tabIndex={0}
+                        onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open(p.liveUrl, '_blank', 'noreferrer') }}
+                        onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.open(p.liveUrl, '_blank', 'noreferrer') } }}
+                        className="u-link cursor-pointer text-[14px] font-semibold text-[var(--ink)]"
+                      >
+                        View it live ↗
+                      </span>
+                    )}
                   </p>
                 </div>
               </Link>

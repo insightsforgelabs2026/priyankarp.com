@@ -25,6 +25,8 @@ export interface Project {
   name: string
   url: string
   category: string
+  /** live product URL shown on listing cards — only when publicly accessible */
+  liveUrl?: string
   tagline: string
   /** Homepage card description — approved studio copy */
   homeDesc: string
@@ -57,6 +59,7 @@ export const projects: Project[] = [
     name: 'DawnPulse',
     url: 'https://www.dawnpulse.org/',
     category: 'Client product · SaaS · Marketing Analytics',
+    liveUrl: 'https://www.dawnpulse.org/',
     tagline: 'The independent audit layer for marketing data',
     homeDesc: 'Marketing analytics translated into clear, readable daily briefings — cross-checked nightly, graded with a Data Health Score, delivered in plain English every morning.',
     result: 'From dashboards that grade their own homework to an independent audit with a morning briefing read in sixty seconds',
@@ -198,7 +201,8 @@ export const projects: Project[] = [
     slug: 'framework-first',
     name: 'Framework First',
     url: 'https://www.frameworkfirst.site/',
-    category: 'Client product · EdTech · Learning Platform',
+    category: 'Own venture · EdTech · Learning Platform',
+    liveUrl: 'https://www.frameworkfirst.site/',
     tagline: 'Learn when to use each framework, not just how',
     homeDesc: 'A structured learning platform organised around 30 courses and four stages.',
     result: '30 courses structured into a four-stage learning system',

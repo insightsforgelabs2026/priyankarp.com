@@ -249,20 +249,24 @@ function Work() {
   )
 }
 
-/* About — one continuous line through three states: a rough loop
-   (the mess), a steady run (the work), resolving to a single point.
-   No monogram; personal and editorial without display type. */
+/* About — an editorial masthead: headline bars, a cobalt drop rule,
+   and column guides. Restraint as a statement. */
 function About() {
   return (
     <g>
-      <path
-        d="M60 210 C 70 160, 110 160, 105 195 C 100 225, 75 225, 85 200 C 95 175, 130 185, 150 200 L 240 200"
-        stroke={stroke}
-        fill="none"
-      />
-      <circle cx="252" cy="200" r="6" stroke={cobalt} strokeWidth="1.5" fill="none" />
-      <circle cx="252" cy="200" r="2" fill={cobalt} />
-      <line x1="110" y1="260" x2="240" y2="260" stroke={faint} />
+      {/* masthead block */}
+      <line x1="70" y1="120" x2="250" y2="120" stroke={stroke} strokeWidth="5" />
+      <line x1="70" y1="140" x2="210" y2="140" stroke={stroke} strokeWidth="5" />
+      <line x1="70" y1="170" x2="260" y2="170" stroke={faint} strokeWidth="2" />
+      <line x1="70" y1="182" x2="238" y2="182" stroke={faint} strokeWidth="2" />
+      <line x1="70" y1="194" x2="250" y2="194" stroke={faint} strokeWidth="2" />
+      {/* cobalt drop rule */}
+      <line x1="70" y1="120" x2="70" y2="240" stroke={cobalt} strokeWidth="3" />
+      {/* column guides */}
+      <line x1="110" y1="230" x2="110" y2="300" stroke={faint} />
+      <line x1="180" y1="230" x2="180" y2="300" stroke={faint} />
+      <line x1="250" y1="230" x2="250" y2="300" stroke={faint} />
+      <line x1="70" y1="230" x2="290" y2="230" stroke={stroke} />
     </g>
   )
 }
