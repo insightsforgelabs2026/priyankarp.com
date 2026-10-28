@@ -35,6 +35,7 @@ const groups: { name: string; links: [string, string][] }[] = [
     name: 'Tools',
     links: [
       ['Workflow Friction Calculator', '/tools'],
+      ['Process', '/process'],
     ],
   },
   {

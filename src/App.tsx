@@ -12,6 +12,7 @@ import TermsPage from '@/pages/TermsPage'
 import SitemapPage from '@/pages/SitemapPage'
 import NotFoundPage from '@/pages/NotFoundPage'
 import ToolsPage from '@/pages/ToolsPage'
+import ProcessPage from '@/pages/ProcessPage'
 import { SITE, routeMeta } from '@/lib/meta'
 
 function setMeta(name: string, content: string, attr: 'name' | 'property' = 'name') {
@@ -72,8 +73,7 @@ export default function App() {
         {/* specialized services — registered before the generic :slug route */}
         <Route path="/tools" element={<ToolsPage />} />
         <Route path="/services/:slug" element={<ServicePage />} />
-        {/* legacy URLs — preserved as permanent redirects */}
-        <Route path="/process" element={<Navigate to="/about" replace />} />
+        <Route path="/process" element={<ProcessPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/contact" element={<ContactPage />} />

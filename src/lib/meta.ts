@@ -47,6 +47,11 @@ export const meta: Record<string, RouteMeta> = {
     description:
       'Put a number on the problem: estimate what abandoned workflows and UX friction cost your product each month.',
   },
+  '/process': {
+    title: 'Process — Discover, Define, Structure, Design — Priyankar P',
+    description:
+      'How an engagement runs: four clear stages from problem definition to developer-ready design, with written scope and sign-off at each step.',
+  },
   '/sitemap': {
     title: 'Site Map — Priyankar P',
     description: 'Every page on priyankarp.com, in one place.',
@@ -89,6 +94,7 @@ export const allRoutes: string[] = [
   '/services',
   ...services.map((s) => `/services/${s.slug}`),
   '/about',
+  '/process',
   '/contact',
   '/privacy',
   '/terms',

@@ -22,6 +22,7 @@ type Variant =
   | 'about'          // single portrait/monogram mark + editorial rule
   | 'contact'        // one purposeful element: an open channel
   | 'tools'          // calibrated gauge / measurement marks
+  | 'process'        // four stages converging into one resolved flow
   | 'plain'          // quiet grid only (privacy, terms, sitemap, 404)
 
 export default function BannerAccent({ variant }: { variant: Variant }) {
@@ -47,6 +48,7 @@ export default function BannerAccent({ variant }: { variant: Variant }) {
           {variant === 'about' && <About />}
           {variant === 'contact' && <Contact />}
           {variant === 'tools' && <Tools />}
+          {variant === 'process' && <Process />}
           {variant === 'plain' && <Plain />}
         </svg>
       </div>
@@ -212,23 +214,37 @@ function Brand() {
   )
 }
 
-/* Two framed project panels — the two real projects, linked. */
+/* Two browser windows — the real shipped work, not abstract frames.
+   Same chrome/masthead language as the website-design window. */
 function Work() {
   return (
     <g>
-      <rect x="56" y="140" width="104" height="140" stroke={stroke} fill="none" />
-      <rect x="176" y="122" width="104" height="140" stroke={stroke} fill="none" />
-      {/* inner content: masthead + lines, same rhythm as the brand window */}
-      <line x1="68" y1="160" x2="134" y2="160" stroke={stroke} strokeWidth="3" />
-      <line x1="68" y1="174" x2="122" y2="174" stroke={faint} strokeWidth="2" />
-      <line x1="68" y1="186" x2="128" y2="186" stroke={faint} strokeWidth="2" />
-      <rect x="68" y="236" width="34" height="12" rx="6" fill={cobalt} />
-      <line x1="188" y1="142" x2="254" y2="142" stroke={stroke} strokeWidth="3" />
-      <line x1="188" y1="156" x2="242" y2="156" stroke={faint} strokeWidth="2" />
-      <line x1="188" y1="168" x2="248" y2="168" stroke={faint} strokeWidth="2" />
-      <rect x="188" y="214" width="34" height="12" rx="6" stroke={faint} fill="none" />
-      {/* link between the two projects */}
-      <line x1="160" y1="210" x2="176" y2="196" stroke={cobalt} strokeWidth="1" />
+      {/* window one */}
+      <g>
+        <rect x="56" y="128" width="112" height="92" rx="4" stroke={stroke} fill="none" />
+        <line x1="56" y1="143" x2="168" y2="143" stroke={faint} />
+        <circle cx="64" cy="135.5" r="1.8" fill={faint} />
+        <circle cx="72" cy="135.5" r="1.8" fill={faint} />
+        <line x1="66" y1="157" x2="140" y2="157" stroke={stroke} strokeWidth="2.5" />
+        <line x1="66" y1="167" x2="126" y2="167" stroke={faint} strokeWidth="1.5" />
+        <rect x="66" y="178" width="44" height="30" rx="2" stroke={faint} />
+        <rect x="116" y="178" width="44" height="30" rx="2" stroke={faint} />
+        <rect x="66" y="200" width="26" height="9" rx="4.5" fill={cobalt} />
+      </g>
+      {/* window two, offset */}
+      <g>
+        <rect x="176" y="150" width="112" height="92" rx="4" stroke={stroke} fill="none" />
+        <line x1="176" y1="165" x2="288" y2="165" stroke={faint} />
+        <circle cx="184" cy="157.5" r="1.8" fill={faint} />
+        <circle cx="192" cy="157.5" r="1.8" fill={faint} />
+        <line x1="186" y1="179" x2="260" y2="179" stroke={stroke} strokeWidth="2.5" />
+        <line x1="186" y1="189" x2="246" y2="189" stroke={faint} strokeWidth="1.5" />
+        <rect x="186" y="200" width="44" height="30" rx="2" stroke={faint} />
+        <rect x="236" y="200" width="44" height="30" rx="2" stroke={faint} />
+        <rect x="186" y="222" width="26" height="9" rx="4.5" stroke={faint} fill="none" />
+      </g>
+      {/* shared craft link */}
+      <line x1="168" y1="196" x2="176" y2="188" stroke={cobalt} strokeWidth="1" />
     </g>
   )
 }
@@ -275,6 +291,26 @@ function Tools() {
       })}
       <line x1="170" y1="260" x2="236" y2="196" stroke={cobalt} strokeWidth="1.5" />
       <circle cx="170" cy="260" r="5" fill={cobalt} />
+    </g>
+  )
+}
+
+/* Four stage marks joined by one rising line — Discover → Define →
+   Structure → Design, resolving at the final cobalt point. */
+function Process() {
+  return (
+    <g>
+      <path d="M60 280 C 110 260, 120 230, 140 215 S 180 185, 200 165 S 240 130, 258 118" stroke={stroke} fill="none" />
+      {[0, 1, 2, 3].map((i) => {
+        const pts = [[60, 280], [140, 215], [200, 165], [258, 118]][i]
+        return (
+          <g key={i}>
+            <circle cx={pts[0]} cy={pts[1]} r={i === 3 ? 7 : 5} stroke={i === 3 ? cobalt : stroke} strokeWidth="1.5" fill="none" />
+            {i === 3 && <circle cx={pts[0]} cy={pts[1]} r="2.5" fill={cobalt} />}
+            <line x1={pts[0] - 10} y1={pts[1] + 22} x2={pts[0] + 10 + i * 6} y2={pts[1] + 22} stroke={i === 3 ? cobalt : faint} strokeWidth="2" />
+          </g>
+        )
+      })}
     </g>
   )
 }
