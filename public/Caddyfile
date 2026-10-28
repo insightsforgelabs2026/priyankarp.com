@@ -24,7 +24,6 @@ redir /services/websites-and-brand-design /services/website-design-development 3
 
 # legacy/alias page URLs -> canonical pages (server-side, avoids SPA duplicate render)
 redir /work/frameworkfirst /work/framework-first 301
-redir /process /about 301
 redir /studio /about 301
 redir /insights /work 301
 redir /faq /about 301
