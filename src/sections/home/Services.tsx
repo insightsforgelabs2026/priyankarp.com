@@ -33,8 +33,7 @@ const specialisations = [
 
 const supporting = [
   { title: 'Websites & Brand Design', to: '/services/website-design-development' },
-  { title: '2-Week UX Diagnostic', to: '/services/ux-diagnostic' },
-]
+  ]
 
 /**
  * WHAT I DO. Editorial index on navy — oversized outlined numerals, service
@@ -48,13 +47,14 @@ export default function Services() {
           <Reveal className="md:col-span-8">
             <p className="s-label s-label-on-dark">What I do</p>
             <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
-              Product design, from the problem to the working interface.
+              Solving complex product problems — first and foremost.
             </h2>
           </Reveal>
           <Reveal delay={120} className="md:col-span-4">
             <p className="max-w-sm text-[15px] text-[var(--on-dark-dim)] md:ml-auto">
-              Product design for complex software — with two specialisations.
-              Supporting capabilities around it, scoped in writing before anything starts.
+              Complex product and UX problems are the core of the work. Websites and
+              brand design are complementary — there when your product’s story
+              needs them, scoped in writing before anything starts.
             </p>
           </Reveal>
         </div>
@@ -127,7 +127,7 @@ export default function Services() {
         </ol>
         <Reveal delay={180}>
           <p className="mt-10 text-[15px] text-[var(--on-dark-dim)]">
-            <span className="t-meta mr-4 text-[var(--on-dark-dim)]">Supporting capabilities</span>
+            <span className="t-meta mr-4 text-[var(--on-dark-dim)]">Complementary services</span>
             {supporting.map((s, i) => (
               <span key={s.title}>
                 {i > 0 && <span className="mx-2 text-[var(--on-dark-dim)]">·</span>}

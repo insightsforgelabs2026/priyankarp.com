@@ -191,7 +191,7 @@ export default function Header() {
             to="/contact"
             className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold tracking-[0.02em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
-            Book a Strategy Call
+            Discuss your project
           </Link>
           <button
             ref={menuBtnRef}
@@ -294,7 +294,7 @@ export default function Header() {
                 onClick={() => setOpen(false)}
                 className="btn w-full justify-center"
               >
-                Book a Strategy Call →
+                Discuss your project →
               </Link>
             </li>
           </ul>

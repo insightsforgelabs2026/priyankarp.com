@@ -12,17 +12,17 @@ import FinalCta from '@/sections/home/FinalCta'
 
 /**
  * Homepage — conversion sequence:
- * 1. Hero (pain-led proposition) → 2. Buyer pains → 3. The offer (2-Week UX
- * Diagnostic) → 4. Real work → 5. Services → 6. Why solo → 7. Process →
- * 8. Testimonial → 9. FAQ → 10. Final CTA.
+ * 1. Hero (pain-led proposition) → 2. Buyer pains → 3. Real work (proof) →
+ * 4. The offer (2-Week UX Diagnostic) → 5. Services → 6. Why solo →
+ * 7. Process → 8. Testimonial → 9. FAQ → 10. Final CTA.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
       <Problems />
-      <Offer />
       <FeaturedWork />
+      <Offer />
       <Services />
       <About />
       <HowIWork />

@@ -20,9 +20,9 @@ export const meta: Record<string, RouteMeta> = {
       'Product and digital design case studies, documented from the original problem to the shipped result.',
   },
   '/services': {
-    title: 'Services — Product Design, AI, UX Audit, Partnership — Priyankar P',
+    title: 'Services — Product Design, AI UX, UX Audit, Websites — Priyankar P',
     description:
-      'Product design, AI product design, UX audits and design partnerships for complex digital products.',
+      'Solving complex product and UX problems: product design, AI product UX, UX audits and a fixed 2-week diagnostic — with website and brand design as complementary services.',
   },
   '/about': {
     title: 'About — Priyankar P',

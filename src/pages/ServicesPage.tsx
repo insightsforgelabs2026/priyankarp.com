@@ -50,8 +50,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              From improving existing products to building new digital experiences, I help teams make complex ideas easier to
-              understand, use and deliver.
+I solve complex product and UX problems — confusing workflows, unclear interfaces, features users never reach. Websites and brand design are complementary services for when your product’s story needs them.
             </p>
           </Reveal>
         </div>
@@ -71,7 +70,7 @@ export default function ServicesPage() {
               .map((s, i) => (
               <Reveal as="li" key={s.slug} delay={i * 40} className="border-b border-[var(--border)]">
                 <article className="grid grid-cols-1 gap-4 py-10 md:grid-cols-12 md:items-start md:gap-8">
-                  <h3 className="text-lg font-semibold uppercase tracking-[0.04em] text-[var(--ink)] md:col-span-3">
+                  <h3 className="text-lg font-semibold text-[var(--ink)] md:col-span-3">
                     {s.title}
                   </h3>
                   <p className="t-sub text-[var(--ink)] md:col-span-5">{s.tagline}</p>
@@ -90,8 +89,7 @@ export default function ServicesPage() {
           </ol>
           <Reveal delay={120}>
             <p className="t-meta mt-8 text-[var(--text-muted)]">
-              Core offers: Product Design · AI Product Design · Websites & Brand Design · UX Design & Audit —
-              branding and design systems support them as part of an engagement.
+Core practice: Product Design · AI Product Design · UX Design & Audit · 2-Week UX Diagnostic. Websites and brand design complement them when the engagement calls for it.
             </p>
           </Reveal>
         </div>
