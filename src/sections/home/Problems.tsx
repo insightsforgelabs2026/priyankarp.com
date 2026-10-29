@@ -1,59 +1,50 @@
-import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
-const problems = [
-  'Complex workflows that are difficult for users to understand',
-  'Users struggling to complete important tasks in your product',
-  'SaaS interfaces that have grown inconsistent over time',
-  'AI features that are difficult to trust or control',
-  'Websites that do not explain the offer clearly',
-  'Product teams that need experienced design support, not another hire to manage',
+const pains = [
+  {
+    t: 'Your trial users complete signup, look at the dashboard once, and never come back.',
+    d: 'You’re paying for acquisition and refunding it in churn.',
+  },
+  {
+    t: 'Your support inbox answers the same five “how do I…” questions every week.',
+    d: 'Each one is a design decision that failed.',
+  },
+  {
+    t: 'Your team shipped a powerful feature months ago and almost nobody uses it.',
+    d: 'The feature works. Finding it and operating it is what’s broken.',
+  },
 ]
 
 /**
- * PROBLEMS I HELP SOLVE. Practical situations that lead a client to look for
- * design help — each one maps to a service the studio genuinely offers.
+ * PAIN — three scenarios a founder can check against their own analytics
+ * or support inbox in thirty seconds. No generic problem lists.
  */
 export default function Problems() {
   return (
     <section className="bg-[var(--surface-soft)] px-5 py-20 md:px-10 md:py-28" aria-labelledby="problems-heading">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
-        <div className="md:col-span-4">
-          <Reveal>
-            <p className="t-meta text-[var(--brand)]">Problems I help solve</p>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 id="problems-heading" className="t-sec mt-6 text-[var(--ink)]">
-              When teams usually get in touch.
-            </h2>
-          </Reveal>
-          <Reveal delay={120}>
-            <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-[var(--text-secondary)]">
-              If one of these sounds familiar, the next step is a short conversation — not a proposal
-              you have to decode.
-            </p>
-          </Reveal>
-        </div>
-        <div className="md:col-span-8">
-          <ol className="border-t border-[var(--border-strong)]">
-            {problems.map((p) => (
-              <Reveal
-                as="li"
-                key={p}
-                className="border-b border-[var(--border)] py-5"
-              >
-                <span className="t-sub max-w-xl text-[var(--ink)]">{p}</span>
-              </Reveal>
-            ))}
-          </ol>
-          <Reveal delay={200}>
-            <p className="mt-10 text-[15px] text-[var(--text-secondary)]">
-              <Link to="/contact" className="u-link font-semibold text-[var(--brand)]">
-                Book a Strategy Call →
-              </Link>
-            </p>
-          </Reveal>
-        </div>
+      <div className="mx-auto max-w-[1440px]">
+        <Reveal>
+          <p className="t-meta text-[var(--brand)]">Sound familiar?</p>
+        </Reveal>
+        <Reveal delay={60}>
+          <h2 id="problems-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
+            The problems that bring teams here.
+          </h2>
+        </Reveal>
+        <ol className="mt-12 border-t border-[var(--border-strong)]">
+          {pains.map((p) => (
+            <Reveal as="li" key={p.t} className="border-b border-[var(--border)] py-7">
+              <h3 className="t-sub max-w-3xl text-[var(--ink)]">{p.t}</h3>
+              <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{p.d}</p>
+            </Reveal>
+          ))}
+        </ol>
+        <Reveal delay={200}>
+          <p className="mt-10 max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            If one of these is true, you don’t need a redesign yet. You need to know exactly where
+            users are blocked — that’s what the diagnostic is for.
+          </p>
+        </Reveal>
       </div>
     </section>
   )

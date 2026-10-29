@@ -4,37 +4,37 @@ import { Link } from 'react-router'
 const steps = [
   {
     n: '01',
-    t: 'Discover',
-    d: 'A short call about the product, the problem and what success looks like. If it’s not a fit, I say so.',
+    t: 'Kickoff',
+    d: 'You give me product access, analytics, and your support log.',
   },
   {
     n: '02',
-    t: 'Define',
-    d: 'A written scope with deliverables, timeline and price — agreed before anything starts, no open-ended retainers.',
+    t: 'Diagnosis',
+    d: 'I map the workflows and document every failure point.',
   },
   {
     n: '03',
-    t: 'Design',
-    d: 'Information architecture, user flows and refined interfaces — reviewed with you weekly as they take shape.',
+    t: 'Walkthrough',
+    d: 'We review the findings together; you challenge anything.',
   },
   {
     n: '04',
-    t: 'Deliver',
-    d: 'A documented design system and developer-ready handoff, so your team can build and carry it forward.',
+    t: 'Handover',
+    d: 'A ranked fix list with effort estimates — yours to keep.',
   },
 ]
 
-/** HOW I WORK. Editorial steps — display numerals over hairline rules. */
+/** HOW THE DIAGNOSTIC RUNS — four steps, no theatre. */
 export default function HowIWork() {
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="how-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
-          <p className="t-meta text-[var(--brand)]">How I work</p>
+          <p className="t-meta text-[var(--brand)]">How it works</p>
         </Reveal>
         <Reveal delay={60}>
           <h2 id="how-heading" className="t-sec mt-6 max-w-xl text-[var(--ink)]">
-            A clear engagement, from first call to handoff.
+            Four steps, two weeks, no surprises.
           </h2>
         </Reveal>
         <ol className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
@@ -47,8 +47,8 @@ export default function HowIWork() {
         </ol>
         <Reveal delay={200}>
           <p className="mt-10 text-[15px] text-[var(--text-secondary)]">
-            <Link to="/about" className="u-link font-semibold text-[var(--brand)]">
-              More about the process →
+            <Link to="/process" className="u-link font-semibold text-[var(--brand)]">
+              The full engagement process →
             </Link>
           </p>
         </Reveal>

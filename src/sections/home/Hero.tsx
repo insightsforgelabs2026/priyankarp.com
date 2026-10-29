@@ -4,8 +4,8 @@ import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
 
 /**
- * 01 — HERO. Text-led editorial banner: positioning + enquiry paths,
- * no banner imagery — the typography carries the page.
+ * 01 — HERO. Text-led editorial banner: pain-led headline, solo positioning,
+ * the 2-Week UX Diagnostic as the hero offer. No banner imagery.
  */
 export default function Hero() {
   return (
@@ -14,32 +14,33 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-16 pt-32 md:pb-24 md:pt-44">
           <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio · SaaS · AI</p>
+            <p className="t-meta text-[var(--brand-on-dark)]">Solo Product Designer · B2B SaaS · Complex Workflows</p>
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
-              Complex products.
+              Your users aren’t confused by your product.
               <br />
-              <span className="text-[#c3c7d9]">Clearer experiences.</span>
+              <span className="text-[#c3c7d9]">They’re blocked by it.</span>
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              I help SaaS companies, enterprise teams, and AI startups turn complex workflows
-              into clear, usable digital products.
+              I’m Priyankar — a senior product designer. I find the exact screens and steps where
+              SaaS users give up, and I redesign them so they don’t. One person, start to finish.
+              No account managers, no handoffs.
             </p>
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="btn">
-                <Rollover text="Discuss a Project" />
+              <Link to="/services/ux-diagnostic" className="btn">
+                <Rollover text="Get a 2-Week UX Diagnostic" />
               </Link>
-              <Link
-                to="/services"
+              <a
+                href="#diagnostic"
                 className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]"
               >
-                Explore Services →
-              </Link>
+                See how it works ↓
+              </a>
             </div>
           </Reveal>
         </div>

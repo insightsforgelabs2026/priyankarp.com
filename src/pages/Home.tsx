@@ -2,6 +2,7 @@ import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
 import FeaturedWork from '@/sections/home/FeaturedWork'
 import Problems from '@/sections/home/Problems'
+import Offer from '@/sections/home/Offer'
 import Services from '@/sections/home/Services'
 import About from '@/sections/home/About'
 import HowIWork from '@/sections/home/HowIWork'
@@ -10,17 +11,18 @@ import Faq from '@/sections/home/Faq'
 import FinalCta from '@/sections/home/FinalCta'
 
 /**
- * Homepage — conversion sequence per B2B strategy brief:
- * 1. Hero (value proposition) → 2. Selected projects → 3. Problems solved →
- * 4. Service categories → 5. Why work directly with the studio →
- * 6. Engagement process → 7. Client testimonial → 8. FAQ → 9. Enquiry CTA.
+ * Homepage — conversion sequence:
+ * 1. Hero (pain-led proposition) → 2. Buyer pains → 3. The offer (2-Week UX
+ * Diagnostic) → 4. Real work → 5. Services → 6. Why solo → 7. Process →
+ * 8. Testimonial → 9. FAQ → 10. Final CTA.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
-      <FeaturedWork />
       <Problems />
+      <Offer />
+      <FeaturedWork />
       <Services />
       <About />
       <HowIWork />

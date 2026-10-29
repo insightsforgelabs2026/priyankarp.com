@@ -3,28 +3,24 @@ import { Reveal } from '@/components/Reveal'
 
 const faqs = [
   {
-    q: 'Can you work with our existing product team?',
-    a: 'Yes — that’s the usual setup. Work is reviewed with your team weekly, and everything is documented so your designers and developers can carry it forward after the engagement.',
+    q: 'Is this an audit full of generic best practices?',
+    a: 'No. Every finding is tied to a screen in your product and, where you have data, to your own numbers — funnel drop-offs, support tickets, session recordings. Where no data exists, the finding says so and tells you what to instrument.',
   },
   {
-    q: 'Do you offer development as well as design?',
-    a: 'Where the scope includes it, yes — final interfaces can be delivered together with a working frontend. Every engagement states clearly in the written scope whether development is included.',
+    q: 'What if the findings say our product is fine?',
+    a: 'Then that’s the finding, and you’ll have saved a redesign budget. The diagnostic reports what’s there — it isn’t a sales funnel for a bigger engagement.',
   },
   {
-    q: 'What does the 2-Week UX Diagnostic include?',
-    a: 'A fixed two-week review of your core workflows: a written report with annotated screens, severity-ranked findings, prioritized recommendations, a phased improvement roadmap and a walkthrough call. The scope is fixed; the proposal is tailored to your product.',
+    q: 'Do you implement the fixes?',
+    a: 'Yes, separately scoped. The diagnostic stands on its own; there’s no obligation to continue.',
   },
   {
-    q: 'Do you work with international clients?',
-    a: 'Yes — the studio is remote-first and works with product teams in India and internationally. Reviews and walkthroughs run over calls; everything else is documented in writing.',
+    q: 'Who actually does the work?',
+    a: 'Me. That’s the whole point — the person you talk to is the person who reviews your product and writes the report.',
   },
   {
-    q: 'How do you handle timelines and feedback?',
-    a: 'Timeline is part of the written scope agreed before anything starts. Work is reviewed with you weekly, so direction is corrected early rather than at the end.',
-  },
-  {
-    q: 'How does the enquiry process work?',
-    a: 'You describe the problem through the contact form. You get an honest read on fit, usually within one working day. If it fits, a written scope follows before any commitment.',
+    q: 'What do you need from us?',
+    a: 'Product access, one stakeholder for the kickoff and walkthrough calls, and whatever analytics or support data you already have.',
   },
 ]
 

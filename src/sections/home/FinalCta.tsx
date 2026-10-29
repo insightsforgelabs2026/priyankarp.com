@@ -12,20 +12,26 @@ export default function FinalCta() {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-page mt-8 max-w-4xl">
-            Have a complex product problem to solve?
+            Two weeks. A fixed price. A ranked list of what’s blocking your users — in writing.
           </h2>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-8 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12 md:items-end">
           <Reveal delay={120} className="md:col-span-7">
             <p className="max-w-lg text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-              Tell me what you’re building, where users are struggling, and what you want to
-              improve — you’ll get an honest read on fit and a scoped proposal, not a sales deck.
+              Not ready for a diagnostic? Estimate what the friction is costing you first with the
+              Workflow Friction Calculator.
             </p>
+            <Link
+              to="/tools"
+              className="u-link mt-4 inline-block font-semibold text-[var(--brand-on-dark)]"
+            >
+              Try the calculator →
+            </Link>
           </Reveal>
           <Reveal delay={180} className="md:col-span-5">
             <div className="md:flex md:justify-end">
-              <Link to="/contact" className="btn shrink-0">
-                <Rollover text="Start a Project" /> →
+              <Link to="/services/ux-diagnostic" className="btn shrink-0">
+                <Rollover text="Get a 2-Week UX Diagnostic" /> →
               </Link>
             </div>
           </Reveal>

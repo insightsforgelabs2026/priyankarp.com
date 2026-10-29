@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1440px] px-5 pt-16 md:px-10 md:pt-20">
         {/* Colophon — quiet brand statement, not a second CTA */}
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
-          <p className="t-meta text-[var(--brand-on-dark)]">Independent product design studio</p>
+          <p className="t-meta text-[var(--brand-on-dark)]">Solo product designer</p>
           <p className="t-page mt-6 max-w-4xl">
             One senior designer. Your product, easier to use.
           </p>
@@ -21,8 +21,8 @@ export default function Footer() {
               <span className="text-[14px] font-semibold uppercase tracking-[0.14em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Independent product design studio — SaaS, enterprise and AI products. Principal-led:
-              you work directly with the person doing the design.
+              Solo product designer for SaaS, enterprise and AI products. You work
+              directly with the person doing the design.
             </p>
           </div>
           {/* Explore */}
