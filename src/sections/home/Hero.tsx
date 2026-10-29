@@ -38,7 +38,7 @@ export default function Hero() {
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
               Your users aren’t confused by your product.
               <br />
-              <span className="text-[#c3c7d9]">They’re blocked by it.</span>
+              <span className="text-[#b3b4ba]">They’re blocked by it.</span>
             </h1>
           </Reveal>
           <Reveal delay={160}>

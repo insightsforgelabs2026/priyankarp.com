@@ -4,37 +4,37 @@
 
 @layer base {
   :root {
-    /* ── Editorial rebuild palette ───────────────────────
-       Cobalt #1717E8 — signature, used strategically
-       Deep navy #172033 — dark surfaces
-       Warm off-white #F6F5F0 — page ground
-       Lavender #EAE4FF — selective accent
-       Ink #141410 — near-black with warmth */
+    /* ── Logo-verified palette (master brief §4) ─────────
+       Only colours found in the logo assets, plus documented
+       shades/tints of those two and functional neutrals:
+       Logo blue #3155FF — signature brand
+       Logo off-white #F5F3EE — page ground
+       Navy shade #0A1133 (blue × 20%) — dark surfaces
+       Blue tint #8090FF — brand text on dark (7.1:1 on navy)
+       Ink #141410 — near-black neutral */
 
-    --brand: #1717e8;
-    --brand-hover: #0f0fbe;
-    --brand-tint: #ececfe;
-    --brand-on-dark: #8b8bff; /* 5.9:1 on deep navy */
+    --brand: #3155ff;
+    --brand-hover: #2642c7;    /* blue darkened 22% */
+    --brand-tint: #e1e3f0;     /* blue 10% on off-white */
+    --brand-on-dark: #8090ff;  /* 7.1:1 on deep navy */
 
     --ink: #141410;            /* warm near-black */
     --text-secondary: #4f4f48; /* 8:1 on off-white */
     --text-muted: #6e6e66;
 
-    --bg: #f6f5f0;             /* warm off-white */
+    --bg: #f5f3ee;             /* logo off-white */
     --surface: #ffffff;
-    --surface-soft: #efeee6;   /* slightly darker warm surface */
-    --bg-dark: #172033;        /* deep navy */
-    --lavender: #eae4ff;       /* soft lavender — selective accent */
-    --coral: #ff806e;          /* coral — selective accent */
+    --surface-soft: #eae8e0;   /* off-white darkened 4% */
+    --bg-dark: #0a1133;        /* navy shade of logo blue */
 
     --border: #dddbd0;         /* warm hairline */
     --border-strong: #b8b6a9;
 
-    --on-dark: #f4f4fb;
-    --on-dark-dim: rgba(244, 244, 251, 0.66);
-    --on-dark-line: rgba(244, 244, 251, 0.16);
+    --on-dark: #f5f3ee;
+    --on-dark-dim: rgba(245, 243, 238, 0.66);
+    --on-dark-line: rgba(245, 243, 238, 0.16);
 
-    --focus: #1717e8;
+    --focus: #3155ff;
 
     --font-text: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     --font-display: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;

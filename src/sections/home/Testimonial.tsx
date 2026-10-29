@@ -22,7 +22,7 @@ export default function Testimonial() {
             {/* oversized quote mark */}
             <span
               aria-hidden
-              className="pointer-events-none absolute -top-6 left-4 select-none text-[120px] font-extrabold leading-none text-[rgba(139,139,255,0.22)] md:left-10 md:text-[160px]"
+              className="pointer-events-none absolute -top-6 left-4 select-none text-[120px] font-extrabold leading-none text-[rgba(128,144,255,0.22)] md:left-10 md:text-[160px]"
             >
               &ldquo;
             </span>
@@ -58,7 +58,7 @@ export default function Testimonial() {
                 <ul className="mt-5 space-y-5">
                   {projects.map((p) => (
                     <li key={p.name} className="flex items-start gap-3">
-                      <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#8b8bff]" />
+                      <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#8090ff]" />
                       <span>
                         <span className="block text-[15px] font-semibold text-[var(--on-dark)]">{p.name}</span>
                         <span className="mt-1 block text-[13px] leading-relaxed text-[var(--on-dark-dim)]">

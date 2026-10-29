@@ -16,7 +16,7 @@ const weeks = [
 ]
 
 /**
- * 2-WEEK UX DIAGNOSTIC — the productized offer. Lavender feature plate:
+ * 2-WEEK UX DIAGNOSTIC — the productized offer. Brand-tint feature plate:
  * a distinct composition that breaks the page rhythm, with the deliverables
  * set as an editorial contents list. Defined scope, tailored proposal,
  * no public pricing.
@@ -25,7 +25,7 @@ export default function Diagnostic() {
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="diagnostic-heading">
       <div className="mx-auto max-w-[1440px]">
-        <div className="bg-[var(--lavender)] px-6 py-12 md:px-14 md:py-20">
+        <div className="bg-[var(--brand-tint)] px-6 py-12 md:px-14 md:py-20">
           <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
             <div className="md:col-span-6">
               <Reveal>

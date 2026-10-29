@@ -13,7 +13,7 @@ export default function HeroBackground() {
       <svg className="absolute inset-0 h-full w-full opacity-[0.10]">
         <defs>
           <pattern id="hero-fg" width="48" height="48" patternUnits="userSpaceOnUse">
-            <path d="M48 0H0v48" fill="none" stroke="rgba(139,139,255,0.12)" strokeWidth="1" />
+            <path d="M48 0H0v48" fill="none" stroke="rgba(128,144,255,0.12)" strokeWidth="1" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#hero-fg)" />
