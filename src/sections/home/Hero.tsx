@@ -32,33 +32,30 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-16 pt-32 md:pb-24 md:pt-44">
           <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">Solo Product Designer · B2B SaaS · Complex Workflows</p>
+            <p className="t-meta text-[var(--brand-on-dark)]">Solo Product Designer · SaaS · AI · Complex Products</p>
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
-              Your users aren’t confused by your product.
-              <br />
-              <span className="text-[#b3b4ba]">They’re blocked by it.</span>
+              Product design for complex digital products.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              I’m Priyankar — a senior product designer. I find the exact screens and steps where
-              SaaS users give up, and I redesign them so they don’t. One person, start to finish.
-              No account managers, no handoffs.
+              I help SaaS teams and growing businesses make their products easier to understand,
+              use and build on—from core workflows to AI-powered experiences.
             </p>
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link to="/services/ux-diagnostic" className="btn">
-                <Rollover text="Get a 2-Week UX Diagnostic" />
+              <Link to="/contact" className="btn">
+                <Rollover text="Discuss your project" />
               </Link>
-              <a
-                href="#diagnostic"
+              <Link
+                to="/services"
                 className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]"
               >
-                See how it works ↓
-              </a>
+                Explore services →
+              </Link>
             </div>
           </Reveal>
         </div>

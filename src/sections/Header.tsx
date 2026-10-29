@@ -92,7 +92,7 @@ export default function Header() {
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         onDark
           ? 'border-transparent bg-transparent'
-          : 'border-[var(--border)] bg-[rgba(246,245,240,0.94)] backdrop-blur-sm'
+          : 'border-[var(--border)] bg-[rgba(245,243,238,0.94)] backdrop-blur-sm'
       }`}
     >
       <div className="mx-auto grid h-16 w-full max-w-[1440px] grid-cols-[1fr_auto] items-center px-5 md:h-[72px] md:px-10">
@@ -191,7 +191,7 @@ export default function Header() {
             to="/contact"
             className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold tracking-[0.02em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
-            Discuss your project
+            Start a project
           </Link>
           <button
             ref={menuBtnRef}
@@ -294,7 +294,7 @@ export default function Header() {
                 onClick={() => setOpen(false)}
                 className="btn w-full justify-center"
               >
-                Discuss your project →
+                Start a project →
               </Link>
             </li>
           </ul>

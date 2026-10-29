@@ -42,14 +42,15 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="about-hero" className="t-page mt-5 max-w-3xl">
-              One designer, start to finish — no handoffs.
+              Experienced design thinking, without the layers.
             </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              I’m Priyankar. I work alone, and I do the work myself — product design and UX for
-              complex SaaS, enterprise and AI products. More than two decades across design, digital and front-end
-              development, with the last ten-plus years focused on UX and product design for complex software.
+              Direct collaboration, considered decisions and design focused on the needs of your
+              business and its users. I’m Priyankar — I work alone, and I do the work myself:
+              product design and UX for complex SaaS, enterprise and AI products, with a background
+              across design, digital and front-end development.
             </p>
           </Reveal>
           <Reveal delay={180}>
@@ -347,7 +348,7 @@ export default function AboutPage() {
                 </p>
               </div>
               <Link to="/contact" className="btn shrink-0">
-                Discuss your project →
+                Start a project →
               </Link>
             </div>
           </Reveal>

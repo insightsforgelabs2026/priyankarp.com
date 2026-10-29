@@ -1,8 +1,9 @@
+import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
 /**
- * WHY ONE PERSON IS THE ADVANTAGE. Solo framing, stated plainly —
- * the thing agencies can't offer is the mechanism of quality here.
+ * WHY WORK DIRECTLY WITH PRIYANKAR — master brief §7.3.
+ * Direct collaboration as the advantage, stated plainly.
  */
 export default function About() {
   return (
@@ -10,27 +11,32 @@ export default function About() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
           <Reveal>
-            <p className="t-meta text-[var(--brand)]">One person, on purpose</p>
+            <p className="t-meta text-[var(--brand)]">Why work directly with Priyankar</p>
           </Reveal>
           <Reveal delay={60}>
             <h2 id="solo-heading" className="t-sec mt-6 text-[var(--ink)]">
-              Why a solo senior designer.
+              Experienced design thinking, without the layers.
             </h2>
           </Reveal>
         </div>
         <div className="md:col-span-7">
           <Reveal delay={80}>
             <p className="max-w-xl text-[17px] leading-relaxed text-[var(--ink)]">
-              You talk to the person who does the work, because there’s only one person. Nothing
-              gets lost between a sales call, an account manager, and a junior designer you’ve
-              never met.
+              Work directly with the designer shaping your project. From understanding the problem
+              to refining the final experience, the focus stays on clear decisions, practical
+              design and close collaboration.
             </p>
           </Reveal>
           <Reveal delay={140}>
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
-              I’ve spent [20+ — CONFIRM] years across design and front-end development, so the
-              designs arrive buildable — not as pictures your engineers have to reinterpret.
+              A background across design and front-end development means the designs arrive
+              buildable — not as pictures your engineers have to reinterpret.
             </p>
+          </Reveal>
+          <Reveal delay={200}>
+            <Link to="/about" className="u-link mt-7 inline-block text-[15px] font-semibold text-[var(--brand)]">
+              More about how I work →
+            </Link>
           </Reveal>
         </div>
       </div>

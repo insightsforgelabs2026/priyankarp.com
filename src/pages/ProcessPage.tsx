@@ -20,39 +20,32 @@ const stages = [
   },
   {
     n: '03',
-    name: 'Structure',
-    title: 'Organise complexity into a clear architecture.',
-    body: 'Information architecture, user flows and wireframes. This is where complex products get simpler — before any visual design, the structure has to carry the weight of real workflows.',
-    points: ['Information architecture', 'Key user flows', 'Wireframes of core screens'],
+    name: 'Design',
+    title: 'From clear structure to interfaces your engineers can build from.',
+    body: 'Information architecture and user flows first, then visual design, interaction details and a component system — developed, tested and refined until the experience carries the weight of real workflows.',
+    points: ['Information architecture & user flows', 'High-fidelity UI design', 'Design system components'],
   },
   {
     n: '04',
-    name: 'Design',
-    title: 'High-fidelity interfaces your engineers can build from.',
-    body: 'Visual design, interaction details and a component system, delivered developer-ready. I stay involved through the build so what ships matches what was designed.',
-    points: ['High-fidelity UI design', 'Design system components', 'Interaction and state details'],
-  },
-  {
-    n: '05',
     name: 'Deliver',
     title: 'Ship it, check it, and leave the team self-sufficient.',
-    body: 'I stay involved through the build so what ships matches what was designed. After launch we review the result against the success criteria agreed in Define — and you keep a documented system your team can extend without me.',
+    body: 'The agreed design work is prepared for implementation and handoff. I stay involved through the build so what ships matches what was designed — and you keep a documented system your team can extend without me.',
     points: ['Build support to launch', 'Post-launch review vs. success criteria', 'Handover documentation'],
   },
 ]
 
-/** Process — how an engagement runs, in five stages. Static, legible, no theatre. */
+/** Process — master brief §8. Four stages: Discover, Define, Design, Deliver. */
 export default function ProcessPage() {
   return (
     <Layout>
       <PageHero
         banner="process"
         label="Process"
-        title="A clear process is what makes the work predictable."
-        lede="Every engagement runs through the same five stages — so you always know what happens next, what you’ll receive, and when."
+        title="A clear process. Direct collaboration."
+        lede="Start with the problem, agree on priorities and develop the right solution through focused collaboration."
       />
 
-      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="The five stages">
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="The four stages">
         <div className="mx-auto max-w-[1440px]">
           <ol className="space-y-0">
             {stages.map((s, i) => (
@@ -96,7 +89,7 @@ export default function ProcessPage() {
           </Reveal>
           <Reveal delay={80}>
             <div className="mt-8 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="btn">Discuss your project</Link>
+              <Link to="/contact" className="btn">Start a project</Link>
               <Link
                 to="/work"
                 className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]"

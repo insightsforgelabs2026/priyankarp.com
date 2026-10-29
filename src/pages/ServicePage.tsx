@@ -184,7 +184,8 @@ export default function ServicePage() {
         </div>
       </section>
 
-      {/* 5 — RELEVANT WORK (genuine projects only) */}
+      {/* 5 — RELEVANT WORK (genuine projects only; omitted on Website Design per master brief §12) */}
+      {s.slug !== 'website-design-development' && (
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-work">
         <div className="mx-auto max-w-[1440px]">
           <Reveal>
@@ -217,6 +218,7 @@ export default function ServicePage() {
           </div>
         </div>
       </section>
+      )}
 
       {/* 6 — FAQ */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-faq">

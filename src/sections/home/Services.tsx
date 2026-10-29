@@ -1,123 +1,57 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
-const primary = [
+const services = [
   {
-    n: '01',
     title: 'Product Design',
-    suit: 'SaaS and B2B product teams whose workflows have grown complicated',
-    problem: 'Important tasks take too long, and users get lost between screens.',
-    work: 'UX research, workflow analysis, information architecture, user flows, interface design and the design system behind them — through to developer handoff.',
+    blurb:
+      'Make complex products easier to understand and use. Improve information architecture, workflows, interfaces and design systems.',
     to: '/services/product-design',
   },
-]
-
-const specialisations = [
   {
-    n: '02',
-    title: 'AI Product UX',
-    suit: 'Teams shipping AI features users need to understand, trust and control',
-    problem: 'The AI works technically, but users can’t tell what it did, why, or how to correct it.',
-    work: 'AI interaction design, output presentation, human review and approval, and error, uncertainty and recovery states — control stays with the user.',
+    title: 'AI Product Design',
+    blurb:
+      'Design AI-powered experiences that help people understand outputs, make decisions and stay in control.',
     to: '/services/ai-ml-experience',
   },
   {
-    n: '03',
-    title: 'UX Audit',
-    suit: 'Product teams who suspect the interface is costing them, but can’t prove where',
-    problem: 'Usability problems are felt in support tickets and churn long before they’re seen in the product.',
-    work: 'A focused review of navigation, workflows and interface usability — findings and practical recommendations you can act on immediately.',
-    to: '/services/ux-design-audit',
+    title: 'Brand Design',
+    blurb:
+      'Create a clearer visual identity that gives your business a consistent and recognisable presence.',
+    to: '/services/website-design-development',
+  },
+  {
+    title: 'Website Design',
+    blurb:
+      'Build a website that explains what you offer, communicates your value and helps the right clients take the next step.',
+    to: '/services/website-design-development',
   },
 ]
 
-const supporting = [
-  { title: 'Websites & Brand Design', to: '/services/website-design-development' },
-  ]
-
 /**
- * WHAT I DO. Editorial index on navy — oversized outlined numerals, service
- * titles set in display type, and problem/work columns as quiet metadata.
+ * SERVICES — master brief §7.2. Editorial index on navy: concise service
+ * blurbs, no large cards, each linking to its relevant page.
  */
 export default function Services() {
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="services-heading">
+    <section className="border-t border-[var(--on-dark-line)] bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1440px]">
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
-          <Reveal className="md:col-span-8">
-            <p className="s-label s-label-on-dark">What I do</p>
-            <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
-              Solving complex product problems — first and foremost.
-            </h2>
-          </Reveal>
-          <Reveal delay={120} className="md:col-span-4">
-            <p className="max-w-sm text-[15px] text-[var(--on-dark-dim)] md:ml-auto">
-              Complex product and UX problems are the core of the work. Websites and
-              brand design are complementary — there when your product’s story
-              needs them, scoped in writing before anything starts.
-            </p>
-          </Reveal>
-        </div>
-        <ol className="mt-14 border-t border-[var(--on-dark-line)]">
-          {primary.map((s, i) => (
-            <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
-              <div className="grid grid-cols-1 gap-6 py-10 md:grid-cols-12 md:gap-8 md:py-14">
-                <div className="md:col-span-5">
-                  <div>
-                    <h3 className="t-sec">{s.title}</h3>
-                    <p className="mt-4 max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-                      {s.suit}
-                    </p>
-                  </div>
-                </div>
-                <div className="md:col-span-3">
-                  <p className="t-meta text-[var(--on-dark-dim)]">The problem</p>
-                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.problem}</p>
-                </div>
-                <div className="md:col-span-3">
-                  <p className="t-meta text-[var(--on-dark-dim)]">The work</p>
-                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.work}</p>
-                </div>
-                <div className="flex items-end md:col-span-1 md:justify-end">
-                  <Link
-                    to={s.to}
-                    className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]"
-                  >
-                    More →
-                  </Link>
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </ol>
-        <Reveal delay={80}>
-          <p className="t-meta mt-12 text-[var(--on-dark-dim)]">Specialisations</p>
+        <Reveal>
+          <p className="s-label s-label-on-dark">Services</p>
+          <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
+            Design support for your next stage of growth.
+          </h2>
         </Reveal>
-        <ol className="mt-2 border-t border-[var(--on-dark-line)]">
-          {specialisations.map((s, i) => (
+        <ol className="mt-14 border-t border-[var(--on-dark-line)]">
+          {services.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
-              <div className="grid grid-cols-1 gap-6 py-10 md:grid-cols-12 md:gap-8 md:py-14">
-                <div className="md:col-span-5">
-                  <div>
-                    <h3 className="t-sub">{s.title}</h3>
-                    <p className="mt-3 max-w-sm text-[13px] uppercase tracking-[0.08em] text-[var(--on-dark-dim)]">
-                      {s.suit}
-                    </p>
-                  </div>
-                </div>
-                <div className="md:col-span-3">
-                  <p className="t-meta text-[var(--on-dark-dim)]">The problem</p>
-                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.problem}</p>
-                </div>
-                <div className="md:col-span-3">
-                  <p className="t-meta text-[var(--on-dark-dim)]">The work</p>
-                  <p className="mt-3 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">{s.work}</p>
-                </div>
-                <div className="flex items-end md:col-span-1 md:justify-end">
-                  <Link
-                    to={s.to}
-                    className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]"
-                  >
+              <div className="grid grid-cols-1 gap-4 py-8 md:grid-cols-12 md:items-baseline md:gap-8 md:py-10">
+                <h3 className="t-sub md:col-span-4">{s.title}</h3>
+                <p className="max-w-xl text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-7">
+                  {s.blurb}
+                </p>
+                <div className="md:col-span-1 md:justify-self-end">
+                  <Link to={s.to} className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]">
                     More →
                   </Link>
                 </div>
@@ -125,17 +59,14 @@ export default function Services() {
             </Reveal>
           ))}
         </ol>
-        <Reveal delay={180}>
-          <p className="mt-10 text-[15px] text-[var(--on-dark-dim)]">
-            <span className="t-meta mr-4 text-[var(--on-dark-dim)]">Complementary services</span>
-            {supporting.map((s, i) => (
-              <span key={s.title}>
-                {i > 0 && <span className="mx-2 text-[var(--on-dark-dim)]">·</span>}
-                <Link to={s.to} className="u-link font-semibold text-[var(--on-dark)]">
-                  {s.title}
-                </Link>
-              </span>
-            ))}
+        <Reveal delay={120}>
+          <p className="mt-10 max-w-2xl text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+            Product and AI design are the core of the practice. Brand and website design are
+            complementary — there when your product’s story needs them. A focused
+            {' '}<Link to="/services/ux-design-audit" className="u-link font-semibold text-[var(--on-dark)]">UX audit</Link>{' '}
+            or{' '}
+            <Link to="/services/ux-diagnostic" className="u-link font-semibold text-[var(--on-dark)]">2-week UX diagnostic</Link>{' '}
+            is available when you need evidence before committing to a redesign.
           </p>
         </Reveal>
       </div>

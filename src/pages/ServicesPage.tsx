@@ -45,12 +45,13 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="svc-hero" className="t-page mt-8 max-w-3xl">
-              Design for complex products — and the websites that sell them.
+              Design support for your next stage of growth.
             </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-I solve complex product and UX problems — confusing workflows, unclear interfaces, features users never reach. Websites and brand design are complementary services for when your product’s story needs them.
+              From product experiences to brand identity and websites, get the design support
+              your business needs to move forward.
             </p>
           </Reveal>
         </div>

@@ -97,13 +97,12 @@ export default function ContactPage() {
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">Tell me about your product.</h1>
+            <h1 className="t-page mt-5 max-w-3xl">Tell me what you’re working on.</h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Tell me what you’re building, what’s not working and where you need help — whether that’s a
-              strategy call about a broader engagement or the fixed 2-Week UX Diagnostic. You’ll hear
-              back personally, usually within one working day.
+              Share your goals, challenges and what you need help with. Start a conversation about
+              your project — you’ll hear back personally, usually within one working day.
             </p>
           </Reveal>
         </div>

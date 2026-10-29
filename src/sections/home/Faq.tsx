@@ -3,24 +3,28 @@ import { Reveal } from '@/components/Reveal'
 
 const faqs = [
   {
-    q: 'Is this an audit full of generic best practices?',
-    a: 'No. Every finding is tied to a screen in your product and, where you have data, to your own numbers — funnel drop-offs, support tickets, session recordings. Where no data exists, the finding says so and tells you what to instrument.',
+    q: 'What types of businesses do you work with?',
+    a: 'Startup founders, SaaS businesses, product teams and technology companies — including teams building AI-powered products and established companies improving complex digital products. I work with both Indian and international clients.',
   },
   {
-    q: 'What if the findings say our product is fine?',
-    a: 'Then that’s the finding, and you’ll have saved a redesign budget. The diagnostic reports what’s there — it isn’t a sales funnel for a bigger engagement.',
+    q: 'Which design services do you offer?',
+    a: 'Product design and UX/UI design are the core of the practice, including AI product design. Brand design and website design are complementary services, scoped in writing before anything starts.',
   },
   {
-    q: 'Do you implement the fixes?',
-    a: 'Yes, separately scoped. The diagnostic stands on its own; there’s no obligation to continue.',
+    q: 'Can you work with an existing product or website?',
+    a: 'Yes. Most engagements start with something that already exists — a product that has grown complicated, or a website that no longer explains the business well. Improving what you have is the usual starting point, not rebuilding from zero.',
   },
   {
-    q: 'Who actually does the work?',
-    a: 'Me. That’s the whole point — the person you talk to is the person who reviews your product and writes the report.',
+    q: 'Can you collaborate with an internal development team?',
+    a: 'Yes. A background across design and front-end development means I speak your developers’ language, and the design work is prepared for a clean handoff — specs, states and the reasoning behind decisions.',
   },
   {
-    q: 'What do you need from us?',
-    a: 'Product access, one stakeholder for the kickoff and walkthrough calls, and whatever analytics or support data you already have.',
+    q: 'How does a project begin?',
+    a: 'With a short conversation about your business and the problem you’re trying to solve. If it’s a good fit, you get a written proposal with scope, deliverables and terms before any work starts.',
+  },
+  {
+    q: 'Do you work with clients outside India?',
+    a: 'Yes. Engagements run remotely with scheduled calls at times that work across time zones, and everything important is put in writing.',
   },
 ]
 

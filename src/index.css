@@ -205,7 +205,7 @@
     user-select: none;
   }
   .idx-dark {
-    -webkit-text-stroke: 1px rgba(244, 244, 251, 0.28);
+    -webkit-text-stroke: 1px rgba(245, 243, 238, 0.28);
   }
 
   .img-fade {
@@ -332,7 +332,7 @@
   }
   .frame-dark {
     border-color: var(--on-dark-line);
-    background: rgba(244, 244, 251, 0.04);
+    background: rgba(245, 243, 238, 0.04);
   }
 
   /* Editorial hairline rules */

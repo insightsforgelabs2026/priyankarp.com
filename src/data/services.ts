@@ -99,8 +99,8 @@ export const services: Service[] = [
     slug: 'ai-ml-experience',
     title: 'AI Product Design',
     mark: 'nodes',
-    hero: 'AI that people can actually understand and use.',
-    sub: 'I design interfaces that help people understand results, review suggestions and stay in control when working with AI-powered products.',
+    hero: 'Make AI products easier to understand and trust.',
+    sub: 'Design AI experiences that communicate clearly, support human judgement and give people control over important decisions.',
     tagline: 'Make AI useful, understandable and trustworthy.',
     cta: 'Discuss Your AI Feature',
     problems: [
@@ -153,7 +153,7 @@ export const services: Service[] = [
     title: 'Product Design',
     mark: 'layers',
     hero: 'Make your product easier to use.',
-    sub: 'I turn user needs and business requirements into clear workflows, useful features and well-structured interfaces.',
+    sub: 'Clarify complex workflows, organise information and create interfaces that help people get things done.',
     tagline: 'Turn complicated product problems into clear experiences.',
     cta: 'Discuss Your Product',
     problems: [
@@ -318,8 +318,8 @@ export const services: Service[] = [
     slug: 'website-design-development',
     title: 'Websites & Brand Design',
     mark: 'cursor',
-    hero: 'Websites that communicate your value.',
-    sub: 'Complete website design and frontend development — messaging structure, page design and a fast, accessible, responsive build, delivered by the same hands.',
+    hero: 'A website and identity that make your value clear.',
+    sub: 'Turn your offer into a clear, well-structured website — and a consistent visual identity — that helps the right people understand your business and take action.',
     tagline: 'Websites designed and built to communicate clearly.',
     cta: 'Discuss Your Website',
     problems: [
