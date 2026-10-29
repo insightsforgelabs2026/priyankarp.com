@@ -12,7 +12,6 @@ export default function WorkPage() {
         label="Work"
         title="Product design, from problem to working experience."
         lede="Selected projects across analytics and learning products — what needed to be solved, how I approached the work and what I delivered."
-        accent="work"
       />
       <section className="py-14 md:py-20" aria-label="Case studies">
         <div className="space-y-16 md:space-y-24">

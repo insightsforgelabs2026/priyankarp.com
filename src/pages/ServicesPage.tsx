@@ -3,7 +3,6 @@ import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
-import BannerAccent from '@/components/BannerAccent'
 
 /**
  * Services — a landing page that routes visitors to the six service pages.
@@ -21,7 +20,6 @@ export default function ServicesPage() {
       {/* HERO — what I do, who it's for, what to do next */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="svc-hero">
         <MeshBackground />
-        <BannerAccent variant="services" />
         <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">

@@ -5,7 +5,6 @@ import { Reveal } from '@/components/Reveal'
 import { Rollover } from '@/components/Rollover'
 import Motif from '@/components/Motif'
 import MeshBackground from '@/components/MeshBackground'
-import BannerAccent from '@/components/BannerAccent'
 import { StoryExtras } from '@/pages/CaseStudyExtras'
 
 /**
@@ -24,7 +23,6 @@ export default function CaseStudy() {
       {/* Masthead */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
-        <BannerAccent variant="work" />
         <div className="relative mx-auto max-w-[1440px] pb-12 pt-16 md:pb-16 md:pt-24">
           <Reveal>
             <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">

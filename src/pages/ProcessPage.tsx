@@ -49,7 +49,6 @@ export default function ProcessPage() {
         label="Process"
         title="A clear process is what makes the work predictable."
         lede="Every engagement runs through the same five stages — so you always know what happens next, what you’ll receive, and when."
-        accent="process"
       />
 
       <section className="px-5 py-14 md:px-10 md:py-24" aria-label="The five stages">

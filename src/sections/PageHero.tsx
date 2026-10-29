@@ -1,31 +1,25 @@
 import type { ReactNode } from 'react'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
-import BannerAccent from '@/components/BannerAccent'
-
-type Accent = Parameters<typeof BannerAccent>[0]['variant']
 
 /**
- * Shared page banner — dark canvas + a page-specific structural accent.
+ * Shared page banner — dark canvas, text only.
  * Identical system everywhere: label, h1, lede.
  */
 export default function PageHero({
   label,
   title,
   lede,
-  accent = 'plain',
   children,
 }: {
   label: string
   title: ReactNode
   lede?: string
-  accent?: Accent
   children?: ReactNode
 }) {
   return (
     <section className="relative px-5 text-[var(--on-dark)] md:px-10">
       <MeshBackground />
-      <BannerAccent variant={accent} />
       <div className="relative mx-auto max-w-[1440px] pb-16 pt-20 md:pb-24 md:pt-28">
         <Reveal>
           <p className="t-meta border-[var(--on-dark-line)] pb-5">

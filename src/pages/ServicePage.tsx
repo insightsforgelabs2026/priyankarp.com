@@ -4,14 +4,6 @@ import { services } from '@/data/services'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
-import BannerAccent from '@/components/BannerAccent'
-
-type Accent = Parameters<typeof BannerAccent>[0]['variant']
-/** map each service slug to its banner accent (legacy slugs fold to canonical) */
-const accentFor = (slug: string): Accent =>
-  slug === 'ai-product-design' ? 'ai-ml-experience'
-  : slug === 'websites-and-brand-design' ? 'website-design-development'
-  : (slug as Accent)
 
 /** Process line — quiet text, no decorative chips. */
 function ProcessLine({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
@@ -37,7 +29,6 @@ export default function ServicePage() {
       {/* 1 — HERO: what I do, who it's for, what to do next */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
-        <BannerAccent variant={accentFor(s.slug)} />
         <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
