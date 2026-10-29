@@ -9,6 +9,7 @@ export default function WorkPage() {
   return (
     <Layout>
       <PageHero
+        banner="work"
         label="Work"
         title="Product design, from problem to working experience."
         lede="Selected projects across analytics and learning products — what needed to be solved, how I approached the work and what I delivered."

@@ -46,6 +46,7 @@ export default function ProcessPage() {
   return (
     <Layout>
       <PageHero
+        banner="process"
         label="Process"
         title="A clear process is what makes the work predictable."
         lede="Every engagement runs through the same five stages — so you always know what happens next, what you’ll receive, and when."

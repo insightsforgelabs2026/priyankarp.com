@@ -18,8 +18,25 @@ export default function ServicesPage() {
   return (
     <Layout>
       {/* HERO — what I do, who it's for, what to do next */}
-      <section className="relative px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="svc-hero">
+      <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="svc-hero">
         <MeshBackground />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] lg:block"
+          style={{
+            WebkitMaskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
+            maskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
+          }}
+        >
+          <img
+            src="/banners/services.webp"
+            alt=""
+            width="1920"
+            height="1088"
+            loading="eager"
+            className="h-full w-full object-cover object-center opacity-80"
+          />
+        </div>
         <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">

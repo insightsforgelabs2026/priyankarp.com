@@ -5,6 +5,12 @@ import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 
+/** map each service slug to its banner artwork (legacy slugs fold to canonical) */
+const bannerFor = (slug: string): string =>
+  slug === 'ai-product-design' ? 'ai-ml-experience'
+  : slug === 'websites-and-brand-design' ? 'website-design-development'
+  : slug
+
 /** Process line — quiet text, no decorative chips. */
 function ProcessLine({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
   return (
@@ -27,8 +33,25 @@ export default function ServicePage() {
   return (
     <Layout>
       {/* 1 — HERO: what I do, who it's for, what to do next */}
-      <section className="relative px-5 text-[var(--on-dark)] md:px-10">
+      <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] lg:block"
+          style={{
+            WebkitMaskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
+            maskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
+          }}
+        >
+          <img
+            src={`/banners/${bannerFor(s.slug)}.webp`}
+            alt=""
+            width="1920"
+            height="1088"
+            loading="eager"
+            className="h-full w-full object-cover object-center opacity-80"
+          />
+        </div>
         <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
