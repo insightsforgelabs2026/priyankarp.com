@@ -5,7 +5,7 @@ import { Reveal } from '@/components/Reveal'
 /** FINAL CTA — a typographic full-stop: oversized headline question, one action. */
 export default function FinalCta() {
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="final-cta-heading">
+    <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="final-cta-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="t-meta text-[var(--brand-on-dark)]">Next step</p>

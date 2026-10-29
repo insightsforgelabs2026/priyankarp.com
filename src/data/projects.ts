@@ -69,7 +69,7 @@ export const projects: Project[] = [
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'UX research', 'Marketing site', 'Product flows', 'Design system'],
     overview:
-      'DawnPulse is the independent audit layer for marketing data. Every night it cross-checks ads, email, SEO, analytics, commerce, payments, CRM and offline events against each other, grades data reliability A–F with a Data Health Score, and sends one plain-English briefing each morning — what changed, what you can trust, and the one thing to do next. The studio designed the brand, the marketing website and the end-to-end product experience.',
+      'DawnPulse is the independent audit layer for marketing data. Every night it cross-checks ads, email, SEO, analytics, commerce, payments, CRM and offline events against each other, grades data reliability A–F with a Data Health Score, and sends one plain-English briefing each morning — what changed, what you can trust, and the one thing to do next. I designed the brand, the marketing website and the end-to-end product experience.',
     challenge:
       'Marketing operators drown in dashboards they never asked for. The insight exists in their data, but it is buried behind configuration, filters and chart-junk. DawnPulse needed a brand and product experience that felt like the antithesis of enterprise BI: calm, opinionated and readable in sixty seconds. The design challenge: make an analytics product that people with no analytics background trust at first glance.',
     approach: [
@@ -184,7 +184,7 @@ export const projects: Project[] = [
         kind: 'text', n: '13', label: 'Reflection', title: 'What this project confirmed',
         body: [
           'The strongest decision was also the hardest to sell early: removing the dashboard entirely. It held because it came from the problem definition, not from taste. Once “a sixty-second written briefing” was agreed as the goal, the configurable dashboard had no argument left.',
-          'The constraint that shaped everything (one artifact, three readers) is a pattern that repeats in most B2B products. Defining the critical events first made every later decision faster, and it is now a fixed step in how the studio runs Define.',
+          'The constraint that shaped everything (one artifact, three readers) is a pattern that repeats in most B2B products. Defining the critical events first made every later decision faster, and it is now a fixed step in how I run Define.',
         ],
       },
       { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
@@ -212,7 +212,7 @@ export const projects: Project[] = [
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'Information architecture', 'Marketing site', 'Course UX', 'Component library'],
     overview:
-      'Framework First Academy teaches analysts and operators the judgment layer most courses skip: when to use each framework. Thirty courses organized across four stages: Diagnose, Automate, Manage, Deliver. The studio designed the brand, the site and the learning experience end to end.',
+      'Framework First Academy teaches analysts and operators the judgment layer most courses skip: when to use each framework. Thirty courses organized across four stages: Diagnose, Automate, Manage, Deliver. I designed the brand, the site and the learning experience end to end.',
     challenge:
       'Online learning is a sea of interchangeable course grids. Framework First’s real differentiator, sequencing judgment rather than just content, is abstract and hard to communicate in a hero section. The design had to make “a problem enters, delivered value exits” tangible: a system you can see, not a claim you have to believe.',
     approach: [

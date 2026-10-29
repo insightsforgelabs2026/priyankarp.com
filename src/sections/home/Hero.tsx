@@ -13,10 +13,10 @@ export default function Hero() {
       <HeroBackground />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 right-0 hidden w-[44%] lg:block"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden w-[38%] lg:block"
         style={{
-          WebkitMaskImage: 'linear-gradient(to left, black 50%, transparent 100%)',
-          maskImage: 'linear-gradient(to left, black 50%, transparent 100%)',
+          WebkitMaskImage: 'linear-gradient(to left, black 40%, transparent 95%)',
+          maskImage: 'linear-gradient(to left, black 40%, transparent 95%)',
         }}
       >
         <img
@@ -26,7 +26,7 @@ export default function Hero() {
           height="1088"
           loading="eager"
           fetchPriority="high"
-          className="h-full w-full object-cover object-center opacity-90"
+          className="h-full w-full object-cover object-center opacity-70"
         />
       </div>
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">

@@ -23,7 +23,7 @@ const weeks = [
  */
 export default function Diagnostic() {
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="diagnostic-heading">
+    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="diagnostic-heading">
       <div className="mx-auto max-w-[1440px]">
         <div className="bg-[var(--lavender)] px-6 py-12 md:px-14 md:py-20">
           <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
@@ -45,7 +45,7 @@ export default function Diagnostic() {
               </Reveal>
               <Reveal delay={180}>
                 <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                  It stands on its own — act on it in-house, or continue with the studio into design work.
+                  It stands on its own — act on it in-house, or continue with me into design work.
                   The commercial proposal is tailored to your product and agreed in writing before anything
                   starts.
                 </p>

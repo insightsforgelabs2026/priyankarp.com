@@ -14,11 +14,11 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'Who will actually work on my project?',
-        a: 'The founder, personally, from the first conversation to the final deliverable. That’s the point of a small studio: senior attention on the whole engagement, not just the pitch.',
+        a: 'The founder, personally, from the first conversation to the final deliverable. That’s the point of working with one senior designer: senior attention on the whole engagement, not just the pitch.',
       },
       {
         q: 'What kind of studio is this?',
-        a: 'An independent product design studio: founder-led and deliberately small, working across product design, UX strategy, AI/ML experience, SaaS branding and design systems. There’s no account layer and no junior bench: the person you talk to is the person who does the work and stands behind it.',
+        a: 'An independent product design practice: one senior designer working across product design, UX strategy, AI/ML experience, SaaS branding and design systems. There’s no account layer and no junior bench: the person you talk to is the person who does the work and stands behind it.',
       },
       {
         q: 'Who do you typically work with?',
@@ -56,7 +56,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'How does an engagement start?',
-        a: 'With a conversation, not a proposal template. You describe the problem; you get an honest read on whether the studio is the right fit, and if it is, a written scope with deliverables, timeline and commercials before anything starts.',
+        a: 'With a conversation, not a proposal template. You describe the problem; you get an honest read on whether I’m the right fit, and if I am, a written scope with deliverables, timeline and commercials before anything starts.',
       },
       {
         q: 'How much does a project cost?',

@@ -52,7 +52,7 @@ export default function ProcessPage() {
         lede="Every engagement runs through the same five stages — so you always know what happens next, what you’ll receive, and when."
       />
 
-      <section className="px-5 py-14 md:px-10 md:py-24" aria-label="The five stages">
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="The five stages">
         <div className="mx-auto max-w-[1440px]">
           <ol className="space-y-0">
             {stages.map((s, i) => (

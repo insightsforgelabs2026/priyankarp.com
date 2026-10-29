@@ -12,7 +12,7 @@ const links = [
 ]
 
 const navCls = (active: boolean, onDark: boolean) =>
-  `u-link text-[13px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+  `u-link text-[13px] font-semibold tracking-[0.02em] transition-colors ${
     active
       ? onDark
         ? 'text-[var(--brand-on-dark)]'
@@ -103,7 +103,7 @@ export default function Header() {
             className="h-8 w-auto md:h-9"
           />
           <span
-            className={`hidden text-[14px] font-semibold uppercase tracking-[0.14em] sm:block ${
+            className={`hidden text-[14px] font-semibold tracking-[0.02em] sm:block ${
               onDark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'
             }`}
           >
@@ -189,7 +189,7 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <Link
             to="/contact"
-            className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.08em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
+            className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold tracking-[0.02em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
           >
             Book a Strategy Call
           </Link>
@@ -220,7 +220,7 @@ export default function Header() {
                 <li key={l.to}>
                   <button
                     type="button"
-                    className={`flex w-full items-center justify-between border-b border-[var(--border)] py-3.5 text-left text-base font-semibold uppercase tracking-[0.06em] ${
+                    className={`flex w-full items-center justify-between border-b border-[var(--border)] py-3.5 text-left text-base font-semibold ${
                       servicesActive ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
                     }`}
                     aria-expanded={svcMobile}
@@ -279,7 +279,7 @@ export default function Header() {
                   <NavLink
                     to={l.to}
                     onClick={() => setOpen(false)}
-                    className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold uppercase tracking-[0.06em] ${
+                    className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold ${
                       pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
                     }`}
                   >

@@ -21,7 +21,7 @@ const pains = [
  */
 export default function Problems() {
   return (
-    <section className="bg-[var(--surface-soft)] px-5 py-20 md:px-10 md:py-28" aria-labelledby="problems-heading">
+    <section className="bg-[var(--surface-soft)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="problems-heading">
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="t-meta text-[var(--brand)]">Sound familiar?</p>

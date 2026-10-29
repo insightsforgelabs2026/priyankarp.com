@@ -195,7 +195,7 @@ export const services: Service[] = [
       },
       {
         q: 'How does an engagement start?',
-        a: 'With a conversation, not a proposal template. You describe the problem, you get an honest read on whether the studio is the right fit, and if it is, a written scope.',
+        a: 'With a conversation, not a proposal template. You describe the problem, you get an honest read on whether I’m the right fit, and if I am, a written scope.',
       },
     ],
     chain: ['Problem', 'Users', 'Structure', 'Design', 'Prototype'],
@@ -237,7 +237,7 @@ export const services: Service[] = [
       'Founders who want a senior read before committing budget',
     ],
     engagement:
-      'A fixed-scope, paid engagement — quoted in writing after a short initial consultation, before anything starts. It runs over two to four weeks depending on the size of the product: a review of your key screens and journeys, then a written report with annotated screens, usability findings ranked by severity, and a prioritized roadmap of what to fix first. The report stands on its own — your team can act on it in-house or continue with the studio into design work.',
+      'A fixed-scope, paid engagement — quoted in writing after a short initial consultation, before anything starts. It runs over two to four weeks depending on the size of the product: a review of your key screens and journeys, then a written report with annotated screens, usability findings ranked by severity, and a prioritized roadmap of what to fix first. The report stands on its own — your team can act on it in-house or continue with me into design work.',
     finalCta: 'Know something isn’t working? Find out what.',
     faqs: [
       {
@@ -246,7 +246,7 @@ export const services: Service[] = [
       },
       {
         q: 'What happens after the audit?',
-        a: 'You decide. The roadmap stands on its own — fix it in-house, or continue with the studio into design work. Either way, you know what to fix first and why.',
+        a: 'You decide. The roadmap stands on its own — fix it in-house, or continue with me into design work. Either way, you know what to fix first and why.',
       },
     ],
     chain: ['Explore', 'Find', 'Prioritize', 'Recommend', 'Improve'],
@@ -289,7 +289,7 @@ export const services: Service[] = [
       'Teams with a working product and an activation or usability problem they can’t pin down',
     ],
     engagement:
-      'A defined two-week engagement. Week one: we agree the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own — act on it in-house or continue with the studio into design work.',
+      'A defined two-week engagement. Week one: we agree the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own — act on it in-house or continue with me into design work.',
     finalCta: 'Want to know what to fix first?',
     toolNote: {
       heading: 'Put a number on the problem first',

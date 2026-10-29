@@ -15,7 +15,7 @@ const includes = [
  */
 export default function Offer() {
   return (
-    <section id="diagnostic" className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="offer-heading">
+    <section id="diagnostic" className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="offer-heading">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
           <Reveal>

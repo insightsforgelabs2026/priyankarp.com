@@ -6,7 +6,7 @@ import { Reveal } from '@/components/Reveal'
  */
 export default function About() {
   return (
-    <section className="px-5 py-20 md:px-10 md:py-28" aria-labelledby="solo-heading">
+    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="solo-heading">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
           <Reveal>

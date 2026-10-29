@@ -42,7 +42,7 @@ const supporting = [
  */
 export default function Services() {
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-20 text-[var(--on-dark)] md:px-10 md:py-28" aria-labelledby="services-heading">
+    <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1440px]">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
           <Reveal className="md:col-span-8">
