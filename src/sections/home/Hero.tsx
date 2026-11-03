@@ -4,8 +4,8 @@ import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
 
 /**
- * 01 — HERO. Text-led editorial banner: pain-led headline, solo positioning,
- * the 2-Week UX Diagnostic as the hero offer. No banner imagery.
+ * 01 — HERO. Text-led editorial banner with a purpose-designed SVG visual:
+ * a product interface composition with workflow connections (banners/home.svg).
  */
 export default function Hero() {
   return (
@@ -13,21 +13,15 @@ export default function Hero() {
       <HeroBackground />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 right-0 hidden w-[38%] lg:block"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] lg:block"
         style={{
-          WebkitMaskImage: 'linear-gradient(to left, black 40%, transparent 95%)',
-          maskImage: 'linear-gradient(to left, black 40%, transparent 95%)',
+          WebkitMaskImage: 'linear-gradient(to left, black 45%, transparent 92%)',
+          maskImage: 'linear-gradient(to left, black 45%, transparent 92%)',
         }}
       >
-        <img
-          src="/banners/home.webp"
-          alt=""
-          width="1920"
-          height="1088"
-          loading="eager"
-          fetchPriority="high"
-          className="h-full w-full object-cover object-center opacity-70"
-        />
+        <div className="flex h-full items-center justify-end pr-6 opacity-90">
+          <img src="/banners/home.svg" alt="" width="560" height="400" loading="eager" fetchPriority="high" className="w-full max-w-[600px]" />
+        </div>
       </div>
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-16 pt-32 md:pb-24 md:pt-44">
