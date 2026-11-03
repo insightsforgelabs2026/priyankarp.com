@@ -34,7 +34,13 @@ export default function About() {
             </p>
           </Reveal>
           <Reveal delay={200}>
-            <Link to="/about" className="u-link mt-7 inline-block text-[15px] font-semibold text-[var(--brand)]">
+            <p className="mt-7 text-[15px] leading-relaxed text-[var(--ink)]">
+              <span className="font-semibold">Priyankar P</span>
+              <span className="text-[var(--text-secondary)]"> — Founder &amp; Product Designer</span>
+            </p>
+          </Reveal>
+          <Reveal delay={240}>
+            <Link to="/about" className="u-link mt-4 inline-block text-[15px] font-semibold text-[var(--brand)]">
               More about how I work →
             </Link>
           </Reveal>

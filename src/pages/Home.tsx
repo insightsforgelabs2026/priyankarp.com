@@ -3,6 +3,7 @@ import Hero from '@/sections/home/Hero'
 import Services from '@/sections/home/Services'
 import About from '@/sections/home/About'
 import HowIWork from '@/sections/home/HowIWork'
+import WaysToStart from '@/sections/home/WaysToStart'
 import Faq from '@/sections/home/Faq'
 import FinalCta from '@/sections/home/FinalCta'
 
@@ -20,6 +21,7 @@ export default function Home() {
       <Services />
       <About />
       <HowIWork />
+      <WaysToStart />
       <Faq />
       <FinalCta />
     </Layout>
