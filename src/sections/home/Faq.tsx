@@ -50,11 +50,11 @@ export default function Faq() {
         </div>
         <div className="md:col-span-8">
           <Reveal>
-            <Accordion type="single" collapsible defaultValue="item-0" className="border-t border-[var(--border)]">
+            <Accordion type="single" collapsible defaultValue="item-0" className="border-t">
               {faqs.map((f, i) => (
-                <AccordionItem key={f.q} value={`item-${i}`} className="border-[var(--border)]">
+                <AccordionItem key={f.q} value={`item-${i}`}>
                   <AccordionTrigger className="py-6 text-left hover:no-underline">
-                    <span className="t-sub pr-6 text-[var(--ink)]">{f.q}</span>
+                    <span className="t-sub pr-6">{f.q}</span>
                   </AccordionTrigger>
                   <AccordionContent>
                     <p className="max-w-2xl pb-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>

@@ -23,7 +23,7 @@ interface FormState {
 const initial: FormState = { name: '', email: '', company: '', type: '', timeline: '', budget: '', message: '' }
 
 const labelCls = 'mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]'
-const errCls = 'mt-1.5 text-sm font-semibold text-[var(--destructive)]'
+const errCls = 'mt-1.5 text-sm font-semibold text-[var(--danger)]'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
 export default function ContactPage() {
@@ -177,7 +177,7 @@ export default function ContactPage() {
                   {/* spam trap — invisible to humans */}
                   <input type="text" value={honey} onChange={(e) => setHoney(e.target.value)} className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                   {sendError && (
-                    <p role="alert" className="rounded-md border border-[var(--destructive)] bg-[var(--brand-tint)] p-4 text-sm font-semibold text-[var(--destructive)]">
+                    <p role="alert" className="rounded-md border border-[var(--danger)] bg-[var(--surface)] p-4 text-sm font-semibold text-[var(--danger)]">
                       The message couldn’t be sent. Please email{' '}
                       <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a> directly.
                     </p>

@@ -41,7 +41,6 @@ export default function Header() {
   const [open, setOpen] = useState(false) // mobile menu
   const [scrolled, setScrolled] = useState(false)
 
-  const servicesActive = pathname.startsWith('/services')
   // dark-transparent header only over the homepage hero, before scrolling
   const onDark = pathname === '/' && !scrolled && !open
 
@@ -93,15 +92,7 @@ export default function Header() {
                 l.to === '/services' ? (
                   <NavigationMenuItem key={l.to}>
                     <NavigationMenuTrigger
-                      className={`h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${
-                        servicesActive
-                          ? onDark
-                            ? 'text-[var(--brand-on-dark)]'
-                            : 'text-[var(--brand)]'
-                          : onDark
-                            ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)]'
-                            : 'text-[var(--ink)] hover:text-[var(--brand)]'
-                      }`}
+                      className="h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent"
                     >
                       Services
                     </NavigationMenuTrigger>
@@ -154,17 +145,13 @@ export default function Header() {
               <Button
                 variant="outline"
                 size="icon"
-                className={`h-11 w-11 lg:hidden ${
-                  onDark
-                    ? 'border-[var(--on-dark-line)] bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-[var(--on-dark)]'
-                    : ''
-                }`}
+                className="h-11 w-11 lg:hidden"
                 aria-label="Open menu"
               >
                 <Menu className="h-5 w-5" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[min(360px,90vw)] overflow-y-auto bg-[var(--bg)] p-0">
+            <SheetContent side="right" className="w-[min(360px,90vw)] overflow-y-auto p-0">
               <SheetHeader className="border-b border-[var(--border)] px-6 py-5 text-left">
                 <SheetTitle className="text-[15px] font-semibold text-[var(--ink)]">Menu</SheetTitle>
               </SheetHeader>
@@ -175,7 +162,7 @@ export default function Header() {
                       <li key={l.to}>
                         <Accordion type="single" collapsible>
                           <AccordionItem value="services" className="border-b border-[var(--border)]">
-                            <AccordionTrigger className={`py-3.5 text-base font-semibold hover:no-underline ${servicesActive ? 'text-[var(--brand)]' : 'text-[var(--ink)]'}`}>
+                            <AccordionTrigger className="py-3.5 text-base font-semibold hover:no-underline">
                               Services
                             </AccordionTrigger>
                             <AccordionContent>

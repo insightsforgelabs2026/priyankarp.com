@@ -233,11 +233,11 @@ export default function ServicePage() {
           </div>
           <div className="md:col-span-8">
             <Reveal>
-              <Accordion type="single" collapsible className="border-t border-[var(--border)]">
+              <Accordion type="single" collapsible className="border-t">
                 {s.faqs.map((f, i) => (
-                  <AccordionItem key={f.q} value={`faq-${i}`} className="border-[var(--border)]">
+                  <AccordionItem key={f.q} value={`faq-${i}`}>
                     <AccordionTrigger className="py-6 text-left hover:no-underline">
-                      <span className="pr-6 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{f.q}</span>
+                      <span className="pr-6 text-lg font-semibold tracking-[-0.01em]">{f.q}</span>
                     </AccordionTrigger>
                     <AccordionContent>
                       <p className="max-w-2xl pb-3 text-base text-[var(--text-secondary)]">{f.a}</p>
