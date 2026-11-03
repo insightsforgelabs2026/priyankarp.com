@@ -3,6 +3,11 @@ import Layout from '@/sections/Layout'
 import { CONTACT_EMAIL, FORM_ENDPOINTS } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
+import { Textarea } from '@/components/ui/textarea'
+import { Label } from '@/components/ui/label'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 
 interface FormState {
   name: string
@@ -16,10 +21,8 @@ interface FormState {
 
 const initial: FormState = { name: '', email: '', company: '', type: '', timeline: '', budget: '', message: '' }
 
-const fieldCls =
-  'w-full border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--ink)] placeholder:text-[var(--text-muted)] focus:border-[var(--brand)] focus:outline-none rounded-[var(--r-md)]'
 const labelCls = 'mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]'
-const errCls = 'mt-1.5 text-sm font-semibold text-[#c81e1e]'
+const errCls = 'mt-1.5 text-sm font-semibold text-[var(--destructive)]'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
 export default function ContactPage() {
@@ -125,19 +128,19 @@ export default function ContactPage() {
                 <form onSubmit={submit} noValidate className="space-y-7">
                   <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
                     <div>
-                      <label htmlFor="f-name" className={labelCls}>Name *</label>
-                      <input id="f-name" type="text" className={fieldCls} value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? 'e-name' : undefined} autoComplete="name" />
+                      <Label htmlFor="f-name" className={labelCls}>Name *</Label>
+                      <Input id="f-name" type="text" value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? 'e-name' : undefined} autoComplete="name" />
                       {errors.name && <p id="e-name" role="alert" className={errCls}>{errors.name}</p>}
                     </div>
                     <div>
-                      <label htmlFor="f-email" className={labelCls}>Email *</label>
-                      <input id="f-email" type="email" className={fieldCls} value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? 'e-email' : undefined} autoComplete="email" />
+                      <Label htmlFor="f-email" className={labelCls}>Email *</Label>
+                      <Input id="f-email" type="email" value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? 'e-email' : undefined} autoComplete="email" />
                       {errors.email && <p id="e-email" role="alert" className={errCls}>{errors.email}</p>}
                     </div>
                   </div>
                   <div>
-                    <label htmlFor="f-company" className={labelCls}>Company / product</label>
-                    <input id="f-company" type="text" className={fieldCls} value={form.company} onChange={set('company')} autoComplete="organization" />
+                    <Label htmlFor="f-company" className={labelCls}>Company / product</Label>
+                    <Input id="f-company" type="text" value={form.company} onChange={set('company')} autoComplete="organization" />
                   </div>
                   <fieldset>
                     <legend className={labelCls}>What do you need?</legend>
@@ -151,31 +154,36 @@ export default function ContactPage() {
                     </div>
                   </fieldset>
                   <div>
-                    <label htmlFor="f-budget" className={labelCls}>Budget range (optional)</label>
-                    <select id="f-budget" className={fieldCls} value={form.budget} onChange={set('budget')}>
-                      <option value="">Prefer not to say</option>
-                      <option value="Under $5k">Under $5k</option>
-                      <option value="$5k – $15k">$5k – $15k</option>
-                      <option value="$15k – $40k">$15k – $40k</option>
-                      <option value="$40k+">$40k+</option>
-                    </select>
+                    <Label htmlFor="f-budget" className={labelCls}>Budget range (optional)</Label>
+                    <Select value={form.budget} onValueChange={(v) => setForm({ ...form, budget: v })}>
+                      <SelectTrigger id="f-budget" className="w-full sm:max-w-xs">
+                        <SelectValue placeholder="Prefer not to say" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="Prefer not to say">Prefer not to say</SelectItem>
+                        <SelectItem value="Under $5k">Under $5k</SelectItem>
+                        <SelectItem value="$5k – $15k">$5k – $15k</SelectItem>
+                        <SelectItem value="$15k – $40k">$15k – $40k</SelectItem>
+                        <SelectItem value="$40k+">$40k+</SelectItem>
+                      </SelectContent>
+                    </Select>
                   </div>
                   <div>
-                    <label htmlFor="f-message" className={labelCls}>The problem, in your words *</label>
-                    <textarea id="f-message" rows={5} className={fieldCls} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'e-message' : undefined} placeholder="What are you building, what’s hard about it, and what would success look like?" />
+                    <Label htmlFor="f-message" className={labelCls}>The problem, in your words *</Label>
+                    <Textarea id="f-message" rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'e-message' : undefined} placeholder="What are you building, what’s hard about it, and what would success look like?" />
                     {errors.message && <p id="e-message" role="alert" className={errCls}>{errors.message}</p>}
                   </div>
                   {/* spam trap — invisible to humans */}
                   <input type="text" value={honey} onChange={(e) => setHoney(e.target.value)} className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                   {sendError && (
-                    <p role="alert" className="rounded-[var(--r-md)] border border-[#c81e1e] bg-[#fdf2f2] p-4 text-sm font-semibold text-[#c81e1e]">
+                    <p role="alert" className="rounded-md border border-[var(--destructive)] bg-[var(--brand-tint)] p-4 text-sm font-semibold text-[var(--destructive)]">
                       The message couldn’t be sent. Please email{' '}
                       <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a> directly.
                     </p>
                   )}
-                  <button type="submit" className="btn" disabled={sending} aria-disabled={sending}>
-                    {sending ? 'Sending…' : 'Start the Conversation →'}
-                  </button>
+                  <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
+                    {sending ? 'Sending…' : 'Start the conversation →'}
+                  </Button>
                 </form>
               </Reveal>
             )}

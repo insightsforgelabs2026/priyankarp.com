@@ -1,7 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
+import { Menu } from 'lucide-react'
 import { navServices } from '@/data/services'
 import { ServiceMark } from '@/components/ServiceMark'
+import { Button } from '@/components/ui/button'
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
 const links = [
   { label: 'Work', to: '/work' },
@@ -28,7 +32,6 @@ export default function Header() {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false) // mobile menu
   const [svcOpen, setSvcOpen] = useState(false) // desktop mega-menu
-  const [svcMobile, setSvcMobile] = useState(false) // mobile accordion
   const [scrolled, setScrolled] = useState(false)
   const menuBtnRef = useRef<HTMLButtonElement>(null)
   const svcWrapRef = useRef<HTMLDivElement>(null)
@@ -92,7 +95,7 @@ export default function Header() {
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         onDark
           ? 'border-transparent bg-transparent'
-          : 'border-[var(--border)] bg-[rgba(245,243,238,0.94)] backdrop-blur-sm'
+          : 'border-[var(--border)] bg-[var(--bg)]'
       }`}
     >
       <div className="mx-auto grid h-16 w-full max-w-[1440px] grid-cols-[1fr_auto] items-center px-5 md:h-[72px] md:px-10">
@@ -187,119 +190,102 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link
-            to="/contact"
-            className="hidden items-center gap-2 rounded-[var(--r-lg)] bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold tracking-[0.02em] text-white transition-colors hover:bg-[var(--brand-hover)] lg:inline-flex"
-          >
-            Start a project
-          </Link>
-          <button
-            ref={menuBtnRef}
-            className={`flex h-11 w-11 items-center justify-center rounded-[var(--r-md)] border lg:hidden ${
-              onDark
-                ? 'border-[var(--on-dark-line)] text-[var(--on-dark)]'
-                : 'border-[var(--border-strong)] text-[var(--ink)]'
-            }`}
-            onClick={() => setOpen(!open)}
-            aria-expanded={open}
-            aria-controls="mobile-nav"
-            aria-label={open ? 'Close menu' : 'Open menu'}
-          >
-            {open ? '✕' : '☰'}
-          </button>
+          <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
+            <Link to="/contact">Start a project</Link>
+          </Button>
+          <Sheet open={open} onOpenChange={setOpen}>
+            <SheetTrigger asChild>
+              <Button
+                ref={menuBtnRef}
+                variant="outline"
+                size="icon"
+                className={`h-11 w-11 lg:hidden ${
+                  onDark
+                    ? 'border-[var(--on-dark-line)] bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-[var(--on-dark)]'
+                    : ''
+                }`}
+                aria-label="Open menu"
+              >
+                <Menu className="h-5 w-5" />
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-[min(360px,90vw)] overflow-y-auto bg-[var(--bg)] p-0">
+              <SheetHeader className="border-b border-[var(--border)] px-6 py-5 text-left">
+                <SheetTitle className="text-[15px] font-semibold text-[var(--ink)]">Menu</SheetTitle>
+              </SheetHeader>
+              <nav className="px-6 py-4" aria-label="Mobile">
+                <ul className="space-y-1">
+                  {links.map((l) =>
+                    l.to === '/services' ? (
+                      <li key={l.to}>
+                        <Accordion type="single" collapsible>
+                          <AccordionItem value="services" className="border-b border-[var(--border)]">
+                            <AccordionTrigger className={`py-3.5 text-base font-semibold hover:no-underline ${servicesActive ? 'text-[var(--brand)]' : 'text-[var(--ink)]'}`}>
+                              Services
+                            </AccordionTrigger>
+                            <AccordionContent>
+                              <ul>
+                                {navServices.map((s) => (
+                                  <li key={s.title}>
+                                    <Link
+                                      to={s.to}
+                                      onClick={() => setOpen(false)}
+                                      className="group flex items-start gap-4 border-b border-[var(--border)] py-4"
+                                    >
+                                      <ServiceMark mark={s.mark} />
+                                      <span>
+                                        <span className="block text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)]">
+                                          {s.title}
+                                        </span>
+                                        <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
+                                          {s.desc}
+                                        </span>
+                                      </span>
+                                    </Link>
+                                  </li>
+                                ))}
+                                <li>
+                                  <NavLink
+                                    to="/services"
+                                    onClick={() => setOpen(false)}
+                                    className="block py-3.5 text-[13px] font-semibold text-[var(--brand)]"
+                                  >
+                                    All services →
+                                  </NavLink>
+                                </li>
+                              </ul>
+                            </AccordionContent>
+                          </AccordionItem>
+                        </Accordion>
+                      </li>
+                    ) : (
+                      <li key={l.to}>
+                        <NavLink
+                          to={l.to}
+                          onClick={() => setOpen(false)}
+                          className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold ${
+                            pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
+                          }`}
+                        >
+                          {l.label}
+                        </NavLink>
+                      </li>
+                    ),
+                  )}
+                  <li className="pt-4">
+                    <Button asChild size="lg" className="w-full justify-center">
+                      <Link to="/contact" onClick={() => setOpen(false)}>
+                        Start a project →
+                      </Link>
+                    </Button>
+                  </li>
+                </ul>
+              </nav>
+            </SheetContent>
+          </Sheet>
         </div>
         </div>
       </div>
-
-      {/* Mobile nav */}
-      {open && (
-        <nav id="mobile-nav" className="max-h-[calc(100dvh-64px)] overflow-y-auto border-t border-[var(--border)] bg-[var(--bg)] px-5 py-4 lg:hidden" aria-label="Mobile">
-          <ul className="space-y-1">
-            {links.map((l) =>
-              l.to === '/services' ? (
-                <li key={l.to}>
-                  <button
-                    type="button"
-                    className={`flex w-full items-center justify-between border-b border-[var(--border)] py-3.5 text-left text-base font-semibold ${
-                      servicesActive ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
-                    }`}
-                    aria-expanded={svcMobile}
-                    aria-controls="mobile-services"
-                    onClick={() => setSvcMobile(!svcMobile)}
-                  >
-                    Services
-                    <svg
-                      viewBox="0 0 10 6"
-                      className={`h-2 w-3 transition-transform duration-300 ${svcMobile ? 'rotate-180' : ''}`}
-                      aria-hidden
-                    >
-                      <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
-                    </svg>
-                  </button>
-                  <div
-                    id="mobile-services"
-                    className={`grid transition-all duration-300 ease-out ${
-                      svcMobile ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
-                    }`}
-                  >
-                    <ul className="overflow-hidden">
-                      {navServices.map((s) => (
-                        <li key={s.title}>
-                          <Link
-                            to={s.to}
-                            onClick={() => setOpen(false)}
-                            className="group flex items-start gap-4 border-b border-[var(--border)] py-4"
-                          >
-                            <ServiceMark mark={s.mark} />
-                            <span>
-                              <span className="block text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)]">
-                                {s.title}
-                              </span>
-                              <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
-                                {s.desc}
-                              </span>
-                            </span>
-                          </Link>
-                        </li>
-                      ))}
-                      <li>
-                        <NavLink
-                          to="/services"
-                          onClick={() => setOpen(false)}
-                          className="block py-3.5 text-[13px] font-semibold text-[var(--brand)]"
-                        >
-                          All services →
-                        </NavLink>
-                      </li>
-                    </ul>
-                  </div>
-                </li>
-              ) : (
-                <li key={l.to}>
-                  <NavLink
-                    to={l.to}
-                    onClick={() => setOpen(false)}
-                    className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold ${
-                      pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
-                    }`}
-                  >
-                    {l.label}
-                  </NavLink>
-                </li>
-              ),
-            )}
-            <li className="pt-3">
-              <Link
-                to="/contact"
-                onClick={() => setOpen(false)}
-                className="btn w-full justify-center"
-              >
-                Start a project →
-              </Link>
-            </li>
-          </ul>
-        </nav>
-      )}
     </header>
   )
 }

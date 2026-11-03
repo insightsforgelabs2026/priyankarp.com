@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import MeshBackground from '@/components/MeshBackground'
 
 /** map each service slug to its banner artwork (legacy slugs fold to canonical) */
@@ -230,15 +231,21 @@ export default function ServicePage() {
               </h2>
             </Reveal>
           </div>
-          <div className="space-y-8 md:col-span-8">
-            {s.faqs.map((f, i) => (
-              <Reveal key={f.q} delay={i * 60}>
-                <div className="border-b border-[var(--border)] pb-8">
-                  <h3 className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{f.q}</h3>
-                  <p className="mt-3 max-w-2xl text-base text-[var(--text-secondary)]">{f.a}</p>
-                </div>
-              </Reveal>
-            ))}
+          <div className="md:col-span-8">
+            <Reveal>
+              <Accordion type="single" collapsible className="border-t border-[var(--border)]">
+                {s.faqs.map((f, i) => (
+                  <AccordionItem key={f.q} value={`faq-${i}`} className="border-[var(--border)]">
+                    <AccordionTrigger className="py-6 text-left hover:no-underline">
+                      <span className="pr-6 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{f.q}</span>
+                    </AccordionTrigger>
+                    <AccordionContent>
+                      <p className="max-w-2xl pb-3 text-base text-[var(--text-secondary)]">{f.a}</p>
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -257,7 +264,7 @@ export default function ServicePage() {
                 </p>
                 <Link
                   to={s.toolNote.to}
-                  className="mt-5 inline-block font-semibold text-[var(--accent)] underline-offset-4 hover:underline"
+                  className="mt-5 inline-block font-semibold text-[var(--brand)] underline-offset-4 hover:underline"
                 >
                   {s.toolNote.label}
                 </Link>

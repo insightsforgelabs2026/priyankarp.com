@@ -1,5 +1,5 @@
-import { useState } from 'react'
 import { Reveal } from '@/components/Reveal'
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
 const faqs = [
   {
@@ -28,9 +28,8 @@ const faqs = [
   },
 ]
 
-/** FAQ — two questions not already answered on this page. */
+/** FAQ — shadcn Accordion (Radix): keyboard-accessible, brand-themed. */
 export default function Faq() {
-  const [open, setOpen] = useState<number>(0)
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="faq-heading">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 pt-10 md:grid-cols-12">
@@ -50,42 +49,20 @@ export default function Faq() {
           </Reveal>
         </div>
         <div className="md:col-span-8">
-          <div className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
-            {faqs.map((f, i) => {
-              const expanded = open === i
-              return (
-                <Reveal key={f.q} delay={i * 50}>
-                  <h3>
-                    <button
-                      type="button"
-                      aria-expanded={expanded}
-                      aria-controls={`faq-panel-${i}`}
-                      id={`faq-button-${i}`}
-                      onClick={() => setOpen(expanded ? -1 : i)}
-                      className="flex w-full items-center justify-between gap-6 py-6 text-left"
-                    >
-                      <span className="t-sub min-w-0 flex-1 break-words text-[var(--ink)]">{f.q}</span>
-                      <span
-                        aria-hidden="true"
-                        className="flex h-5 w-5 shrink-0 items-center justify-center text-xl font-normal leading-none text-[var(--brand)]"
-                      >
-                        <span className={`transition-transform duration-300 ${expanded ? 'rotate-45' : ''}`}>+</span>
-                      </span>
-                    </button>
-                  </h3>
-                  <div
-                    id={`faq-panel-${i}`}
-                    role="region"
-                    aria-labelledby={`faq-button-${i}`}
-                    hidden={!expanded}
-                    className="pb-7 pl-0 md:pl-[2.6rem]"
-                  >
-                    <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
-                  </div>
-                </Reveal>
-              )
-            })}
-          </div>
+          <Reveal>
+            <Accordion type="single" collapsible defaultValue="item-0" className="border-t border-[var(--border)]">
+              {faqs.map((f, i) => (
+                <AccordionItem key={f.q} value={`item-${i}`} className="border-[var(--border)]">
+                  <AccordionTrigger className="py-6 text-left hover:no-underline">
+                    <span className="t-sub pr-6 text-[var(--ink)]">{f.q}</span>
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <p className="max-w-2xl pb-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </Reveal>
         </div>
       </div>
     </section>

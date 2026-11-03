@@ -49,6 +49,29 @@
     --r-xl: 16px;
     --r-section: 20px;
     --r-full: 999px;
+
+    /* ── Shadcn UI tokens — mapped to the logo-verified brand palette ──
+       Official shadcn semantic tokens, themed (not overridden): every
+       value resolves to the brand tokens above. */
+    --background: var(--bg);
+    --foreground: var(--ink);
+    --card: var(--surface);
+    --card-foreground: var(--ink);
+    --popover: var(--surface);
+    --popover-foreground: var(--ink);
+    --primary: var(--brand);
+    --primary-foreground: #ffffff;
+    --secondary: var(--brand-tint);
+    --secondary-foreground: var(--ink);
+    --muted: var(--surface-soft);
+    --muted-foreground: var(--text-muted);
+    --accent: var(--brand-tint);
+    --accent-foreground: var(--ink);
+    --destructive: #c3362b;
+    --destructive-foreground: #ffffff;
+    --input: var(--border-strong);
+    --ring: var(--focus);
+    --radius: var(--r-md);
   }
 
   body {
