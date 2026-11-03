@@ -8,6 +8,7 @@ import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Label } from '@/components/ui/label'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 
 interface FormState {
   name: string
@@ -190,18 +191,22 @@ export default function ContactPage() {
           </div>
           <aside className="md:col-span-5" aria-label="Direct contact and next steps">
             <Reveal delay={100}>
-              <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7 md:p-8">
-                <h3 className="t-meta text-[var(--text-muted)]">Prefer email?</h3>
-                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block text-base font-semibold text-[var(--brand)]">
-                  {CONTACT_EMAIL}
-                </a>
-                <h3 className="t-meta mt-8 text-[var(--text-muted)]">What happens next</h3>
-                <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
-                  <li>You describe the problem.</li>
-                  <li>You get an honest read on fit, within one working day.</li>
-                  <li>If it fits, a written scope with deliverables, timeline and commercials — before anything starts.</li>
-                </ol>
-              </div>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="t-meta text-[var(--text-muted)]">Prefer email?</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block text-base font-semibold text-[var(--brand)]">
+                    {CONTACT_EMAIL}
+                  </a>
+                  <h3 className="t-meta mt-8 text-[var(--text-muted)]">What happens next</h3>
+                  <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+                    <li>You describe the problem.</li>
+                    <li>You get an honest read on fit, within one working day.</li>
+                    <li>If it fits, a written scope with deliverables, timeline and commercials — before anything starts.</li>
+                  </ol>
+                </CardContent>
+              </Card>
             </Reveal>
           </aside>
         </div>

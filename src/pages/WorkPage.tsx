@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import PageHero from '@/sections/PageHero'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import { Badge } from '@/components/ui/badge'
 
 /** Work archive — the studio's project record, presented like an index. */
 export default function WorkPage() {
@@ -36,7 +37,7 @@ export default function WorkPage() {
                 {/* Metadata row — editorial, under the poster */}
                 <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-6 px-5 pt-8 md:grid-cols-12 md:gap-10 md:px-10 md:pt-10">
                   <div className="md:col-span-5">
-                    <p className="t-meta text-[var(--brand)]">{p.category}</p>
+                    <Badge variant="secondary" className="font-semibold tracking-wide">{p.category}</Badge>
                     <h2 className="t-sec mt-3 text-[var(--ink)]">
                       <Link to={`/work/${p.slug}`} className="u-link">{p.name}</Link>
                     </h2>

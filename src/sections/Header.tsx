@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { Menu } from 'lucide-react'
 import { navServices } from '@/data/services'
@@ -6,6 +6,14 @@ import { ServiceMark } from '@/components/ServiceMark'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
+import {
+  NavigationMenu,
+  NavigationMenuContent,
+  NavigationMenuItem,
+  NavigationMenuLink,
+  NavigationMenuList,
+  NavigationMenuTrigger,
+} from '@/components/ui/navigation-menu'
 
 const links = [
   { label: 'Work', to: '/work' },
@@ -31,11 +39,7 @@ const navCls = (active: boolean, onDark: boolean) =>
 export default function Header() {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false) // mobile menu
-  const [svcOpen, setSvcOpen] = useState(false) // desktop mega-menu
   const [scrolled, setScrolled] = useState(false)
-  const menuBtnRef = useRef<HTMLButtonElement>(null)
-  const svcWrapRef = useRef<HTMLDivElement>(null)
-  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   const servicesActive = pathname.startsWith('/services')
   // dark-transparent header only over the homepage hero, before scrolling
@@ -53,41 +57,6 @@ export default function Header() {
   if (prevPath !== pathname) {
     setPrevPath(pathname)
     setOpen(false)
-    setSvcOpen(false)
-  }
-
-  // Esc closes whichever menu is open
-  useEffect(() => {
-    if (!open && !svcOpen) return
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setSvcOpen(false)
-        setOpen(false)
-        menuBtnRef.current?.focus()
-      }
-    }
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
-  }, [open, svcOpen])
-
-  // click outside closes the mega-menu
-  useEffect(() => {
-    if (!svcOpen) return
-    const onDown = (e: MouseEvent) => {
-      if (svcWrapRef.current && !svcWrapRef.current.contains(e.target as Node)) setSvcOpen(false)
-    }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
-  }, [svcOpen])
-
-  // hover intent — small delay before closing so the pointer can travel into the panel
-  const openSvc = () => {
-    if (closeTimer.current) clearTimeout(closeTimer.current)
-    setSvcOpen(true)
-  }
-  const queueCloseSvc = () => {
-    if (closeTimer.current) clearTimeout(closeTimer.current)
-    closeTimer.current = setTimeout(() => setSvcOpen(false), 140)
   }
 
   return (
@@ -117,76 +86,63 @@ export default function Header() {
         {/* Desktop nav */}
         {/* Right cluster: nav + CTA aligned to the right */}
         <div className="flex items-center gap-8 justify-self-end">
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
-          {links.map((l) =>
-            l.to === '/services' ? (
-              <div
-                key={l.to}
-                ref={svcWrapRef}
-                className="relative self-stretch"
-                onMouseEnter={openSvc}
-                onMouseLeave={queueCloseSvc}
-              >
-                <button
-                  type="button"
-                  className={`${navCls(servicesActive, onDark)} flex h-full items-center gap-1.5`}
-                  aria-expanded={svcOpen}
-                  aria-controls="services-menu"
-                  onClick={() => setSvcOpen(!svcOpen)}
-                >
-                  Services
-                  <svg
-                    viewBox="0 0 10 6"
-                    className={`block h-1.5 w-2.5 shrink-0 self-center transition-transform duration-300 ${svcOpen ? 'rotate-180' : ''}`}
-                    aria-hidden
-                  >
-                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
-                  </svg>
-                </button>
-
-                {/* Mega-menu panel */}
-                <div
-                  id="services-menu"
-                  className={`absolute left-1/2 top-full z-50 pt-4 text-base leading-normal transition-all duration-300 ease-out ${
-                    svcOpen
-                      ? 'visible -translate-x-1/2 translate-y-0 opacity-100'
-                      : 'invisible -translate-x-1/2 translate-y-2 opacity-0'
-                  }`}
-                >
-                  <div className="w-[min(320px,calc(100vw-3rem))] rounded-[var(--r-xl)] border border-[var(--border-strong)] bg-[var(--surface)] px-6 py-5 shadow-[0_24px_64px_rgba(20,20,16,0.14)]">
-                    <ul>
-                      {navServices.map((s, i) => (
-                        <li key={s.title}>
-                          <Link
-                            to={s.to}
-                            onClick={() => setSvcOpen(false)}
-                            className={`group inline-flex items-center gap-2 py-2.5 text-[15px] font-medium text-[var(--ink)] transition-colors duration-300 hover:text-[var(--brand)] ${i > 0 ? 'mt-1' : ''}`}
-                          >
-                            <span className="underline decoration-transparent underline-offset-4 transition-[text-decoration-color] duration-300 group-hover:decoration-current">
-                              {s.title}
-                            </span>
-                          </Link>
+        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+          <NavigationMenu>
+            <NavigationMenuList className="gap-6">
+              {links.map((l) =>
+                l.to === '/services' ? (
+                  <NavigationMenuItem key={l.to}>
+                    <NavigationMenuTrigger
+                      className={`h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${
+                        servicesActive
+                          ? onDark
+                            ? 'text-[var(--brand-on-dark)]'
+                            : 'text-[var(--brand)]'
+                          : onDark
+                            ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)]'
+                            : 'text-[var(--ink)] hover:text-[var(--brand)]'
+                      }`}
+                    >
+                      Services
+                    </NavigationMenuTrigger>
+                    <NavigationMenuContent>
+                      <ul className="w-[min(320px,calc(100vw-3rem))] px-6 py-5">
+                        {navServices.map((s, i) => (
+                          <li key={s.title}>
+                            <NavigationMenuLink asChild>
+                              <Link
+                                to={s.to}
+                                className={`group inline-flex items-center gap-2 py-2.5 text-[15px] font-medium text-[var(--ink)] transition-colors duration-300 hover:text-[var(--brand)] ${i > 0 ? 'mt-1' : ''}`}
+                              >
+                                <span className="underline decoration-transparent underline-offset-4 transition-[text-decoration-color] duration-300 group-hover:decoration-current">
+                                  {s.title}
+                                </span>
+                              </Link>
+                            </NavigationMenuLink>
+                          </li>
+                        ))}
+                        <li className="mt-3 border-t border-[var(--border)] pt-3">
+                          <NavigationMenuLink asChild>
+                            <Link to="/services" className="u-link text-[13px] font-semibold text-[var(--brand)]">
+                              All services →
+                            </Link>
+                          </NavigationMenuLink>
                         </li>
-                      ))}
-                      <li className="mt-3 border-t border-[var(--border)] pt-3">
-                        <Link
-                          to="/services"
-                          className="u-link text-[13px] font-semibold text-[var(--brand)]"
-                          onClick={() => setSvcOpen(false)}
-                        >
-                          All services →
-                        </Link>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            ) : (
-              <NavLink key={l.to} to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
-                {l.label}
-              </NavLink>
-            ),
-          )}
+                      </ul>
+                    </NavigationMenuContent>
+                  </NavigationMenuItem>
+                ) : (
+                  <NavigationMenuItem key={l.to}>
+                    <NavigationMenuLink asChild>
+                      <NavLink to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
+                        {l.label}
+                      </NavLink>
+                    </NavigationMenuLink>
+                  </NavigationMenuItem>
+                ),
+              )}
+            </NavigationMenuList>
+          </NavigationMenu>
         </nav>
 
         <div className="flex items-center gap-3">
@@ -196,7 +152,6 @@ export default function Header() {
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
               <Button
-                ref={menuBtnRef}
                 variant="outline"
                 size="icon"
                 className={`h-11 w-11 lg:hidden ${

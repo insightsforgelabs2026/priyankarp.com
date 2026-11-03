@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Button } from '@/components/ui/button'
+import { Card, CardContent } from '@/components/ui/card'
 
 /**
  * Workflow Friction Calculator — minimalist, text-first.
@@ -28,7 +29,8 @@ export default function WorkflowFrictionCalculator() {
   }
 
   return (
-    <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7 md:p-10">
+    <Card>
+      <CardContent className="p-7 md:p-10">
       <div className="grid grid-cols-1 gap-7 sm:grid-cols-3">
         <div>
           <Label htmlFor="wf-users" className={labelCls}>
@@ -101,6 +103,7 @@ export default function WorkflowFrictionCalculator() {
           </p>
         )}
       </div>
-    </div>
+      </CardContent>
+    </Card>
   )
 }
