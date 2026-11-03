@@ -102,7 +102,7 @@ export const services: Service[] = [
     hero: 'Make AI products easier to understand and trust.',
     sub: 'Design AI experiences that communicate clearly, support human judgement and give people control over important decisions.',
     tagline: 'Make AI useful, understandable and trustworthy.',
-    cta: 'Discuss Your AI Feature',
+    cta: 'Discuss your AI feature',
     problems: [
       'Unclear AI behavior',
       'Low trust in the output',
@@ -155,7 +155,7 @@ export const services: Service[] = [
     hero: 'Make your product easier to use.',
     sub: 'Clarify complex workflows, organise information and create interfaces that help people get things done.',
     tagline: 'Turn complicated product problems into clear experiences.',
-    cta: 'Discuss Your Product',
+    cta: 'Discuss your product',
     problems: [
       'Confusing workflows',
       'Poor navigation',
@@ -321,7 +321,7 @@ export const services: Service[] = [
     hero: 'A website and identity that make your value clear.',
     sub: 'Turn your offer into a clear, well-structured website — and a consistent visual identity — that helps the right people understand your business and take action.',
     tagline: 'Websites designed and built to communicate clearly.',
-    cta: 'Discuss Your Website',
+    cta: 'Discuss your website',
     problems: [
       'The site doesn’t explain the product clearly',
       'Visitors don’t become enquiries',

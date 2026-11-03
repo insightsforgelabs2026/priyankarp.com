@@ -183,7 +183,7 @@ export default function ContactPage() {
                     </p>
                   )}
                   <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
-                    {sending ? 'Sending…' : 'Start the conversation →'}
+                    {sending ? 'Sending…' : 'Send the enquiry →'}
                   </Button>
                 </form>
               </Reveal>

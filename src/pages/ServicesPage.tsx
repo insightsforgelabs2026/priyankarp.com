@@ -90,7 +90,7 @@ export default function ServicesPage() {
           </ol>
           <Reveal delay={120}>
             <p className="t-meta mt-8 text-[var(--text-muted)]">
-Core practice: Product Design · AI Product Design · UX Design & Audit · 2-Week UX Diagnostic. Websites and brand design complement them when the engagement calls for it.
+Product design and AI product design are the core of the practice — with UX audits and the 2-week diagnostic as focused entry points. Branding, website design and frontend development complete the offer when the engagement calls for them.
             </p>
           </Reveal>
         </div>

@@ -61,8 +61,9 @@ export default function Services() {
         </ol>
         <Reveal delay={120}>
           <p className="mt-10 max-w-2xl text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-            Product and AI design are the core of the practice. Brand and website design are
-            complementary — there when your product’s story needs them. A focused
+            You work directly with the founder — the person on the call is the person doing the
+            design. Product and AI design are the core of the practice; brand, website design and
+            frontend development are complementary. A focused
             {' '}<Link to="/services/ux-design-audit" className="u-link font-semibold text-[var(--on-dark)]">UX audit</Link>{' '}
             or{' '}
             <Link to="/services/ux-diagnostic" className="u-link font-semibold text-[var(--on-dark)]">2-week UX diagnostic</Link>{' '}
