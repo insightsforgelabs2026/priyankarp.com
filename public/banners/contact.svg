@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
+  <!-- Contact: minimal distinctive mark — one conversation opening -->
+  <style>
+    .fr{fill:#0d1848}.st{stroke:#2f4090;stroke-width:1.25}
+    .bar{fill:#3155ff}.on{fill:#8090ff}.bg{fill:#f5f3ee}
+    .ln{stroke:#3d54b8;stroke-width:1.5}
+    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+  </style>
+
+  <!-- two marks meeting -->
+  <circle class="fr st" cx="200" cy="180" r="64"/>
+  <circle class="bar" cx="330" cy="220" r="64"/>
+  <!-- intersection reading -->
+  <circle class="bg" cx="265" cy="140" r="5"/>
+  <circle class="on" cx="265" cy="220" r="5"/>
+
+  <!-- restrained rules -->
+  <path class="ln" d="M56 320 H504" opacity=".35"/>
+  <circle class="on" cx="56" cy="320" r="3.5"/>
+  <text class="tag" x="76" y="324">HELLO@PRIYANKARP.COM</text>
+  <text class="tag" x="440" y="324" opacity=".6">REPLIES WITHIN 24H</text>
+</svg>

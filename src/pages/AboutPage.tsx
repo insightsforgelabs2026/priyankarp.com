@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import MeshBackground from '@/components/MeshBackground'
+import PageBanner from '@/components/PageBanner'
 import { Reveal } from '@/components/Reveal'
 import { projects } from '@/data/projects'
 import { industries } from '@/data/industries'
@@ -17,23 +18,7 @@ export default function AboutPage() {
       {/* 01 — HERO */}
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
         <MeshBackground />
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] lg:block"
-          style={{
-            WebkitMaskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
-            maskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
-          }}
-        >
-          <img
-            src="/banners/about.webp"
-            alt=""
-            width="1920"
-            height="1088"
-            loading="eager"
-            className="h-full w-full object-cover object-center opacity-80"
-          />
-        </div>
+        <PageBanner name="about" />
         <div className="relative mx-auto max-w-[1440px] pb-16 pt-16 md:pb-24 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">

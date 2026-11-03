@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
+  <!-- Process: Discover → Define → Design → Deliver -->
+  <style>
+    .fr{fill:#0d1848}.st{stroke:#2f4090;stroke-width:1.25}
+    .bar{fill:#3155ff}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#8090ff}.bg{fill:#f5f3ee}
+    .ln{stroke:#3d54b8;stroke-width:1.5}
+    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .num{fill:#f5f3ee;font-family:Manrope,sans-serif;font-size:15px;font-weight:800}
+  </style>
+  <text class="tag" x="56" y="46">PROBLEM → PRODUCT</text>
+  <path class="ln" d="M56 56 H504" opacity=".4"/>
+
+  <!-- progression spine -->
+  <path class="ln" d="M88 190 H472" opacity=".7"/>
+  <path d="M472 190 l-9 -5 v10 z" fill="#3d54b8"/>
+
+  <!-- stage 1: circle (discover) -->
+  <circle class="fr st" cx="96" cy="190" r="40"/>
+  <circle class="on" cx="96" cy="190" r="4"/>
+  <circle class="dimmer" cx="82" cy="178" r="3"/>
+  <circle class="dimmer" cx="110" cy="182" r="3"/>
+  <circle class="dimmer" cx="96" cy="206" r="3"/>
+  <text class="num" x="84" y="142">01</text>
+  <text class="tag" x="66" y="252">DISCOVER</text>
+
+  <!-- stage 2: two shapes aligning (define) -->
+  <g>
+    <rect class="fr st" x="180" y="150" width="56" height="56" rx="8"/>
+    <rect class="fr st" x="216" y="174" width="56" height="56" rx="8"/>
+    <rect class="bar" x="216" y="174" width="20" height="20" rx="4"/>
+    <text class="num" x="200" y="142">02</text>
+    <text class="tag" x="206" y="252">DEFINE</text>
+  </g>
+
+  <!-- stage 3: layered forms (design) -->
+  <g>
+    <rect class="fr st" x="308" y="150" width="64" height="64" rx="10"/>
+    <rect class="fr st" x="322" y="164" width="64" height="64" rx="10"/>
+    <rect class="bar" x="322" y="164" width="64" height="10" rx="5"/>
+    <rect class="dimmer" x="332" y="186" width="44" height="6" rx="3"/>
+    <rect class="dim" x="332" y="200" width="32" height="6" rx="3"/>
+    <text class="num" x="322" y="142">03</text>
+    <text class="tag" x="324" y="252">DESIGN</text>
+  </g>
+
+  <!-- stage 4: delivered tile with check (deliver) -->
+  <g>
+    <rect class="bar" x="424" y="150" width="80" height="80" rx="12"/>
+    <path d="M448 192 l12 12 22 -24" stroke="#f5f3ee" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="num" x="436" y="142">04</text>
+    <text class="tag" x="432" y="252">DELIVER</text>
+  </g>
+
+  <path class="ln" d="M56 320 H504" opacity=".3"/>
+  <text class="tag" x="56" y="345" opacity=".7">CLEAR STAGES · DIRECT COLLABORATION</text>
+</svg>

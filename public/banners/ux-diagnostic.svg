@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
+  <!-- UX Diagnostic: two-week sprint — core workflow under a fixed timeline -->
+  <style>
+    .fr{fill:#0d1848}.fr2{fill:#101d58}.st{stroke:#2f4090;stroke-width:1.25}
+    .bar{fill:#3155ff}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#8090ff}.bg{fill:#f5f3ee}
+    .ln{stroke:#3d54b8;stroke-width:1.5}
+    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .day{fill:#8090ff;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.1em}
+  </style>
+  <text class="tag" x="56" y="46">FIXED SCOPE · TWO WEEKS · ROADMAP</text>
+  <path class="ln" d="M56 56 H504" opacity=".4"/>
+
+  <!-- 14-day timeline -->
+  <g>
+    <path class="ln" d="M72 104 H488"/>
+    <circle class="on" cx="72" cy="104" r="4"/>
+    <circle class="bg" cx="488" cy="104" r="4"/>
+    <text class="day" x="64" y="126">DAY 1</text>
+    <text class="day" x="452" y="126">DAY 14</text>
+    <!-- progress -->
+    <path d="M72 104 H280" stroke="#3155ff" stroke-width="3"/>
+    <!-- milestone ticks -->
+    <rect class="dimmer" x="180" y="99" width="3" height="10"/>
+    <rect class="dimmer" x="280" y="97" width="3" height="14"/>
+    <rect class="dimmer" x="384" y="99" width="3" height="10"/>
+    <text class="day" x="168" y="90">MAP</text>
+    <text class="day" x="262" y="90">FINDINGS</text>
+    <text class="day" x="366" y="90">ROADMAP</text>
+  </g>
+
+  <!-- workflow map card -->
+  <g>
+    <rect class="fr st" x="72" y="156" width="216" height="128" rx="10"/>
+    <rect class="dim" x="88" y="172" width="80" height="8" rx="4"/>
+    <path class="ln" d="M98 210 h40 m0 0 v22 m0 -22 h50 m0 0 v-14 m0 14 h34"/>
+    <circle class="on" cx="98" cy="210" r="5"/>
+    <circle class="dim" cx="138" cy="210" r="5"/>
+    <circle class="dim" cx="138" cy="232" r="5"/>
+    <circle class="bar" cx="188" cy="196" r="6"/>
+    <circle class="dim" cx="188" cy="224" r="5"/>
+    <rect class="dimmer" x="88" y="252" width="140" height="6" rx="3"/>
+    <rect class="dimmer" x="88" y="266" width="110" height="6" rx="3"/>
+  </g>
+
+  <!-- findings card -->
+  <g>
+    <rect class="fr st" x="312" y="156" width="176" height="128" rx="10"/>
+    <rect class="bar" x="312" y="156" width="176" height="26" rx="10"/>
+    <rect class="bar" x="312" y="170" width="176" height="12"/>
+    <text x="328" y="173" fill="#f5f3ee" font-family="Manrope,sans-serif" font-size="9px" letter-spacing=".12em">PRIORITISED FINDINGS</text>
+    <rect class="dim" x="328" y="196" width="12" height="8" rx="2"/>
+    <rect class="dimmer" x="348" y="197" width="120" height="6" rx="3"/>
+    <rect class="dim" x="328" y="216" width="12" height="8" rx="2"/>
+    <rect class="dimmer" x="348" y="217" width="96" height="6" rx="3"/>
+    <rect class="dim" x="328" y="236" width="12" height="8" rx="2"/>
+    <rect class="dimmer" x="348" y="237" width="108" height="6" rx="3"/>
+    <rect class="bar" x="328" y="258" width="60" height="12" rx="6"/>
+  </g>
+
+  <path class="ln" d="M56 336 H504" opacity=".3"/>
+  <text class="tag" x="56" y="361" opacity=".7">04 — DIAGNOSTIC</text>
+</svg>

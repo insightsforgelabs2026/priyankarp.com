@@ -1,79 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
-  <!-- Home hero visual: product interface composition with workflow connections -->
-  <defs>
-    <style>
-      .s{stroke:#4d63c8;stroke-width:1.25;fill:#0d1848}
-      .s2{stroke:#3155ff;stroke-width:1.5;fill:#111f5c}
-      .bar{fill:#3155ff}
-      .dim{fill:#3a4ba0}
-      .dimmer{fill:#2a3a80}
-      .dot{fill:#8090ff}
-      .line{stroke:#3d54b8;stroke-width:1.5}
-      .pulse{stroke:#8090ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-dasharray:6 10}
-      .txt{fill:#8090ff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.14em}
-    </style>
-  </defs>
+  <!-- Home: editorial composition — product structure, hierarchy, connected workflows -->
+  <style>
+    .fr{fill:#0d1848}
+    .fr2{fill:#101d58}
+    .st{stroke:#2f4090;stroke-width:1.25}
+    .bar{fill:#3155ff}
+    .dim{fill:#3a4ba0}
+    .dimmer{fill:#2a3a80}
+    .on{fill:#8090ff}
+    .bg{fill:#f5f3ee}
+    .ln{stroke:#3d54b8;stroke-width:1.5}
+    .ln2{stroke:#8090ff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
+    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+  </style>
 
-  <!-- workflow connectors (behind panels) -->
-  <path class="line" d="M200 118 H238" />
-  <path class="line" d="M416 118 H430 V210 H416" />
-  <path class="line" d="M330 340 H360 V292" />
-  <path class="pulse" d="M200 118 H238" />
-  <path class="pulse" d="M330 340 H360 V292" />
-  <circle class="dot" cx="200" cy="118" r="3.5"/>
-  <circle class="dot" cx="238" cy="118" r="3.5"/>
-  <circle class="dot" cx="430" cy="210" r="3.5"/>
-  <circle class="dot" cx="360" cy="292" r="3.5"/>
+  <!-- masthead rules: editorial frame -->
+  <path class="ln" d="M56 56 H300" opacity=".55"/>
+  <path class="ln" d="M56 60 H220" opacity=".25"/>
+  <circle class="on" cx="56" cy="58" r="3.5"/>
 
-  <!-- panel A: workflow list (top left) -->
+  <!-- large display block: the product -->
   <g>
-    <rect class="s" x="48" y="56" width="152" height="124" rx="8"/>
-    <rect class="bar" x="48" y="56" width="152" height="26" rx="8"/>
-    <rect class="bar" x="48" y="70" width="152" height="12"/>
-    <circle cx="62" cy="69" r="3.5" fill="#0d1848"/>
-    <circle cx="74" cy="69" r="3.5" fill="#8090ff" opacity=".8"/>
-    <rect class="dim" x="64" y="96" width="90" height="8" rx="4"/>
-    <rect class="dimmer" x="64" y="114" width="118" height="8" rx="4"/>
-    <rect class="dimmer" x="64" y="132" width="104" height="8" rx="4"/>
-    <rect class="dim" x="64" y="150" width="72" height="8" rx="4"/>
-    <rect x="170" y="150" width="16" height="8" rx="4" fill="#3155ff"/>
+    <rect class="fr st" x="56" y="96" width="240" height="164" rx="10"/>
+    <!-- sidebar -->
+    <rect class="fr2" x="56" y="96" width="56" height="164" rx="10"/>
+    <rect class="fr2" x="96" y="96" width="16" height="164"/>
+    <rect class="dim" x="70" y="116" width="28" height="6" rx="3"/>
+    <rect class="dimmer" x="70" y="132" width="28" height="6" rx="3"/>
+    <rect class="bar" x="70" y="148" width="28" height="6" rx="3"/>
+    <rect class="dimmer" x="70" y="164" width="28" height="6" rx="3"/>
+    <!-- content hierarchy -->
+    <rect class="dim" x="130" y="116" width="96" height="10" rx="5"/>
+    <rect class="dimmer" x="130" y="136" width="140" height="7" rx="3.5"/>
+    <rect class="dimmer" x="130" y="151" width="120" height="7" rx="3.5"/>
+    <!-- two tiles -->
+    <rect class="fr2 st" x="130" y="172" width="64" height="52" rx="6"/>
+    <rect class="fr2 st" x="206" y="172" width="64" height="52" rx="6"/>
+    <rect class="bar" x="142" y="186" width="24" height="8" rx="4"/>
+    <rect class="dimmer" x="142" y="202" width="40" height="6" rx="3"/>
+    <rect class="dim" x="218" y="186" width="24" height="8" rx="4"/>
+    <rect class="dimmer" x="218" y="202" width="40" height="6" rx="3"/>
+    <rect class="bar" x="130" y="236" width="56" height="12" rx="6"/>
   </g>
 
-  <!-- panel B: main dashboard (top right, focal) -->
+  <!-- vertical structure mark: hierarchy column -->
   <g>
-    <rect class="s2" x="252" y="36" width="164" height="196" rx="8"/>
-    <rect class="dim" x="268" y="54" width="76" height="9" rx="4.5"/>
-    <rect class="dimmer" x="268" y="72" width="48" height="7" rx="3.5"/>
-    <!-- chart -->
-    <rect class="dimmer" x="268" y="150" width="16" height="58" rx="2"/>
-    <rect class="dimmer" x="292" y="132" width="16" height="76" rx="2"/>
-    <rect x="316" y="112" width="16" height="96" rx="2" fill="#3155ff"/>
-    <rect class="dimmer" x="340" y="142" width="16" height="66" rx="2"/>
-    <rect class="dimmer" x="364" y="122" width="16" height="86" rx="2"/>
-    <path d="M268 210 H400" stroke="#3a4ba0" stroke-width="1"/>
-    <!-- CTA -->
-    <rect class="bar" x="268" y="94" width="64" height="18" rx="9"/>
+    <rect class="bg" x="330" y="96" width="4" height="164"/>
+    <rect class="bar" x="330" y="96" width="4" height="56"/>
   </g>
 
-  <!-- panel C: detail / AI card (bottom right) -->
+  <!-- secondary card: connected workflow node -->
+  <path class="ln2" d="M296 178 H352"/>
+  <circle class="on" cx="352" cy="178" r="3.5"/>
   <g>
-    <rect class="s" x="316" y="246" width="180" height="92" rx="8"/>
-    <circle cx="338" cy="272" r="9" fill="#3155ff"/>
-    <rect class="dim" x="356" y="264" width="88" height="8" rx="4"/>
-    <rect class="dimmer" x="356" y="280" width="60" height="7" rx="3.5"/>
-    <rect class="dimmer" x="332" y="302" width="148" height="7" rx="3.5"/>
-    <rect class="dimmer" x="332" y="317" width="118" height="7" rx="3.5"/>
+    <rect class="fr st" x="360" y="120" width="148" height="116" rx="10"/>
+    <rect class="bar" x="360" y="120" width="148" height="30" rx="10"/>
+    <rect class="bar" x="360" y="138" width="148" height="12"/>
+    <rect class="fr" x="372" y="129" width="52" height="8" rx="4"/>
+    <rect class="dim" x="376" y="166" width="80" height="7" rx="3.5"/>
+    <rect class="dimmer" x="376" y="182" width="116" height="7" rx="3.5"/>
+    <rect class="dimmer" x="376" y="198" width="96" height="7" rx="3.5"/>
+    <circle class="on" cx="488" cy="170" r="4"/>
   </g>
 
-  <!-- panel D: small status card (bottom left) -->
+  <!-- third node: output tile -->
+  <path class="ln2" d="M434 236 V288 H392"/>
+  <circle class="on" cx="392" cy="288" r="3.5"/>
   <g>
-    <rect class="s" x="96" y="252" width="128" height="88" rx="8"/>
-    <rect class="dim" x="112" y="270" width="56" height="8" rx="4"/>
-    <rect class="dimmer" x="112" y="288" width="96" height="7" rx="3.5"/>
-    <rect class="dimmer" x="112" y="303" width="80" height="7" rx="3.5"/>
-    <rect class="bar" x="112" y="318" width="40" height="10" rx="5"/>
+    <rect class="fr st" x="240" y="288" width="144" height="56" rx="8"/>
+    <rect class="dim" x="256" y="304" width="64" height="7" rx="3.5"/>
+    <rect class="dimmer" x="256" y="320" width="104" height="6" rx="3"/>
+    <rect class="bar" x="384" y="288" width="24" height="56" rx="8"/>
+    <path d="M392 316 h8 m-4 -5 4 5 -4 5" stroke="#f5f3ee" stroke-width="1.5" fill="none"/>
   </g>
 
-  <!-- floating annotation tag -->
-  <text class="txt" x="252" y="26">CORE WORKFLOW</text>
+  <!-- baseline rule + annotation -->
+  <path class="ln" d="M56 372 H504" opacity=".3"/>
+  <text class="tag" x="56" y="46">PRODUCT STRUCTURE · WORKFLOW · HIERARCHY</text>
+  <text class="tag" x="56" y="392" opacity=".6">01 — COMPOSITION</text>
 </svg>

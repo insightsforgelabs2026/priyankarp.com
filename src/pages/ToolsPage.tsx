@@ -1,5 +1,6 @@
 import Layout from '@/sections/Layout'
 import MeshBackground from '@/components/MeshBackground'
+import PageBanner from '@/components/PageBanner'
 import { Reveal } from '@/components/Reveal'
 import WorkflowFrictionCalculator from '@/components/WorkflowFrictionCalculator'
 
@@ -13,23 +14,7 @@ export default function ToolsPage() {
       {/* HERO */}
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="tools-heading">
         <MeshBackground />
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] lg:block"
-          style={{
-            WebkitMaskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
-            maskImage: 'linear-gradient(to left, black 55%, transparent 100%)',
-          }}
-        >
-          <img
-            src="/banners/tools.webp"
-            alt=""
-            width="1920"
-            height="1088"
-            loading="eager"
-            className="h-full w-full object-cover object-center opacity-80"
-          />
-        </div>
+        <PageBanner name="tools" />
         <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">
