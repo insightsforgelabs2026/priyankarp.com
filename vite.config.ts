@@ -9,7 +9,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-
+        // Function form skips modules externalised by the SSR prerender build.
+        manualChunks(id: string) {
+          if (id.includes('@radix-ui')) return 'radix'
+          if (/node_modules[\\/]react/.test(id)) return 'vendor'
+        },
       },
     },
   },
@@ -21,4 +25,4 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-});
+})

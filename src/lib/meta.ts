@@ -48,7 +48,7 @@ export const meta: Record<string, RouteMeta> = {
       'Put a number on the problem: estimate what abandoned workflows and UX friction cost your product each month.',
   },
   '/process': {
-    title: 'Process — Discover, Define, Structure, Design, Deliver — Priyankar P',
+    title: 'Process — Discover, Define, Design, Deliver — Priyankar P',
     description:
       'How an engagement runs: five clear stages from problem definition to launch and handover, with written scope and sign-off at each step.',
   },
