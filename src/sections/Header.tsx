@@ -92,7 +92,13 @@ export default function Header() {
                 l.to === '/services' ? (
                   <NavigationMenuItem key={l.to}>
                     <NavigationMenuTrigger
-                      className="h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent"
+                      className={`h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${
+                        onDark
+                          ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)] data-[state=open]:text-[var(--brand-on-dark)]'
+                          : pathname.startsWith('/services')
+                            ? 'text-[var(--brand)]'
+                            : 'text-[var(--ink)] hover:text-[var(--brand)]'
+                      }`}
                     >
                       Services
                     </NavigationMenuTrigger>
@@ -145,7 +151,11 @@ export default function Header() {
               <Button
                 variant="outline"
                 size="icon"
-                className="h-11 w-11 lg:hidden"
+                className={`h-11 w-11 lg:hidden ${
+                  onDark
+                    ? 'border-white/30 bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-white'
+                    : ''
+                }`}
                 aria-label="Open menu"
               >
                 <Menu className="h-5 w-5" />
