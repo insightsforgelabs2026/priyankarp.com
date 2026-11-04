@@ -35,14 +35,6 @@ const domains = [
   'Education & Digital Platforms',
 ]
 
-const philosophy = [
-  ['Understand before designing.', 'A request for a new screen doesn’t always reveal the actual problem. The user, the workflow and the business context come first.'],
-  ['Make complexity easier to understand.', 'Complex products need clear information, logical navigation and predictable interactions.'],
-  ['Design for real people.', 'Interfaces should support the way people work, think and make decisions.'],
-  ['Consider the technology.', 'A design should be practical to build, maintain and improve. Implementation is part of the design process, not an afterthought.'],
-  ['Focus on what matters.', 'Not every problem needs a complete redesign. The changes that make a meaningful difference come first.'],
-]
-
 /**
  * About — the practice presented as evidence: the career progression leads,
  * philosophy is explained through it, and the page closes by making it easy
@@ -186,31 +178,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 05 — PHILOSOPHY: principles with the reasoning attached */}
-      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="philosophy-heading">
-        <div className="mx-auto max-w-[1360px]">
-          <Reveal>
-            <p className="s-label !text-[var(--brand-on-dark)]">How I think about design</p>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 id="philosophy-heading" className="t-sec mt-6 max-w-2xl">
-              Good design starts with understanding the problem.
-            </h2>
-          </Reveal>
-          <ol className="mt-10 border-t border-[var(--on-dark-line)]">
-            {philosophy.map(([title, desc], i) => (
-              <Reveal as="li" key={title} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
-                <div className="grid grid-cols-1 gap-1 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <h3 className="text-lg font-semibold tracking-[-0.01em] md:col-span-5">{title}</h3>
-                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-7">{desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      {/* 06 — WORKING TOGETHER: make it easy to start */}
+      {/* 05 — WORKING TOGETHER: make it easy to start */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="about-cta-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-7">
