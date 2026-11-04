@@ -116,8 +116,8 @@ export const projects: Project[] = [
     ],
     outcomes: [
       { value: '60s', label: 'Read-time design target for the morning briefing' },
-      { value: '06', label: 'One-click platform connections — Shopify, Mailchimp, HubSpot, Klaviyo, Stripe, WooCommerce' },
-      { value: '03', label: 'Zero-configuration ingestion paths: connect, forward, upload' },
+      { value: '6', label: 'One-click platform connections — Shopify, Mailchimp, HubSpot, Klaviyo, Stripe, WooCommerce' },
+      { value: '3', label: 'Zero-configuration ingestion paths: connect, forward, upload' },
     ],
     shots: ['dawnpulse-hero', 'dawnpulse-1', 'dawnpulse-2', 'dawnpulse-3'],
     story: [
@@ -296,7 +296,7 @@ export const projects: Project[] = [
     ],
     outcomes: [
       { value: '30', label: 'Courses in a single coherent system' },
-      { value: '04', label: 'Stages mirroring real work, plus a foundation layer' },
+      { value: '4', label: 'Stages mirroring real work, plus a foundation layer' },
       { value: '195', label: 'Modules — text-first, practice-heavy' },
       { value: '655+', label: 'Situational knowledge-check questions' },
     ],

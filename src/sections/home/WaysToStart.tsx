@@ -47,7 +47,6 @@ export default function WaysToStart() {
           {WAYS.map((w, i) => (
             <Reveal key={w.n} delay={80 + i * 60}>
               <div className={`flex h-full flex-col p-7 md:p-9 ${'lead' in w && w.lead ? 'bg-[var(--surface)] ring-2 ring-inset ring-[var(--brand)]' : 'bg-[var(--surface)]'}`}>
-                <span className="t-meta text-[var(--text-muted)]">{w.n}</span>
                 {'lead' in w && w.lead && (
                   <span className="mt-2 inline-block w-fit rounded-[var(--r-md)] bg-[var(--brand)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-white">
                     Recommended start

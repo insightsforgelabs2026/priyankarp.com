@@ -53,8 +53,7 @@ export default function ProcessPage() {
                 <Reveal delay={i * 60}>
                   <div className="grid grid-cols-1 gap-6 border-t border-[var(--border)] py-10 md:grid-cols-12 md:gap-10 md:py-14">
                     <div className="md:col-span-3">
-                      <p className="t-meta text-[var(--brand)]">{s.n}</p>
-                      <h2 className="t-sub mt-3 text-[var(--ink)]">{s.name}</h2>
+                      <h2 className="t-sub text-[var(--ink)]">{s.name}</h2>
                     </div>
                     <div className="md:col-span-5">
                       <h3 className="text-[19px] font-semibold leading-snug text-[var(--ink)]">{s.title}</h3>

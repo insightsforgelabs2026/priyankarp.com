@@ -134,8 +134,7 @@ export default function AboutPage() {
             {journey.map((j, i) => (
               <Reveal as="li" key={j.n} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
                 <div className="grid grid-cols-1 gap-1 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <div className="flex items-baseline gap-5 md:col-span-4">
-                    <span className="t-meta text-[var(--brand-on-dark)]">{j.n}</span>
+                  <div className="md:col-span-4">
                     <h3 className="text-lg font-semibold tracking-[-0.01em]">{j.title}</h3>
                   </div>
                   <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-8">{j.desc}</p>

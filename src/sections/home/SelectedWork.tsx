@@ -48,7 +48,7 @@ export default function SelectedWork() {
                 <div className="mt-6 border-t border-[var(--border)] pt-5">
                   <div className="flex items-baseline justify-between gap-4">
                     <p className="text-[13px] font-semibold tracking-wide text-[var(--text-muted)]">
-                      {String(i + 1).padStart(2, '0')} · {p.category}
+                      {p.category}
                     </p>
                     <p className="text-[13px] text-[var(--text-muted)]">{p.year}</p>
                   </div>

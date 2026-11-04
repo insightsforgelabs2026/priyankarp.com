@@ -103,40 +103,42 @@ export default function Header() {
                       Services
                     </NavigationMenuTrigger>
                     <NavigationMenuContent>
-                      <ul className="w-[min(380px,calc(100vw-3rem))] px-5 py-4">
-                        {navServices.map((s) => (
-                          <li key={s.title} className="border-b border-[var(--border)] last:border-0">
-                            <NavigationMenuLink asChild>
-                              <Link
-                                to={s.to}
-                                className="group flex items-baseline justify-between gap-4 py-3.5 transition-colors duration-200"
-                              >
-                                <span>
-                                  <span className="block text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--brand)]">
-                                    {s.title}
+                      <div className="w-[min(560px,calc(100vw-3rem))] px-5 py-4">
+                        <ul className="grid grid-cols-2 gap-x-6">
+                          {navServices.map((s, i) => (
+                            <li
+                              key={s.title}
+                              className={i === 0 ? 'col-span-2 border-b border-[var(--border)] pb-2.5' : 'border-b border-[var(--border)] py-2.5'}
+                            >
+                              <NavigationMenuLink asChild>
+                                <Link to={s.to} className="group flex items-baseline justify-between gap-3 transition-colors duration-200">
+                                  <span className={i === 0 ? 'block' : 'block pt-0.5'}>
+                                    <span className={`block font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--brand)] ${i === 0 ? 'text-[16px]' : 'text-[13.5px]'}`}>
+                                      {s.title}
+                                    </span>
+                                    {i === 0 && (
+                                      <span className="mt-0.5 block text-[12.5px] leading-snug text-[var(--text-secondary)]">{s.desc}</span>
+                                    )}
                                   </span>
-                                  <span className="mt-0.5 block text-[12.5px] leading-snug text-[var(--text-secondary)]">
-                                    {s.desc}
+                                  <span
+                                    aria-hidden
+                                    className="shrink-0 text-[var(--brand)] opacity-0 transition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100"
+                                  >
+                                    →
                                   </span>
-                                </span>
-                                <span
-                                  aria-hidden
-                                  className="shrink-0 text-[var(--brand)] opacity-0 transition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100"
-                                >
-                                  →
-                                </span>
-                              </Link>
-                            </NavigationMenuLink>
-                          </li>
-                        ))}
-                        <li className="pt-3">
+                                </Link>
+                              </NavigationMenuLink>
+                            </li>
+                          ))}
+                        </ul>
+                        <div className="pt-3">
                           <NavigationMenuLink asChild>
                             <Link to="/services" className="u-link text-[13px] font-semibold text-[var(--brand)]">
                               All services →
                             </Link>
                           </NavigationMenuLink>
-                        </li>
-                      </ul>
+                        </div>
+                      </div>
                     </NavigationMenuContent>
                   </NavigationMenuItem>
                 ) : (

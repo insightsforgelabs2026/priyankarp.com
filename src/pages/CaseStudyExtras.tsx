@@ -36,12 +36,10 @@ export function StoryBlocks({ project }: { project: Project }) {
   )
 }
 
-function SectionLabel({ n, label, dark }: { n: string; label: string; dark?: boolean }) {
+function SectionLabel({ label, dark }: { label: string; dark?: boolean }) {
   return (
     <Reveal>
-      <p className={dark ? 's-label s-label-on-dark' : 's-label'}>
-        {n} <span aria-hidden className="mx-1">—</span> {label}
-      </p>
+      <p className={dark ? 's-label s-label-on-dark' : 's-label'}>{label}</p>
     </Reveal>
   )
 }
@@ -51,7 +49,7 @@ function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context
     <section className={`px-5 py-14 md:px-10 md:py-20 ${surface ? 'bg-[var(--surface)]' : ''}`} aria-labelledby={`cs-${s.n}-${s.label.replace(/\s+/g, '-')}`}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
-          <SectionLabel n={s.n} label={s.label} />
+          <SectionLabel label={s.label} />
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
@@ -73,7 +71,7 @@ function StatementSection({ s }: { s: Extract<StorySection, { kind: 'statement' 
     <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
-          <SectionLabel n={s.n} label={s.label} />
+          <SectionLabel label={s.label} />
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
@@ -93,7 +91,7 @@ function PointsSection({ s }: { s: Extract<StorySection, { kind: 'points' }> }) 
       aria-labelledby={`cs-${s.n}`}
     >
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel n={s.n} label={s.label} dark={dark} />
+        <SectionLabel label={s.label} dark={dark} />
         <Reveal delay={60}>
           <p className={`t-sub mt-6 max-w-2xl ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>{s.title}</p>
           {s.intro && (
@@ -129,7 +127,7 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel n={s.n} label={s.label} />
+        <SectionLabel label={s.label} />
         <Reveal delay={60}>
           <p className="t-sub mt-6 max-w-2xl text-[var(--ink)]">{s.title}</p>
           {s.intro && (
@@ -141,7 +139,7 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
             <Reveal as="li" key={step.title} delay={i * 50} className="border-b border-[var(--border)]">
               <div className="grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:gap-8">
                 <p className="t-meta text-[var(--brand)] md:col-span-2">
-                  {String(i + 1).padStart(2, '0')} · {step.title}
+                  {step.title}
                 </p>
                 <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-10">
                   {step.desc}
@@ -160,7 +158,7 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
   return (
     <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby={`cs-img-${s.shot}`}>
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel n={s.n} label={s.label} dark />
+        <SectionLabel label={s.label} dark />
         <Reveal delay={60}>
           <figure className="mt-8">
             <div className="frame frame-dark">
@@ -196,7 +194,7 @@ function OutcomesSection({ s, project }: { s: Extract<StorySection, { kind: 'out
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel n={s.n} label={s.label} />
+        <SectionLabel label={s.label} />
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(240px,1fr))]">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
