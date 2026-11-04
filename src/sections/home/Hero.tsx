@@ -30,7 +30,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
-              One senior designer. Your product, easier to use.
+              Making complex products simple to use.
             </h1>
           </Reveal>
           <Reveal delay={160}>

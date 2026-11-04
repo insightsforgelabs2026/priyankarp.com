@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
           <p className="t-meta text-[var(--brand-on-dark)]">Solo product designer</p>
           <p className="t-page mt-6 max-w-4xl">
-            One senior designer. Your product, easier to use.
+            Making complex products simple to use.
           </p>
         </div>
 
