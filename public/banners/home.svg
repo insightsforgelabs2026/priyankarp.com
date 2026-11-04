@@ -14,10 +14,6 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
-  <!-- masthead rules: editorial frame -->
-  <path class="ln" d="M56 56 H300" opacity=".55"/>
-  <path class="ln" d="M56 60 H220" opacity=".25"/>
-  <circle class="on" cx="56" cy="58" r="3.5"/>
 
   <!-- large display block: the product -->
   <g>
@@ -73,7 +69,4 @@
     <rect class="bar" x="384" y="288" width="24" height="56" rx="8"/>
     <path d="M392 316 h8 m-4 -5 4 5 -4 5" stroke="#f5f3ee" stroke-width="1.5" fill="none"/>
   </g>
-
-  <!-- baseline rule + annotation -->
-  <path class="ln" d="M56 372 H504" opacity=".3"/>
 </svg>

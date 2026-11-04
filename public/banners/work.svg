@@ -7,7 +7,6 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .idx{fill:#f5f3ee;font-family:Manrope,sans-serif;font-size:20px;font-weight:700}
   </style>
-  <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- large study -->
   <g>
@@ -40,10 +39,4 @@
   </g>
   <text class="idx" x="368" y="300" opacity=".55">02</text>
   <text class="idx" x="424" y="300" opacity=".55">03</text>
-
-  <!-- editorial footnote -->
-  <path class="ln" d="M56 336 H504" opacity=".3"/>
-  <rect class="bg" x="56" y="352" width="10" height="10"/>
-  <rect class="bar" x="76" y="352" width="10" height="10"/>
-  <rect class="on" x="96" y="352" width="10" height="10"/>
 </svg>

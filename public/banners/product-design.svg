@@ -7,7 +7,6 @@
     .ln2{stroke:#8090ff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
-  <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- screen A -->
   <g>
@@ -61,6 +60,4 @@
   <!-- vertical drop from B into library -->
   <path class="ln2" d="M298 232 V258"/>
   <path d="M298 258 l-4 -7 h8 z" fill="#8090ff"/>
-
-  <path class="ln" d="M56 372 H504" opacity=".3"/>
 </svg>

@@ -1,28 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- About: restrained personal-brand editorial composition -->
   <style>
-    .fr{fill:#0d1848}.st{stroke:#2f4090;stroke-width:1.25}
-    .bar{fill:#3155ff}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#8090ff}.bg{fill:#f5f3ee}
+    .bar{fill:#3155ff}.on{fill:#8090ff}.bg{fill:#f5f3ee}
     .ln{stroke:#3d54b8;stroke-width:1.5}
-    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .disp{fill:#f5f3ee;font-family:Manrope,sans-serif;font-weight:800}
   </style>
 
   <!-- monogram block -->
-  <text class="disp" x="52" y="200" font-size="150">P</text>
-  <rect class="bar" x="172" y="120" width="10" height="80"/>
+  <text class="disp" x="96" y="252" font-size="200">P</text>
+  <rect class="bar" x="236" y="120" width="12" height="104"/>
 
-  <!-- editorial rules -->
-  <path class="ln" d="M230 120 H504" opacity=".6"/>
-  <path class="ln" d="M230 200 H440" opacity=".3"/>
-  <path class="ln" d="M230 280 H504" opacity=".6"/>
-  <circle class="on" cx="230" cy="120" r="3.5"/>
-  <circle class="on" cx="504" cy="280" r="3.5"/>
-
-  <!-- margin notes -->
+  <!-- editorial rules with registration dots -->
+  <path class="ln" d="M290 140 H504" opacity=".55"/>
+  <circle class="on" cx="290" cy="140" r="3.5"/>
+  <path class="ln" d="M290 200 H440" opacity=".28"/>
+  <path class="ln" d="M290 260 H504" opacity=".55"/>
+  <circle class="on" cx="504" cy="260" r="3.5"/>
 
   <!-- small identity squares -->
-  <rect class="bg" x="56" y="300" width="12" height="12"/>
-  <rect class="bar" x="76" y="300" width="12" height="12"/>
-  <rect class="on" x="96" y="300" width="12" height="12"/>
+  <rect class="bg" x="100" y="304" width="13" height="13"/>
+  <rect class="bar" x="121" y="304" width="13" height="13"/>
+  <rect class="on" x="142" y="304" width="13" height="13"/>
 </svg>

@@ -7,7 +7,6 @@
     .ln2{stroke:#8090ff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
-  <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- input -->
   <g>
@@ -53,6 +52,4 @@
   <!-- feedback to model -->
   <path class="ln2" d="M212 268 H120 V200"/>
   <path d="M120 200 l-4 7 h8 z" fill="#8090ff"/>
-
-  <path class="ln" d="M56 372 H504" opacity=".3"/>
 </svg>

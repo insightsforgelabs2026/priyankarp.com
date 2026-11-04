@@ -50,6 +50,4 @@
     <rect class="dimmer" x="348" y="237" width="108" height="6" rx="3"/>
     <rect class="bar" x="328" y="258" width="60" height="12" rx="6"/>
   </g>
-
-  <path class="ln" d="M56 336 H504" opacity=".3"/>
 </svg>

@@ -7,7 +7,6 @@
     .flag{stroke:#8090ff;stroke-width:1.5;fill:none;stroke-dasharray:4 4}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
-  <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- interface under review -->
   <g>
@@ -54,6 +53,4 @@
     <path d="M356 252 l3 3 5 -6" stroke="#8090ff" stroke-width="2" fill="none"/>
     <rect class="dimmer" x="378" y="246" width="104" height="6" rx="3"/>
   </g>
-
-  <path class="ln" d="M56 336 H504" opacity=".3"/>
 </svg>

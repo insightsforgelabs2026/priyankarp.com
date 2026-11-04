@@ -7,7 +7,6 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .disp{fill:#f5f3ee;font-family:Manrope,sans-serif;font-weight:800}
   </style>
-  <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- large typographic anchor -->
   <text class="disp" x="52" y="170" font-size="96">Aa</text>
@@ -41,6 +40,4 @@
     <rect class="bar" x="220" y="304" width="56" height="14" rx="7"/>
     <rect class="fr2 st" x="288" y="304" width="56" height="14" rx="7"/>
   </g>
-
-  <path class="ln" d="M56 348 H504" opacity=".3"/>
 </svg>
