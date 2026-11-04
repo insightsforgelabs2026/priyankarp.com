@@ -80,7 +80,7 @@ export default function ContactPage() {
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
         <PageBanner name="contact" />
-        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">
               <span className="text-[var(--brand-on-dark)]">Contact</span>
@@ -198,13 +198,13 @@ export default function ContactPage() {
             <Reveal delay={100}>
               <Card className="mt-6">
                 <CardHeader>
-                  <CardTitle className="t-meta text-[var(--text-muted)]">Prefer email?</CardTitle>
+                  <CardTitle className="t-meta text-[var(--text-secondary)]">Prefer email?</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block text-base font-semibold text-[var(--brand)]">
                     {CONTACT_EMAIL}
                   </a>
-                  <h3 className="t-meta mt-8 text-[var(--text-muted)]">What happens next</h3>
+                  <h3 className="t-meta mt-8 text-[var(--text-secondary)]">What happens next</h3>
                   <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                     <li>You describe the problem.</li>
                     <li>You get an honest read on fit, within one working day.</li>

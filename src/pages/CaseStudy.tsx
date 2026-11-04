@@ -23,7 +23,7 @@ export default function CaseStudy() {
       {/* Masthead */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
-        <div className="relative mx-auto max-w-[1360px] pb-12 pt-16 md:pb-16 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-[72px]">
           <Reveal>
             <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
