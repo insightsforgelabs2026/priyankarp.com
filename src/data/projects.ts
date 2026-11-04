@@ -5,17 +5,18 @@ export interface CaseStep {
 }
 
 /**
- * Case-study storytelling sections. Each project defines its own sequence —
- * DawnPulse follows a 12-part product-design structure, FrameworkFirst a
- * 15-part digital-experience structure. Every section's content is drawn
- * from the project's real engagement data; nothing is invented.
+ * Case-study storytelling sections. Both projects follow the same fifteen-part
+ * product-design structure (Project Overview → Reflection); sections that
+ * don't apply to a project are omitted rather than padded. Every fact is
+ * drawn from the live products (dawnpulse.org, frameworkfirst.site) or from
+ * the project's real engagement record — nothing is invented.
  */
 export type StorySection =
-  | { kind: 'context'; n: string; label: string }
-  | { kind: 'statement'; n: string; label: string; text: string; dark?: boolean }
+  | { kind: 'context'; n: string; label: string; title: string; body: string[] }
+  | { kind: 'statement'; n: string; label: string; text: string }
   | { kind: 'text'; n: string; label: string; title: string; body: string[] }
   | { kind: 'points'; n: string; label: string; title: string; intro?: string; items: { title: string; desc: string }[]; dark?: boolean }
-  | { kind: 'decisions'; n: string; label: string; title: string; intro: string }
+  | { kind: 'flow'; n: string; label: string; title: string; intro?: string; steps: { title: string; desc: string }[] }
   | { kind: 'image'; n: string; label: string; shot: number; alt: string; caption: string; notes?: { label: string; text: string }[] }
   | { kind: 'outcomes'; n: string; label: string }
   | { kind: 'next'; n: string; label: string; title: string; body: string }
@@ -61,7 +62,7 @@ export const projects: Project[] = [
     category: 'Client product · SaaS · Marketing Analytics',
     liveUrl: 'https://www.dawnpulse.org/',
     tagline: 'The independent audit layer for marketing data',
-    homeDesc: 'Marketing analytics translated into clear, readable daily briefings — cross-checked nightly, graded with a Data Health Score, delivered in plain English every morning.',
+    homeDesc: 'Marketing analytics translated into one plain-English briefing every morning — cross-checked nightly across every platform, graded with a Data Health Score, read in sixty seconds.',
     result: 'From dashboards that grade their own homework to an independent audit with a morning briefing read in sixty seconds',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
     cats: ['Brand', 'Digital', 'Product'],
@@ -114,16 +115,29 @@ export const projects: Project[] = [
       },
     ],
     outcomes: [
-      { value: '60s', label: 'Read-time design target' },
-      { value: '03', label: 'Zero-config ingestion paths' },
-      { value: '01', label: 'Paragraph as the whole interface' },
+      { value: '60s', label: 'Read-time design target for the morning briefing' },
+      { value: '06', label: 'One-click platform connections — Shopify, Mailchimp, HubSpot, Klaviyo, Stripe, WooCommerce' },
+      { value: '03', label: 'Zero-configuration ingestion paths: connect, forward, upload' },
     ],
-    shots: ['dawnpulse-hero', 'dawnpulse-1', 'dawnpulse-2'],
+    shots: ['dawnpulse-hero', 'dawnpulse-1', 'dawnpulse-2', 'dawnpulse-3'],
     story: [
-      { kind: 'context', n: '01', label: 'Context' },
-      { kind: 'statement', n: '02', label: 'The challenge', text: 'Marketing operators drown in dashboards they never asked for. The insight exists in their data, but it is buried behind configuration, filters and chart-junk. DawnPulse needed a brand and product experience that felt like the antithesis of enterprise BI: calm, opinionated and readable in sixty seconds. The design challenge: make an analytics product that people with no analytics background trust at first glance.' },
       {
-        kind: 'points', n: '03', label: 'Understanding the problem', title: 'The information was there, but finding it took too long',
+        kind: 'context', n: '01', label: 'Project overview', title: 'The independent audit layer for marketing data',
+        body: [
+          'DawnPulse reads every platform a marketing operation runs on — ads, email, SEO, analytics, commerce, payments, CRM and offline events — and cross-checks them against each other overnight. Each morning it delivers one plain-English briefing: what changed, why it changed, what you can trust, and the one thing to do next.',
+          'I designed the brand, the marketing website and the end-to-end product experience: brand system, UX research, marketing site, product flows and a design system the team extends without me.',
+        ],
+      },
+      {
+        kind: 'context', n: '02', label: 'Business context', title: 'Built for operators, not analysts',
+        body: [
+          'DawnPulse serves founders, operators and marketing leads running on stacks like Shopify, WooCommerce, Mailchimp, HubSpot, Klaviyo and Stripe — people who need the answer, not another dashboard to configure.',
+          'It is a daily-briefing SaaS: value has to arrive every morning or the subscription dies. That made the first briefing the most important screen in the product — the design had to get a new user to that first read before motivation faded.',
+        ],
+      },
+      { kind: 'statement', n: '03', label: 'The challenge', text: 'Marketing operators drown in dashboards they never asked for. The insight exists in their data, but it is buried behind configuration, filters and chart-junk. DawnPulse needed a brand and product experience that felt like the antithesis of enterprise BI: calm, opinionated and readable in sixty seconds. The design challenge: make an analytics product that people with no analytics background trust at first glance.' },
+      {
+        kind: 'points', n: '04', label: 'User problems', title: 'The information was there, but finding it took too long',
         intro: 'Before any screen was drawn, the existing experience was taken apart: the tools operators actually use, and where those tools spend their users’ patience.',
         items: [
           { title: 'Configuration before answers', desc: 'Incumbent analytics tools ask for setup, filters and chart choices before they give anything back. The user does the analyst’s job first.' },
@@ -132,7 +146,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        kind: 'points', n: '04', label: 'Discovery', title: 'Validate the pain before designing the cure',
+        kind: 'points', n: '05', label: 'Discovery & research', title: 'Validate the pain before designing the cure',
         items: [
           { title: 'Incumbent audit', desc: 'Audited the analytics tools operators already use to confirm where the friction lives: configuration, filters and chart-junk, not the data itself.' },
           { title: 'Operator interviews', desc: 'Interviewed operators to validate the core pain: the insight exists in their data, the attention to extract it does not.' },
@@ -140,7 +154,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        kind: 'points', n: '05', label: 'Key insights', title: 'Three findings shaped everything after',
+        kind: 'points', n: '06', label: 'Key insights', title: 'Three findings shaped everything after',
         dark: true,
         items: [
           { title: 'Attention is the scarce resource', desc: 'The data was never the problem. The product wins by giving the morning back, not by adding another dashboard to check.' },
@@ -149,39 +163,63 @@ export const projects: Project[] = [
         ],
       },
       {
-        kind: 'points', n: '06', label: 'Define', title: 'One artifact at the center of everything',
+        kind: 'points', n: '07', label: 'UX strategy', title: 'One artifact, honest by design',
         intro: 'The problem definition became a constraint the whole product could be designed against.',
         items: [
-          { title: 'Problem definition', desc: 'Deliver the day’s marketing insight as one plain-English briefing, readable in sixty seconds. No configuration, no analyst required.' },
-          { title: 'Information architecture', desc: 'Every screen either delivers the morning briefing or sets it up. That single rule shaped the IA of both the site and the product.' },
-          { title: 'User flows', desc: 'Three ingestion paths (connect by API, forward an email, upload a CSV) each end at the same first briefing.' },
-          { title: 'Prioritization', desc: 'The critical events outrank everything: connect, first briefing, first action. Secondary features wait their turn.' },
+          { title: 'One artifact at the centre', desc: 'Deliver the day’s marketing insight as one plain-English briefing, readable in sixty seconds. Every screen either delivers it or sets it up — nothing else earns a place.' },
+          { title: 'Honest by design', desc: 'Projections are shown as expected ranges, never promises — and the interface says so. Unrated data layers are shown as unrated, never guessed. Trust is the feature.' },
+          { title: 'Critical events outrank everything', desc: 'Connect, first briefing, first action. Secondary features wait their turn; the path to the first morning read is protected from every other priority.' },
         ],
       },
       {
-        kind: 'text', n: '07', label: 'Explore', title: 'The messy middle, on purpose',
+        kind: 'text', n: '08', label: 'Information architecture', title: 'Every screen delivers the briefing, or sets it up',
+        body: [
+          'That single rule shaped the IA of both the product and the site. The product has no dashboard section to get lost in: the briefing is the home screen, and everything else is a source, a setting or a score.',
+          'The marketing site mirrors the same argument in the same order — How It Works, Tools, Pricing — so the website is the product’s reasoning made public, not a brochure hung next to it.',
+        ],
+      },
+      {
+        kind: 'flow', n: '09', label: 'User flows', title: 'Three ways in, one morning out',
+        intro: 'Ingestion was designed as three zero-configuration paths that all end at the same first briefing — because a daily product dies if the data pipeline needs a data engineer.',
+        steps: [
+          { title: 'Connect', desc: 'One-click connections: Shopify, Mailchimp, HubSpot, Klaviyo, Stripe, WooCommerce. Each new connection pulls up to three years of history automatically.' },
+          { title: 'Forward', desc: 'Platforms without a direct integration auto-forward their email reports — Meta Ads, Google Ads, GA4, LinkedIn Ads — to a personal DawnPulse address. Set once, data flows by itself.' },
+          { title: 'Upload', desc: 'Any CSV, Excel or JSON export works. If a tool can email or export a report, DawnPulse can read it — and the briefing names the missing export when part of the story is absent.' },
+          { title: 'Cross-check', desc: 'Every night the layers are checked against each other and graded A–F with the Data Health Score: attribution honesty, tracking integrity, freshness, completeness, channel efficiency, forecast reliability.' },
+          { title: 'Brief', desc: 'One plain-English briefing each morning: what changed, why it changed, what you can trust, and the one thing to do next.' },
+        ],
+      },
+      {
+        kind: 'text', n: '10', label: 'Wireframes & exploration', title: 'The messy middle, on purpose',
         body: [
           'Low-fidelity concepts came first: briefing layouts, ingestion flows and the site narrative were sketched, compared and thrown away in volume. Nothing was precious at this stage; the goal was to surface the wrong answers early.',
           'The hardest trade-off was density versus readability. More data per glance always looked impressive and always broke the sixty-second read. Concepts were iterated until the briefing held up on a phone screen, in one scroll, without a chart in sight.',
         ],
       },
-      { kind: 'decisions', n: '08', label: 'Key design decisions', title: 'Three decisions carry the product', intro: 'Problem → decision → reasoning → design response. These are the calls the experience stands on.' },
-      { kind: 'image', n: '09', label: 'Final experience', shot: 1, alt: 'DawnPulse, the morning briefing experience', caption: 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.',
-        notes: [
-          { label: 'What we changed', text: 'Replaced the configurable dashboard with a single written briefing. No filters, no chart-junk, nothing to set up before value arrives.' },
-          { label: 'Why', text: 'Operators trust prose they can finish in sixty seconds more than charts they have to interpret. The design optimizes for being read, not explored.' },
-        ] },
       {
-        kind: 'text', n: '10', label: 'Validation', title: 'Tested with the people who would use it',
+        kind: 'text', n: '11', label: 'UI design & design system', title: 'Calm is a design decision',
+        body: [
+          'The dawn-inspired identity — dark canvas, warm amber signal, generous type — demonstrates the product promise before a single feature is explained: complex data, delivered calmly. The brand is the proof of concept.',
+          'Metric cards, forecasting language and empty states were designed to be parsed unaided by non-analysts, then shipped as a documented component library so the team extends the system without design debt.',
+        ],
+      },
+      { kind: 'image', n: '11', label: 'UI design & design system', shot: 3, alt: 'DawnPulse — seven-day projections shown as honest ranges', caption: 'Next week, before it happens: every key metric gets a seven-day projection with a likely range around it. An expected range, not a promise — and the interface says so.' },
+      {
+        kind: 'text', n: '12', label: 'Prototyping & interactions', title: 'Tested with the people who would use it',
         body: [
           'High-fidelity prototypes were reviewed with the founding team and pilot users. The question was never “do you like it” but “can you parse this unaided, first time, in the morning.”',
           'Metric cards, forecasting language and empty states were refined until first-time readers understood them without explanation. Anything that needed a tour was redesigned, not documented.',
         ],
       },
-      { kind: 'outcomes', n: '11', label: 'Outcome' },
-      { kind: 'image', n: '12', label: 'Final product', shot: 2, alt: 'DawnPulse Data Health Score, graded A–F across six layers', caption: 'The Data Health Score grades data reliability layer by layer — attribution honesty, tracking integrity, freshness, completeness, channel efficiency, forecast reliability. Unrated layers are shown, never guessed.' },
+      { kind: 'image', n: '13', label: 'Final solution', shot: 1, alt: 'DawnPulse — the morning briefing experience', caption: 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.',
+        notes: [
+          { label: 'What we changed', text: 'Replaced the configurable dashboard with a single written briefing. No filters, no chart-junk, nothing to set up before value arrives.' },
+          { label: 'Why', text: 'Operators trust prose they can finish in sixty seconds more than charts they have to interpret. The design optimizes for being read, not explored.' },
+        ] },
+      { kind: 'image', n: '13', label: 'Final solution', shot: 2, alt: 'DawnPulse Data Health Score, graded A–F across six layers', caption: 'The Data Health Score grades data reliability layer by layer — attribution honesty, tracking integrity, freshness, completeness, channel efficiency, forecast reliability. Unrated layers are shown, never guessed.' },
+      { kind: 'outcomes', n: '14', label: 'Impact & outcomes' },
       {
-        kind: 'text', n: '13', label: 'Reflection', title: 'What this project confirmed',
+        kind: 'text', n: '15', label: 'Reflection', title: 'What this project confirmed',
         body: [
           'The strongest decision was also the hardest to sell early: removing the dashboard entirely. It held because it came from the problem definition, not from taste. Once “a sixty-second written briefing” was agreed as the goal, the configurable dashboard had no argument left.',
           'The constraint that shaped everything (one artifact, three readers) is a pattern that repeats in most B2B products. Defining the critical events first made every later decision faster, and it is now a fixed step in how I run Define.',
@@ -204,7 +242,7 @@ export const projects: Project[] = [
     category: 'Own venture · EdTech · Learning Platform',
     liveUrl: 'https://www.frameworkfirst.site/',
     tagline: 'Learn when to use each framework, not just how',
-    homeDesc: 'A structured learning platform organised around 30 courses and four stages.',
+    homeDesc: 'Thirty courses, four stages and one question — which framework fits this situation? A text-first learning platform for working professionals, designed end to end.',
     result: '30 courses structured into a four-stage learning system',
     scope: ['Brand Identity', 'UX Architecture', 'Website Design', 'Design System'],
     cats: ['Brand', 'Digital', 'Product'],
@@ -258,15 +296,29 @@ export const projects: Project[] = [
     ],
     outcomes: [
       { value: '30', label: 'Courses in a single coherent system' },
-      { value: '04', label: 'Stages mirroring real work' },
-      { value: '02', label: 'Audiences, one experience' },
+      { value: '04', label: 'Stages mirroring real work, plus a foundation layer' },
+      { value: '195', label: 'Modules — text-first, practice-heavy' },
+      { value: '655+', label: 'Situational knowledge-check questions' },
     ],
-    shots: ['frameworkfirst-hero', 'frameworkfirst-1', 'frameworkfirst-2'],
+    shots: ['frameworkfirst-hero', 'frameworkfirst-1', 'frameworkfirst-2', 'frameworkfirst-3'],
     story: [
-      { kind: 'context', n: '01', label: 'Context' },
-      { kind: 'statement', n: '02', label: 'The challenge', text: 'Online learning is a sea of interchangeable course grids. Framework First’s real differentiator, sequencing judgment rather than content alone, is abstract and hard to communicate in a hero section. The design had to make “a problem enters, delivered value exits” tangible: a system you can see, not a claim you have to believe.' },
       {
-        kind: 'points', n: '03', label: 'Understanding the experience', title: 'Why course platforms all feel the same',
+        kind: 'context', n: '01', label: 'Project overview', title: 'Learn when to use each framework, not just how',
+        body: [
+          'Framework First Academy teaches analysts and operators the judgment layer most courses skip: when to use each framework. Thirty courses across four stages — Diagnose, Automate, Manage, Deliver — taught text-first for working professionals.',
+          'I designed the brand, the marketing site and the learning experience end to end: brand system, information architecture, course UX and the component library behind it.',
+        ],
+      },
+      {
+        kind: 'context', n: '02', label: 'Business context', title: 'An academy built from eighteen years of practice',
+        body: [
+          'Framework First is my own venture, built from eighteen years of watching smart people reach for the wrong framework with total confidence — Scrum for a support queue, a neural net for a rule of thumb. The tool was never the issue; the timing was.',
+          'The platform is a real learning product, not a brochure: 30 courses and 195 modules, 655+ situational knowledge-check questions, 25+ downloadable templates, capstone projects with auto-issued certificates, an AI Decision Coach, and a free Confidence Meter that works as the lead magnet.',
+        ],
+      },
+      { kind: 'statement', n: '03', label: 'The challenge', text: 'Online learning is a sea of interchangeable course grids. Framework First’s real differentiator, sequencing judgment rather than content alone, is abstract and hard to communicate in a hero section. The design had to make “a problem enters, delivered value exits” tangible: a system you can see, not a claim you have to believe.' },
+      {
+        kind: 'points', n: '04', label: 'User problems', title: 'Why course platforms all feel the same',
         intro: 'The existing experience was studied as a user would meet it: search, land, scroll, compare, leave.',
         items: [
           { title: 'Content is commoditized', desc: 'Every platform presents the same grid of courses with the same promises. Nothing in the experience explains why one is different from the next.' },
@@ -275,7 +327,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        kind: 'points', n: '04', label: 'Discovery', title: 'Find the gap before filling it',
+        kind: 'points', n: '05', label: 'Discovery & research', title: 'Find the gap before filling it',
         items: [
           { title: 'Competitive review', desc: 'Reviewed competing academies and course platforms. The gap was consistent across all of them: content everywhere, judgment nowhere.' },
           { title: 'Founder sessions', desc: 'Worked with the founding team to externalize the four-stage model they taught from: Diagnose, Automate, Manage, Deliver.' },
@@ -283,7 +335,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        kind: 'points', n: '05', label: 'Key insights', title: 'Two audiences, one system',
+        kind: 'points', n: '06', label: 'Key insights', title: 'Two audiences, one system',
         dark: true,
         items: [
           { title: 'Content everywhere, judgment nowhere', desc: 'The market gap and the product’s strength are the same thing. The experience had to make judgment visible and navigable.' },
@@ -292,56 +344,64 @@ export const projects: Project[] = [
         ],
       },
       {
-        kind: 'text', n: '06', label: 'Information architecture', title: 'The four stages became the site',
-        body: [
-          'The four-stage model became the organizing principle of the entire IA: homepage, course catalog and curriculum pages all mirror Diagnose → Automate → Manage → Deliver.',
-          'Thirty courses found their place in a single coherent structure. A visitor can navigate by the problem they have, not by a catalog someone else organized.',
+        kind: 'points', n: '07', label: 'UX strategy', title: 'The system is the design',
+        intro: 'Three commitments carried the experience from structure to screen.',
+        items: [
+          { title: 'The system is the design', desc: 'The four-stage model became the organizing principle of the entire IA: homepage, course catalog and curriculum pages all mirror Diagnose → Automate → Manage → Deliver.' },
+          { title: 'Dual-audience UX', desc: 'Every stage speaks to students and senior operators simultaneously, pairing “learning your first framework” with “the skill senior job descriptions ask for first.”' },
+          { title: 'Text-first, practice-heavy', desc: 'Built for working professionals: fifteen-minute lessons designed to be read, applied and finished between meetings — not hour-long videos watched in the background.' },
         ],
       },
       {
-        kind: 'text', n: '07', label: 'User journeys', title: 'From problem on desk to delivered value',
+        kind: 'text', n: '08', label: 'Information architecture', title: 'The four stages became the site',
         body: [
-          'The learner journey was mapped from “problem lands on desk” to “delivered value”, and the two core personas, the student and the senior operator, were identified, each needing a different entry point.',
-          'Every stage speaks to both audiences simultaneously: content blocks pair “learning your first framework” with “the skill senior job descriptions ask for first.”',
+          'The four-stage model became the organizing principle of the entire IA: homepage, course catalog and curriculum pages all mirror Diagnose → Automate → Manage → Deliver. Thirty courses found their place in a single coherent structure, so a visitor navigates by the problem they have, not by a catalog someone else organized.',
+          'Under every framework sits a foundation layer — the biases, incentives and failure modes that determine whether a framework works at all. Anchoring in diagnosis, sunk-cost in cloud architecture, recency bias in prioritisation. One track, no frameworks: just the machinery that decides whether frameworks get used well.',
         ],
       },
       {
-        kind: 'text', n: '08', label: 'Wireframes', title: 'Structure before style',
+        kind: 'flow', n: '09', label: 'User flows', title: 'From problem on desk to delivered value',
+        intro: 'The learner journey was mapped as one continuous thread — the same path the site’s “See it in action” walkthrough demonstrates with a real returns-spike scenario.',
+        steps: [
+          { title: 'A problem lands', desc: 'The entry point is a real situation, not a course catalog: returns spike 34% in six weeks, leadership wants it fixed by end of month.' },
+          { title: 'Find the stage', desc: 'The decision map and stage pages route the problem to Diagnose, Automate, Manage or Deliver — by the shape of the problem, not by course titles.' },
+          { title: 'Learn', desc: 'Fifteen-minute text lessons, short and dense enough to finish between meetings.' },
+          { title: 'Apply', desc: 'Hands-on exercises apply the framework to a realistic scenario, right in the module where it was learned.' },
+          { title: 'Check judgment', desc: 'Situational quizzes ask “which framework, for this mess, and why?” Wrong answers come with explanations, not just red marks.' },
+          { title: 'Prove it', desc: 'Every course ends with a capstone against real constraints and no answer key. Certificates are auto-issued on completion, verifiable with a unique code.' },
+        ],
+      },
+      {
+        kind: 'text', n: '10', label: 'Wireframes & exploration', title: 'Structure before style',
         body: [
           'Stage-based navigation, course detail patterns and the decision-map lead magnet were wireframed and iterated at low fidelity. The goal was to prove the four-stage structure carried real browsing behavior before any visual design began.',
+          'Content structures were explored to make the dual-audience model work on every page, pairing the student’s question with the operator’s block by block. Typographic systems were explored in parallel, looking for a voice that carries both editorial warmth and technical precision.',
         ],
       },
       {
-        kind: 'text', n: '09', label: 'Content & structure exploration', title: 'Making an abstract system tangible',
+        kind: 'text', n: '11', label: 'UI design & design system', title: 'A practitioner’s reference, not a marketplace',
         body: [
-          'Content structures were explored to make the dual-audience model work on every page, pairing the student’s question with the operator’s block by block.',
-          'Typographic systems were explored in parallel, looking for a voice that carries both editorial warmth and technical precision.',
+          'A blueprint-inspired visual language — precision grid, serif italics, engineered blue — positions the academy as a practitioner’s reference, not another course marketplace. The visual system does the positioning work: precise where the subject is precise, warm where the reader needs encouragement.',
+          'Course cards, stage navigation and curriculum templates shipped as one component library, consistent from mobile to desktop and ready for the team to scale to new courses.',
         ],
       },
+      { kind: 'image', n: '11', label: 'UI design & design system', shot: 3, alt: 'Framework First — the judgment-first positioning, made visual', caption: 'The positioning argument, made visual: “Why this is different” and “The missing layer is when” — the page itself demonstrates the judgment-first voice instead of claiming it.' },
       {
-        kind: 'text', n: '10', label: 'Visual direction', title: 'A practitioner’s reference, not a marketplace',
-        body: [
-          'A blueprint-inspired visual language (precision grid, serif italics, engineered blue) positions the academy as a practitioner’s reference, not another course marketplace.',
-          'The visual system does the positioning work: precise where the subject is precise, warm where the reader needs encouragement.',
-        ],
-      },
-      { kind: 'decisions', n: '11', label: 'Key design decisions', title: 'Three decisions carry the experience', intro: 'Problem → decision → reasoning → design response. These are the calls the experience stands on.' },
-      { kind: 'image', n: '12', label: 'Final experience', shot: 1, alt: 'Framework First — the four-stage learning experience', caption: 'The system is the design: Diagnose → Automate → Manage → Deliver, visible in every page of the experience.',
-        notes: [
-          { label: 'What we changed', text: 'Turned a loose curriculum into a visible four-stage system. Stage navigation, progress and templates share one structure on every page.' },
-          { label: 'Why', text: 'Learners drop off when they can’t see where they are. Making the method itself the interface keeps orientation free, so attention stays on the content.' },
-        ] },
-      { kind: 'image', n: '13', label: 'Responsive experience', shot: 2, alt: 'Framework First — course and curriculum detail', caption: 'Course cards, stage navigation and curriculum templates shipped as one component library — consistent from mobile to desktop.' },
-      {
-        kind: 'text', n: '14', label: 'Validation & refinement', title: 'Thirty seconds to the right stage',
+        kind: 'text', n: '12', label: 'Prototyping & interactions', title: 'Thirty seconds to the right stage',
         body: [
           'The catalog was prototype-tested with target users against one measure: could they find the right stage for a real problem in under thirty seconds?',
           'Stage labeling and course cards were iterated until they could. The test was the deliverable’s quality bar, not a formality.',
         ],
       },
-      { kind: 'outcomes', n: '15', label: 'Outcome' },
+      { kind: 'image', n: '13', label: 'Final solution', shot: 2, alt: 'Framework First — one problem carried through all four stages', caption: 'See it in action: one real problem — returns spiking 34% — carried through Diagnose, Automate, Manage and Deliver on a single thread, no handoffs. The system demonstrates itself.',
+        notes: [
+          { label: 'What we changed', text: 'Turned a loose curriculum into a visible four-stage system. Stage navigation, progress and templates share one structure on every page.' },
+          { label: 'Why', text: 'Learners drop off when they can’t see where they are. Making the method itself the interface keeps orientation free, so attention stays on the content.' },
+        ] },
+      { kind: 'image', n: '13', label: 'Final solution', shot: 1, alt: 'Framework First — the four stages and the foundation layer', caption: 'The four stages, visible on every page — with the cognition foundation layer underneath: how you decide under bias and pressure.' },
+      { kind: 'outcomes', n: '14', label: 'Impact & outcomes' },
       {
-        kind: 'text', n: '16', label: 'Reflection', title: 'What this project confirmed',
+        kind: 'text', n: '15', label: 'Reflection', title: 'What this project confirmed',
         body: [
           'The four-stage model worked because it was real before it was visual. The design did not invent a story for the academy. It made a structure the founder already taught from visible in the interface. Systems that exist in the business first always survive contact with users better than systems invented for the website.',
           'The thirty-second test (find the right stage for a real problem, unaided) proved more useful than any review meeting. A single, concrete quality bar kept every later iteration honest.',
