@@ -45,19 +45,14 @@ export default function AboutPage() {
           </div>
           <div className="md:col-span-4">
             <Reveal delay={140}>
-              <figure className="max-w-[300px]">
-                <img
-                  src="/priyankar-portrait.jpg"
-                  alt="Priyankar P — founder and product designer"
-                  width="640"
-                  height="963"
-                  loading="eager"
-                  className="w-full rounded-[var(--r-md)] grayscale transition-[filter] duration-500 hover:grayscale-0"
-                />
-                <figcaption className="t-meta mt-4 text-[var(--on-dark-dim)]">
-                  Priyankar Potladurthi
-                </figcaption>
-              </figure>
+              <img
+                src="/priyankar-portrait.jpg"
+                alt="Priyankar P — founder and product designer"
+                width="640"
+                height="963"
+                loading="eager"
+                className="w-full max-w-[240px] rounded-[var(--r-md)] grayscale transition-[filter] duration-500 hover:grayscale-0"
+              />
             </Reveal>
           </div>
         </div>
