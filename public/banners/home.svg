@@ -4,13 +4,13 @@
     .fr{fill:#0d1848}
     .fr2{fill:#101d58}
     .st{stroke:#2f4090;stroke-width:1.25}
-    .bar{fill:#3155ff}
+    .bar{fill:#1717e8}
     .dim{fill:#3a4ba0}
     .dimmer{fill:#2a3a80}
-    .on{fill:#8090ff}
-    .bg{fill:#f5f3ee}
+    .on{fill:#718aff}
+    .bg{fill:#f7f7f4}
     .ln{stroke:#3d54b8;stroke-width:1.5}
-    .ln2{stroke:#8090ff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
+    .ln2{stroke:#718aff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
@@ -67,6 +67,6 @@
     <rect class="dim" x="256" y="304" width="64" height="7" rx="3.5"/>
     <rect class="dimmer" x="256" y="320" width="104" height="6" rx="3"/>
     <rect class="bar" x="384" y="288" width="24" height="56" rx="8"/>
-    <path d="M392 316 h8 m-4 -5 4 5 -4 5" stroke="#f5f3ee" stroke-width="1.5" fill="none"/>
+    <path d="M392 316 h8 m-4 -5 4 5 -4 5" stroke="#f7f7f4" stroke-width="1.5" fill="none"/>
   </g>
 </svg>

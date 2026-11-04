@@ -2,10 +2,10 @@
   <!-- Work: editorial index of interface studies -->
   <style>
     .fr{fill:#0d1848}.st{stroke:#2f4090;stroke-width:1.25}
-    .bar{fill:#3155ff}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#8090ff}.bg{fill:#f5f3ee}
+    .bar{fill:#1717e8}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#718aff}.bg{fill:#f7f7f4}
     .ln{stroke:#3d54b8;stroke-width:1.5}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
-    .idx{fill:#f5f3ee;font-family:Manrope,sans-serif;font-size:20px;font-weight:700}
+    .idx{fill:#f7f7f4;font-family:Manrope,sans-serif;font-size:20px;font-weight:700}
   </style>
 
   <!-- large study -->

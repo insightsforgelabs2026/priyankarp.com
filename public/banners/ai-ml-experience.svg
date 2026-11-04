@@ -2,9 +2,9 @@
   <!-- AI Product Design: input → model → review → human control -->
   <style>
     .fr{fill:#0d1848}.fr2{fill:#101d58}.st{stroke:#2f4090;stroke-width:1.25}
-    .bar{fill:#3155ff}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#8090ff}.bg{fill:#f5f3ee}
+    .bar{fill:#1717e8}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#718aff}.bg{fill:#f7f7f4}
     .ln{stroke:#3d54b8;stroke-width:1.5}
-    .ln2{stroke:#8090ff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
+    .ln2{stroke:#718aff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
@@ -15,7 +15,7 @@
     <rect class="dimmer" x="72" y="170" width="68" height="6" rx="3"/>
   </g>
   <path class="ln2" d="M176 158 H212"/>
-  <path d="M212 158 l-7 -4 v8 z" fill="#8090ff"/>
+  <path d="M212 158 l-7 -4 v8 z" fill="#718aff"/>
 
   <!-- model: layered processing mark -->
   <g>
@@ -27,7 +27,7 @@
     <rect class="dimmer" x="236" y="188" width="88" height="6" rx="3"/>
   </g>
   <path class="ln2" d="M340 158 H376"/>
-  <path d="M376 158 l-7 -4 v8 z" fill="#8090ff"/>
+  <path d="M376 158 l-7 -4 v8 z" fill="#718aff"/>
 
   <!-- review / output with confidence -->
   <g>
@@ -39,7 +39,7 @@
 
   <!-- human control node below, fed back -->
   <path class="ln2" d="M444 196 V252 H332 V236"/>
-  <path d="M332 236 l-4 7 4 7 z" fill="#8090ff" transform="rotate(90 332 240)"/>
+  <path d="M332 236 l-4 7 4 7 z" fill="#718aff" transform="rotate(90 332 240)"/>
   <g>
     <rect class="fr st" x="212" y="240" width="136" height="88" rx="12"/>
     <circle class="bg" cx="240" cy="270" r="13"/>
@@ -51,5 +51,5 @@
 
   <!-- feedback to model -->
   <path class="ln2" d="M212 268 H120 V200"/>
-  <path d="M120 200 l-4 7 h8 z" fill="#8090ff"/>
+  <path d="M120 200 l-4 7 h8 z" fill="#718aff"/>
 </svg>

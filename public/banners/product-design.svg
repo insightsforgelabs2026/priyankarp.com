@@ -2,9 +2,9 @@
   <!-- Product Design: interface structure, component relationships, flow -->
   <style>
     .fr{fill:#0d1848}.fr2{fill:#101d58}.st{stroke:#2f4090;stroke-width:1.25}
-    .bar{fill:#3155ff}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#8090ff}
+    .bar{fill:#1717e8}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#718aff}
     .ln{stroke:#3d54b8;stroke-width:1.5}
-    .ln2{stroke:#8090ff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
+    .ln2{stroke:#718aff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
@@ -18,7 +18,7 @@
   </g>
   <!-- arrow A→B -->
   <path class="ln2" d="M188 152 H224"/>
-  <path d="M224 152 l-7 -4 v8 z" fill="#8090ff"/>
+  <path d="M224 152 l-7 -4 v8 z" fill="#718aff"/>
 
   <!-- screen B: split with state change -->
   <g>
@@ -34,7 +34,7 @@
   </g>
   <!-- arrow B→C -->
   <path class="ln2" d="M364 152 H400"/>
-  <path d="M400 152 l-7 -4 v8 z" fill="#8090ff"/>
+  <path d="M400 152 l-7 -4 v8 z" fill="#718aff"/>
 
   <!-- screen C -->
   <g>
@@ -59,5 +59,5 @@
   </g>
   <!-- vertical drop from B into library -->
   <path class="ln2" d="M298 232 V258"/>
-  <path d="M298 258 l-4 -7 h8 z" fill="#8090ff"/>
+  <path d="M298 258 l-4 -7 h8 z" fill="#718aff"/>
 </svg>

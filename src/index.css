@@ -4,37 +4,35 @@
 
 @layer base {
   :root {
-    /* ── Logo-verified palette (master brief §4) ─────────
-       Only colours found in the logo assets, plus documented
-       shades/tints of those two and functional neutrals:
-       Logo blue #3155FF — signature brand
-       Logo off-white #F5F3EE — page ground
-       Navy shade #0A1133 (blue × 20%) — dark surfaces
-       Blue tint #8090FF — brand text on dark (7.1:1 on navy)
+    /* ── Visual-analysis brief palette ───────────────────
+       Cobalt #1717E8 — signature brand
+       Ivory #F7F7F4 — page ground
+       Deep navy #0B1235 — dark surfaces
+       Periwinkle #718AFF — brand text on dark
        Ink #141410 — near-black neutral */
 
-    --brand: #3155ff;
-    --brand-hover: #2642c7;    /* blue darkened 22% */
-    --brand-tint: #e1e3f0;     /* blue 10% on off-white */
-    --brand-on-dark: #8090ff;  /* 7.1:1 on deep navy */
+    --brand: #1717e8;
+    --brand-hover: #1212b8;    /* cobalt darkened */
+    --brand-tint: #e3e4f8;     /* cobalt 10% on ivory */
+    --brand-on-dark: #718aff;  /* brief accent on deep navy */
 
     --ink: #141410;            /* warm near-black */
-    --text-secondary: #4f4f48; /* 8:1 on off-white */
-    --text-muted: #6e6e66;
+    --text-secondary: #4f4f48; /* 8:1 on ivory */
+    --text-muted: #62625a;     /* 6.1:1 on white — AA at small sizes */
 
-    --bg: #f5f3ee;             /* logo off-white */
+    --bg: #f7f7f4;             /* ivory */
     --surface: #ffffff;
-    --surface-soft: #eae8e0;   /* off-white darkened 4% */
-    --bg-dark: #0a1133;        /* navy shade of logo blue */
+    --surface-soft: #e9eaef;   /* brief soft grey */
+    --bg-dark: #0b1235;        /* deep navy */
 
-    --border: #dddbd0;         /* warm hairline */
+    --border: #e0ded6;         /* warm hairline */
     --border-strong: #b8b6a9;
 
-    --on-dark: #f5f3ee;
-    --on-dark-dim: rgba(245, 243, 238, 0.66);
-    --on-dark-line: rgba(245, 243, 238, 0.16);
+    --on-dark: #f7f7f4;
+    --on-dark-dim: rgba(247, 247, 244, 0.66);
+    --on-dark-line: rgba(247, 247, 244, 0.16);
 
-    --focus: #3155ff;
+    --focus: #1717e8;
     --danger: #c3362b;         /* site form-error red (outside the shadcn layer) */
 
     --font-text: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
@@ -61,7 +59,7 @@
     --card-foreground: 240 10% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 240 10% 3.9%;
-    --primary: 229.5 100% 59.6%; /* logo blue #3155FF */
+    --primary: 240 82% 50%; /* cobalt #1717E8 */
     --primary-foreground: 0 0% 98%;
     --secondary: 240 4.8% 95.9%;
     --secondary-foreground: 240 5.9% 10%;
