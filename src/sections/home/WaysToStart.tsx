@@ -5,9 +5,10 @@ const WAYS = [
   {
     n: '01',
     title: 'Start with a diagnostic',
-    desc: 'A fixed two-week diagnostic of your core workflows — usability findings and a prioritized roadmap. Best when you need clarity before committing.',
+    desc: 'The clearest first step: a fixed two-week diagnostic of your core workflows — findings, prioritised fixes and a roadmap you can act on immediately.',
     to: '/services/ux-diagnostic',
     cta: 'See the diagnostic →',
+    lead: true,
   },
   {
     n: '02',
@@ -45,8 +46,13 @@ export default function WaysToStart() {
         <div className="mt-12 grid grid-cols-1 gap-px bg-[var(--surface-soft)] md:grid-cols-3">
           {WAYS.map((w, i) => (
             <Reveal key={w.n} delay={80 + i * 60}>
-              <div className="flex h-full flex-col bg-[var(--surface)] p-7 md:p-9">
+              <div className={`flex h-full flex-col p-7 md:p-9 ${'lead' in w && w.lead ? 'bg-[var(--surface)] ring-2 ring-inset ring-[var(--brand)]' : 'bg-[var(--surface)]'}`}>
                 <span className="t-meta text-[var(--text-muted)]">{w.n}</span>
+                {'lead' in w && w.lead && (
+                  <span className="mt-2 inline-block w-fit rounded-[var(--r-md)] bg-[var(--brand)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-white">
+                    Recommended start
+                  </span>
+                )}
                 <h3 className="mt-4 text-[19px] font-semibold leading-snug text-[var(--ink)]">{w.title}</h3>
                 <p className="mt-3 flex-1 text-[15px] leading-relaxed text-[var(--text-secondary)]">{w.desc}</p>
                 <Link to={w.to} className="u-link mt-6 inline-block text-[15px] font-semibold text-[var(--brand)]">

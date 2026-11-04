@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import Layout from '@/sections/Layout'
 import { CONTACT_EMAIL, FORM_ENDPOINTS } from '@/lib/site'
+import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 import PageBanner from '@/components/PageBanner'
@@ -155,8 +156,8 @@ export default function ContactPage() {
                     </Select>
                   </div>
                   <div>
-                    <Label htmlFor="f-message" className={labelCls}>The problem, in your words *</Label>
-                    <Textarea id="f-message" rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'e-message' : undefined} placeholder="What are you building, what’s hard about it, and what would success look like?" />
+                    <Label htmlFor="f-message" className={labelCls}>What’s not working? *</Label>
+                    <Textarea id="f-message" rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'e-message' : undefined} placeholder="What are you building, what’s not working about it, and what would success look like?" />
                     {errors.message && <p id="e-message" role="alert" className={errCls}>{errors.message}</p>}
                   </div>
                   {/* spam trap — invisible to humans */}
@@ -175,8 +176,27 @@ export default function ContactPage() {
             )}
           </div>
           <aside className="md:col-span-5" aria-label="Direct contact and next steps">
+            <Reveal delay={60}>
+              <Card className="border-[var(--brand)]">
+                <CardHeader>
+                  <CardTitle className="t-meta text-[var(--brand)]">Start here</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-base font-semibold leading-snug text-[var(--ink)]">
+                    The 2-Week UX Diagnostic
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                    Not sure where to begin? A fixed-scope diagnostic of your key workflows —
+                    findings, prioritised fixes and a roadmap in two weeks. The clearest first step.
+                  </p>
+                  <Link to="/services/ux-diagnostic" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--brand)]">
+                    See how it works →
+                  </Link>
+                </CardContent>
+              </Card>
+            </Reveal>
             <Reveal delay={100}>
-              <Card>
+              <Card className="mt-6">
                 <CardHeader>
                   <CardTitle className="t-meta text-[var(--text-muted)]">Prefer email?</CardTitle>
                 </CardHeader>
