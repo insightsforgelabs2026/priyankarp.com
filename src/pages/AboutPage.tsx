@@ -34,32 +34,46 @@ const philosophy = [
 export default function AboutPage() {
   return (
     <Layout>
-      {/* 01 — HERO: compact, left-aligned, typography-led */}
+      {/* 01 — HERO: compact, typography-led, portrait on the right */}
       <section className="relative overflow-hidden bg-[var(--bg-dark)] px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
-        <div className="mx-auto max-w-[1360px] pb-14 pt-20 md:pb-20 md:pt-28">
-          <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">About the studio</p>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 id="about-hero" className="t-page mt-6 max-w-[18ch]">
-              Experienced design thinking, without the layers.
-            </h1>
-          </Reveal>
-          <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-[56ch] text-[var(--on-dark-dim)]">
-              20 years of experience across design, digital and technology. Independent by choice,
-              involved in every decision.
-            </p>
-          </Reveal>
-          <Reveal delay={180}>
-            <p className="t-meta mt-8 border-t border-[var(--on-dark-line)] pt-5 text-[var(--on-dark-dim)]">
-              <span className="text-[var(--on-dark)]">Priyankar P</span> — Founder & Independent Product Designer
-            </p>
-          </Reveal>
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-14 pt-20 md:grid-cols-12 md:gap-16 md:pb-20 md:pt-28">
+          <div className="md:col-span-8">
+            <Reveal>
+              <p className="t-meta text-[var(--brand-on-dark)]">About the studio</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h1 id="about-hero" className="t-page mt-6 max-w-[18ch]">
+                Experienced design thinking, without the layers.
+              </h1>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="t-lede mt-6 max-w-[56ch] text-[var(--on-dark-dim)]">
+                20 years of experience across design, digital and technology. Independent by choice,
+                involved in every decision.
+              </p>
+            </Reveal>
+            <Reveal delay={180}>
+              <p className="t-meta mt-8 border-t border-[var(--on-dark-line)] pt-5 text-[var(--on-dark-dim)]">
+                <span className="text-[var(--on-dark)]">Priyankar P</span> — Founder & Independent Product Designer
+              </p>
+            </Reveal>
+          </div>
+          <div className="md:col-span-4 md:justify-self-end">
+            <Reveal delay={140}>
+              <img
+                src="/priyankar-portrait.jpg"
+                alt="Priyankar P — founder and product designer"
+                width="640"
+                height="963"
+                loading="eager"
+                className="w-full max-w-[240px] rounded-[var(--r-md)] grayscale transition-[filter] duration-500 hover:grayscale-0"
+              />
+            </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* 02 — STORY + PORTRAIT */}
+      {/* 02 — STORY */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="story-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
@@ -70,18 +84,6 @@ export default function AboutPage() {
               <h2 id="story-heading" className="t-sec mt-6 text-[var(--ink)]">
                 Twenty years of learning how design works across different disciplines.
               </h2>
-            </Reveal>
-            <Reveal delay={100}>
-              <div className="mt-8 w-full max-w-[220px]">
-                <img
-                  src="/priyankar-portrait.jpg"
-                  alt="Priyankar P — founder and product designer"
-                  width="640"
-                  height="963"
-                  loading="lazy"
-                  className="aspect-[2/3] w-full rounded-[var(--r-md)] object-cover object-top grayscale transition-[filter] duration-500 hover:grayscale-0"
-                />
-              </div>
             </Reveal>
           </div>
           <div className="md:col-span-7">
