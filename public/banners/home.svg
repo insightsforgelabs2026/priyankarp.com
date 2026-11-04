@@ -76,6 +76,4 @@
 
   <!-- baseline rule + annotation -->
   <path class="ln" d="M56 372 H504" opacity=".3"/>
-  <text class="tag" x="56" y="46">PRODUCT STRUCTURE · WORKFLOW · HIERARCHY</text>
-  <text class="tag" x="56" y="392" opacity=".6">01 — COMPOSITION</text>
 </svg>

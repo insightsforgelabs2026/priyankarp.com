@@ -17,6 +17,4 @@
   <!-- restrained rules -->
   <path class="ln" d="M56 320 H504" opacity=".35"/>
   <circle class="on" cx="56" cy="320" r="3.5"/>
-  <text class="tag" x="76" y="324">HELLO@PRIYANKARP.COM</text>
-  <text class="tag" x="440" y="324" opacity=".6">REPLIES WITHIN 24H</text>
 </svg>

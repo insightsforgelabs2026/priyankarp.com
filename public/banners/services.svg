@@ -6,7 +6,6 @@
     .ln{stroke:#3d54b8;stroke-width:1.5}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
-  <text class="tag" x="56" y="46">THREE PRACTICES · ONE STUDIO</text>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- panel 1: product -->
@@ -19,7 +18,6 @@
     <rect class="bar" x="86" y="172" width="26" height="8" rx="4"/>
     <rect class="dimmer" x="86" y="190" width="70" height="5" rx="2.5"/>
     <rect class="bar" x="74" y="236" width="52" height="12" rx="6"/>
-    <text class="tag" x="74" y="284">PRODUCT</text>
   </g>
 
   <!-- panel 2: AI -->
@@ -32,7 +30,6 @@
     <rect class="dim" x="250" y="192" width="50" height="6" rx="3"/>
     <rect class="dimmer" x="250" y="204" width="64" height="5" rx="2.5"/>
     <rect class="dim" x="230" y="236" width="104" height="8" rx="4"/>
-    <text class="tag" x="230" y="284">AI DESIGN</text>
   </g>
 
   <!-- panel 3: web & brand -->
@@ -45,10 +42,8 @@
     <rect class="dimmer" x="384" y="184" width="92" height="6" rx="3"/>
     <rect class="dim" x="384" y="198" width="64" height="6" rx="3"/>
     <rect class="bar" x="384" y="224" width="52" height="12" rx="6"/>
-    <text class="tag" x="384" y="284">WEB · BRAND</text>
   </g>
 
   <path class="ln" d="M56 336 H504" opacity=".3"/>
-  <text class="tag" x="56" y="361" opacity=".7">CONNECTED BY ONE PROCESS</text>
   <path class="ln" d="M196 192 H212 M352 192 H368" stroke-dasharray="2 6" stroke="#8090ff" stroke-width="1.75" stroke-linecap="round"/>
 </svg>

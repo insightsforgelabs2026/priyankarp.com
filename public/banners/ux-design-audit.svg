@@ -7,7 +7,6 @@
     .flag{stroke:#8090ff;stroke-width:1.5;fill:none;stroke-dasharray:4 4}
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
-  <text class="tag" x="56" y="46">INSPECTION · FINDINGS · FIXES</text>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- interface under review -->
@@ -57,5 +56,4 @@
   </g>
 
   <path class="ln" d="M56 336 H504" opacity=".3"/>
-  <text class="tag" x="56" y="361" opacity=".7">EVERY FINDING · NUMBERED AND PRIORITISED</text>
 </svg>

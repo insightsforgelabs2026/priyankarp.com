@@ -7,7 +7,6 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .day{fill:#8090ff;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.1em}
   </style>
-  <text class="tag" x="56" y="46">FIXED SCOPE · TWO WEEKS · ROADMAP</text>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- 14-day timeline -->
@@ -15,17 +14,12 @@
     <path class="ln" d="M72 104 H488"/>
     <circle class="on" cx="72" cy="104" r="4"/>
     <circle class="bg" cx="488" cy="104" r="4"/>
-    <text class="day" x="64" y="126">DAY 1</text>
-    <text class="day" x="452" y="126">DAY 14</text>
     <!-- progress -->
     <path d="M72 104 H280" stroke="#3155ff" stroke-width="3"/>
     <!-- milestone ticks -->
     <rect class="dimmer" x="180" y="99" width="3" height="10"/>
     <rect class="dimmer" x="280" y="97" width="3" height="14"/>
     <rect class="dimmer" x="384" y="99" width="3" height="10"/>
-    <text class="day" x="168" y="90">MAP</text>
-    <text class="day" x="262" y="90">FINDINGS</text>
-    <text class="day" x="366" y="90">ROADMAP</text>
   </g>
 
   <!-- workflow map card -->
@@ -58,5 +52,4 @@
   </g>
 
   <path class="ln" d="M56 336 H504" opacity=".3"/>
-  <text class="tag" x="56" y="361" opacity=".7">04 — DIAGNOSTIC</text>
 </svg>

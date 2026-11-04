@@ -7,7 +7,6 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .idx{fill:#f5f3ee;font-family:Manrope,sans-serif;font-size:20px;font-weight:700}
   </style>
-  <text class="tag" x="56" y="46">SELECTED WORK · 2023 — 2026</text>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- large study -->
@@ -47,5 +46,4 @@
   <rect class="bg" x="56" y="352" width="10" height="10"/>
   <rect class="bar" x="76" y="352" width="10" height="10"/>
   <rect class="on" x="96" y="352" width="10" height="10"/>
-  <text class="tag" x="120" y="361" opacity=".7">INTERFACE STUDIES · REAL PROBLEMS</text>
 </svg>

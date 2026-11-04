@@ -20,13 +20,9 @@
   <circle class="on" cx="504" cy="280" r="3.5"/>
 
   <!-- margin notes -->
-  <text class="tag" x="240" y="111">INDEPENDENT BY DESIGN</text>
-  <text class="tag" x="240" y="192" opacity=".65">DESIGN × FRONT-END</text>
-  <text class="tag" x="240" y="271">DIRECT · NO LAYERS</text>
 
   <!-- small identity squares -->
   <rect class="bg" x="56" y="300" width="12" height="12"/>
   <rect class="bar" x="76" y="300" width="12" height="12"/>
   <rect class="on" x="96" y="300" width="12" height="12"/>
-  <text class="tag" x="56" y="336" opacity=".6">PRIYANKAR P — FOUNDER &amp; PRODUCT DESIGNER</text>
 </svg>

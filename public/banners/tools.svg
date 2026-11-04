@@ -7,7 +7,6 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .num{fill:#f5f3ee;font-family:Manrope,sans-serif;font-size:22px;font-weight:800}
   </style>
-  <text class="tag" x="56" y="46">AN INSTRUMENT, NOT A GIMMICK</text>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- calculator body -->
@@ -16,7 +15,6 @@
     <!-- display -->
     <rect class="fr2 st" x="190" y="104" width="180" height="48" rx="8"/>
     <text class="num" x="330" y="136" text-anchor="end">72,000</text>
-    <text class="tag" x="200" y="122" opacity=".7">$ / MONTH</text>
     <!-- input sliders -->
     <rect class="dimmer" x="190" y="172" width="140" height="6" rx="3"/>
     <circle class="bar" cx="290" cy="175" r="7"/>
@@ -36,5 +34,4 @@
   <rect class="on" x="437" y="320" width="6" height="6"/>
 
   <path class="ln" d="M56 352 H504" opacity=".3"/>
-  <text class="tag" x="56" y="372" opacity=".6">05 — TOOL</text>
 </svg>

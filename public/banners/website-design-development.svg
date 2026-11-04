@@ -7,13 +7,11 @@
     .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
     .disp{fill:#f5f3ee;font-family:Manrope,sans-serif;font-weight:800}
   </style>
-  <text class="tag" x="56" y="46">IDENTITY · GRID · TYPE</text>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
   <!-- large typographic anchor -->
   <text class="disp" x="52" y="170" font-size="96">Aa</text>
   <rect class="bar" x="56" y="192" width="118" height="6"/>
-  <text class="tag" x="56" y="222" opacity=".8">MANROPE · 800</text>
 
   <!-- layout grid study -->
   <g>
@@ -45,5 +43,4 @@
   </g>
 
   <path class="ln" d="M56 348 H504" opacity=".3"/>
-  <text class="tag" x="56" y="368" opacity=".7">A CLEARER DIGITAL PRESENCE</text>
 </svg>
