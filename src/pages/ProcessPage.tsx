@@ -46,7 +46,7 @@ export default function ProcessPage() {
       />
 
       <section className="px-5 py-14 md:px-10 md:py-20" aria-label="The four stages">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <ol className="space-y-0">
             {stages.map((s, i) => (
               <li key={s.n}>
@@ -81,7 +81,7 @@ export default function ProcessPage() {
 
       {/* CTA */}
       <section className="px-5 pb-20 md:px-10 md:pb-28" aria-labelledby="process-cta">
-        <div className="mx-auto max-w-[1440px] border-t border-[var(--border)] pt-14">
+        <div className="mx-auto max-w-[1360px] border-t border-[var(--border)] pt-14">
           <Reveal>
             <h2 id="process-cta" className="t-sec max-w-2xl text-[var(--ink)]">
               Want to see how this applies to your product?

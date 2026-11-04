@@ -48,7 +48,7 @@ export function StoryExtras({ project }: { project: Project }) {
 function TextSection({ s }: { s: Extract<StorySection, { kind: 'text' }> }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
+      <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
             <p className="s-label">{s.label}</p>
@@ -76,7 +76,7 @@ function PointsSection({ s }: { s: Extract<StorySection, { kind: 'points' }> }) 
       className={`px-5 py-14 md:px-10 md:py-20 ${dark ? 'bg-[var(--bg-dark)] text-[var(--on-dark)]' : ''}`}
       aria-labelledby={`cs-${s.n}`}
     >
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <h2 id={`cs-${s.n}`} className={dark ? 's-label s-label-on-dark' : 's-label'}>{s.label}</h2>
         </Reveal>

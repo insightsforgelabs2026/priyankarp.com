@@ -79,7 +79,7 @@ export default function ContactPage() {
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
         <PageBanner name="contact" />
-        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">
               <span className="text-[var(--brand-on-dark)]">Contact</span>
@@ -99,7 +99,7 @@ export default function ContactPage() {
 
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="contact-form-heading">
         <h2 id="contact-form-heading" className="sr-only">Project enquiry</h2>
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 md:grid-cols-12">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
             {sent ? (
               <Reveal className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-8 md:p-10">

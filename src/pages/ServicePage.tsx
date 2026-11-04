@@ -38,7 +38,7 @@ export default function ServicePage() {
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
         <PageBanner name={bannerFor(s.slug)} />
-        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
@@ -65,7 +65,7 @@ export default function ServicePage() {
 
       {/* 2 — CLIENT PROBLEM + WHAT I SOLVE */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-problems">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
           <Reveal>
             <div>
               <h2 id="sp-problems" className="s-label">
@@ -109,7 +109,7 @@ export default function ServicePage() {
 
       {/* 3 — WHO THIS IS FOR */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="sp-who">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <h2 id="sp-who" className="s-label !text-[var(--brand-on-dark)]">
               Who this is for
@@ -127,7 +127,7 @@ export default function ServicePage() {
 
       {/* 4 — HOW THE ENGAGEMENT WORKS + DELIVERABLES */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-process">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-7">
             <Reveal>
               <h2 id="sp-process" className="s-label">
@@ -173,7 +173,7 @@ export default function ServicePage() {
       {/* 5 — RELEVANT WORK (genuine projects only; omitted on Website Design per master brief §12) */}
       {s.slug !== 'website-design-development' && (
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-work">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <h2 id="sp-work" className="s-label">
               Relevant work
@@ -208,7 +208,7 @@ export default function ServicePage() {
 
       {/* 6 — FAQ */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-faq">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
             <Reveal>
               <h2 id="sp-faq" className="t-sec text-[var(--ink)]">
@@ -238,7 +238,7 @@ export default function ServicePage() {
       {/* 6.5 — Related tool */}
       {s.toolNote && (
         <section className="px-5 pb-14 md:px-10 md:pb-20" aria-labelledby="sp-tool">
-          <div className="mx-auto max-w-[1440px]">
+          <div className="mx-auto max-w-[1360px]">
             <Reveal>
               <div className="border border-[var(--border)] p-7 md:p-10">
                 <h2 id="sp-tool" className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">
@@ -261,7 +261,7 @@ export default function ServicePage() {
 
       {/* 7 — CLOSING CTA */}
       <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="sp-cta">
-        <div className="mx-auto flex max-w-[1440px] flex-col items-start gap-8 md:flex-row md:items-center md:justify-between">
+        <div className="mx-auto flex max-w-[1360px] flex-col items-start gap-8 md:flex-row md:items-center md:justify-between">
           <Reveal>
             <h2 id="sp-cta" className="t-sec max-w-xl">
               {s.finalCta}

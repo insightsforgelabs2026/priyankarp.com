@@ -51,7 +51,7 @@ export default function SitemapPage() {
     <Layout>
       <section className="relative px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24">
         <MeshBackground />
-        <div className="relative mx-auto max-w-[1440px]">
+        <div className="relative mx-auto max-w-[1360px]">
           <h1 className="t-page">Site map</h1>
           <h2 className="sr-only">All pages</h2>
           <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">

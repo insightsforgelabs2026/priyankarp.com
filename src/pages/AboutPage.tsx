@@ -19,7 +19,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
         <MeshBackground />
         <PageBanner name="about" />
-        <div className="relative mx-auto max-w-[1440px] pb-16 pt-16 md:pb-24 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-16 pt-16 md:pb-24 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">
               <span className="text-[var(--brand-on-dark)]">About</span>
@@ -48,7 +48,7 @@ export default function AboutPage() {
 
       {/* 02 — WHY COMPLEX SAAS, ENTERPRISE AND AI */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="why-complex-heading">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal>
               <p className="s-label">Why complex products</p>
@@ -99,7 +99,7 @@ export default function AboutPage() {
 
       {/* 03 — HOW I APPROACH PROBLEMS */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="approach-heading">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <p className="s-label !text-[var(--brand-on-dark)]">How I approach problems</p>
           </Reveal>
@@ -129,7 +129,7 @@ export default function AboutPage() {
 
       {/* 04 — WHY DIRECT ACCESS MATTERS */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="direct-heading">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal>
               <p className="s-label">Principal-led</p>
@@ -165,7 +165,7 @@ export default function AboutPage() {
 
       {/* 05 — WORKING WITH ENGINEERING */}
       <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="engineering-heading">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal>
               <p className="s-label">Working with engineering</p>
@@ -204,7 +204,7 @@ export default function AboutPage() {
 
       {/* 06 — EXPERIENCE ACROSS DOMAINS */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="domains-heading">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <p className="s-label">Experience across domains</p>
           </Reveal>
@@ -225,7 +225,7 @@ export default function AboutPage() {
 
       {/* 07 — SELECTED WORK */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="about-work-heading">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <p className="s-label !text-[var(--brand-on-dark)]">Selected work</p>
           </Reveal>
@@ -262,7 +262,7 @@ export default function AboutPage() {
 
       {/* 08 — WORK THAT CAN'T BE SHOWN */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="private-heading">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-6">
             <Reveal>
               <h2 id="private-heading" className="t-sec max-w-xl text-[var(--ink)]">
@@ -286,7 +286,7 @@ export default function AboutPage() {
 
       {/* 09 — WHAT TO EXPECT */}
       <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="expect-heading">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal>
               <p className="s-label">Working together</p>
@@ -320,7 +320,7 @@ export default function AboutPage() {
 
       {/* 10 — CLOSING CTA */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="about-cta-heading">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
               <div className="max-w-2xl">

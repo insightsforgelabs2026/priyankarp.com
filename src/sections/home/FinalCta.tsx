@@ -6,7 +6,7 @@ import { Reveal } from '@/components/Reveal'
 export default function FinalCta() {
   return (
     <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="final-cta-heading">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <p className="t-meta text-[var(--brand-on-dark)]">Next step</p>
         </Reveal>

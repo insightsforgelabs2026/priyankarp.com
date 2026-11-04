@@ -23,7 +23,7 @@ export default function CaseStudy() {
       {/* Masthead */}
       <section className="relative px-5 text-[var(--on-dark)] md:px-10">
         <MeshBackground />
-        <div className="relative mx-auto max-w-[1440px] pb-12 pt-16 md:pb-16 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-16 md:pb-16 md:pt-24">
           <Reveal>
             <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
@@ -90,7 +90,7 @@ export default function CaseStudy() {
 
       {/* Next project */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-next">
-        <Reveal className="mx-auto max-w-[1440px]">
+        <Reveal className="mx-auto max-w-[1360px]">
           <h2 id="cs-next" className="t-meta text-[var(--text-muted)]">Next case study</h2>
           <Link to={`/work/${next.slug}`} className="group mt-4 block">
             <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h3>
@@ -101,7 +101,7 @@ export default function CaseStudy() {
 
       {/* Enquiry door — every case study ends with a direct next step */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-cta">
-        <Reveal className="mx-auto flex max-w-[1440px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
+        <Reveal className="mx-auto flex max-w-[1360px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <h2 id="cs-cta" className="t-sec">Working on something similar?</h2>
             <p className="mt-4 text-[15px] text-[var(--on-dark-dim)]">
@@ -121,7 +121,7 @@ export default function CaseStudy() {
 function ContextBlock({ project }: { project: Project }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-context">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
+      <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
             <p className="s-label">Context</p>
@@ -143,7 +143,7 @@ function ContextBlock({ project }: { project: Project }) {
 function ProblemBlock({ project }: { project: Project }) {
   return (
     <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-problem">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-12">
+      <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
             <p className="s-label">Problem</p>
@@ -162,7 +162,7 @@ function ProblemBlock({ project }: { project: Project }) {
 function ProcessBlock({ project }: { project: Project }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-process">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <h2 id="cs-process" className="s-label">Process</h2>
         </Reveal>
@@ -186,7 +186,7 @@ function ProcessBlock({ project }: { project: Project }) {
 function DecisionsBlock({ project }: { project: Project }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-decisions">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <h2 id="cs-decisions" className="s-label">Key decisions</h2>
         </Reveal>
@@ -216,7 +216,7 @@ function ProductBlock({ project }: { project: Project }) {
   }
   return (
     <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-product">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <h2 id="cs-product" className="s-label s-label-on-dark">Product</h2>
         </Reveal>
@@ -248,7 +248,7 @@ function ProductBlock({ project }: { project: Project }) {
 function EvidenceBlock({ project }: { project: Project }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-evidence">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <h2 id="cs-evidence" className="s-label">What was delivered</h2>
         </Reveal>

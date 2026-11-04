@@ -28,7 +28,7 @@ const steps = [
 export default function HowIWork() {
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="how-heading">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <p className="t-meta text-[var(--brand)]">Process</p>
         </Reveal>

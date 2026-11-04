@@ -7,7 +7,7 @@ export default function NotFoundPage() {
     <Layout>
       <section className="relative px-5 py-24 text-[var(--on-dark)] md:px-10 md:py-32">
         <MeshBackground />
-        <div className="relative mx-auto max-w-[1440px]">
+        <div className="relative mx-auto max-w-[1360px]">
           <p className="t-meta text-[var(--brand-on-dark)]"><span>404</span></p>
           <h1 className="t-page mt-4 max-w-xl">This page doesn’t exist.</h1>
           <p className="mt-4 max-w-md text-base text-[var(--on-dark-dim)]">

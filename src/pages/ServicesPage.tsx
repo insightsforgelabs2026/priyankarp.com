@@ -22,7 +22,7 @@ export default function ServicesPage() {
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="svc-hero">
         <MeshBackground />
         <PageBanner name="services" />
-        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">
               <span className="text-[var(--brand-on-dark)]">Services</span>
@@ -44,7 +44,7 @@ export default function ServicesPage() {
 
       {/* WHAT PROBLEM ARE YOU TRYING TO SOLVE? — focused offers first, supporting capabilities second */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-list-heading">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <h2 id="svc-list-heading" className="t-sec max-w-2xl text-[var(--ink)]">
               What problem are you trying to solve?
@@ -84,7 +84,7 @@ Product design and AI product design are the core of the practice — with UX au
 
       {/* FROM PROBLEM TO SOLUTION */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-path">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <h2 id="svc-path" className="t-sec max-w-2xl text-[var(--ink)]">
               From problem to solution.

@@ -15,7 +15,7 @@ export default function ToolsPage() {
       <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="tools-heading">
         <MeshBackground />
         <PageBanner name="tools" />
-        <div className="relative mx-auto max-w-[1440px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
             <p className="t-meta text-[var(--on-dark-dim)]">
               <span className="text-[var(--brand-on-dark)]">Tools</span>
@@ -37,7 +37,7 @@ export default function ToolsPage() {
 
       {/* WORKFLOW FRICTION CALCULATOR */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="wf-heading">
-        <div className="mx-auto max-w-[1440px]">
+        <div className="mx-auto max-w-[1360px]">
           <Reveal>
             <p className="s-label">Calculator</p>
           </Reveal>

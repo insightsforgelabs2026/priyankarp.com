@@ -32,7 +32,7 @@ const faqs = [
 export default function Faq() {
   return (
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="faq-heading">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 pt-10 md:grid-cols-12">
+      <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pt-10 md:grid-cols-12">
         <div className="md:col-span-4">
           <Reveal>
             <p className="t-meta text-[var(--brand)]">FAQ</p>

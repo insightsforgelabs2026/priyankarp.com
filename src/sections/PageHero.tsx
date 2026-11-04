@@ -38,7 +38,7 @@ export default function PageHero({
     <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
       <MeshBackground />
       {banner && <PageBanner name={banner} />}
-      <div className="relative mx-auto max-w-[1440px] pb-16 pt-20 md:pb-24 md:pt-28">
+      <div className="relative mx-auto max-w-[1360px] pb-16 pt-20 md:pb-24 md:pt-28">
         <Reveal>
           <p className="t-meta border-[var(--on-dark-line)] pb-5">
             <span className="text-[var(--brand-on-dark)]">{label}</span>

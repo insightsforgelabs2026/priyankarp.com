@@ -35,7 +35,7 @@ const services = [
 export default function Services() {
   return (
     <section className="border-t border-[var(--on-dark-line)] bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="services-heading">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <p className="s-label s-label-on-dark">Services</p>
           <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
