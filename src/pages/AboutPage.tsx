@@ -16,31 +16,50 @@ export default function AboutPage() {
       {/* 01 — HERO. Typography-led editorial banner: no graphic, no
           decorative right column — the copy is the visual. */}
       <section className="relative overflow-hidden bg-[var(--bg-dark)] px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
-        <div className="mx-auto max-w-[1360px] pb-20 pt-24 md:pb-32 md:pt-36">
-          <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">About</p>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 id="about-hero" className="t-page mt-7 max-w-[16ch]">
-              Experienced design thinking, without the layers.
-            </h1>
-          </Reveal>
-          <Reveal delay={120}>
-            <p className="t-lede mt-8 max-w-[56ch] text-[var(--on-dark-dim)]">
-              Direct collaboration, considered decisions and design focused on the needs of your
-              business and its users.
-            </p>
-            <p className="mt-5 max-w-[56ch] text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-              I’m Priyankar — I work alone, and I do the work myself:
-              product design and UX for complex SaaS, enterprise and AI products, with a background
-              across design, digital and front-end development.
-            </p>
-          </Reveal>
-          <Reveal delay={180}>
-            <p className="t-meta mt-10 border-t border-[var(--on-dark-line)] pt-6 text-[var(--on-dark-dim)]">
-              <span className="text-[var(--on-dark)]">Priyankar P</span> — Senior Product Designer · UX Strategist · Founder
-            </p>
-          </Reveal>
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 pb-20 pt-24 md:grid-cols-12 md:gap-16 md:pb-32 md:pt-36">
+          <div className="md:col-span-8">
+            <Reveal>
+              <p className="t-meta text-[var(--brand-on-dark)]">About</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h1 id="about-hero" className="t-page mt-7 max-w-[16ch]">
+                Experienced design thinking, without the layers.
+              </h1>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="t-lede mt-8 max-w-[56ch] text-[var(--on-dark-dim)]">
+                Direct collaboration, considered decisions and design focused on the needs of your
+                business and its users.
+              </p>
+              <p className="mt-5 max-w-[56ch] text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+                I’m Priyankar — I work alone, and I do the work myself:
+                product design and UX for complex SaaS, enterprise and AI products, with a background
+                across design, digital and front-end development.
+              </p>
+            </Reveal>
+            <Reveal delay={180}>
+              <p className="t-meta mt-10 border-t border-[var(--on-dark-line)] pt-6 text-[var(--on-dark-dim)]">
+                <span className="text-[var(--on-dark)]">Priyankar P</span> — Senior Product Designer · UX Strategist · Founder
+              </p>
+            </Reveal>
+          </div>
+          <div className="md:col-span-4">
+            <Reveal delay={140}>
+              <figure className="max-w-[300px]">
+                <img
+                  src="/priyankar-portrait.jpg"
+                  alt="Priyankar P — founder and product designer"
+                  width="640"
+                  height="963"
+                  loading="eager"
+                  className="w-full rounded-[var(--r-md)] grayscale transition-[filter] duration-500 hover:grayscale-0"
+                />
+                <figcaption className="t-meta mt-4 text-[var(--on-dark-dim)]">
+                  Priyankar Potladurthi
+                </figcaption>
+              </figure>
+            </Reveal>
+          </div>
         </div>
       </section>
 
