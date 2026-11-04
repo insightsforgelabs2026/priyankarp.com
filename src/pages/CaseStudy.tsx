@@ -110,7 +110,7 @@ export default function CaseStudy() {
             </p>
           </div>
           <Link to="/contact" className="btn shrink-0">
-            <Rollover text="Start a project" /> →
+            <Rollover text="Discuss your project" /> →
           </Link>
         </Reveal>
       </section>

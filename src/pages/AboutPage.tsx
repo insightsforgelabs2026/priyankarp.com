@@ -333,7 +333,7 @@ export default function AboutPage() {
                 </p>
               </div>
               <Link to="/contact" className="btn shrink-0">
-                Start a project →
+                Discuss your project →
               </Link>
             </div>
           </Reveal>
