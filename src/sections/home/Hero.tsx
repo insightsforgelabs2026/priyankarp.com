@@ -26,29 +26,32 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-16 pt-32 md:pb-24 md:pt-44">
           <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">Solo Product Designer · SaaS · AI · Complex Products</p>
+            <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio</p>
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
-              Product design for complex digital products.
+              One senior designer. Your product, easier to use.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              I help SaaS teams and growing businesses make their products easier to understand,
-              use and build on—from core workflows to AI-powered experiences.
+              I help businesses design better digital products — from core workflows
+              to AI-powered experiences that people understand and trust.
+            </p>
+            <p className="mt-5 text-[13px] font-semibold tracking-wide text-[var(--on-dark-dim)]">
+              Solo Product Designer · SaaS · AI · Complex Products
             </p>
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="btn">
-                <Rollover text="Discuss your project" />
+                <Rollover text="Start a project" />
               </Link>
               <Link
-                to="/services"
+                to="/work"
                 className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]"
               >
-                Explore services →
+                Explore work →
               </Link>
             </div>
           </Reveal>

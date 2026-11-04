@@ -144,7 +144,7 @@ export default function Header() {
 
         <div className="flex items-center gap-3">
           <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
-            <Link to="/contact">Discuss your project</Link>
+            <Link to="/contact">Start a project</Link>
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
@@ -227,7 +227,7 @@ export default function Header() {
                   <li className="pt-4">
                     <Button asChild size="lg" className="w-full justify-center">
                       <Link to="/contact" onClick={() => setOpen(false)}>
-                        Discuss your project →
+                        Start a project →
                       </Link>
                     </Button>
                   </li>

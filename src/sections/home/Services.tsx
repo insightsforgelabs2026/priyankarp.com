@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 
-const services = [
+const primary = [
   {
     title: 'Product Design',
     blurb:
@@ -14,23 +14,18 @@ const services = [
       'Design AI-powered experiences that help people understand outputs, make decisions and stay in control.',
     to: '/services/ai-ml-experience',
   },
-  {
-    title: 'Brand Design',
-    blurb:
-      'Create a clearer visual identity that gives your business a consistent and recognisable presence.',
-    to: '/services/website-design-development',
-  },
-  {
-    title: 'Website Design',
-    blurb:
-      'Build a website that explains what you offer, communicates your value and helps the right clients take the next step.',
-    to: '/services/website-design-development',
-  },
+]
+
+const supporting = [
+  { title: 'UX Design Audit', to: '/services/ux-design-audit' },
+  { title: '2-Week UX Diagnostic', to: '/services/ux-diagnostic' },
+  { title: 'Website Design & Development', to: '/services/website-design-development' },
 ]
 
 /**
- * SERVICES — master brief §7.2. Editorial index on navy: concise service
- * blurbs, no large cards, each linking to its relevant page.
+ * SERVICES — typographic split: product and AI design are the practice's
+ * core (large editorial rows); audits, diagnostic and website work support
+ * them (compact index). No cards, no icons — type carries the section.
  */
 export default function Services() {
   return (
@@ -39,11 +34,11 @@ export default function Services() {
         <Reveal>
           <p className="s-label s-label-on-dark">Services</p>
           <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
-            Design support for your next stage of growth.
+            Product and AI design are the core of the practice.
           </h2>
         </Reveal>
         <ol className="mt-14 border-t border-[var(--on-dark-line)]">
-          {services.map((s, i) => (
+          {primary.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
               <div className="grid grid-cols-1 gap-4 py-8 md:grid-cols-12 md:items-baseline md:gap-8 md:py-10">
                 <h3 className="t-sub md:col-span-4">{s.title}</h3>
@@ -60,14 +55,26 @@ export default function Services() {
           ))}
         </ol>
         <Reveal delay={120}>
+          <p className="t-meta mt-14 text-[var(--on-dark-dim)]">Supporting services</p>
+          <ul className="mt-5 border-t border-[var(--on-dark-line)]">
+            {supporting.map((s) => (
+              <li key={s.title} className="border-b border-[var(--on-dark-line)]">
+                <Link
+                  to={s.to}
+                  className="group flex items-baseline justify-between gap-6 py-4"
+                >
+                  <span className="text-[16px] font-semibold text-[var(--on-dark)]">{s.title}</span>
+                  <span className="u-link shrink-0 text-sm font-semibold text-[var(--brand-on-dark)]">More →</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+        <Reveal delay={160}>
           <p className="mt-10 max-w-2xl text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
             You work directly with the founder — the person on the call is the person doing the
-            design. Product and AI design are the core of the practice; brand, website design and
-            frontend development are complementary. A focused
-            {' '}<Link to="/services/ux-design-audit" className="u-link font-semibold text-[var(--on-dark)]">UX audit</Link>{' '}
-            or{' '}
-            <Link to="/services/ux-diagnostic" className="u-link font-semibold text-[var(--on-dark)]">2-week UX diagnostic</Link>{' '}
-            is available when you need evidence before committing to a redesign.
+            design. Brand design and frontend development are delivered as part of product and
+            website engagements, not as standalone packages.
           </p>
         </Reveal>
       </div>

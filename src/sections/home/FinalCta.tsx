@@ -25,7 +25,7 @@ export default function FinalCta() {
           <Reveal delay={180} className="md:col-span-5">
             <div className="md:flex md:justify-end">
               <Link to="/contact" className="btn shrink-0">
-                <Rollover text="Discuss your project" /> →
+                <Rollover text="Start a project" /> →
               </Link>
             </div>
           </Reveal>
