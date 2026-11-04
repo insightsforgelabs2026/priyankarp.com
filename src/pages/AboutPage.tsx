@@ -4,10 +4,26 @@ import { Reveal } from '@/components/Reveal'
 import { Rollover } from '@/components/Rollover'
 
 const journey = [
-  ['Graphic design', 'visual communication, typography and brand identity'],
-  ['Web design', 'layout, navigation and content structure'],
-  ['Frontend development', 'HTML, CSS and how design becomes a working product'],
-  ['Product design', 'complex workflows, enterprise products and AI experiences'],
+  {
+    n: '01',
+    title: 'Graphic design',
+    desc: 'Visual communication, typography, composition and brand identity — the fundamentals every later discipline drew on.',
+  },
+  {
+    n: '02',
+    title: 'Web design',
+    desc: 'Layout, navigation and content structure, learned by shipping websites people actually used.',
+  },
+  {
+    n: '03',
+    title: 'Frontend development',
+    desc: 'HTML, CSS and responsive implementation — a practical understanding of how design becomes a working product.',
+  },
+  {
+    n: '04',
+    title: 'Product design',
+    desc: 'Complex workflows, information architecture, enterprise products and AI experiences — where all of it comes together.',
+  },
 ]
 
 const domains = [
@@ -20,21 +36,22 @@ const domains = [
 ]
 
 const philosophy = [
-  'Understand before designing.',
-  'Make complexity easier to understand.',
-  'Design for real people.',
-  'Consider the technology.',
-  'Focus on what matters.',
+  ['Understand before designing.', 'A request for a new screen doesn’t always reveal the actual problem. The user, the workflow and the business context come first.'],
+  ['Make complexity easier to understand.', 'Complex products need clear information, logical navigation and predictable interactions.'],
+  ['Design for real people.', 'Interfaces should support the way people work, think and make decisions.'],
+  ['Consider the technology.', 'A design should be practical to build, maintain and improve. Implementation is part of the design process, not an afterthought.'],
+  ['Focus on what matters.', 'Not every problem needs a complete redesign. The changes that make a meaningful difference come first.'],
 ]
 
 /**
- * About — condensed editorial page: hero, story, journey, domains,
- * philosophy, final CTA. Every section earns its place; no repetition.
+ * About — the practice presented as evidence: the career progression leads,
+ * philosophy is explained through it, and the page closes by making it easy
+ * to start a conversation. No promotional claims, no resume padding.
  */
 export default function AboutPage() {
   return (
     <Layout>
-      {/* 01 — HERO: compact, typography-led, portrait on the right */}
+      {/* 01 — HERO: compact, typography-led, portrait right */}
       <section className="relative overflow-hidden bg-[var(--bg-dark)] px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="about-hero">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-14 pt-20 md:grid-cols-12 md:gap-16 md:pb-20 md:pt-28">
           <div className="md:col-span-8">
@@ -73,7 +90,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 02 — STORY */}
+      {/* 02 — THE STORY: career as evidence */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="story-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
@@ -94,14 +111,15 @@ export default function AboutPage() {
                   spanning graphic design, web design, frontend development and digital product design.
                 </p>
                 <p>
-                  I have worked on visual communication, websites, responsive interfaces, enterprise
-                  software and complex product experiences. This combination allows me to understand
-                  design beyond how an interface looks — including how people use it and how development
-                  teams build it.
+                  Each discipline taught something the others couldn’t. Graphic design taught visual
+                  communication and typography. Web design taught structure and navigation. Frontend
+                  development taught what it costs to build a design decision. Product design is where
+                  all of it comes together.
                 </p>
                 <p>
-                  Today, my focus is on product design, enterprise UX, SaaS platforms and AI-powered
-                  products.
+                  That combination means I understand design beyond how an interface looks — including
+                  how people use it and how development teams build it. Today, my focus is on product
+                  design, enterprise UX, SaaS platforms and AI-powered products.
                 </p>
               </div>
             </Reveal>
@@ -109,7 +127,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 03 — JOURNEY, condensed to one line per discipline */}
+      {/* 03 — THE PROGRESSION: numbered, with what each stage contributed */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="journey-heading">
         <div className="mx-auto max-w-[1360px]">
           <Reveal>
@@ -121,19 +139,28 @@ export default function AboutPage() {
             </h2>
           </Reveal>
           <ol className="mt-10 border-t border-[var(--on-dark-line)]">
-            {journey.map(([title, desc], i) => (
-              <Reveal as="li" key={title} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
+            {journey.map((j, i) => (
+              <Reveal as="li" key={j.n} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
                 <div className="grid grid-cols-1 gap-1 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <h3 className="text-lg font-semibold tracking-[-0.01em] md:col-span-4">{title}</h3>
-                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-8">{desc}</p>
+                  <div className="flex items-baseline gap-5 md:col-span-4">
+                    <span className="t-meta text-[var(--brand-on-dark)]">{j.n}</span>
+                    <h3 className="text-lg font-semibold tracking-[-0.01em]">{j.title}</h3>
+                  </div>
+                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-8">{j.desc}</p>
                 </div>
               </Reveal>
             ))}
           </ol>
+          <Reveal delay={160}>
+            <p className="mt-8 max-w-2xl text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+              The order matters. Each stage built on the last, which is why the work today accounts for
+              visual quality, usability and build cost at the same time.
+            </p>
+          </Reveal>
         </div>
       </section>
 
-      {/* 04 — DOMAINS, compact chips row */}
+      {/* 04 — DOMAINS: quiet evidence row */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="domains-heading">
         <div className="mx-auto max-w-[1360px]">
           <Reveal>
@@ -159,7 +186,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 05 — PHILOSOPHY, condensed to one line per principle */}
+      {/* 05 — PHILOSOPHY: principles with the reasoning attached */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="philosophy-heading">
         <div className="mx-auto max-w-[1360px]">
           <Reveal>
@@ -170,46 +197,65 @@ export default function AboutPage() {
               Good design starts with understanding the problem.
             </h2>
           </Reveal>
-          <ul className="mt-10 max-w-3xl border-t border-[var(--on-dark-line)]">
-            {philosophy.map((p, i) => (
-              <Reveal as="li" key={p} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
-                <p className="flex items-baseline gap-5 py-5">
-                  <span className="t-meta text-[var(--brand-on-dark)]">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="text-lg font-semibold tracking-[-0.01em]">{p}</span>
-                </p>
+          <ol className="mt-10 border-t border-[var(--on-dark-line)]">
+            {philosophy.map(([title, desc], i) => (
+              <Reveal as="li" key={title} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
+                <div className="grid grid-cols-1 gap-1 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
+                  <h3 className="text-lg font-semibold tracking-[-0.01em] md:col-span-5">{title}</h3>
+                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-7">{desc}</p>
+                </div>
               </Reveal>
             ))}
-          </ul>
+          </ol>
         </div>
       </section>
 
-      {/* 06 — FINAL CTA */}
+      {/* 06 — WORKING TOGETHER: make it easy to start */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="about-cta-heading">
-        <div className="mx-auto max-w-[1360px]">
-          <Reveal>
-            <p className="t-meta text-[var(--brand)]">Let’s work together</p>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 id="about-cta-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
-              Have a product problem worth solving?
-            </h2>
-          </Reveal>
-          <Reveal delay={120}>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">
-              Whether you’re building a new product, improving an existing platform or exploring an
-              AI-powered experience, let’s discuss what you need.
-            </p>
-          </Reveal>
-          <Reveal delay={160}>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="btn">
-                <Rollover text="Start a project" />
-              </Link>
-              <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]">
-                Explore my work →
-              </Link>
-            </div>
-          </Reveal>
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
+          <div className="md:col-span-7">
+            <Reveal>
+              <p className="t-meta text-[var(--brand)]">Let’s work together</p>
+            </Reveal>
+            <Reveal delay={60}>
+              <h2 id="about-cta-heading" className="t-sec mt-6 max-w-xl text-[var(--ink)]">
+                Have a product problem worth solving?
+              </h2>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">
+                Whether you’re building a new product, improving an existing platform or exploring an
+                AI-powered experience, let’s discuss what you need.
+              </p>
+            </Reveal>
+            <Reveal delay={160}>
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <Link to="/contact" className="btn">
+                  <Rollover text="Start a project" />
+                </Link>
+                <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]">
+                  Explore my work →
+                </Link>
+              </div>
+            </Reveal>
+          </div>
+          <div className="md:col-span-5">
+            <Reveal delay={120}>
+              <p className="text-[15px] font-semibold text-[var(--ink)]">What starting looks like</p>
+              <ul className="mt-4 border-t border-[var(--border)]">
+                {[
+                  'A short call about your product and what’s not working.',
+                  'A written scope — deliverables, timeline and price — before anything starts.',
+                  'Direct work with the person who designed it, start to finish.',
+                ].map((s) => (
+                  <li key={s} className="flex items-baseline gap-3 border-b border-[var(--border)] py-3.5 text-[15px] text-[var(--text-secondary)]">
+                    <span className="text-[var(--brand)]" aria-hidden>→</span>
+                    {s}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
         </div>
       </section>
     </Layout>
