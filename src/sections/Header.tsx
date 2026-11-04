@@ -18,8 +18,8 @@ import {
 const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
-  { label: 'About', to: '/about' },
   { label: 'Process', to: '/process' },
+  { label: 'About', to: '/about' },
   { label: 'Contact', to: '/contact' },
 ]
 
@@ -103,22 +103,33 @@ export default function Header() {
                       Services
                     </NavigationMenuTrigger>
                     <NavigationMenuContent>
-                      <ul className="w-[min(320px,calc(100vw-3rem))] px-6 py-5">
-                        {navServices.map((s, i) => (
-                          <li key={s.title}>
+                      <ul className="w-[min(380px,calc(100vw-3rem))] px-5 py-4">
+                        {navServices.map((s) => (
+                          <li key={s.title} className="border-b border-[var(--border)] last:border-0">
                             <NavigationMenuLink asChild>
                               <Link
                                 to={s.to}
-                                className={`group inline-flex items-center gap-2 py-2.5 text-[15px] font-medium text-[var(--ink)] transition-colors duration-300 hover:text-[var(--brand)] ${i > 0 ? 'mt-1' : ''}`}
+                                className="group flex items-baseline justify-between gap-4 py-3.5 transition-colors duration-200"
                               >
-                                <span className="underline decoration-transparent underline-offset-4 transition-[text-decoration-color] duration-300 group-hover:decoration-current">
-                                  {s.title}
+                                <span>
+                                  <span className="block text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--brand)]">
+                                    {s.title}
+                                  </span>
+                                  <span className="mt-0.5 block text-[12.5px] leading-snug text-[var(--text-secondary)]">
+                                    {s.desc}
+                                  </span>
+                                </span>
+                                <span
+                                  aria-hidden
+                                  className="shrink-0 text-[var(--brand)] opacity-0 transition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100"
+                                >
+                                  →
                                 </span>
                               </Link>
                             </NavigationMenuLink>
                           </li>
                         ))}
-                        <li className="mt-3 border-t border-[var(--border)] pt-3">
+                        <li className="pt-3">
                           <NavigationMenuLink asChild>
                             <Link to="/services" className="u-link text-[13px] font-semibold text-[var(--brand)]">
                               All services →

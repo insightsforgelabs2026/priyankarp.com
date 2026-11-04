@@ -20,21 +20,21 @@ const stages = [
   },
   {
     n: '03',
-    name: 'Design',
-    title: 'From clear structure to interfaces your engineers can build from.',
-    body: 'Information architecture and user flows first, then visual design, interaction details and a component system — developed, tested and refined until the experience carries the weight of real workflows.',
-    points: ['Information architecture & user flows', 'High-fidelity UI design', 'Design system components'],
+    name: 'Structure',
+    title: 'Workflows, information architecture and wireframes before pixels.',
+    body: 'The agreed problems become structure: the three-to-five core workflows, the information architecture behind them, and wireframes that prove the flow carries real work before any visual design begins.',
+    points: ['Information architecture', 'Core user flows', 'Wireframes tested against real tasks'],
   },
   {
     n: '04',
-    name: 'Deliver',
-    title: 'Ship it, check it, and leave the team self-sufficient.',
-    body: 'The agreed design work is prepared for implementation and handoff. I stay involved through the build so what ships matches what was designed — and you keep a documented system your team can extend without me.',
-    points: ['Build support to launch', 'Post-launch review vs. success criteria', 'Handover documentation'],
+    name: 'Design',
+    title: 'Interfaces, prototypes and systems your engineers can build from.',
+    body: 'High-fidelity UI, interaction details and a component system — developed, tested and refined, then delivered as developer-ready specifications with build support through launch.',
+    points: ['High-fidelity UI & prototypes', 'Design system components', 'Developer-ready specifications'],
   },
 ]
 
-/** Process — master brief §8. Four stages: Discover, Define, Design, Deliver. */
+/** Process — master brief §8. Four stages: Discover, Define, Structure, Design. */
 export default function ProcessPage() {
   return (
     <Layout>
