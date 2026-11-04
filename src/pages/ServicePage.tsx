@@ -260,7 +260,7 @@ export default function ServicePage() {
       )}
 
       {/* 7 — CLOSING CTA */}
-      <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="sp-cta">
+      <section className="bg-[#030629] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="sp-cta">
         <div className="mx-auto flex max-w-[1360px] flex-col items-start gap-8 md:flex-row md:items-center md:justify-between">
           <Reveal>
             <h2 id="sp-cta" className="t-sec max-w-xl">
