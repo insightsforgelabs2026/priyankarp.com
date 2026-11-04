@@ -1,7 +1,6 @@
 import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
-import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import MeshBackground from '@/components/MeshBackground'
@@ -169,42 +168,6 @@ export default function ServicePage() {
           </aside>
         </div>
       </section>
-
-      {/* 5 — RELEVANT WORK (genuine projects only; omitted on Website Design per master brief §12) */}
-      {s.slug !== 'website-design-development' && (
-      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-work">
-        <div className="mx-auto max-w-[1360px]">
-          <Reveal>
-            <h2 id="sp-work" className="s-label">
-              Relevant work
-            </h2>
-          </Reveal>
-          <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
-            {projects.map((p, i) => (
-              <Reveal key={p.slug} delay={i * 80}>
-                <Link to={`/work/${p.slug}`} className="group block">
-                  <div className="frame overflow-hidden">
-                    <img
-                      src={`/work/${p.shots[0]}.webp`}
-                      alt={`${p.name} — ${p.category}`}
-                      className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                      loading="lazy"
-                    />
-                  </div>
-                  <p className="t-meta mt-4 text-[var(--text-muted)]">{p.category}</p>
-                  <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">
-                    {p.name}
-                  </h3>
-                  <p className="mt-1 text-sm text-[var(--text-secondary)]">
-                    {p.tagline}. {p.result}.
-                  </p>
-                </Link>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-      )}
 
       {/* 6 — FAQ */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-faq">

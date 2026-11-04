@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { Menu } from 'lucide-react'
 import { navServices } from '@/data/services'
-import { ServiceMark } from '@/components/ServiceMark'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
@@ -103,42 +102,26 @@ export default function Header() {
                       Services
                     </NavigationMenuTrigger>
                     <NavigationMenuContent>
-                      <div className="w-[min(560px,calc(100vw-3rem))] px-5 py-4">
-                        <ul className="grid grid-cols-2 gap-x-6">
-                          {navServices.map((s, i) => (
-                            <li
-                              key={s.title}
-                              className={i === 0 ? 'col-span-2 border-b border-[var(--border)] pb-2.5' : 'border-b border-[var(--border)] py-2.5'}
-                            >
-                              <NavigationMenuLink asChild>
-                                <Link to={s.to} className="group flex items-baseline justify-between gap-3 transition-colors duration-200">
-                                  <span className={i === 0 ? 'block' : 'block pt-0.5'}>
-                                    <span className={`block font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--brand)] ${i === 0 ? 'text-[16px]' : 'text-[13.5px]'}`}>
-                                      {s.title}
-                                    </span>
-                                    {i === 0 && (
-                                      <span className="mt-0.5 block text-[12.5px] leading-snug text-[var(--text-secondary)]">{s.desc}</span>
-                                    )}
-                                  </span>
-                                  <span
-                                    aria-hidden
-                                    className="shrink-0 text-[var(--brand)] opacity-0 transition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100"
-                                  >
-                                    →
-                                  </span>
-                                </Link>
-                              </NavigationMenuLink>
-                            </li>
-                          ))}
-                        </ul>
-                        <div className="pt-3">
-                          <NavigationMenuLink asChild>
-                            <Link to="/services" className="u-link text-[13px] font-semibold text-[var(--brand)]">
-                              All services →
-                            </Link>
-                          </NavigationMenuLink>
-                        </div>
-                      </div>
+                      <ul className="w-[min(340px,calc(100vw-3rem))] p-1.5">
+                        {navServices.map((s) => (
+                          <li key={s.title}>
+                            <NavigationMenuLink asChild>
+                              <Link
+                                to={s.to}
+                                className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[14px] font-semibold tracking-[-0.01em] text-[#0B1235] transition-colors duration-150 hover:text-[#1717E8] focus-visible:text-[#1717E8]"
+                              >
+                                {s.title}
+                                <span
+                                  aria-hidden
+                                  className="shrink-0 text-[13px] leading-none text-[#1717E8] opacity-0 transition-all duration-150 group-hover:opacity-100"
+                                >
+                                  ↗
+                                </span>
+                              </Link>
+                            </NavigationMenuLink>
+                          </li>
+                        ))}
+                      </ul>
                     </NavigationMenuContent>
                   </NavigationMenuItem>
                 ) : (
@@ -195,29 +178,13 @@ export default function Header() {
                                     <Link
                                       to={s.to}
                                       onClick={() => setOpen(false)}
-                                      className="group flex items-start gap-4 border-b border-[var(--border)] py-4"
+                                      className="flex min-h-[48px] items-center justify-between gap-3 border-b border-[var(--border)] text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--brand)]"
                                     >
-                                      <ServiceMark mark={s.mark} />
-                                      <span>
-                                        <span className="block text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)]">
-                                          {s.title}
-                                        </span>
-                                        <span className="mt-1 block text-[13px] leading-snug text-[var(--text-secondary)]">
-                                          {s.desc}
-                                        </span>
-                                      </span>
+                                      {s.title}
+                                      <span aria-hidden className="text-[13px] leading-none text-[var(--brand)]">↗</span>
                                     </Link>
                                   </li>
                                 ))}
-                                <li>
-                                  <NavLink
-                                    to="/services"
-                                    onClick={() => setOpen(false)}
-                                    className="block py-3.5 text-[13px] font-semibold text-[var(--brand)]"
-                                  >
-                                    All services →
-                                  </NavLink>
-                                </li>
                               </ul>
                             </AccordionContent>
                           </AccordionItem>
