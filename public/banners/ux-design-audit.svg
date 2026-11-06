@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- UX Audit: interface under inspection, flagged issues, before/after -->
   <style>
-    .fr{fill:#0d1848}.fr2{fill:#101d58}.st{stroke:#2f4090;stroke-width:1.25}
-    .bar{fill:#1717e8}.dim{fill:#3a4ba0}.dimmer{fill:#2a3a80}.on{fill:#718aff}.bg{fill:#f7f7f4}
-    .ln{stroke:#3d54b8;stroke-width:1.5}
-    .flag{stroke:#718aff;stroke-width:1.5;fill:none;stroke-dasharray:4 4}
-    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .fr{fill:#114443}.fr2{fill:#155352}.st{stroke:#368988;stroke-width:1.25}
+    .bar{fill:#27bbd8}.dim{fill:#429898}.dimmer{fill:#307a78}.on{fill:#7cf4f3}.bg{fill:#f7f7f4}
+    .ln{stroke:#46afad;stroke-width:1.5}
+    .flag{stroke:#7cf4f3;stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+    .tag{fill:#b4f8f9;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
   <!-- interface under review -->
@@ -49,8 +49,8 @@
   </g>
   <!-- resolved -->
   <g>
-    <circle cx="360" cy="252" r="8" fill="none" stroke="#1717e8" stroke-width="2"/>
-    <path d="M356 252 l3 3 5 -6" stroke="#718aff" stroke-width="2" fill="none"/>
+    <circle cx="360" cy="252" r="8" fill="none" stroke="#27bbd8" stroke-width="2"/>
+    <path d="M356 252 l3 3 5 -6" stroke="#7cf4f3" stroke-width="2" fill="none"/>
     <rect class="dimmer" x="378" y="246" width="104" height="6" rx="3"/>
   </g>
 </svg>
