@@ -35,8 +35,8 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              From product experiences to brand identity and websites, get the design support
-              your business needs to move forward.
+              From product experiences to brand identity and websites — you get clear decisions,
+              buildable designs and one senior designer accountable for the result, start to finish.
             </p>
           </Reveal>
         </div>
@@ -96,6 +96,8 @@ Product design and AI product design are the core of the practice — with UX au
           <Reveal delay={120}>
             <p className="mt-8 max-w-2xl text-base text-[var(--text-secondary)]">
               Start with an audit, move into design, or bring me in as an ongoing design partner.
+              Most engagements run from two weeks (a fixed diagnostic) to a few months (a full product
+              or website) — you get a written scope with deliverables and timeline before anything starts.
             </p>
           </Reveal>
         </div>

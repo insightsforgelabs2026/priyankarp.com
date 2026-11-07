@@ -13,7 +13,7 @@ export default function WorkPage() {
         banner="work"
         label="Work"
         title="Product design, from problem to working experience."
-        lede="Selected projects across analytics and learning products — what needed to be solved, how I approached the work and what I delivered."
+        lede="Selected projects across analytics and learning products — what needed to be solved, how I approached the work and what I delivered. Fewer case studies than most studios, by choice: only work I led end to end, on live products you can click through and verify."
       />
       <section className="py-14 md:py-20" aria-label="Case studies">
         <div className="space-y-16 md:space-y-24">
@@ -23,15 +23,17 @@ export default function WorkPage() {
                 {/* Full-bleed poster — the work itself is the visual */}
                 <Link to={`/work/${p.slug}`} className="group block" aria-label={`${p.name} case study`}>
                   <div className="overflow-hidden">
-                    <img
-                      src={`/work/${p.shots[0]}.webp`}
-                      alt={`${p.name} — ${p.tagline}`}
-                      width={p.slug === 'dawnpulse' ? 1920 : 2160}
-                      height={p.slug === 'dawnpulse' ? 1080 : 1350}
-                      loading={i === 0 ? 'eager' : 'lazy'}
-                      fetchPriority={i === 0 ? 'high' : 'auto'}
-                      className="w-full transition-transform duration-700 img-fade group-hover:scale-[1.015]"
-                    />
+                    <div className="aspect-[16/10] w-full">
+                      <img
+                        src={`/work/${p.shots[0]}.webp`}
+                        alt={`${p.name} — ${p.tagline}`}
+                        width={p.slug === 'dawnpulse' ? 1920 : 2160}
+                        height={p.slug === 'dawnpulse' ? 1080 : 1350}
+                        loading={i === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={i === 0 ? 'high' : 'auto'}
+                        className="h-full w-full object-cover object-top transition-transform duration-700 img-fade group-hover:scale-[1.015]"
+                      />
+                    </div>
                   </div>
                 </Link>
                 {/* Metadata row — editorial, under the poster */}

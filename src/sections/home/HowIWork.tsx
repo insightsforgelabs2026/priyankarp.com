@@ -14,13 +14,13 @@ const steps = [
   },
   {
     n: '03',
-    t: 'Design',
-    d: 'Develop, test and refine the experience or identity.',
+    t: 'Structure',
+    d: 'Map the flows, screens and information architecture before pixels.',
   },
   {
     n: '04',
-    t: 'Deliver',
-    d: 'Prepare the agreed design work for implementation and handoff.',
+    t: 'Design',
+    d: 'Develop, test and refine the experience to developer-ready detail.',
   },
 ]
 

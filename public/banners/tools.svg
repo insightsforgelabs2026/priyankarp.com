@@ -11,7 +11,8 @@
     <rect class="fr st" x="160" y="72" width="240" height="256" rx="14"/>
     <!-- display -->
     <rect class="fr2 st" x="182" y="94" width="196" height="56" rx="9"/>
-    <text class="num" x="358" y="131" text-anchor="end">$72,000</text>
+    <text class="num" x="358" y="134" text-anchor="end">$72,000</text>
+    <text x="198" y="109" fill="#718aff" font-family="Manrope,sans-serif" font-size="8" letter-spacing=".14em">EST. MONTHLY COST</text>
     <!-- input sliders -->
     <rect class="dimmer" x="182" y="182" width="152" height="6" rx="3"/>
     <circle class="bar" cx="296" cy="185" r="8"/>

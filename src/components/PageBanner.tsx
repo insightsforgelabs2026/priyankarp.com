@@ -13,14 +13,14 @@ export default function PageBanner({ name }: { name: string }) {
         maskImage: 'linear-gradient(to left, black 50%, transparent 94%)',
       }}
     >
-      <div className="flex h-full items-center justify-end pr-8 opacity-95">
+      <div className="flex h-full items-center justify-end pr-8 opacity-95 xl:pr-4">
         <img
           src={`/banners/${name}.svg`}
           alt=""
           width="560"
           height="400"
           loading="eager"
-          className="w-full max-w-[560px]"
+          className="w-full max-w-[560px] xl:max-w-[640px]"
         />
       </div>
     </div>
