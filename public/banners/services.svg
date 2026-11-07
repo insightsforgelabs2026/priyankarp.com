@@ -1,46 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
-  <!-- Services: three practice disciplines, one triptych -->
+  <!-- Services: five service cards, in the dropdown's order -->
   <style>
-    .fr{fill:#1b3b1a}.st{stroke:#457a45;stroke-width:1.25}
-    .bar{fill:#46b959}.dim{fill:#518951}.dimmer{fill:#3e6d3d}.on{fill:#92df91}.bg{fill:#f7f7f4}
-    .ln{stroke:#5a9c59;stroke-width:1.5}
-    .tag{fill:#c0edc1;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .card{fill:#0d1440;stroke:#31439c;stroke-width:1.25}
+    .lead{fill:#101a52;stroke:#1717e8;stroke-width:1.5}
+    .bar{fill:#1717e8}.dim{fill:#44539f}.dimmer{fill:#33428c}.on{fill:#718aff}
+    .tag{fill:#9faeff;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.12em}
   </style>
 
-  <!-- panel 1: product -->
+  <!-- AI Product Design: the lead offer -->
   <g>
-    <rect class="fr st" x="56" y="84" width="140" height="216" rx="10"/>
-    <rect class="dim" x="74" y="104" width="60" height="8" rx="4"/>
-    <rect class="dimmer" x="74" y="124" width="104" height="6" rx="3"/>
-    <rect class="dimmer" x="74" y="138" width="88" height="6" rx="3"/>
-    <rect class="fr st" x="74" y="160" width="104" height="56" rx="6"/>
-    <rect class="bar" x="86" y="172" width="26" height="8" rx="4"/>
-    <rect class="dimmer" x="86" y="190" width="70" height="5" rx="2.5"/>
-    <rect class="bar" x="74" y="236" width="52" height="12" rx="6"/>
+    <rect class="lead" x="56" y="76" width="164" height="120" rx="10"/>
+    <circle class="bar" cx="76" cy="96" r="5"/>
+    <rect class="on" x="90" y="92" width="86" height="8" rx="4"/>
+    <rect class="dimmer" x="76" y="116" width="124" height="6" rx="3"/>
+    <rect class="dimmer" x="76" y="130" width="100" height="6" rx="3"/>
+    <rect class="card" x="76" y="148" width="124" height="32" rx="6"/>
+    <rect class="bar" x="86" y="159" width="34" height="9" rx="4.5"/>
+    <text class="tag" x="76" y="215" opacity=".9">AI PRODUCT DESIGN</text>
   </g>
 
-  <!-- panel 2: AI -->
+  <!-- Product Design -->
   <g>
-    <rect class="fr st" x="212" y="84" width="140" height="216" rx="10"/>
-    <circle class="bar" cx="282" cy="140" r="16"/>
-    <circle class="fr" cx="282" cy="140" r="8"/>
-    <path class="ln" d="M282 156 V180"/>
-    <rect class="fr st" x="238" y="180" width="88" height="40" rx="6"/>
-    <rect class="dim" x="250" y="192" width="50" height="6" rx="3"/>
-    <rect class="dimmer" x="250" y="204" width="64" height="5" rx="2.5"/>
-    <rect class="dim" x="230" y="236" width="104" height="8" rx="4"/>
+    <rect class="card" x="244" y="76" width="130" height="120" rx="10"/>
+    <rect class="on" x="260" y="92" width="70" height="8" rx="4"/>
+    <rect class="dimmer" x="260" y="112" width="98" height="6" rx="3"/>
+    <rect class="dimmer" x="260" y="126" width="80" height="6" rx="3"/>
+    <rect class="dim" x="260" y="148" width="44" height="32" rx="6"/>
+    <rect class="dim" x="312" y="148" width="46" height="32" rx="6"/>
+    <text class="tag" x="260" y="215" opacity=".75">PRODUCT DESIGN</text>
   </g>
 
-  <!-- panel 3: web & brand -->
+  <!-- UX Design & Audit -->
   <g>
-    <rect class="fr st" x="368" y="84" width="136" height="216" rx="10"/>
-    <rect class="bg" x="384" y="104" width="26" height="34" rx="3"/>
-    <rect class="bar" x="416" y="104" width="26" height="34" rx="3"/>
-    <rect class="on" x="448" y="104" width="26" height="34" rx="3"/>
-    <text x="384" y="164" fill="#f7f7f4" font-family="Manrope,sans-serif" font-size="22" font-weight="800">Aa</text>
-    <rect class="dimmer" x="384" y="184" width="92" height="6" rx="3"/>
-    <rect class="dim" x="384" y="198" width="64" height="6" rx="3"/>
-    <rect class="bar" x="384" y="224" width="52" height="12" rx="6"/>
+    <rect class="card" x="398" y="76" width="130" height="120" rx="10"/>
+    <rect class="on" x="414" y="92" width="66" height="8" rx="4"/>
+    <rect class="dimmer" x="414" y="112" width="98" height="6" rx="3"/>
+    <circle cx="488" cy="150" r="16" stroke="#718aff" stroke-width="1.5" fill="none"/>
+    <path d="M499 161 l10 10" stroke="#718aff" stroke-width="2" stroke-linecap="round"/>
+    <rect class="bar" x="414" y="166" width="34" height="9" rx="4.5"/>
+    <text class="tag" x="414" y="215" opacity=".75">UX AUDIT</text>
   </g>
-  <path class="ln" d="M196 192 H212 M352 192 H368" stroke-dasharray="2 6" stroke="#92df91" stroke-width="1.75" stroke-linecap="round"/>
+
+  <!-- 2-Week UX Diagnostic -->
+  <g>
+    <rect class="card" x="56" y="240" width="220" height="88" rx="10"/>
+    <rect class="dimmer" x="74" y="262" width="14" height="42" rx="3"/>
+    <rect class="dim" x="96" y="274" width="14" height="30" rx="3"/>
+    <rect class="on" x="118" y="254" width="14" height="50" rx="3"/>
+    <rect class="dimmer" x="140" y="282" width="14" height="22" rx="3"/>
+    <rect class="bar" x="162" y="268" width="14" height="36" rx="3"/>
+    <text class="tag" x="196" y="300" opacity=".75">2-WEEK DIAGNOSTIC</text>
+  </g>
+
+  <!-- Websites & Brand Design -->
+  <g>
+    <rect class="card" x="300" y="240" width="228" height="88" rx="10"/>
+    <rect class="on" x="318" y="258" width="22" height="28" rx="3"/>
+    <rect class="bar" x="346" y="258" width="22" height="28" rx="3"/>
+    <rect class="dim" x="374" y="258" width="22" height="28" rx="3"/>
+    <rect class="dimmer" x="412" y="262" width="88" height="6" rx="3"/>
+    <rect class="dimmer" x="412" y="276" width="64" height="6" rx="3"/>
+    <text class="tag" x="412" y="306" opacity=".75">WEBSITES &amp; BRAND</text>
+  </g>
 </svg>

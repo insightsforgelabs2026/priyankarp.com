@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- Home: editorial composition — product structure, hierarchy, connected workflows -->
   <style>
-    .fr{fill:#0d1848}
-    .fr2{fill:#101d58}
-    .st{stroke:#2f4090;stroke-width:1.25}
+    .fr{fill:#0d1440}
+    .fr2{fill:#101a52}
+    .st{stroke:#31439c;stroke-width:1.25}
     .bar{fill:#1717e8}
-    .dim{fill:#3a4ba0}
-    .dimmer{fill:#2a3a80}
+    .dim{fill:#44539f}
+    .dimmer{fill:#33428c}
     .on{fill:#718aff}
     .bg{fill:#f7f7f4}
     .ln{stroke:#3d54b8;stroke-width:1.5}
     .ln2{stroke:#718aff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
-    .tag{fill:#aebaff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .tag{fill:#9faeff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
 

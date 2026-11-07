@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- UX Diagnostic: two-week sprint — core workflow under a fixed timeline -->
   <style>
-    .fr{fill:#114443}.fr2{fill:#155352}.st{stroke:#368988;stroke-width:1.25}
-    .bar{fill:#27bbd8}.dim{fill:#429898}.dimmer{fill:#307a78}.on{fill:#7cf4f3}.bg{fill:#f7f7f4}
-    .ln{stroke:#46afad;stroke-width:1.5}
-    .tag{fill:#b4f8f9;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
-    .day{fill:#7cf4f3;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.1em}
+    .fr{fill:#0d1440}.fr2{fill:#101a52}.st{stroke:#31439c;stroke-width:1.25}
+    .bar{fill:#1717e8}.dim{fill:#44539f}.dimmer{fill:#33428c}.on{fill:#718aff}.bg{fill:#f7f7f4}
+    .ln{stroke:#3d54b8;stroke-width:1.5}
+    .tag{fill:#9faeff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .day{fill:#718aff;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.1em}
   </style>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
@@ -15,7 +15,7 @@
     <circle class="on" cx="72" cy="104" r="4"/>
     <circle class="bg" cx="488" cy="104" r="4"/>
     <!-- progress -->
-    <path d="M72 104 H280" stroke="#27bbd8" stroke-width="3"/>
+    <path d="M72 104 H280" stroke="#1717e8" stroke-width="3"/>
     <!-- milestone ticks -->
     <rect class="dimmer" x="180" y="99" width="3" height="10"/>
     <rect class="dimmer" x="280" y="97" width="3" height="14"/>

@@ -1,50 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
-  <!-- Process: Discover → Define → Design → Deliver -->
+  <!-- Process: Discover → Define → Structure → Design. Scatter converges into a built interface. -->
   <style>
-    .fr{fill:#321144}.st{stroke:#6d3689;stroke-width:1.25}
-    .bar{fill:#bb27d8}.dim{fill:#7b4298}.dimmer{fill:#60307a}.on{fill:#cb7cf4}
-    .ln{stroke:#8a46af;stroke-width:1.5}
-    .num{fill:#f7f7f4;font-family:Manrope,sans-serif;font-size:15px;font-weight:800}
+    .fr{fill:#0d1440}.st{stroke:#31439c;stroke-width:1.25}
+    .bar{fill:#1717e8}.dim{fill:#44539f}.dimmer{fill:#33428c}.on{fill:#718aff}
+    .ln{stroke:#3d54b8;stroke-width:1.5}
+    .stage{fill:#9faeff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.14em}
   </style>
 
   <!-- progression spine -->
-  <path class="ln" d="M80 200 H492" opacity=".8"/>
-  <path d="M492 200 l-10 -6 v12 z" fill="#8a46af"/>
+  <path class="ln" d="M72 210 H500" opacity=".7"/>
+  <path d="M500 210 l-10 -6 v12 z" fill="#3d54b8"/>
 
-  <!-- stage 1: discover — scattered inputs -->
+  <!-- discover: scattered inputs -->
   <g>
-    <circle class="fr st" cx="96" cy="200" r="52"/>
-    <circle class="on" cx="96" cy="200" r="4.5"/>
-    <circle class="dimmer" cx="78" cy="182" r="3.5"/>
-    <circle class="dimmer" cx="114" cy="186" r="3.5"/>
-    <circle class="dimmer" cx="80" cy="216" r="3.5"/>
-    <circle class="dimmer" cx="112" cy="220" r="3.5"/>
-    <path class="ln" d="M82 184 L94 198 M112 188 L99 198 M82 214 L93 203 M110 217 L99 203" opacity=".6"/>
+    <circle class="fr st" cx="104" cy="210" r="50"/>
+    <circle class="on" cx="104" cy="210" r="4.5"/>
+    <circle class="dimmer" cx="86" cy="192" r="3.5"/>
+    <circle class="dimmer" cx="122" cy="196" r="3.5"/>
+    <circle class="dimmer" cx="88" cy="226" r="3.5"/>
+    <circle class="dimmer" cx="120" cy="230" r="3.5"/>
+    <path class="ln" d="M90 194 L102 208 M120 198 L107 208 M90 224 L101 213 M118 227 L107 213" opacity=".55"/>
+    <text class="stage" x="76" y="300">DISCOVER</text>
   </g>
-  <text class="num" x="88" y="126">01</text>
 
-  <!-- stage 2: define — inputs align -->
+  <!-- define: inputs align, one circled -->
   <g>
-    <rect class="fr st" x="184" y="152" width="58" height="58" rx="8"/>
-    <rect class="fr st" x="222" y="192" width="58" height="58" rx="8"/>
-    <rect class="bar" x="222" y="192" width="22" height="22" rx="5"/>
+    <rect class="fr st" x="196" y="172" width="52" height="12" rx="6"/>
+    <rect class="fr st" x="196" y="196" width="52" height="12" rx="6"/>
+    <rect class="fr st" x="196" y="220" width="52" height="12" rx="6"/>
+    <circle cx="222" cy="202" r="15" stroke="#718aff" stroke-width="1.5" fill="none"/>
+    <circle class="on" cx="222" cy="202" r="4"/>
+    <text class="stage" x="198" y="300">DEFINE</text>
   </g>
-  <text class="num" x="212" y="126">02</text>
 
-  <!-- stage 3: design — layered build -->
+  <!-- structure: blocks lock into a wireframe -->
   <g>
-    <rect class="fr st" x="318" y="148" width="70" height="70" rx="10"/>
-    <rect class="fr st" x="334" y="166" width="70" height="70" rx="10"/>
-    <rect class="bar" x="334" y="166" width="70" height="12" rx="6"/>
-    <rect class="dimmer" x="346" y="192" width="46" height="7" rx="3.5"/>
-    <rect class="dim" x="346" y="208" width="34" height="7" rx="3.5"/>
+    <rect class="fr st" x="300" y="160" width="86" height="100" rx="8"/>
+    <rect class="dimmer" x="312" y="174" width="62" height="8" rx="4"/>
+    <rect class="dim" x="312" y="192" width="28" height="22" rx="4"/>
+    <rect class="dim" x="346" y="192" width="28" height="22" rx="4"/>
+    <rect class="dimmer" x="312" y="222" width="62" height="6" rx="3"/>
+    <rect class="dimmer" x="312" y="236" width="44" height="6" rx="3"/>
+    <text class="stage" x="296" y="300">STRUCTURE</text>
   </g>
-  <text class="num" x="338" y="126">03</text>
 
-  <!-- stage 4: deliver — resolved -->
+  <!-- design: resolved interface -->
   <g>
-    <rect class="bar" x="446" y="152" width="92" height="92" rx="14"/>
-    <path d="M474 200 l13 13 24 -27" stroke="#f7f7f4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect class="fr st" x="416" y="152" width="96" height="116" rx="10"/>
+    <rect class="bar" x="416" y="152" width="96" height="14" rx="7"/>
+    <rect class="on" x="428" y="180" width="34" height="10" rx="5"/>
+    <rect class="dimmer" x="428" y="200" width="72" height="6" rx="3"/>
+    <rect class="dimmer" x="428" y="214" width="56" height="6" rx="3"/>
+    <rect class="dim" x="428" y="236" width="24" height="20" rx="4"/>
+    <rect class="dim" x="458" y="236" width="24" height="20" rx="4"/>
+    <rect class="bar" x="428" y="252" width="0" height="0"/>
+    <text class="stage" x="442" y="300">DESIGN</text>
   </g>
-  <text class="num" x="456" y="126">04</text>
 </svg>

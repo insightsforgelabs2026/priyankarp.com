@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- Tools: the calculator instrument -->
   <style>
-    .fr{fill:#222533}.fr2{fill:#292d3f}.st{stroke:#51566e;stroke-width:1.25}
-    .bar{fill:#60609f}.dimmer{fill:#484d62}
+    .fr{fill:#0d1440}.fr2{fill:#101a52}.st{stroke:#31439c;stroke-width:1.25}
+    .bar{fill:#1717e8}.dimmer{fill:#33428c}
     .num{fill:#f7f7f4;font-family:Manrope,sans-serif;font-size:26px;font-weight:800}
   </style>
 
@@ -11,7 +11,7 @@
     <rect class="fr st" x="160" y="72" width="240" height="256" rx="14"/>
     <!-- display -->
     <rect class="fr2 st" x="182" y="94" width="196" height="56" rx="9"/>
-    <text class="num" x="358" y="131" text-anchor="end">72,000</text>
+    <text class="num" x="358" y="131" text-anchor="end">$72,000</text>
     <!-- input sliders -->
     <rect class="dimmer" x="182" y="182" width="152" height="6" rx="3"/>
     <circle class="bar" cx="296" cy="185" r="8"/>
