@@ -28,8 +28,8 @@ export default function Home() {
       <About />
       <HowIWork />
       <MidCta
-        heading="Not ready for a full engagement?"
-        sub="Start with a fixed two-week diagnostic — findings, prioritised fixes and a roadmap you can act on immediately."
+        heading="Ready to fix your product's experience?"
+        sub="Every engagement starts with a written scope — deliverables, timeline and what you'll have in hand at the end."
       />
       <WaysToStart />
       <Faq />

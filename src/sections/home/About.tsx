@@ -22,15 +22,16 @@ export default function About() {
         <div className="md:col-span-7">
           <Reveal delay={80}>
             <p className="max-w-xl text-[17px] leading-relaxed text-[var(--ink)]">
-              Work directly with the designer shaping your project. From understanding the problem
-              to refining the final experience, the focus stays on clear decisions, practical
-              design and close collaboration.
+              The person who understands your problem is the person designing the solution.
+              No account managers between us, no handoffs to juniors, no decisions lost
+              in translation — just one senior designer accountable for the result.
             </p>
           </Reveal>
           <Reveal delay={140}>
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
               A background across design and front-end development means the designs arrive
-              buildable — not as pictures your engineers have to reinterpret.
+              buildable — specs, states and the reasoning behind every decision, so your
+              engineers implement rather than reinterpret.
             </p>
           </Reveal>
           <Reveal delay={200}>

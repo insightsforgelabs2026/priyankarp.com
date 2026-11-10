@@ -35,11 +35,12 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              I help businesses design better digital products — from core workflows
-              to AI-powered experiences that people understand and trust.
+              I design digital products and AI-powered experiences that people understand
+              and trust — working directly with you, from first conversation to
+              developer-ready handoff. No account managers, no handoffs.
             </p>
             <p className="mt-5 text-[13px] font-semibold tracking-wide text-[var(--on-dark-dim)]">
-              Solo Product Designer · SaaS · AI · Complex Products
+              Independent Product Designer · SaaS · AI · Complex Products
             </p>
           </Reveal>
           <Reveal delay={220}>

@@ -8,7 +8,7 @@ const faqs = [
   },
   {
     q: 'Which design services do you offer?',
-    a: 'Product design and UX/UI design are the core of the practice, including AI product design. Brand design and website design are complementary services, scoped in writing before anything starts.',
+    a: 'Five: product design, AI product design, UX design & audit, a fixed 2-week UX diagnostic, and websites & brand design. Most clients start with the diagnostic — a low-commitment way to see how I work before a larger engagement.',
   },
   {
     q: 'Can you work with an existing product or website?',

@@ -20,7 +20,7 @@ export default function SelectedWork() {
               </h2>
             </div>
             <Link to="/work" className="u-link text-sm font-semibold text-[var(--brand)]">
-              Browse the work archive →
+              See all case studies →
             </Link>
           </div>
         </Reveal>
