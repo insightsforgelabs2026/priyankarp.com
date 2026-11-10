@@ -34,6 +34,7 @@
 
     --focus: #1717e8;
     --danger: #c3362b;         /* site form-error red (outside the shadcn layer) */
+    --danger-on-dark: #f08378; /* form-error red on navy — 7.7:1 vs #030629 */
 
     --font-text: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     --font-display: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
