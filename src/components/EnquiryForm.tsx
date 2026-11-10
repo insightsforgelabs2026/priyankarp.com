@@ -20,10 +20,11 @@ const initial: FormState = { name: '', email: '', company: '', type: '', timelin
 
 /**
  * EnquiryForm — the shared project-enquiry form, used on /contact and the
- * homepage Next Step section. `dark` restyles labels, chips and states for
- * the deep-navy canvas; validation, endpoints and behaviour are identical.
+ * homepage Next Step section. `underline` restyles fields as quiet underlined
+ * rows (reference layout) with labels inside; validation, endpoints and
+ * behaviour are identical everywhere.
  */
-export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: boolean; idPrefix?: string }) {
+export default function EnquiryForm({ dark = false, underline = false, idPrefix = 'f' }: { dark?: boolean; underline?: boolean; idPrefix?: string }) {
   const [form, setForm] = useState<FormState>(initial)
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({})
   const [sent, setSent] = useState(false)
@@ -33,6 +34,16 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
 
   const labelCls = `mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`
   const errCls = 'mt-1.5 text-sm font-semibold text-[var(--danger)]'
+  // underline variant: borderless fields with a hairline rule, padded for the inline label
+  const fieldCls = underline
+    ? 'h-12 rounded-none border-0 border-b border-[var(--border-strong)] bg-transparent px-0 pb-2 pt-4 text-[15px] shadow-none focus-visible:ring-0 focus-visible:border-[var(--brand)]'
+    : ''
+  const areaCls = underline
+    ? 'min-h-[96px] rounded-none border-0 border-b border-[var(--border-strong)] bg-transparent px-0 pb-2 pt-10 text-[15px] shadow-none focus-visible:ring-0 focus-visible:border-[var(--brand)]'
+    : ''
+  const wrapCls = underline ? 'relative' : ''
+  const uLabelCls = 'pointer-events-none absolute left-0 top-4 text-[15px] font-medium text-[var(--ink)]'
+  const uReqCls = 'absolute right-0 top-4 text-[15px] font-medium text-[var(--ink)]'
 
   const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setForm({ ...form, [k]: e.target.value })
@@ -86,28 +97,36 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
   }
 
   return (
-    <form onSubmit={submit} noValidate className={`space-y-7 ${dark ? 'enquiry-dark' : ''}`}>
-      <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
-        <div>
-          <Label htmlFor={`${idPrefix}-name`} className={labelCls}>Name *</Label>
-          <Input id={`${idPrefix}-name`} type="text" value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? `${idPrefix}-e-name` : undefined} autoComplete="name" />
+    <form onSubmit={submit} noValidate className={`${underline ? 'space-y-9' : 'space-y-7'} ${dark ? 'enquiry-dark' : ''}`}>
+      <div className={`grid grid-cols-1 ${underline ? 'gap-9' : 'gap-7 sm:grid-cols-2'}`}>
+        <div className={wrapCls}>
+          {underline
+            ? !form.name && <Label htmlFor={`${idPrefix}-name`} className={uLabelCls}>Name</Label>
+            : <Label htmlFor={`${idPrefix}-name`} className={labelCls}>Name *</Label>}
+          <Input id={`${idPrefix}-name`} type="text" value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? `${idPrefix}-e-name` : undefined} autoComplete="name" className={fieldCls} />
+          {underline && <span aria-hidden className={uReqCls}>*</span>}
           {errors.name && <p id={`${idPrefix}-e-name`} role="alert" className={errCls}>{errors.name}</p>}
         </div>
-        <div>
-          <Label htmlFor={`${idPrefix}-email`} className={labelCls}>Email *</Label>
-          <Input id={`${idPrefix}-email`} type="email" value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? `${idPrefix}-e-email` : undefined} autoComplete="email" />
+        <div className={wrapCls}>
+          {underline
+            ? !form.email && <Label htmlFor={`${idPrefix}-email`} className={uLabelCls}>Email</Label>
+            : <Label htmlFor={`${idPrefix}-email`} className={labelCls}>Email *</Label>}
+          <Input id={`${idPrefix}-email`} type="email" value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? `${idPrefix}-e-email` : undefined} autoComplete="email" className={fieldCls} />
+          {underline && <span aria-hidden className={uReqCls}>*</span>}
           {errors.email && <p id={`${idPrefix}-e-email`} role="alert" className={errCls}>{errors.email}</p>}
         </div>
       </div>
-      <div>
-        <Label htmlFor={`${idPrefix}-company`} className={labelCls}>Company / product</Label>
-        <Input id={`${idPrefix}-company`} type="text" value={form.company} onChange={set('company')} autoComplete="organization" />
+      <div className={wrapCls}>
+        {underline
+          ? !form.company && <Label htmlFor={`${idPrefix}-company`} className={uLabelCls}>Company / product</Label>
+          : <Label htmlFor={`${idPrefix}-company`} className={labelCls}>Company / product</Label>}
+        <Input id={`${idPrefix}-company`} type="text" value={form.company} onChange={set('company')} autoComplete="organization" className={fieldCls} />
       </div>
       <fieldset>
-        <legend className={labelCls}>What do you need?</legend>
+        <legend className={underline ? 'mb-4 block text-[15px] font-medium text-[var(--ink)]' : labelCls}>What do you need?</legend>
         <div className="flex flex-wrap gap-3">
           {['Product Design', 'AI Product Design', 'Websites & Brand Design', 'UX Audit', '2-Week UX Diagnostic', 'Other'].map((t) => (
-            <label key={t} className={`cursor-pointer rounded-[var(--r-md)] border px-4 py-2.5 text-sm font-semibold transition-colors ${
+            <label key={t} className={`cursor-pointer rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors ${
               form.type === t
                 ? dark ? 'border-[var(--brand-on-dark)] bg-white/10 text-[var(--brand-on-dark)]' : 'border-[var(--brand)] bg-[var(--brand-tint)] text-[var(--brand)]'
                 : dark ? 'border-[var(--on-dark-line)] text-[var(--on-dark)] hover:border-[var(--on-dark-dim)]' : 'border-[var(--border-strong)] text-[var(--ink)]'
@@ -118,10 +137,10 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
           ))}
         </div>
       </fieldset>
-      <div>
-        <Label htmlFor={`${idPrefix}-budget`} className={labelCls}>Budget range (optional)</Label>
+      <div className={wrapCls}>
+        <Label htmlFor={`${idPrefix}-budget`} className={underline ? 'mb-4 block text-[15px] font-medium text-[var(--ink)]' : labelCls}>Budget range (optional)</Label>
         <Select value={form.budget} onValueChange={(v) => setForm({ ...form, budget: v })}>
-          <SelectTrigger id={`${idPrefix}-budget`} className="w-full sm:max-w-xs">
+          <SelectTrigger id={`${idPrefix}-budget`} className={`w-full sm:max-w-xs ${underline ? 'rounded-full border-[var(--border-strong)]' : ''}`}>
             <SelectValue placeholder="Prefer not to say" />
           </SelectTrigger>
           <SelectContent>
@@ -133,9 +152,12 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
           </SelectContent>
         </Select>
       </div>
-      <div>
-        <Label htmlFor={`${idPrefix}-message`} className={labelCls}>What’s not working? *</Label>
-        <Textarea id={`${idPrefix}-message`} rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? `${idPrefix}-e-message` : undefined} placeholder="What are you building, what’s not working about it, and what would success look like?" />
+      <div className={wrapCls}>
+        {underline
+          ? <Label htmlFor={`${idPrefix}-message`} className={uLabelCls}>What’s not working?</Label>
+          : <Label htmlFor={`${idPrefix}-message`} className={labelCls}>What’s not working? *</Label>}
+        <Textarea id={`${idPrefix}-message`} rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? `${idPrefix}-e-message` : undefined} placeholder={underline ? undefined : 'What are you building, what’s not working about it, and what would success look like?'} className={areaCls} />
+        {underline && <span aria-hidden className={uReqCls}>*</span>}
         {errors.message && <p id={`${idPrefix}-e-message`} role="alert" className={errCls}>{errors.message}</p>}
       </div>
       {/* spam trap — invisible to humans */}
@@ -146,7 +168,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
           <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a> directly.
         </p>
       )}
-      <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
+      <Button type="submit" size="lg" disabled={sending} aria-disabled={sending} className={underline ? 'rounded-full' : ''}>
         {sending ? 'Sending…' : 'Send the enquiry →'}
       </Button>
     </form>
