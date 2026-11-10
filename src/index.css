@@ -263,6 +263,16 @@
     background: var(--brand-hover);
     border-color: var(--brand-hover);
   }
+  /* Inverse button — white on cobalt bands */
+  .btn-inverse {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: var(--brand);
+  }
+  .btn-inverse:hover {
+    background: var(--bg);
+    border-color: var(--bg);
+  }
   .btn:active {
     transform: translateY(1px);
     box-shadow: none;

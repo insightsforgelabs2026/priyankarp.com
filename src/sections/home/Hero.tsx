@@ -43,9 +43,15 @@ export default function Hero() {
             </p>
           </Reveal>
           <Reveal delay={220}>
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Link to="/contact" className="btn">
                 <Rollover text="Start a project" />
+              </Link>
+              <Link
+                to="/services/ux-diagnostic"
+                className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--brand-on-dark)]"
+              >
+                Or start with a 2-week diagnostic →
               </Link>
               <Link
                 to="/work"
