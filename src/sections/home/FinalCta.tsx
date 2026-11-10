@@ -1,8 +1,8 @@
-import { Link } from 'react-router'
-import { Rollover } from '@/components/Rollover'
+import { CONTACT_EMAIL } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
+import EnquiryForm from '@/components/EnquiryForm'
 
-/** FINAL CTA — master brief §7.6. One focused close, one action. */
+/** FINAL CTA — the close is the conversation: the enquiry form, inline. */
 export default function FinalCta() {
   return (
     <section className="bg-[#030629] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="final-cta-heading">
@@ -15,19 +15,21 @@ export default function FinalCta() {
             Tell me what you’re working on.
           </h2>
         </Reveal>
-        <div className="mt-10 grid grid-cols-1 gap-8 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12 md:items-end">
-          <Reveal delay={120} className="md:col-span-7">
-            <p className="max-w-lg text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+        <div className="mt-10 grid grid-cols-1 gap-12 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12">
+          <Reveal delay={120} className="md:col-span-4">
+            <p className="max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
               Share a little about your business, your goals and the design challenge you’re
-              trying to solve. We can discuss whether the project is a good fit.
+              trying to solve. You’ll hear back personally, usually within one working day.
+            </p>
+            <p className="mt-6 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+              Prefer email?{' '}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link font-semibold text-[var(--brand-on-dark)]">
+                {CONTACT_EMAIL}
+              </a>
             </p>
           </Reveal>
-          <Reveal delay={180} className="md:col-span-5">
-            <div className="md:flex md:justify-end">
-              <Link to="/contact" className="btn shrink-0">
-                <Rollover text="Start a project" /> →
-              </Link>
-            </div>
+          <Reveal delay={180} className="md:col-span-8">
+            <EnquiryForm dark idPrefix="home" />
           </Reveal>
         </div>
       </div>

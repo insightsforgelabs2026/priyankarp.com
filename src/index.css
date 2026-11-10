@@ -420,3 +420,27 @@
     transform: translateY(-50%);
   }
 }
+
+@layer components {
+  /* Enquiry form on deep-navy canvas (homepage Next Step) — scoped dark tokens
+     for shadcn controls; light theme elsewhere stays untouched. */
+  .enquiry-dark input,
+  .enquiry-dark textarea,
+  .enquiry-dark button[role="combobox"] {
+    border-color: var(--on-dark-line);
+    color: var(--on-dark);
+  }
+  .enquiry-dark input::placeholder,
+  .enquiry-dark textarea::placeholder,
+  .enquiry-dark button[role="combobox"] > span {
+    color: var(--on-dark-dim);
+  }
+  .enquiry-dark input:focus-visible,
+  .enquiry-dark textarea:focus-visible,
+  .enquiry-dark button[role="combobox"]:focus-visible {
+    --ring: 229 100% 74%;
+  }
+  .enquiry-dark button[role="combobox"] svg {
+    color: var(--on-dark-dim);
+  }
+}
