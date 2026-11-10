@@ -39,6 +39,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
     const e: Partial<Record<keyof FormState, string>> = {}
     if (!form.name.trim()) e.name = 'Your name, please.'
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) e.email = 'A valid business email address, please.'
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.company)) e.company = 'A valid company email address, please.'
     if (!form.phone.trim()) e.phone = 'Your mobile number, please.'
     else if (!/^[+()\-.\s\d]{7,18}$/.test(form.phone.trim())) e.phone = 'A valid mobile number, please — digits, spaces and + only.'
     if (form.message.trim().length < 10) e.message = 'A sentence or two about the project, please.'
@@ -56,7 +57,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
       const payload = {
         name: form.name,
         email: form.email,
-        company: form.company,
+        companyEmail: form.company,
         phone: form.phone,
         message: form.message,
         _subject: `Project enquiry — ${form.name}`,
@@ -108,8 +109,9 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
       </div>
       <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
         <div>
-          <Label htmlFor={`${idPrefix}-company`} className={labelCls}>Company Email</Label>
-          <Input id={`${idPrefix}-company`} type="text" value={form.company} onChange={set('company')} autoComplete="organization" />
+          <Label htmlFor={`${idPrefix}-company`} className={labelCls}>Company Email *</Label>
+          <Input id={`${idPrefix}-company`} type="email" value={form.company} onChange={set('company')} aria-invalid={!!errors.company} aria-describedby={errors.company ? `${idPrefix}-e-company` : undefined} autoComplete="email" />
+          {errors.company && <p id={`${idPrefix}-e-company`} role="alert" className={errCls}>{errors.company}</p>}
         </div>
         <div>
           <Label htmlFor={`${idPrefix}-phone`} className={labelCls}>Mobile Number *</Label>
