@@ -2,7 +2,6 @@ import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
 import { getProject, projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
-import { Rollover } from '@/components/Rollover'
 import Motif from '@/components/Motif'
 import MeshBackground from '@/components/MeshBackground'
 import { StoryBlocks } from '@/pages/CaseStudyExtras'
@@ -102,21 +101,7 @@ export default function CaseStudy() {
         </Reveal>
       </section>
 
-      {/* Enquiry door — every case study ends with a direct next step */}
-      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cs-cta">
-        <Reveal className="mx-auto flex max-w-[1360px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl">
-            <h2 id="cs-cta" className="t-sec">Working on something similar?</h2>
-            <p className="mt-4 text-[15px] text-[var(--on-dark-dim)]">
-              Tell me what you're building and where it's stuck. You'll get an honest read on whether I can
-              help — and what working together would look like.
-            </p>
-          </div>
-          <Link to="/contact" className="btn shrink-0">
-            <Rollover text="Start a project" /> →
-          </Link>
-        </Reveal>
-      </section>
+      {/* Enquiry door handled by the shared Next Step section in Layout */}
     </Layout>
   )
 }

@@ -222,25 +222,7 @@ export default function ServicePage() {
         </section>
       )}
 
-      {/* 7 — CLOSING CTA */}
-      <section className="bg-[#030629] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="sp-cta">
-        <div className="mx-auto flex max-w-[1360px] flex-col items-start gap-8 md:flex-row md:items-center md:justify-between">
-          <Reveal>
-            <h2 id="sp-cta" className="t-sec max-w-xl">
-              {s.finalCta}
-            </h2>
-            <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-              Tell me about the product and what’s not working. If it’s a fit, you get a written scope
-              with deliverables, timeline and price before anything starts.
-            </p>
-          </Reveal>
-          <Reveal delay={120}>
-            <Link to="/contact" className="btn shrink-0">
-              {s.cta} →
-            </Link>
-          </Reveal>
-        </div>
-      </section>
+      {/* 7 — CLOSING CTA is handled by the shared Next Step section in Layout */}
 
     </Layout>
   )

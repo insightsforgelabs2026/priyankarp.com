@@ -2,8 +2,9 @@ import { CONTACT_EMAIL } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
 import EnquiryForm from '@/components/EnquiryForm'
 
-/** NEXT STEP — statement left, enquiry form right, direct email below. */
-export default function FinalCta() {
+/** NEXT STEP — statement left, enquiry form right, direct email below.
+ *  Rendered inside Layout on every page (idPrefix is unique per page). */
+export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
   return (
     <section className="bg-[#030629] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="final-cta-heading">
       <div className="mx-auto max-w-[1360px]">
@@ -29,7 +30,7 @@ export default function FinalCta() {
             </p>
           </Reveal>
           <Reveal delay={180} className="md:col-span-8">
-            <EnquiryForm dark idPrefix="home" />
+            <EnquiryForm dark idPrefix={idPrefix} />
           </Reveal>
         </div>
       </div>

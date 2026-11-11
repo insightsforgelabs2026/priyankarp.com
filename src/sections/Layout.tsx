@@ -3,6 +3,10 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router'
 import Header from '@/sections/Header'
 import Footer from '@/sections/Footer'
+import FinalCta from '@/sections/home/FinalCta'
+
+/** Routes that already end with their own enquiry moment — no shared Next Step. */
+const NO_CTA = new Set(['/', '/contact'])
 
 export default function Layout({ children }: { children: ReactNode }) {
   const { pathname, hash } = useLocation()
@@ -17,6 +21,9 @@ export default function Layout({ children }: { children: ReactNode }) {
   // On the homepage the dark hero extends to the viewport top, underneath the
   // transparent fixed header — so no header-height spacer is reserved there.
   const onHome = pathname === '/'
+  // Every page except the homepage and /contact ends with the shared
+  // "Next step — Start your journey with us." enquiry section, above the footer.
+  const showCta = !NO_CTA.has(pathname)
 
   return (
     <>
@@ -31,6 +38,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       >
         {children}
       </main>
+      {showCta && <FinalCta idPrefix={`cta${pathname.replace(/[^a-z0-9]+/g, '-')}`} />}
       <Footer />
     </>
   )
