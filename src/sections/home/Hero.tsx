@@ -48,18 +48,6 @@ export default function Hero() {
               <Link to="/contact" className="btn">
                 <Rollover text="Start a project" />
               </Link>
-              <Link
-                to="/services/ux-diagnostic"
-                className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--brand-on-dark)]"
-              >
-                Or start with a 2-week diagnostic →
-              </Link>
-              <Link
-                to="/work"
-                className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]"
-              >
-                Explore work →
-              </Link>
             </div>
           </Reveal>
         </div>
