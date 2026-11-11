@@ -93,7 +93,7 @@ function PointsSection({ s }: { s: Extract<StorySection, { kind: 'points' }> }) 
       <div className="mx-auto max-w-[1360px]">
         <SectionLabel label={s.label} dark={dark} />
         <Reveal delay={60}>
-          <p className={`t-sub mt-6 max-w-2xl ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>{s.title}</p>
+          <h2 id={`cs-${s.n}`} className={`t-sub mt-6 max-w-2xl ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>{s.title}</h2>
           {s.intro && (
             <p className={`mt-4 max-w-2xl text-base leading-relaxed ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>
               {s.intro}
@@ -129,7 +129,7 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
       <div className="mx-auto max-w-[1360px]">
         <SectionLabel label={s.label} />
         <Reveal delay={60}>
-          <p className="t-sub mt-6 max-w-2xl text-[var(--ink)]">{s.title}</p>
+          <h2 id={`cs-${s.n}`} className="t-sub mt-6 max-w-2xl text-[var(--ink)]">{s.title}</h2>
           {s.intro && (
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{s.intro}</p>
           )}
@@ -194,7 +194,9 @@ function OutcomesSection({ s, project }: { s: Extract<StorySection, { kind: 'out
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel label={s.label} />
+        <Reveal>
+          <h2 id={`cs-${s.n}`} className="s-label">{s.label}</h2>
+        </Reveal>
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(240px,1fr))]">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
