@@ -19,7 +19,6 @@ const links = [
   { label: 'Services', to: '/services' },
   { label: 'Process', to: '/process' },
   { label: 'About', to: '/about' },
-  { label: 'Contact', to: '/contact' },
 ]
 
 const navCls = (active: boolean, onDark: boolean) =>
