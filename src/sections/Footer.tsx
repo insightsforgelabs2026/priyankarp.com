@@ -18,7 +18,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
               <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
-              <span className="text-[14px] font-semibold tracking-[0.02em]">Priyankar P</span>
+              <span className="text-[18px] font-semibold tracking-[0.02em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
               Solo product designer for SaaS, enterprise and AI products. You work

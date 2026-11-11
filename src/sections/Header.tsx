@@ -72,7 +72,7 @@ export default function Header() {
             className="h-8 w-auto md:h-9"
           />
           <span
-            className={`hidden text-[14px] font-semibold tracking-[0.02em] sm:block ${
+            className={`hidden text-[18px] font-semibold tracking-[0.02em] sm:block ${
               onDark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'
             }`}
           >
@@ -107,7 +107,7 @@ export default function Header() {
                             <NavigationMenuLink asChild>
                               <Link
                                 to={s.to}
-                                className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[14px] font-semibold tracking-[-0.01em] text-[#0B1235] transition-colors duration-150 hover:text-[#1717E8] focus-visible:text-[#1717E8]"
+                                className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[18px] font-semibold tracking-[-0.01em] text-[#0B1235] transition-colors duration-150 hover:text-[#1717E8] focus-visible:text-[#1717E8]"
                               >
                                 {s.title}
                                 <span
