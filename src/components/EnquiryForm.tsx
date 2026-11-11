@@ -133,7 +133,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         </p>
       )}
       <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
-        {sending ? 'Sending…' : 'Start the conversation →'}
+        {sending ? 'Sending…' : 'Send Enquiry →'}
       </Button>
     </form>
   )
