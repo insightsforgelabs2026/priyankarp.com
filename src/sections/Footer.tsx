@@ -34,7 +34,6 @@ export default function Footer() {
                 ['Process', '/process'],
                 ['Work', '/work'],
                 ['Services', '/services'],
-                ['Contact', '/contact'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">
@@ -63,9 +62,9 @@ export default function Footer() {
               ))}
             </ul>
           </nav>
-          {/* Contact */}
+          {/* Direct email */}
           <div>
-            <h2 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Contact</h2>
+            <h2 id="f-contact" className="t-meta text-[var(--on-dark-dim)]">Email</h2>
             <address className="not-italic">
               <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-4 inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
