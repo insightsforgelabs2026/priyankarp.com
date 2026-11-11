@@ -1,5 +1,4 @@
 import { Link } from 'react-router'
-import { Rollover } from '@/components/Rollover'
 import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
 
@@ -45,8 +44,8 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
-              <Link to="/contact" className="btn">
-                <Rollover text="Start a project" />
+              <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]">
+                Explore work →
               </Link>
             </div>
           </Reveal>

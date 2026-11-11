@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
-import { Rollover } from '@/components/Rollover'
 
 const journey = [
   {
@@ -197,9 +196,6 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={160}>
               <div className="mt-8 flex flex-wrap items-center gap-4">
-                <Link to="/contact" className="btn">
-                  <Rollover text="Start a project" />
-                </Link>
                 <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]">
                   Explore my work →
                 </Link>

@@ -22,7 +22,7 @@ const WAYS = [
     title: 'Start with a conversation',
     desc: 'Product design, AI experience design or a new website — scoped around your stage, timeline and team.',
     to: '/contact',
-    cta: 'Start a project →',
+    cta: 'Start the conversation →',
   },
 ]
 
