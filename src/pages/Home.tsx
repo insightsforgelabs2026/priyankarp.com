@@ -20,10 +20,6 @@ export default function Home() {
     <Layout>
       <Hero />
       <SelectedWork />
-      <MidCta
-        heading="Have a product that’s harder to use than it should be?"
-        sub="Tell me what’s not working — you’ll hear back personally, usually within one working day."
-      />
       <Services />
       <About />
       <HowIWork />
