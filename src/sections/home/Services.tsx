@@ -68,13 +68,6 @@ export default function Services() {
             </Reveal>
           ))}
         </ol>
-        <Reveal delay={160}>
-          <p className="mt-10 max-w-2xl text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-            You work directly with the founder — the person on the call is the person doing the
-            design. Every engagement starts with a written scope: deliverables, timeline and
-            what you’ll have in hand at the end.
-          </p>
-        </Reveal>
       </div>
     </section>
   )
