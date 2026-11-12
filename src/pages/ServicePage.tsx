@@ -141,16 +141,6 @@ export default function ServicePage() {
             <Reveal delay={120}>
               <p className="mt-8 max-w-xl text-base text-[var(--text-secondary)]">{s.engagement}</p>
             </Reveal>
-            {s.slug === 'ux-design-audit' && (
-              <Reveal delay={160}>
-                <p className="mt-6 max-w-xl text-base text-[var(--text-secondary)]">
-                  Want a rough number first?{' '}
-                  <Link to="/tools" className="u-link font-semibold text-[var(--brand)]">
-                    Estimate what workflow friction costs each month →
-                  </Link>
-                </p>
-              </Reveal>
-            )}
           </div>
           <aside className="md:col-span-5">
             <Reveal delay={100}>

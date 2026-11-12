@@ -291,12 +291,6 @@ export const services: Service[] = [
     engagement:
       'A defined two-week engagement. Week one: we agree on the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own — act on it in-house or continue with me into design work.',
     finalCta: 'Want to know what to fix first?',
-    toolNote: {
-      heading: 'Put a number on the problem first',
-      body: 'Not sure whether the friction is worth a diagnostic? Use the Workflow Friction Calculator to estimate what abandoned workflows cost each month — then decide.',
-      to: '/tools',
-      label: 'Try the calculator →',
-    },
     faqs: [
       {
         q: 'How is this different from the UX audit?',
