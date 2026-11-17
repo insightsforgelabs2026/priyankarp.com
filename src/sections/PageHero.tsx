@@ -7,7 +7,6 @@ export type BannerName =
   | 'work'
   | 'services'
   | 'product-design'
-  | 'ai-ml-experience'
   | 'ux-design-audit'
   | 'ux-diagnostic'
   | 'website-design-development'

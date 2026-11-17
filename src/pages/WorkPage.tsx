@@ -13,7 +13,7 @@ export default function WorkPage() {
         banner="work"
         label="Work"
         title="Product design, from problem to working experience."
-        lede="Selected projects across analytics and learning products — what needed to be solved, how I approached the work and what I delivered. Fewer case studies than most studios, by choice: only work I led end to end, on live products you can click through and verify."
+        lede="Selected projects across analytics and learning products: what needed to be solved, how I approached the work and what I delivered. Fewer case studies than most studios, by choice: only work I led personally, on live products you can click through and verify."
       />
       <section className="py-14 md:py-20" aria-label="Case studies">
         <div className="space-y-16 md:space-y-24">
@@ -26,7 +26,7 @@ export default function WorkPage() {
                     <div className="aspect-[16/10] w-full">
                       <img
                         src={`/work/${p.shots[0]}.webp`}
-                        alt={`${p.name} — ${p.tagline}`}
+                        alt={`${p.name}, ${p.tagline}`}
                         width={p.slug === 'dawnpulse' ? 1920 : 2160}
                         height={p.slug === 'dawnpulse' ? 1080 : 1350}
                         loading={i === 0 ? 'eager' : 'lazy'}
@@ -59,11 +59,11 @@ export default function WorkPage() {
                   </div>
                   <div className="flex items-end gap-5 md:col-span-2 md:justify-end">
                     <Link to={`/work/${p.slug}`} className="u-link inline-block text-sm font-semibold text-[var(--brand)]">
-                      Read the case study →
+                      Read the case study
                     </Link>
                     {p.liveUrl && (
                       <a href={p.liveUrl} target="_blank" rel="noreferrer" className="u-link inline-block text-sm font-semibold text-[var(--ink)]">
-                        View it live ↗
+                        View it live
                       </a>
                     )}
                   </div>

@@ -38,7 +38,7 @@ function Glyph({ kind }: { kind: Mark }) {
           <circle cx="8" cy="16" r="2" fill={acc} />
         </svg>
       )
-    case 'nodes': // AI — connected intelligence
+    case 'nodes': // nodes, connected intelligence
       return (
         <svg viewBox="0 0 32 24" className="h-7 w-9" aria-hidden>
           <circle cx="6" cy="5" r="2.5" fill={acc} />

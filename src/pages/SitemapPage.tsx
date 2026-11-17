@@ -25,7 +25,6 @@ const groups: { name: string; links: [string, string][] }[] = [
     name: 'Services',
     links: [
       ['Product Design', '/services/product-design'],
-      ['AI Product Design', '/services/ai-ml-experience'],
       ['Websites & Brand Design', '/services/website-design-development'],
       ['UX Design & Audit', '/services/ux-design-audit'],
     ],

@@ -3,5 +3,5 @@ Allow: /
 
 Sitemap: https://www.priyankarp.com/sitemap.xml
 
-# AI crawlers: site summary for LLM assistants
+# Crawlers: site summary for LLM assistants
 # https://www.priyankarp.com/llms.txt

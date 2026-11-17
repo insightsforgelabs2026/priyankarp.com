@@ -6,12 +6,10 @@ export interface ServiceFaq {
 export interface Service {
   n: string
   slug:
-    | 'ai-ml-experience'
     | 'product-design'
     | 'ux-design-audit'
     | 'website-design-development'
     | 'ux-diagnostic'
-    | 'ai-product-design'
     | 'websites-and-brand-design'
   title: string
   /** unique page banner headline */
@@ -58,12 +56,6 @@ export interface NavService {
 
 export const navServices: NavService[] = [
   {
-    title: 'AI Product Design',
-    desc: 'Designing AI features around human intent, trust, feedback and control.',
-    to: '/services/ai-ml-experience',
-    mark: 'nodes',
-  },
-  {
     title: 'Product Design',
     desc: 'Complex products, made clear.',
     to: '/services/product-design',
@@ -71,7 +63,7 @@ export const navServices: NavService[] = [
   },
   {
     title: 'UX Design & Audit',
-    desc: 'UX research and UX/UI design for complex software — reviewed, prototyped and validated.',
+    desc: 'UX research and UX/UI design for complex software, reviewed, prototyped and validated.',
     to: '/services/ux-design-audit',
     mark: 'cursor',
   },
@@ -83,7 +75,7 @@ export const navServices: NavService[] = [
   },
   {
     title: 'Websites & Brand Design',
-    desc: 'Brand identity, website UX and UI, and frontend implementation — from structure to launch.',
+    desc: 'Brand identity, website UX and UI, and frontend implementation, from structure to launch.',
     to: '/services/website-design-development',
     mark: 'layers',
   },
@@ -96,65 +88,12 @@ export const navServices: NavService[] = [
 export const services: Service[] = [
   {
     n: '01',
-    slug: 'ai-ml-experience',
-    title: 'AI Product Design',
-    mark: 'nodes',
-    hero: 'Make AI products easier to understand and trust.',
-    sub: 'Design AI experiences that communicate clearly, support human judgement and give people control over important decisions.',
-    tagline: 'Make AI useful, understandable and trustworthy.',
-    cta: 'Start a project',
-    problems: [
-      'Unclear AI behavior',
-      'Low trust in the output',
-      'Poor feedback and correction loops',
-      'AI disconnected from real workflows',
-      'Too much complexity for the user',
-    ],
-    solve: [
-      'AI interaction design',
-      'AI output presentation',
-      'Human review and approval',
-      'AI-assisted workflows',
-      'Error, uncertainty and recovery states',
-      'Human control over AI-assisted actions',
-    ],
-    deliverables: [
-      'AI UX strategy',
-      'Human-AI interaction flows',
-      'AI interfaces',
-      'Trust, feedback and control patterns',
-      'Interactive prototypes',
-      'Design documentation',
-    ],
-    process: ['Understand', 'Define', 'Design', 'Validate'],
-    whoFor: [
-      'Product teams adding AI features to an existing product',
-      'Founders building an AI-first product',
-      'Teams whose AI works technically but confuses users',
-    ],
-    engagement:
-      'A focused sprint to make one AI workflow trustworthy, or folded into a broader product engagement. Starts with a short consultation to understand the product.',
-    finalCta: 'Have an AI feature users don’t trust?',
-    faqs: [
-      {
-        q: 'Do you build the AI models?',
-        a: 'No — I design the experience around them. The intent, context, transparency, feedback and control that make an AI feature usable and trustworthy.',
-      },
-      {
-        q: 'Can you work with our existing AI feature?',
-        a: 'Yes. Most engagements start from something that already works technically and needs to become understandable and controllable for the people using it.',
-      },
-    ],
-    chain: ['User', 'AI', 'Response', 'Human Decision'],
-  },
-  {
-    n: '02',
     slug: 'product-design',
     title: 'Product Design',
     mark: 'layers',
     hero: 'Make your product easier to use.',
     sub: 'Clarify complex workflows, organise information and create interfaces that help people get things done.',
-    tagline: 'Turn complicated product problems into clear experiences.',
+    tagline: 'Clear experiences for complicated product problems.',
     cta: 'Start a project',
     problems: [
       'Confusing workflows',
@@ -186,7 +125,7 @@ export const services: Service[] = [
       'Enterprise teams dealing with multi-role, high-density software',
     ],
     engagement:
-      'A defined project with a written scope — deliverables, timeline and commercials agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
+      'A defined project with a written scope. Deliverables, timeline and commercials are agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
     finalCta: 'Describe the product problem. I’ll give you an honest read.',
     faqs: [
       {
@@ -201,7 +140,7 @@ export const services: Service[] = [
     chain: ['Problem', 'Users', 'Structure', 'Design', 'Prototype'],
   },
   {
-    n: '03',
+    n: '02',
     slug: 'ux-design-audit',
     title: 'UX Design & Audit',
     mark: 'search',
@@ -237,27 +176,27 @@ export const services: Service[] = [
       'Founders who want a senior read before committing budget',
     ],
     engagement:
-      'A fixed-scope, paid engagement — quoted in writing after a short initial consultation, before anything starts. It runs over two to four weeks depending on the size of the product: a review of your key screens and journeys, then a written report with annotated screens, usability findings ranked by severity, and a prioritized roadmap of what to fix first. The report stands on its own — your team can act on it in-house or continue with me into design work.',
+      'A fixed-scope, paid engagement, quoted in writing after a short initial consultation, before anything starts. It runs over two to four weeks depending on the size of the product: a review of your key screens and journeys, then a written report with annotated screens, usability findings ranked by severity, and a prioritized roadmap of what to fix first. The report stands on its own. Your team can act on it in-house or continue with me into design work.',
     finalCta: 'Know something isn’t working? Find out what.',
     faqs: [
       {
         q: 'Is the audit free?',
-        a: 'No — it’s a professional paid service, because the output is real work: findings, prioritized problems, annotated screens and a roadmap. The short initial consultation is simply to understand your project.',
+        a: 'No, it’s a professional paid service, because the output is real work: findings, prioritized problems, annotated screens and a roadmap. The short initial consultation is simply to understand your project.',
       },
       {
         q: 'What happens after the audit?',
-        a: 'You decide. The roadmap stands on its own — fix it in-house, or continue with me into design work. Either way, you know what to fix first and why.',
+        a: 'You decide. The roadmap stands on its own. Fix it in-house, or continue with me into design work. Either way, you know what to fix first and why.',
       },
     ],
     chain: ['Explore', 'Find', 'Prioritize', 'Recommend', 'Improve'],
   },
   {
-    n: '04',
+    n: '03',
     slug: 'ux-diagnostic',
     title: '2-Week SaaS UX Diagnostic',
     mark: 'search',
     hero: 'A senior read on your product, in two weeks.',
-    sub: 'A fixed-scope diagnostic of your SaaS product’s key workflows — usability findings, prioritized recommendations and an improvement roadmap you can act on immediately.',
+    sub: 'A fixed-scope diagnostic of your SaaS product’s key workflows. Usability findings, prioritized recommendations and an improvement roadmap you can act on immediately.',
     tagline: 'Two weeks. One clear picture of what to fix first.',
     cta: 'Start a project',
     problems: [
@@ -289,7 +228,7 @@ export const services: Service[] = [
       'Teams with a working product and an activation or usability problem they can’t pin down',
     ],
     engagement:
-      'A defined two-week engagement. Week one: we agree on the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own — act on it in-house or continue with me into design work.',
+      'A defined two-week engagement. Week one: we agree on the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own. Act on it in-house or continue with me into design work.',
     finalCta: 'Want to know what to fix first?',
     faqs: [
       {
@@ -302,18 +241,18 @@ export const services: Service[] = [
       },
       {
         q: 'Are the findings tied to business outcomes?',
-        a: 'Findings are tied to the workflows you care about — activation, onboarding, task completion. I don’t invent impact numbers; the report shows what’s blocking users and what to fix first, and your own metrics tell you what that’s worth.',
+        a: 'Findings are tied to the workflows you care about: activation, onboarding, task completion. I don’t invent impact numbers. The report shows what’s blocking users and what to fix first, and your own metrics tell you what that’s worth.',
       },
     ],
     chain: ['Scope', 'Review', 'Rank', 'Roadmap', 'Walkthrough'],
   },
   {
-    n: '05',
+    n: '04',
     slug: 'website-design-development',
     title: 'Websites & Brand Design',
     mark: 'cursor',
     hero: 'A website and identity that make your value clear.',
-    sub: 'Turn your offer into a clear, well-structured website — and a consistent visual identity — that helps the right people understand your business and take action.',
+    sub: 'Your offer becomes a clear, well-structured website with a consistent visual identity, so the right people understand your business and take action.',
     tagline: 'Websites designed and built to communicate clearly.',
     cta: 'Start a project',
     problems: [
@@ -345,16 +284,16 @@ export const services: Service[] = [
       'Teams whose site has fallen behind the product it sells',
     ],
     engagement:
-      'A defined project with a written scope — design and frontend development by the same hands, so what gets designed is exactly what ships. Deliverables, timeline and commercials agreed before anything starts.',
+      'A defined project with a written scope. Design and frontend development by the same hands, so what gets designed is exactly what ships. Deliverables, timeline and commercials agreed before anything starts.',
     finalCta: 'Your website should be winning work. Let’s make it.',
     faqs: [
       {
         q: 'Do you only design, or also build?',
-        a: 'Both. This service covers the complete website — structure, design and the frontend build — so there is no gap between the approved design and the shipped site. If you have your own developers, the design handoff stands on its own.',
+        a: 'Both. This service covers the complete website: structure, design and the frontend build. There is no gap between the approved design and the shipped site. If you have your own developers, the design handoff stands on its own.',
       },
       {
         q: 'How is this different from product design?',
-        a: 'Product design covers your application — the workflows, features and interfaces your users work in. This service covers the website that sells it. Many engagements blend both; the written scope defines exactly which.',
+        a: 'Product design covers your application, the workflows, features and interfaces your users work in. This service covers the website that sells it. Many engagements blend both; the written scope defines exactly which.',
       },
     ],
     chain: ['Message', 'Structure', 'Design', 'Build', 'Launch'],

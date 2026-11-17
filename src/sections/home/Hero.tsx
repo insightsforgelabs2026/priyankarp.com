@@ -25,27 +25,26 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-14 pt-24 md:pb-20 md:pt-32">
           <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Design Studio</p>
+            <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Designer for SaaS and complex products</p>
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
-              Making complex products simple to use.
+              I design complex SaaS products so people understand them.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              I design digital products and AI-powered experiences that people understand
-              and trust — working directly with you, from first conversation to
-              developer-ready handoff. No account managers, no handoffs.
-            </p>
-            <p className="mt-5 text-[13px] font-semibold tracking-wide text-[var(--on-dark-dim)]">
-              Independent Product Designer · SaaS · AI · Complex Products
+              I work directly with you from first conversation to developer-ready
+              handoff, with no account managers in between.
             </p>
           </Reveal>
           <Reveal delay={220}>
-            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
-              <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--on-dark)]">
-                Explore work →
+            <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-4">
+              <Link to="/work" className="btn">
+                View my work
+              </Link>
+              <Link to="/contact" className="btn-ghost-on-dark">
+                Get in touch
               </Link>
             </div>
           </Reveal>

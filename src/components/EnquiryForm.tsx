@@ -41,7 +41,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) e.email = 'A valid business email address, please.'
     if (!form.company.trim()) e.company = 'Your company name, please.'
     if (!form.phone.trim()) e.phone = 'Your mobile number, please.'
-    else if (!/^[+()\-.\s\d]{7,18}$/.test(form.phone.trim())) e.phone = 'A valid mobile number, please — digits, spaces and + only.'
+    else if (!/^[+()\-.\s\d]{7,18}$/.test(form.phone.trim())) e.phone = 'A valid mobile number, please. Digits, spaces and + only.'
     if (form.message.trim().length < 10) e.message = 'A sentence or two about the project, please.'
     setErrors(e)
     return Object.keys(e).length === 0
@@ -60,7 +60,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         companyName: form.company,
         phone: form.phone,
         message: form.message,
-        _subject: `Project enquiry — ${form.name}`,
+        _subject: `Project enquiry from ${form.name}`,
       }
       // Resolve success on the first endpoint that accepts — a slow secondary
       // endpoint must never leave the visitor stuck on "Sending…".
@@ -133,7 +133,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         </p>
       )}
       <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
-        {sending ? 'Sending…' : 'Send Enquiry →'}
+        {sending ? 'Sending…' : 'Send Enquiry'}
       </Button>
     </form>
   )

@@ -8,7 +8,7 @@ const stages = [
     n: '01',
     name: 'Discover',
     title: 'Understand the problem before touching the interface.',
-    body: 'Stakeholder conversations, product walkthroughs, analytics and support signals. The goal is to see the product the way the business sees it — and the way users actually struggle with it.',
+    body: 'Stakeholder conversations, product walkthroughs, analytics and support signals. The goal is to see the product the way the business sees it, and the way users actually struggle with it.',
     points: ['Stakeholder & user inputs', 'Product and data review', 'Problem definition in writing'],
   },
   {
@@ -29,7 +29,7 @@ const stages = [
     n: '04',
     name: 'Design',
     title: 'Interfaces, prototypes and systems your engineers can build from.',
-    body: 'High-fidelity UI, interaction details and a component system — developed, tested and refined, then delivered as developer-ready specifications with build support through launch.',
+    body: 'High-fidelity UI, interaction details and a component system, developed, tested and refined, then delivered as developer-ready specifications with build support through launch.',
     points: ['High-fidelity UI & prototypes', 'Design system components', 'Developer-ready specifications'],
   },
 ]
@@ -92,7 +92,7 @@ export default function ProcessPage() {
                 to="/work"
                 className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]"
               >
-                See the work this process produced →
+                See the work this process produced
               </Link>
             </div>
           </Reveal>

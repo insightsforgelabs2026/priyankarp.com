@@ -4,19 +4,19 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 const faqs = [
   {
     q: 'What types of businesses do you work with?',
-    a: 'Startup founders, SaaS businesses, product teams and technology companies — including teams building AI-powered products and established companies improving complex digital products. I work with both Indian and international clients.',
+    a: 'Startup founders, SaaS businesses, product teams and technology companies, including established companies improving complex digital products. I work with both Indian and international clients.',
   },
   {
     q: 'Which design services do you offer?',
-    a: 'Five: product design, AI product design, UX design & audit, a fixed 2-week UX diagnostic, and websites & brand design. Most clients start with the diagnostic — a low-commitment way to see how I work before a larger engagement.',
+    a: 'Four: product design, UX design and audit, a fixed two week UX diagnostic, and websites and brand design. Most clients start with the diagnostic, a low-commitment way to see how I work before a larger engagement.',
   },
   {
     q: 'Can you work with an existing product or website?',
-    a: 'Yes. Most engagements start with something that already exists — a product that has grown complicated, or a website that no longer explains the business well. Improving what you have is the usual starting point, not rebuilding from zero.',
+    a: 'Yes. Most engagements start with something that already exists, a product that has grown complicated, or a website that no longer explains the business well. Improving what you have is the usual starting point, not rebuilding from zero.',
   },
   {
     q: 'Can you collaborate with an internal development team?',
-    a: 'Yes. A background across design and front-end development means I speak your developers’ language, and the design work is prepared for a clean handoff — specs, states and the reasoning behind decisions.',
+    a: 'Yes. A background across design and front-end development means I speak your developers’ language, and the design work is prepared for a clean handoff: specs, states and the reasoning behind decisions.',
   },
   {
     q: 'How does a project begin?',

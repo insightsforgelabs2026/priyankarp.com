@@ -16,11 +16,11 @@ export default function SelectedWork() {
             <div>
               <p className="s-label">Selected work</p>
               <h2 id="selected-work-heading" className="t-sec mt-6 max-w-2xl">
-                Real products, designed end to end.
+                Real products, designed and shipped.
               </h2>
             </div>
             <Link to="/work" className="u-link text-sm font-semibold text-[var(--brand)]">
-              See all case studies →
+              See all case studies
             </Link>
           </div>
         </Reveal>
@@ -36,7 +36,7 @@ export default function SelectedWork() {
                   <div className="overflow-hidden rounded-[var(--r-md)]">
                     <img
                       src={`/work/${p.shots[0]}.webp`}
-                      alt={`${p.name} — ${p.tagline}`}
+                      alt={`${p.name}, ${p.tagline}`}
                       width={p.slug === 'dawnpulse' ? 1920 : 2160}
                       height={p.slug === 'dawnpulse' ? 1080 : 1350}
                       loading={i === 0 ? 'eager' : 'lazy'}
@@ -59,11 +59,11 @@ export default function SelectedWork() {
                   </p>
                   <div className="mt-4 flex items-center gap-5">
                     <Link to={`/work/${p.slug}`} className="u-link text-sm font-semibold text-[var(--brand)]">
-                      Read the case study →
+                      Read the case study
                     </Link>
                     {p.liveUrl && (
                       <a href={p.liveUrl} target="_blank" rel="noreferrer" className="u-link text-sm font-semibold text-[var(--ink)]">
-                        View it live ↗
+                        View it live
                       </a>
                     )}
                   </div>

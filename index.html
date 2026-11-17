@@ -16,14 +16,25 @@
         }
       })();
     </script>
-    <meta name="description" content="Independent product design studio. I help SaaS, enterprise and AI teams turn complex workflows into intuitive digital products — product design, AI product UX and UX audits, from design through development." />
+    <script>
+      // Theme: restore saved choice, else follow the OS preference.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        if (t === 'dark') document.documentElement.classList.add('dark');
+      })();
+    </script>
+    <meta name="description" content="Independent product designer for SaaS and complex products. Product design, UX audits and a fixed two week diagnostic, working directly with you from first conversation to developer-ready handoff." />
     <link rel="canonical" href="https://www.priyankarp.com/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Priyankar P" />
-    <meta property="og:title" content="Product Design Studio for SaaS, Enterprise & AI Teams — Priyankar P" />
-    <meta property="og:description" content="Independent product design studio. I help SaaS, enterprise and AI teams turn complex workflows into intuitive digital products — product design, AI product UX and UX audits, from design through development." />
+    <meta property="og:title" content="Priyankar P, Product Designer for SaaS" />
+    <meta property="og:description" content="Independent product designer for SaaS and complex products. Product design, UX audits and a fixed two week diagnostic, working directly with you from first conversation to developer-ready handoff." />
     <meta property="og:url" content="https://www.priyankarp.com/" />
     <meta property="og:image" content="https://www.priyankarp.com/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -31,8 +42,8 @@
 
     <!-- X / Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Priyankar P — Product Design Studio" />
-    <meta name="twitter:description" content="Independent product design studio. I help SaaS, enterprise and AI teams turn complex workflows into intuitive digital products — product design, AI product UX and UX audits, from design through development." />
+    <meta name="twitter:title" content="Priyankar P, Product Designer for SaaS" />
+    <meta name="twitter:description" content="Independent product designer for SaaS and complex products. Product design, UX audits and a fixed two week diagnostic, working directly with you from first conversation to developer-ready handoff." />
     <meta name="twitter:image" content="https://www.priyankarp.com/og-image.png" />
 
     <!-- Icons -->
@@ -42,7 +53,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#07071a" />
 
-    <title>Product Design Studio for SaaS, Enterprise & AI Teams — Priyankar P</title>
+    <title>Priyankar P, Product Designer for SaaS</title>
 
     <!--
       Analytics (optional): the site ships with NO tracking.
@@ -69,11 +80,11 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "name": "Priyankar P — Independent Design Studio",
+      "name": "Priyankar P, Independent Product Designer",
       "url": "https://www.priyankarp.com/",
       "logo": "https://www.priyankarp.com/logo-blue.png",
       "image": "https://www.priyankarp.com/og-image.png",
-      "description": "An independent, product-first design studio — senior product design, UX/UI and design systems for complex SaaS, B2B and enterprise software, with web and brand in support.",
+      "description": "An independent product design practice: senior product design, UX/UI and design systems for complex SaaS, B2B and enterprise software, with web and brand in support.",
       "email": "hello@priyankarp.com",
       "areaServed": "Worldwide",
       "knowsAbout": [
@@ -81,7 +92,6 @@
         "Website Design",
         "Product Design",
         "UX Design",
-        "AI Product Design",
         "Design Systems",
         "Frontend Development"
       ]

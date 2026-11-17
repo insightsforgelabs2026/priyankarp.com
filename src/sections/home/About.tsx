@@ -15,7 +15,7 @@ export default function About() {
           </Reveal>
           <Reveal delay={60}>
             <h2 id="solo-heading" className="t-sec mt-6 text-[var(--ink)]">
-              Experienced design thinking, without the layers.
+              Experienced design thinking, direct from the person doing the work.
             </h2>
           </Reveal>
         </div>
@@ -24,25 +24,25 @@ export default function About() {
             <p className="max-w-xl text-[17px] leading-relaxed text-[var(--ink)]">
               The person who understands your problem is the person designing the solution.
               No account managers between us, no handoffs to juniors, no decisions lost
-              in translation — just one senior designer accountable for the result.
+              in translation. One senior designer is accountable for the result.
             </p>
           </Reveal>
           <Reveal delay={140}>
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
               A background across design and front-end development means the designs arrive
-              buildable — specs, states and the reasoning behind every decision, so your
+              buildable: specs, states and the reasoning behind every decision, so your
               engineers implement rather than reinterpret.
             </p>
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-7 text-[15px] leading-relaxed text-[var(--ink)]">
               <span className="font-semibold">Priyankar P</span>
-              <span className="text-[var(--text-secondary)]"> — Founder &amp; Product Designer</span>
+              <span className="text-[var(--text-secondary)]">, Founder &amp; Product Designer</span>
             </p>
           </Reveal>
           <Reveal delay={240}>
             <Link to="/about" className="u-link mt-4 inline-block text-[15px] font-semibold text-[var(--brand)]">
-              More about how I work →
+              More about how I work
             </Link>
           </Reveal>
         </div>

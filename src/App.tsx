@@ -65,7 +65,6 @@ export default function App() {
         <Route path="/work" element={<WorkPage />} />
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
-        <Route path="/services/ai-product-design" element={<Navigate to="/services/ai-ml-experience" replace />} />
         <Route path="/services/websites-and-brand-design" element={<Navigate to="/services/website-design-development" replace />} />
         <Route path="/services/saas-branding" element={<Navigate to="/services/website-design-development" replace />} />
         <Route path="/services/design-systems" element={<Navigate to="/services/product-design" replace />} />

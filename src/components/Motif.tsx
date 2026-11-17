@@ -15,7 +15,7 @@ export default function Motif({ onDark = false, className = '' }: { onDark?: boo
       {parts.map((p, i) => (
         <span key={p} className="flex items-center gap-3">
           <span className={onDark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand)]'}>{p}</span>
-          {i < parts.length - 1 && <span aria-hidden className="opacity-50">→</span>}
+          {i < parts.length - 1 && <span aria-hidden className="opacity-50">/</span>}
         </span>
       ))}
     </p>

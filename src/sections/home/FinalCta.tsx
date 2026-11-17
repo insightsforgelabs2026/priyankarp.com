@@ -13,7 +13,7 @@ export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
         </Reveal>
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-page mt-8 max-w-4xl">
-            Start your journey with us.
+            Tell me what you’re working on.
           </h2>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-12 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12">

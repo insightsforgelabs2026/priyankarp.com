@@ -18,15 +18,11 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'What kind of studio is this?',
-        a: 'An independent product design practice: one senior designer working across product design, UX strategy, AI/ML experience, SaaS branding and design systems. There’s no account layer and no junior bench: the person you talk to is the person who does the work and stands behind it.',
+        a: 'An independent product design practice: one senior designer working across product design, UX strategy, SaaS branding and design systems. There’s no account layer and no junior bench: the person you talk to is the person who does the work and stands behind it.',
       },
       {
         q: 'Who do you typically work with?',
         a: 'Product companies, startups, scale-ups and enterprise teams: anyone with a complicated product and the ambition to fix it properly. Specialist capabilities are added when a project needs them.',
-      },
-      {
-        q: 'Do you use AI in your design process?',
-        a: 'Openly, yes, for exploration: generating variations, pressure-testing copy, summarizing research. AI accelerates the wide part of the funnel. Every decision that shapes your product (structure, flows, hierarchy, what ships) is made and owned by the designer, and every deliverable is checked by hand.',
       },
     ],
   },
@@ -35,7 +31,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'What services does the studio offer?',
-        a: 'Three categories: Product Design (UX research, workflows, interfaces, design systems, developer handoff), AI Product Design (AI interaction, output presentation, human review and control), and Websites & Brand Design (brand identity, website UX/UI and frontend implementation). A UX audit or the 2-Week UX Diagnostic is available as a separate, clearly scoped service. Most engagements blend more than one; the scope defines exactly which.',
+        a: 'Three categories: Product Design (UX research, workflows, interfaces, design systems, developer handoff), UX Design and Audit, and Websites & Brand Design (brand identity, website UX/UI and frontend implementation). The 2-Week UX Diagnostic is available as a separate, clearly scoped service. Most engagements blend more than one; the scope defines exactly which.',
       },
       {
         q: 'Where should we start?',
@@ -64,7 +60,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'How long does a typical project take?',
-        a: 'A focused audit runs in weeks; a brand identity or website typically 4–8 weeks; product design engagements scale with the product. Timelines are agreed in the scope, and progress is visible weekly, not saved for a big reveal.',
+        a: 'A focused audit runs in weeks; a brand identity or website typically 4 to 8 weeks; product design engagements scale with the product. Timelines are agreed in the scope, and progress is visible weekly, not saved for a big reveal.',
       },
       {
         q: 'How do the engagement models work?',

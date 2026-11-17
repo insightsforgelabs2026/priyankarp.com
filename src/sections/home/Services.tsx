@@ -4,13 +4,8 @@ import { Reveal } from '@/components/Reveal'
 const services = [
   {
     title: 'Product Design',
-    tagline: 'Turn complicated product problems into clear experiences.',
+    tagline: 'Clear experiences for complicated product problems.',
     to: '/services/product-design',
-  },
-  {
-    title: 'AI Product Design',
-    tagline: 'Make AI useful, understandable and trustworthy.',
-    to: '/services/ai-ml-experience',
   },
   {
     title: 'UX Design & Audit',
@@ -21,7 +16,7 @@ const services = [
     title: '2-Week UX Diagnostic',
     tagline: 'Two weeks. One clear picture of what to fix first.',
     to: '/services/ux-diagnostic',
-    meta: 'Fixed scope · 2 weeks · Written findings',
+    meta: 'Fixed scope, 2 weeks, written findings',
   },
   {
     title: 'Websites & Brand Design',
@@ -43,7 +38,7 @@ export default function Services() {
         <Reveal>
           <p className="s-label s-label-on-dark">Services</p>
           <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
-            Five services. One senior designer, start to finish.
+            Four services. One senior designer, start to finish.
           </h2>
         </Reveal>
         <ol className="mt-14 border-t border-[var(--on-dark-line)]">
@@ -61,7 +56,7 @@ export default function Services() {
                 </p>
                 <div className="md:col-span-1 md:justify-self-end">
                   <span className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]">
-                    More →
+                    More
                   </span>
                 </div>
               </Link>

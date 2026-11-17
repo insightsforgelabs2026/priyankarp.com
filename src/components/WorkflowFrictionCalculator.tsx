@@ -73,7 +73,7 @@ export default function WorkflowFrictionCalculator() {
         </div>
       </div>
       <Button type="button" size="lg" onClick={calculate} className="mt-8">
-        Calculate →
+        Calculate
       </Button>
       <div className="mt-8 border-t border-[var(--border)] pt-8" aria-live="polite">
         {result !== null ? (
@@ -84,7 +84,7 @@ export default function WorkflowFrictionCalculator() {
                 $
                 {result.toLocaleString('en-US', { maximumFractionDigits: 0 })}
               </span>{' '}
-              per month to workflow friction — about{' '}
+              per month to workflow friction, about{' '}
               <span className="text-[var(--brand)]">
                 $
                 {(result * 12).toLocaleString('en-US', { maximumFractionDigits: 0 })}
@@ -93,7 +93,7 @@ export default function WorkflowFrictionCalculator() {
             </p>
             <p className="mt-4 max-w-2xl text-[13px] text-[var(--text-muted)]">
               How this estimate works: monthly active users × drop-off rate × average customer value. It assumes every
-              user who abandons the workflow is a lost customer — an upper bound. Treat the number as the size of the
+              user who abandons the workflow is a lost customer, an upper bound. Treat the number as the size of the
               question, not the answer: the audit finds how much of it is recoverable.
             </p>
           </>

@@ -76,6 +76,42 @@
     --radius: 0.625rem;
   }
 
+  /* Dark mode, toggled by the header control (.dark on <html>).
+     Light-section tokens flip; always-dark navy sections are unchanged.
+     Shadcn component tokens use the official dark scheme. */
+  .dark {
+    --brand-tint: #222a52;
+
+    --ink: #f1f1ea;
+    --text-secondary: #c0c0b6;
+    --text-muted: #a3a39a;
+
+    --bg: #0d1130;
+    --surface: #141a3e;
+    --surface-soft: #1b2249;
+    --border-strong: #454c75;
+
+    --focus: #718aff;
+
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+
   body {
     background: var(--bg);
     color: var(--ink);
@@ -294,6 +330,26 @@
     background: rgba(20, 20, 16, 0.03);
   }
   .btn-ghost:active {
+    transform: translateY(1px);
+  }
+  .btn-ghost-on-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: transparent;
+    color: var(--on-dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.9rem 1.7rem;
+    border: 1.5px solid var(--on-dark-line);
+    border-radius: var(--r-lg);
+    transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease, transform 0.16s ease;
+  }
+  .btn-ghost-on-dark:hover {
+    border-color: var(--on-dark);
+    background: rgba(255, 255, 255, 0.04);
+  }
+  .btn-ghost-on-dark:active {
     transform: translateY(1px);
   }
 

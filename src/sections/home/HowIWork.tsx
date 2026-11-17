@@ -48,7 +48,7 @@ export default function HowIWork() {
         <Reveal delay={200}>
           <p className="mt-10 text-[15px] text-[var(--text-secondary)]">
             <Link to="/process" className="u-link font-semibold text-[var(--brand)]">
-              The process in detail →
+              The process in detail
             </Link>
           </p>
         </Reveal>

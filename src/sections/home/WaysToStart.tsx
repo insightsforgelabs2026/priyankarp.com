@@ -5,24 +5,24 @@ const WAYS = [
   {
     n: '01',
     title: 'Start with a diagnostic',
-    desc: 'The clearest first step: a fixed two-week diagnostic of your core workflows — findings, prioritised fixes and a roadmap you can act on immediately.',
+    desc: 'The clearest first step: a fixed two-week diagnostic of your core workflows. Findings, prioritised fixes and a roadmap you can act on immediately.',
     to: '/services/ux-diagnostic',
-    cta: 'See the diagnostic →',
+    cta: 'See the diagnostic',
     lead: true,
   },
   {
     n: '02',
     title: 'Start with an audit',
-    desc: 'A structured review of an existing product or journey — for larger products or ongoing review needs, scoped to fit.',
+    desc: 'A structured review of an existing product or journey, for larger products or ongoing review needs, scoped to fit.',
     to: '/services/ux-design-audit',
-    cta: 'See the audit →',
+    cta: 'See the audit',
   },
   {
     n: '03',
     title: 'Start with a conversation',
-    desc: 'Product design, AI experience design or a new website — scoped around your stage, timeline and team.',
+    desc: 'Product design, a UX audit or a new website, scoped around your stage, timeline and team.',
     to: '/contact',
-    cta: 'Start the conversation →',
+    cta: 'Start the conversation',
   },
 ]
 

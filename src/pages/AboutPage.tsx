@@ -6,7 +6,7 @@ const journey = [
   {
     n: '01',
     title: 'Graphic design',
-    desc: 'Visual communication, typography, composition and brand identity — the fundamentals every later discipline drew on.',
+    desc: 'Visual communication, typography, composition and brand identity. The fundamentals every later discipline drew on.',
   },
   {
     n: '02',
@@ -16,12 +16,12 @@ const journey = [
   {
     n: '03',
     title: 'Frontend development',
-    desc: 'HTML, CSS and responsive implementation — a practical understanding of how design becomes a working product.',
+    desc: 'HTML, CSS and responsive implementation. A practical understanding of how design becomes a working product.',
   },
   {
     n: '04',
     title: 'Product design',
-    desc: 'Complex workflows, information architecture, enterprise products and AI experiences — where all of it comes together.',
+    desc: 'Complex workflows, information architecture and enterprise products, where all of it comes together.',
   },
 ]
 
@@ -30,7 +30,7 @@ const domains = [
   'Industrial & Manufacturing',
   'Healthcare',
   'Fintech',
-  'AI & Technology',
+  'Product & Technology',
   'Education & Digital Platforms',
 ]
 
@@ -51,7 +51,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={60}>
               <h1 id="about-hero" className="t-page mt-6 max-w-[18ch]">
-                Experienced design thinking, without the layers.
+                Experienced design thinking, direct from the person doing the work.
               </h1>
             </Reveal>
             <Reveal delay={120}>
@@ -62,7 +62,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={180}>
               <p className="t-meta mt-8 border-t border-[var(--on-dark-line)] pt-5 text-[var(--on-dark-dim)]">
-                <span className="text-[var(--on-dark)]">Priyankar P</span> — Founder & Independent Product Designer
+                <span className="text-[var(--on-dark)]">Priyankar P</span>, Founder & Independent Product Designer
               </p>
             </Reveal>
           </div>
@@ -70,7 +70,7 @@ export default function AboutPage() {
             <Reveal delay={140}>
               <img
                 src="/priyankar-portrait.jpg"
-                alt="Priyankar P — founder and product designer"
+                alt="Priyankar P, founder and product designer"
                 width="640"
                 height="963"
                 loading="eager"
@@ -108,9 +108,9 @@ export default function AboutPage() {
                   all of it comes together.
                 </p>
                 <p>
-                  That combination means I understand design beyond how an interface looks — including
+                  That combination means I understand design beyond how an interface looks, including
                   how people use it and how development teams build it. Today, my focus is on product
-                  design, enterprise UX, SaaS platforms and AI-powered products.
+                  design, enterprise UX and SaaS platforms.
                 </p>
               </div>
             </Reveal>
@@ -190,14 +190,14 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={120}>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">
-                Whether you’re building a new product, improving an existing platform or exploring an
-                AI-powered experience, let’s discuss what you need.
+                Whether you’re building a new product or improving an existing platform,
+                let’s discuss what you need.
               </p>
             </Reveal>
             <Reveal delay={160}>
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]">
-                  Explore my work →
+                  Explore my work
                 </Link>
               </div>
             </Reveal>
@@ -208,11 +208,11 @@ export default function AboutPage() {
               <ul className="mt-4 border-t border-[var(--border)]">
                 {[
                   'A short call about your product and what’s not working.',
-                  'A written scope — deliverables, timeline and price — before anything starts.',
+                  'A written scope with deliverables, timeline and price, before anything starts.',
                   'Direct work with the person who designed it, start to finish.',
                 ].map((s) => (
                   <li key={s} className="flex items-baseline gap-3 border-b border-[var(--border)] py-3.5 text-[15px] text-[var(--text-secondary)]">
-                    <span className="text-[var(--brand)]" aria-hidden>→</span>
+                    <span className="text-[var(--brand)]" aria-hidden>/</span>
                     {s}
                   </li>
                 ))}

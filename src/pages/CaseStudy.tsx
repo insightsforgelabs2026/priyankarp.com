@@ -57,7 +57,7 @@ export default function CaseStudy() {
                 <dt className="font-semibold text-[var(--on-dark-dim)]">Live</dt>
                 <dd className="mt-1">
                   <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-semibold text-[var(--brand-on-dark)]">
-                    Visit site ↗
+                    Visit site
                   </a>
                 </dd>
               </div>
@@ -72,7 +72,7 @@ export default function CaseStudy() {
           <div className="frame">
             <img
               src={`/work/${project.shots[0]}.webp`}
-              alt={`${project.name} — ${project.tagline}`}
+              alt={`${project.name}, ${project.tagline}`}
               width={project.slug === 'dawnpulse' ? 1920 : 2160}
               height={project.slug === 'dawnpulse' ? 1080 : 1350}
               loading="eager"

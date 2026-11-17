@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
-import { Menu } from 'lucide-react'
+import { Menu, Moon, Sun } from 'lucide-react'
 import { navServices } from '@/data/services'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
@@ -38,6 +38,18 @@ export default function Header() {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false) // mobile menu
   const [scrolled, setScrolled] = useState(false)
+  const [isDark, setIsDark] = useState(false)
+
+  useEffect(() => {
+    setIsDark(document.documentElement.classList.contains('dark'))
+  }, [])
+
+  const toggleTheme = () => {
+    const next = !isDark
+    setIsDark(next)
+    document.documentElement.classList.toggle('dark', next)
+    try { localStorage.setItem('theme', next ? 'dark' : 'light') } catch {}
+  }
 
   // dark-transparent header only over the homepage hero, before scrolling
   const onDark = pathname === '/' && !scrolled && !open
@@ -65,9 +77,9 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto grid h-16 w-full max-w-[1440px] grid-cols-[1fr_auto] items-center px-5 md:h-[72px] md:px-10">
-        <Link to="/" className="flex items-center gap-3 justify-self-start" aria-label="Priyankar P — home">
+        <Link to="/" className="flex items-center gap-3 justify-self-start" aria-label="Priyankar P, home">
           <img
-            src={onDark ? '/logo-white.png' : '/logo-blue.png'}
+            src={onDark || isDark ? '/logo-white.png' : '/logo-blue.png'}
             alt="Priyankar P logo"
             className="h-8 w-auto md:h-9"
           />
@@ -107,15 +119,9 @@ export default function Header() {
                             <NavigationMenuLink asChild>
                               <Link
                                 to={s.to}
-                                className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[18px] font-semibold tracking-[-0.01em] text-[#0B1235] transition-colors duration-150 hover:text-[#1717E8] focus-visible:text-[#1717E8]"
+                                className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[18px] font-semibold tracking-[-0.01em] text-foreground transition-colors duration-150 hover:text-primary focus-visible:text-primary"
                               >
                                 {s.title}
-                                <span
-                                  aria-hidden
-                                  className="shrink-0 text-[13px] leading-none text-[#1717E8] opacity-0 transition-all duration-150 group-hover:opacity-100"
-                                >
-                                  ↗
-                                </span>
                               </Link>
                             </NavigationMenuLink>
                           </li>
@@ -138,8 +144,22 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
+          <Button
+            variant="outline"
+            size="icon"
+            onClick={toggleTheme}
+            className={`h-11 w-11 ${
+              onDark
+                ? 'border-white/30 bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-white'
+                : ''
+            }`}
+            aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            aria-pressed={isDark}
+          >
+            {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+          </Button>
           <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
-            <Link to="/contact">Send Enquiry</Link>
+            <Link to="/contact">Contact</Link>
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
@@ -180,7 +200,6 @@ export default function Header() {
                                       className="flex min-h-[48px] items-center justify-between gap-3 border-b border-[var(--border)] text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--brand)]"
                                     >
                                       {s.title}
-                                      <span aria-hidden className="text-[13px] leading-none text-[var(--brand)]">↗</span>
                                     </Link>
                                   </li>
                                 ))}
@@ -206,7 +225,7 @@ export default function Header() {
                   <li className="pt-4">
                     <Button asChild size="lg" className="w-full justify-center">
                       <Link to="/contact" onClick={() => setOpen(false)}>
-                        Send Enquiry →
+                        Contact
                       </Link>
                     </Button>
                   </li>

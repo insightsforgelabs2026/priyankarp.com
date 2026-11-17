@@ -11,7 +11,7 @@ import PageBanner from '@/components/PageBanner'
  * From problem to solution → Final CTA.
  */
 export default function ServicesPage() {
-  const core = ['product-design', 'website-design-development', 'ai-ml-experience', 'ux-design-audit']
+  const core = ['product-design', 'website-design-development', 'ux-design-audit']
   const order = (slug: string) => {
     const i = core.indexOf(slug)
     return i === -1 ? core.length : i
@@ -35,7 +35,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              From product experiences to brand identity and websites — you get clear decisions,
+              From product experiences to brand identity and websites, you get clear decisions,
               buildable designs and one senior designer accountable for the result, start to finish.
             </p>
           </Reveal>
@@ -66,7 +66,7 @@ export default function ServicesPage() {
                       className="u-link text-sm font-semibold text-[var(--brand)]"
                       aria-label={`Explore ${s.title}`}
                     >
-                      Explore {s.title} →
+                      Explore {s.title}
                     </Link>
                   </div>
                 </article>
@@ -75,7 +75,7 @@ export default function ServicesPage() {
           </ol>
           <Reveal delay={120}>
             <p className="t-meta mt-8 text-[var(--text-muted)]">
-Product design and AI product design are the core of the practice — with UX audits and the 2-week diagnostic as focused entry points. Branding, website design and frontend development complete the offer when the engagement calls for them.
+Product design is the core of the practice, with UX audits and the two week diagnostic as focused entry points. Branding, website design and frontend development complete the offer when the engagement calls for them.
             </p>
           </Reveal>
         </div>
@@ -91,13 +91,13 @@ Product design and AI product design are the core of the practice — with UX au
             </h2>
           </Reveal>
           <Reveal delay={60}>
-            <p className="t-meta mt-8 text-[var(--text-muted)]">Problem · Audit · Design · Validate · Build</p>
+            <p className="t-meta mt-8 text-[var(--text-muted)]">Problem, Audit, Design, Validate, Build</p>
           </Reveal>
           <Reveal delay={120}>
             <p className="mt-8 max-w-2xl text-base text-[var(--text-secondary)]">
               Start with an audit, move into design, or bring me in as an ongoing design partner.
               Most engagements run from two weeks (a fixed diagnostic) to a few months (a full product
-              or website) — you get a written scope with deliverables and timeline before anything starts.
+              or website), you get a written scope with deliverables and timeline before anything starts.
             </p>
           </Reveal>
         </div>

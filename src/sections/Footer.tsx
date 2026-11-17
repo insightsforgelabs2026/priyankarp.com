@@ -9,20 +9,20 @@ export default function Footer() {
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
           <p className="t-meta text-[var(--brand-on-dark)]">Solo product designer</p>
           <p className="t-page mt-6 max-w-4xl">
-            Making complex products simple to use.
+            Solo product designer for SaaS and enterprise products.
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-x-10 gap-y-12 py-12 sm:grid-cols-2 md:py-14 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P — home">
+            <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P, home">
               <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
               <span className="text-[18px] font-semibold tracking-[0.02em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Solo product designer for SaaS, enterprise and AI products. You work
-              directly with the person doing the design.
+              Solo product designer for SaaS and enterprise products.
+              Remote-first, working with teams worldwide.
             </p>
           </div>
           {/* Explore */}
@@ -49,7 +49,6 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm font-semibold">
               {[
                 ['Product Design', '/services/product-design'],
-                ['AI Product Design', '/services/ai-ml-experience'],
                 ['UX Design & Audit', '/services/ux-design-audit'],
                 ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
                 ['Websites & Brand Design', '/services/website-design-development'],

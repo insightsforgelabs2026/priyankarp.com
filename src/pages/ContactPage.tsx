@@ -21,12 +21,12 @@ export default function ContactPage() {
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">Start your journey with us.</h1>
+            <h1 className="t-page mt-5 max-w-3xl">Tell me what you’re working on.</h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Share your goals, challenges and what you need help with. Start a conversation about
-              your project — you’ll hear back personally, usually within one working day.
+              Share your goals, challenges and what you need help with. I reply personally,
+              usually within one working day.
             </p>
           </Reveal>
         </div>
@@ -51,11 +51,11 @@ export default function ContactPage() {
                     The 2-Week UX Diagnostic
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                    Not sure where to begin? A fixed-scope diagnostic of your key workflows —
-                    findings, prioritised fixes and a roadmap in two weeks. The clearest first step.
+                    Not sure where to begin? A fixed-scope diagnostic of your key workflows.
+                    Findings, prioritised fixes and a roadmap in two weeks. The clearest first step.
                   </p>
                   <Link to="/services/ux-diagnostic" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--brand)]">
-                    See how it works →
+                    See how it works
                   </Link>
                 </CardContent>
               </Card>
@@ -73,7 +73,7 @@ export default function ContactPage() {
                   <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                     <li>You describe the problem.</li>
                     <li>You get an honest read on fit, within one working day.</li>
-                    <li>If it fits, a written scope with deliverables, timeline and commercials — before anything starts.</li>
+                    <li>If it fits, a written scope with deliverables, timeline and commercials, before anything starts.</li>
                   </ol>
                 </CardContent>
               </Card>

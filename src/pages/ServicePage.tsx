@@ -8,15 +8,14 @@ import PageBanner from '@/components/PageBanner'
 
 /** map each service slug to its banner artwork (legacy slugs fold to canonical) */
 const bannerFor = (slug: string): string =>
-  slug === 'ai-product-design' ? 'ai-ml-experience'
-  : slug === 'websites-and-brand-design' ? 'website-design-development'
+  slug === 'websites-and-brand-design' ? 'website-design-development'
   : slug
 
 /** Process line — quiet text, no decorative chips. */
 function ProcessLine({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
   return (
     <p className={`t-meta ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-muted)]'}`}>
-      {steps.join('  ·  ')}
+      {steps.join(', ')}
     </p>
   )
 }

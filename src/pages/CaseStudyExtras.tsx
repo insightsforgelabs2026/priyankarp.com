@@ -207,7 +207,7 @@ function OutcomesSection({ s, project }: { s: Extract<StorySection, { kind: 'out
         </ol>
         <Reveal delay={120}>
           <p className="mt-6 max-w-2xl text-sm text-[var(--text-muted)]">
-            These are delivery facts — what the product contains, not business results. The products are live and in use; measurable outcomes will be reported here when they are shared. What was validated with real users during the process is documented above.
+            These are delivery facts: what the product contains, not business results. The products are live and in use; measurable outcomes will be reported here when they are shared. What was validated with real users during the process is documented above.
           </p>
         </Reveal>
       </div>
