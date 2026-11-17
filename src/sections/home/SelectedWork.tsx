@@ -50,7 +50,6 @@ export default function SelectedWork() {
                     <p className="text-[13px] font-semibold tracking-wide text-[var(--text-muted)]">
                       {p.category}
                     </p>
-                    <p className="text-[13px] text-[var(--text-muted)]">{p.year}</p>
                   </div>
                   <h3 className="t-sub mt-3 text-[var(--ink)]">
                     <Link to={`/work/${p.slug}`} className="u-link">{p.name}</Link>

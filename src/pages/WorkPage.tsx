@@ -55,10 +55,6 @@ export default function WorkPage() {
                         <dt className="w-24 shrink-0 font-semibold text-[var(--text-muted)]">Scope</dt>
                         <dd className="text-[var(--ink)]">{p.scope.join(', ')}</dd>
                       </div>
-                      <div className="flex gap-3">
-                        <dt className="w-24 shrink-0 font-semibold text-[var(--text-muted)]">Year</dt>
-                        <dd className="text-[var(--ink)]">{p.year}</dd>
-                      </div>
                     </dl>
                   </div>
                   <div className="flex items-end gap-5 md:col-span-2 md:justify-end">

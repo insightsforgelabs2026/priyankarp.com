@@ -44,14 +44,10 @@ export default function CaseStudy() {
             <Motif onDark className="mt-10" />
           </Reveal>
           <Reveal delay={220}>
-            <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-4">
+            <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
               <div>
                 <dt className="font-semibold text-[var(--on-dark-dim)]">Role</dt>
                 <dd className="mt-1 text-[var(--on-dark)]">{project.role}</dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-[var(--on-dark-dim)]">Year</dt>
-                <dd className="mt-1 text-[var(--on-dark)]">{project.year}</dd>
               </div>
               <div>
                 <dt className="font-semibold text-[var(--on-dark-dim)]">Scope</dt>

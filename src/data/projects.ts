@@ -35,7 +35,6 @@ export interface Project {
   scope: string[]
   /** filter categories — from the brief's five service categories */
   cats: ('Brand' | 'Digital' | 'Product' | 'AI' | 'Creative')[]
-  year: string
   role: string
   deliverables: string[]
   overview: string
@@ -66,7 +65,6 @@ export const projects: Project[] = [
     result: 'From dashboards that grade their own homework to an independent audit with a morning briefing read in sixty seconds',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
     cats: ['Brand', 'Digital', 'Product'],
-    year: '2025 — Ongoing',
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'UX research', 'Marketing site', 'Product flows', 'Design system'],
     overview:
@@ -246,7 +244,6 @@ export const projects: Project[] = [
     result: '30 courses structured into a four-stage learning system',
     scope: ['Brand Identity', 'UX Architecture', 'Website Design', 'Design System'],
     cats: ['Brand', 'Digital', 'Product'],
-    year: '2025 — Ongoing',
     role: 'Lead Product & UX Designer',
     deliverables: ['Brand system', 'Information architecture', 'Marketing site', 'Course UX', 'Component library'],
     overview:
