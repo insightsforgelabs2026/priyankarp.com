@@ -1,13 +1,25 @@
 import { Link } from 'react-router'
 import { CONTACT_EMAIL } from '@/lib/site'
 
+/** Small green micro-label used as a footer column heading. */
+function ColHeading({ children }: { children: string }) {
+  return (
+    <p className="flex items-center gap-3">
+      <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--brand-on-dark)]" />
+      <span className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-on-dark)]">
+        {children}
+      </span>
+    </p>
+  )
+}
+
 export default function Footer() {
   return (
     <footer className="bg-[var(--bg-dark)] text-[var(--on-dark)]">
       <div className="mx-auto max-w-[1440px] px-5 pt-16 md:px-10 md:pt-20">
         {/* Colophon — quiet brand statement */}
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
-          <p className="mt-2 max-w-4xl text-2xl font-semibold tracking-[-0.01em] md:text-3xl">
+          <p className="mt-2 max-w-4xl text-2xl font-semibold tracking-[-0.02em] md:text-3xl">
             Founder-led digital product design for SaaS, AI and complex systems.
           </p>
         </div>
@@ -26,7 +38,8 @@ export default function Footer() {
           </div>
           {/* Explore */}
           <nav aria-label="Explore">
-            <ul className="space-y-2.5 text-sm font-semibold">
+            <ColHeading>Explore</ColHeading>
+            <ul className="mt-5 border-t border-[var(--on-dark-line)] text-sm font-semibold">
               {[
                 ['Work', '/work'],
                 ['Capabilities', '/capabilities'],
@@ -35,8 +48,8 @@ export default function Footer() {
                 ['Insights', '/insights'],
                 ['Contact', '/contact'],
               ].map(([label, to]) => (
-                <li key={to}>
-                  <Link to={to} className="u-link text-[var(--on-dark)]">
+                <li key={to} className="border-b border-[var(--on-dark-line)]">
+                  <Link to={to} className="block py-2.5 text-[var(--on-dark)] transition-colors hover:text-[var(--brand-on-dark)]">
                     {label}
                   </Link>
                 </li>
@@ -45,7 +58,8 @@ export default function Footer() {
           </nav>
           {/* Services */}
           <nav aria-label="Services">
-            <ul className="space-y-2.5 text-sm font-semibold">
+            <ColHeading>Services</ColHeading>
+            <ul className="mt-5 border-t border-[var(--on-dark-line)] text-sm font-semibold">
               {[
                 ['Product Strategy', '/services/product-strategy'],
                 ['SaaS & Enterprise UX', '/services/saas-enterprise-ux'],
@@ -53,8 +67,8 @@ export default function Footer() {
                 ['Design Systems', '/services/design-systems'],
                 ['UX Optimisation', '/services/ux-optimisation'],
               ].map(([label, to]) => (
-                <li key={to}>
-                  <Link to={to} className="u-link text-[var(--on-dark)]">
+                <li key={to} className="border-b border-[var(--on-dark-line)]">
+                  <Link to={to} className="block py-2.5 text-[var(--on-dark)] transition-colors hover:text-[var(--brand-on-dark)]">
                     {label}
                   </Link>
                 </li>
@@ -63,7 +77,8 @@ export default function Footer() {
           </nav>
           {/* Direct email */}
           <div>
-            <address className="not-italic">
+            <ColHeading>Direct</ColHeading>
+            <address className="mt-5 border-t border-[var(--on-dark-line)] pt-4 not-italic">
               <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
               </a>

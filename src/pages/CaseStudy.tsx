@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import { getProject, projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
+import SectionTag from '@/components/SectionTag'
 import { StoryBlocks } from '@/pages/CaseStudyExtras'
 
 /**
@@ -85,8 +86,9 @@ export default function CaseStudy() {
       {/* Next project */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-label="Next case study">
         <Reveal className="mx-auto max-w-[1360px]">
-          <Link to={`/work/${next.slug}`} className="group mt-4 block">
-            <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h3>
+          <SectionTag label="Next case study" className="max-w-md" />
+          <Link to={`/work/${next.slug}`} className="group mt-6 block">
+            <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand-text)]">{next.name}</h3>
             <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{next.result}.</p>
           </Link>
         </Reveal>

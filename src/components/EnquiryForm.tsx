@@ -87,7 +87,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         <h2 className={`t-sub ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>Message received.</h2>
         <p className={`mt-3 text-base ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>
           Thanks, {form.name.split(' ')[0]}. If it’s urgent, write directly to{' '}
-          <a href={`mailto:${CONTACT_EMAIL}`} className={`u-link font-semibold ${dark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand)]'}`}>{CONTACT_EMAIL}</a>.
+          <a href={`mailto:${CONTACT_EMAIL}`} className={`u-link font-semibold ${dark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand-text)]'}`}>{CONTACT_EMAIL}</a>.
         </p>
       </div>
     )

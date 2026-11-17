@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
+import SectionTag from '@/components/SectionTag'
 import { projects } from '@/data/projects'
 
 /**
@@ -13,8 +14,9 @@ export default function SelectedWork() {
       <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 id="selected-work-heading" className="t-sec mt-6 max-w-2xl">
+            <div className="w-full">
+              <SectionTag label="Selected Work" />
+              <h2 id="selected-work-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
                 Real products, designed and shipped.
               </h2>
             </div>
@@ -43,7 +45,7 @@ export default function SelectedWork() {
                 </Link>
                 <div className="mt-6 border-t border-[var(--border)] pt-5">
                   <div className="flex items-baseline justify-between gap-4">
-                    <p className="text-[13px] font-semibold tracking-wide text-[var(--text-muted)]">
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
                       {p.category}
                     </p>
                   </div>

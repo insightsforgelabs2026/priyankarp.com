@@ -2,8 +2,7 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
-import MeshBackground from '@/components/MeshBackground'
-import PageBanner from '@/components/PageBanner'
+import SectionTag from '@/components/SectionTag'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
 /** Diagnostic first (recommended starting point), then Product Design,
@@ -45,20 +44,21 @@ export default function ServicesPage() {
   return (
     <Layout>
       {/* HERO */}
-      <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="svc-hero">
-        <MeshBackground />
-        <PageBanner name="services" />
-        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="px-5 md:px-10" aria-labelledby="svc-hero">
+        <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+          <Reveal>
+            <SectionTag label="Services" className="max-w-md" />
+          </Reveal>
           <Reveal delay={60}>
-            <h1 id="svc-hero" className="t-page mt-8 max-w-3xl">
+            <h1 id="svc-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
               Design support for your next stage of growth.
             </h1>
           </Reveal>
           <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
               Five services covering the full product lifecycle, from deciding what to
               build through designing, systemising and improving it. Most clients start
-              with a free intro call or the fixed two-week UX diagnostic.
+              with an enquiry or the fixed two-week UX diagnostic.
             </p>
           </Reveal>
         </div>
@@ -74,7 +74,10 @@ export default function ServicesPage() {
         >
           <div className="mx-auto max-w-[1360px]">
             <Reveal>
-              <div>
+              <div className="flex items-baseline gap-5">
+                <span aria-hidden className="font-[var(--font-display)] text-3xl font-bold leading-none tracking-[-0.02em] text-[var(--brand-text)] md:text-4xl">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
                 <h2 id={`svc-${ANCHOR[s.slug]}`} className="t-sec text-[var(--ink)]">
                   {s.title}
                 </h2>
@@ -87,7 +90,7 @@ export default function ServicesPage() {
 
             <Reveal delay={90}>
               <p className="mt-6">
-                <Link to={`/services/${s.slug}`} className="u-link text-sm font-semibold text-[var(--brand)]">
+                <Link to={`/services/${s.slug}`} className="u-link text-sm font-semibold text-[var(--brand-text)]">
                   Explore {s.title}
                 </Link>
               </p>
@@ -115,7 +118,8 @@ export default function ServicesPage() {
               </div>
               <div className="md:col-span-5">
                 <Reveal delay={100}>
-                  <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7">
+                  <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">How it runs</p>
                     <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
                   </div>
                 </Reveal>
@@ -130,7 +134,8 @@ export default function ServicesPage() {
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
             <Reveal>
-              <h2 id="svc-faq" className="t-sec text-[var(--ink)]">
+              <SectionTag label="FAQ" />
+              <h2 id="svc-faq" className="t-sec mt-6 text-[var(--ink)]">
                 Questions, answered
               </h2>
             </Reveal>

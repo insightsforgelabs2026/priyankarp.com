@@ -1,8 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
-import MeshBackground from '@/components/MeshBackground'
-import PageBanner from '@/components/PageBanner'
+import SectionTag from '@/components/SectionTag'
 
 const notes = [
   {
@@ -38,17 +37,18 @@ const notes = [
 export default function InsightsPage() {
   return (
     <Layout>
-      <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="ins-hero">
-        <MeshBackground />
-        <PageBanner name="work" />
-        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="px-5 md:px-10" aria-labelledby="ins-hero">
+        <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+          <Reveal>
+            <SectionTag label="Insights" className="max-w-md" />
+          </Reveal>
           <Reveal delay={60}>
-            <h1 id="ins-hero" className="t-page mt-8 max-w-3xl">
+            <h1 id="ins-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
               Notes on building products that work.
             </h1>
           </Reveal>
           <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
               Working notes from the practice: how we think about product decisions,
               AI experiences and design systems, drawn from real engagements.
             </p>
@@ -60,12 +60,19 @@ export default function InsightsPage() {
         <div className="mx-auto max-w-[1360px]">
           {notes.map((n, i) => (
             <Reveal key={n.id} delay={i * 40}>
-              <article id={n.id} className="scroll-mt-24 border-t border-[var(--border)] py-14 first:border-t-0 first:pt-0">
-                <h2 className="t-sec max-w-3xl text-[var(--ink)]">{n.title}</h2>
-                <div className="mt-6 max-w-2xl space-y-5">
-                  {n.body.map((p, j) => (
-                    <p key={j} className="text-base leading-relaxed text-[var(--text-secondary)]">{p}</p>
-                  ))}
+              <article id={n.id} className="scroll-mt-24 grid grid-cols-1 gap-6 border-t border-[var(--border)] py-14 first:border-t-0 first:pt-0 md:grid-cols-12 md:gap-8">
+                <div className="md:col-span-2">
+                  <p aria-hidden className="font-[var(--font-display)] text-4xl font-bold leading-none tracking-[-0.02em] text-[var(--brand-text)]">
+                    {String(i + 1).padStart(2, '0')}
+                  </p>
+                </div>
+                <div className="md:col-span-10">
+                  <h2 className="t-sec max-w-3xl text-[var(--ink)]">{n.title}</h2>
+                  <div className="mt-6 max-w-2xl space-y-5">
+                    {n.body.map((p, j) => (
+                      <p key={j} className="text-base leading-relaxed text-[var(--text-secondary)]">{p}</p>
+                    ))}
+                  </div>
                 </div>
               </article>
             </Reveal>
@@ -78,7 +85,7 @@ export default function InsightsPage() {
               </p>
               <div className="mt-6">
                 <Link to="/contact" className="btn">
-                  Book a free intro call
+                  Send Enquiry
                 </Link>
               </div>
             </div>

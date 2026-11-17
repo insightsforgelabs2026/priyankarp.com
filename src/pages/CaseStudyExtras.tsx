@@ -189,7 +189,7 @@ function OutcomesSection({ s, project }: { s: Extract<StorySection, { kind: 'out
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(240px,1fr))]">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">
-              <h3 className="t-sec text-[var(--brand)]">{o.value}</h3>
+              <h3 className="t-sec text-[var(--brand-text)]">{o.value}</h3>
               <p className="mt-2 text-sm text-[var(--text-secondary)]">{o.label}</p>
             </Reveal>
           ))}

@@ -2,24 +2,23 @@ import Layout from '@/sections/Layout'
 import { CONTACT_EMAIL } from '@/lib/site'
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
-import MeshBackground from '@/components/MeshBackground'
-import PageBanner from '@/components/PageBanner'
+import SectionTag from '@/components/SectionTag'
 import EnquiryForm from '@/components/EnquiryForm'
-import { Card, CardContent } from '@/components/ui/card'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
 export default function ContactPage() {
   return (
     <Layout>
-      <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
-        <MeshBackground />
-        <PageBanner name="contact" />
-        <div className="relative mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
+      <section className="px-5 md:px-10">
+        <div className="mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
+          <Reveal>
+            <SectionTag label="Contact" className="max-w-md" />
+          </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">Tell me what you’re working on.</h1>
+            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">Tell me what you’re working on.</h1>
           </Reveal>
           <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
               Share your goals, challenges and what you need help with. I reply personally,
               usually within one working day.
             </p>
@@ -37,34 +36,31 @@ export default function ContactPage() {
           </div>
           <aside className="md:col-span-5" aria-label="Direct contact and next steps">
             <Reveal delay={60}>
-              <Card className="border-[var(--brand)]">
-                <CardContent>
-                  <p className="text-base font-semibold leading-snug text-[var(--ink)]">
-                    The 2-Week UX Diagnostic
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                    Not sure where to begin? A fixed-scope diagnostic of your key workflows.
-                    Findings, prioritised fixes and a roadmap in two weeks. The clearest first step.
-                  </p>
-                  <Link to="/services/ux-diagnostic" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--brand)]">
-                    See how it works
-                  </Link>
-                </CardContent>
-              </Card>
+              <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
+                  The 2-Week UX Diagnostic
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  Not sure where to begin? A fixed-scope diagnostic of your key workflows.
+                  Findings, prioritised fixes and a roadmap in two weeks. The clearest first step.
+                </p>
+                <Link to="/services/ux-diagnostic" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--brand-text)]">
+                  See how it works
+                </Link>
+              </div>
             </Reveal>
             <Reveal delay={100}>
-              <Card className="mt-6">
-                <CardContent>
-                  <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block text-base font-semibold text-[var(--brand)]">
-                    {CONTACT_EMAIL}
-                  </a>
-                  <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
-                    <li>You describe the problem.</li>
-                    <li>You get an honest read on fit, within one working day.</li>
-                    <li>If it fits, a written scope with deliverables, timeline and commercials, before anything starts.</li>
-                  </ol>
-                </CardContent>
-              </Card>
+              <div className="mt-10 border-t border-[var(--border)] pt-6">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">Direct</p>
+                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block break-all text-base font-semibold text-[var(--brand-text)]">
+                  {CONTACT_EMAIL}
+                </a>
+                <ol className="mt-4 border-t border-[var(--border)]">
+                  <li className="border-b border-[var(--border)] py-3 text-sm leading-relaxed text-[var(--text-secondary)]">You describe the problem.</li>
+                  <li className="border-b border-[var(--border)] py-3 text-sm leading-relaxed text-[var(--text-secondary)]">You get an honest read on fit, within one working day.</li>
+                  <li className="border-b border-[var(--border)] py-3 text-sm leading-relaxed text-[var(--text-secondary)]">If it fits, a written scope with deliverables, timeline and commercials, before anything starts.</li>
+                </ol>
+              </div>
             </Reveal>
           </aside>
         </div>

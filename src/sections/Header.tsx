@@ -27,10 +27,10 @@ const navCls = (active: boolean, onDark: boolean) =>
     active
       ? onDark
         ? 'text-[var(--brand-on-dark)]'
-        : 'text-[var(--brand)]'
+        : 'text-[var(--brand-text)]'
       : onDark
         ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)]'
-        : 'text-[var(--ink)] hover:text-[var(--brand)]'
+        : 'text-[var(--ink)] hover:text-[var(--brand-text)]'
   }`
 
 /** Header — four nav items (Work, Services, About) plus a Contact button.
@@ -105,8 +105,8 @@ export default function Header() {
                           onDark
                             ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)] data-[state=open]:text-[var(--brand-on-dark)]'
                             : pathname.startsWith('/services')
-                              ? 'text-[var(--brand)]'
-                              : 'text-[var(--ink)] hover:text-[var(--brand)]'
+                              ? 'text-[var(--brand-text)]'
+                              : 'text-[var(--ink)] hover:text-[var(--brand-text)]'
                         }`}
                       >
                         Services
@@ -158,7 +158,7 @@ export default function Header() {
               {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </Button>
             <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
-              <Link to="/contact">Book a free intro call</Link>
+              <Link to="/contact">Send Enquiry</Link>
             </Button>
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
@@ -196,7 +196,7 @@ export default function Header() {
                                       <Link
                                         to={svc.to}
                                         onClick={() => setOpen(false)}
-                                        className="flex min-h-[48px] items-center justify-between gap-3 border-b border-[var(--border)] text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--brand)]"
+                                        className="flex min-h-[48px] items-center justify-between gap-3 border-b border-[var(--border)] text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--brand-text)]"
                                       >
                                         {svc.title}
                                       </Link>
@@ -213,7 +213,7 @@ export default function Header() {
                             to={l.to}
                             onClick={() => setOpen(false)}
                             className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold ${
-                              pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
+                              pathname.startsWith(l.to) ? 'text-[var(--brand-text)]' : 'text-[var(--ink)]'
                             }`}
                           >
                             {l.label}
@@ -224,7 +224,7 @@ export default function Header() {
                     <li className="pt-4">
                       <Button asChild size="lg" className="w-full justify-center">
                         <Link to="/contact" onClick={() => setOpen(false)}>
-                          Book a free intro call
+                          Send Enquiry
                         </Link>
                       </Button>
                     </li>

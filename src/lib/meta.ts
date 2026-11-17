@@ -35,7 +35,7 @@ export const meta: Record<string, RouteMeta> = {
       'Independent product design, led personally. 20+ years across design, digital and front-end development; 10+ years in UX and product design.',
   },
   '/contact': {
-    title: 'Book a free intro call, PriyankarP.com',
+    title: 'Send Enquiry, PriyankarP.com',
     description:
       'Tell us what you’re building and what isn’t working. You’ll hear back personally from the founder, usually within one working day.',
   },

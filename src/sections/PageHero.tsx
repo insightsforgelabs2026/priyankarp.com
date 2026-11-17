@@ -1,49 +1,35 @@
 import type { ReactNode } from 'react'
 import { Reveal } from '@/components/Reveal'
-import MeshBackground from '@/components/MeshBackground'
-import PageBanner from '@/components/PageBanner'
-
-export type BannerName =
-  | 'work'
-  | 'services'
-  | 'product-design'
-  | 'ux-design-audit'
-  | 'ux-diagnostic'
-  | 'website-design-development'
-  | 'process'
-  | 'about'
-  | 'contact'
-  | 'tools'
+import SectionTag from '@/components/SectionTag'
 
 /**
- * Shared page banner — dark canvas, label + h1 + lede on the left,
- * a page-specific art-directed visual on the right. The visual stays
- * subordinate: decorative, right-weighted, hidden on small screens.
+ * Shared page lead — compact editorial header: section tag, large display
+ * headline and a short standfirst on the light page ground.
  */
 export default function PageHero({
-  label: _label,
+  label,
   title,
   lede,
-  banner,
   children,
 }: {
   label: string
   title: ReactNode
   lede?: string
-  banner?: BannerName
+  banner?: string
   children?: ReactNode
 }) {
   return (
-    <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10">
-      <MeshBackground />
-      {banner && <PageBanner name={banner} />}
-      <div className="relative mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
+    <section className="px-5 md:px-10">
+      <div className="mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
+        <Reveal>
+          <SectionTag label={label} className="max-w-md" />
+        </Reveal>
         <Reveal delay={80}>
-          <h1 className="t-page mt-10 max-w-4xl md:mt-14">{title}</h1>
+          <h1 className="t-page mt-8 max-w-4xl text-[var(--ink)]">{title}</h1>
         </Reveal>
         {lede && (
           <Reveal delay={160}>
-            <p className="t-lede mt-8 max-w-2xl text-[var(--on-dark-dim)]">{lede}</p>
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{lede}</p>
           </Reveal>
         )}
         {children}

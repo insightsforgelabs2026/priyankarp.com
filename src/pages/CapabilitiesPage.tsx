@@ -1,8 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
-import MeshBackground from '@/components/MeshBackground'
-import PageBanner from '@/components/PageBanner'
+import SectionTag from '@/components/SectionTag'
 
 const capabilities = [
   {
@@ -42,17 +41,18 @@ const proof = [
 export default function CapabilitiesPage() {
   return (
     <Layout>
-      <section className="relative overflow-hidden px-5 text-[var(--on-dark)] md:px-10" aria-labelledby="cap-hero">
-        <MeshBackground />
-        <PageBanner name="services" />
-        <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="px-5 md:px-10" aria-labelledby="cap-hero">
+        <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+          <Reveal>
+            <SectionTag label="Capabilities" className="max-w-md" />
+          </Reveal>
           <Reveal delay={60}>
-            <h1 id="cap-hero" className="t-page mt-8 max-w-3xl">
+            <h1 id="cap-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
               Everything a product needs, from first decision to shipped interface.
             </h1>
           </Reveal>
           <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
+            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
               Six capabilities, one senior designer accountable for all of them. No handoffs
               between strategy, design and build, so nothing gets lost in translation.
             </p>
@@ -60,7 +60,7 @@ export default function CapabilitiesPage() {
           <Reveal delay={180}>
             <div className="mt-9">
               <Link to="/contact" className="btn">
-                Book a free intro call
+                Send Enquiry
               </Link>
             </div>
           </Reveal>
@@ -89,7 +89,8 @@ export default function CapabilitiesPage() {
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cap-how">
         <div className="mx-auto max-w-[1360px]">
           <Reveal>
-            <h2 id="cap-how" className="t-sec max-w-2xl">
+            <SectionTag onDark label="Working together" className="max-w-md" />
+            <h2 id="cap-how" className="t-sec mt-6 max-w-2xl text-[#e6f4ee]">
               How that translates into working with us.
             </h2>
           </Reveal>
