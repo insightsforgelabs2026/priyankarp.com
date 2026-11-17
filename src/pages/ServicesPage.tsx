@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
@@ -93,6 +94,13 @@ export default function ServicesPage() {
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">{s.sub}</p>
             </Reveal>
 
+            <Reveal delay={90}>
+              <p className="mt-6">
+                <Link to={`/services/${s.slug}`} className="u-link text-sm font-semibold text-[var(--brand)]">
+                  Explore {s.title}
+                </Link>
+              </p>
+            </Reveal>
             <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
               <div className="md:col-span-7">
                 <Reveal>

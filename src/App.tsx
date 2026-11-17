@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import Home from '@/pages/Home'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
+import ServicePage from '@/pages/ServicePage'
 import AboutPage from '@/pages/AboutPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
@@ -61,12 +62,11 @@ export default function App() {
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
         <Route path="/services" element={<ServicesPage />} />
-        {/* removed pages redirect to the nearest section */}
-        <Route path="/services/ux-diagnostic" element={<Navigate to="/services#diagnostic" replace />} />
-        <Route path="/services/product-design" element={<Navigate to="/services#product-design" replace />} />
-        <Route path="/services/ux-design-audit" element={<Navigate to="/services#ux-audit" replace />} />
-        <Route path="/services/website-design-development" element={<Navigate to="/services#websites" replace />} />
-        <Route path="/services/:slug" element={<Navigate to="/services" replace />} />
+        {/* legacy aliases fold to canonical service pages */}
+        <Route path="/services/websites-and-brand-design" element={<Navigate to="/services/website-design-development" replace />} />
+        <Route path="/services/saas-branding" element={<Navigate to="/services/website-design-development" replace />} />
+        <Route path="/services/design-systems" element={<Navigate to="/services/product-design" replace />} />
+        <Route path="/services/:slug" element={<ServicePage />} />
         <Route path="/process" element={<Navigate to="/about" replace />} />
         <Route path="/tools" element={<Navigate to="/services" replace />} />
         <Route path="/about" element={<AboutPage />} />

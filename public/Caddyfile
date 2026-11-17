@@ -11,18 +11,14 @@ redir /process /about 301
 redir /tools /services 301
 redir /sitemap / 301
 redir /terms /privacy 301
-redir /services/ux-diagnostic /services#diagnostic 301
-redir /services/product-design /services#product-design 301
-redir /services/ux-design-audit /services#ux-audit 301
-redir /services/website-design-development /services#websites 301
-redir /services/websites-and-brand-design /services#websites 301
-redir /services/saas-branding /services#websites 301
-redir /services/design-systems /services#product-design 301
-redir /services/product /services#product-design 301
-redir /services/brand /services#websites 301
-redir /services/digital /services#ux-audit 301
-redir /services/creative /services#websites 301
-redir /services/figma-design-prototyping /services#websites 301
+redir /services/websites-and-brand-design /services/website-design-development 301
+redir /services/saas-branding /services/website-design-development 301
+redir /services/design-systems /services/product-design 301
+redir /services/product /services/product-design 301
+redir /services/brand /services/website-design-development 301
+redir /services/digital /services/ux-design-audit 301
+redir /services/creative /services/website-design-development 301
+redir /services/figma-design-prototyping /services/website-design-development 301
 redir /services/legacy-modernization /services 301
 
 # legacy/alias page URLs -> canonical pages

@@ -1,8 +1,18 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { Menu, Moon, Sun } from 'lucide-react'
+import { navServices } from '@/data/services'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
+import {
+  NavigationMenu,
+  NavigationMenuContent,
+  NavigationMenuItem,
+  NavigationMenuLink,
+  NavigationMenuList,
+  NavigationMenuTrigger,
+} from '@/components/ui/navigation-menu'
 
 const links = [
   { label: 'Work', to: '/work' },
@@ -83,15 +93,51 @@ export default function Header() {
 
         <div className="flex items-center gap-8 justify-self-end">
           <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
-            <ul className="flex items-center gap-6">
-              {links.map((l) => (
-                <li key={l.to}>
-                  <NavLink to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
-                    {l.label}
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
+            <NavigationMenu>
+              <NavigationMenuList className="gap-6">
+                {links.map((l) =>
+                  l.to === '/services' ? (
+                    <NavigationMenuItem key={l.to}>
+                      <NavigationMenuTrigger
+                        className={`h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${
+                          onDark
+                            ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)] data-[state=open]:text-[var(--brand-on-dark)]'
+                            : pathname.startsWith('/services')
+                              ? 'text-[var(--brand)]'
+                              : 'text-[var(--ink)] hover:text-[var(--brand)]'
+                        }`}
+                      >
+                        Services
+                      </NavigationMenuTrigger>
+                      <NavigationMenuContent>
+                        <ul className="w-[min(340px,calc(100vw-3rem))] p-1.5">
+                          {navServices.map((svc) => (
+                            <li key={svc.title}>
+                              <NavigationMenuLink asChild>
+                                <Link
+                                  to={svc.to}
+                                  className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[18px] font-semibold tracking-[-0.01em] text-foreground transition-colors duration-150 hover:text-primary focus-visible:text-primary"
+                                >
+                                  {svc.title}
+                                </Link>
+                              </NavigationMenuLink>
+                            </li>
+                          ))}
+                        </ul>
+                      </NavigationMenuContent>
+                    </NavigationMenuItem>
+                  ) : (
+                    <NavigationMenuItem key={l.to}>
+                      <NavigationMenuLink asChild>
+                        <NavLink to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
+                          {l.label}
+                        </NavLink>
+                      </NavigationMenuLink>
+                    </NavigationMenuItem>
+                  ),
+                )}
+              </NavigationMenuList>
+            </NavigationMenu>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -133,19 +179,46 @@ export default function Header() {
                 </SheetHeader>
                 <nav className="px-6 py-4" aria-label="Mobile">
                   <ul className="space-y-1">
-                    {links.map((l) => (
-                      <li key={l.to}>
-                        <NavLink
-                          to={l.to}
-                          onClick={() => setOpen(false)}
-                          className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold ${
-                            pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
-                          }`}
-                        >
-                          {l.label}
-                        </NavLink>
-                      </li>
-                    ))}
+                    {links.map((l) =>
+                      l.to === '/services' ? (
+                        <li key={l.to}>
+                          <Accordion type="single" collapsible>
+                            <AccordionItem value="services" className="border-b border-[var(--border)]">
+                              <AccordionTrigger className="py-3.5 text-base font-semibold hover:no-underline">
+                                Services
+                              </AccordionTrigger>
+                              <AccordionContent>
+                                <ul>
+                                  {navServices.map((svc) => (
+                                    <li key={svc.title}>
+                                      <Link
+                                        to={svc.to}
+                                        onClick={() => setOpen(false)}
+                                        className="flex min-h-[48px] items-center justify-between gap-3 border-b border-[var(--border)] text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--brand)]"
+                                      >
+                                        {svc.title}
+                                      </Link>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </AccordionContent>
+                            </AccordionItem>
+                          </Accordion>
+                        </li>
+                      ) : (
+                        <li key={l.to}>
+                          <NavLink
+                            to={l.to}
+                            onClick={() => setOpen(false)}
+                            className={`block border-b border-[var(--border)] py-3.5 text-base font-semibold ${
+                              pathname.startsWith(l.to) ? 'text-[var(--brand)]' : 'text-[var(--ink)]'
+                            }`}
+                          >
+                            {l.label}
+                          </NavLink>
+                        </li>
+                      ),
+                    )}
                     <li className="pt-4">
                       <Button asChild size="lg" className="w-full justify-center">
                         <Link to="/contact" onClick={() => setOpen(false)}>

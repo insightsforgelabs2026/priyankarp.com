@@ -8,6 +8,13 @@ const links = [
   ['Contact', '/contact'],
 ] as const
 
+const serviceLinks = [
+  ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
+  ['Product Design', '/services/product-design'],
+  ['UX Design & Audit', '/services/ux-design-audit'],
+  ['Websites & Brand Design', '/services/website-design-development'],
+] as const
+
 /** Footer — one sentence and the same four links as the navigation. */
 export default function Footer() {
   return (
@@ -21,6 +28,13 @@ export default function Footer() {
             {links.map(([label, to]) => (
               <li key={to}>
                 <Link to={to} className="u-link text-[var(--on-dark)]">
+                  {label}
+                </Link>
+              </li>
+            ))}
+            {serviceLinks.map(([label, to]) => (
+              <li key={to}>
+                <Link to={to} className="u-link text-[var(--on-dark-dim)]">
                   {label}
                 </Link>
               </li>
