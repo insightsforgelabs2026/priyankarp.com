@@ -1,55 +1,81 @@
 import { Link } from 'react-router'
 import { CONTACT_EMAIL } from '@/lib/site'
 
-const links = [
-  ['Work', '/work'],
-  ['Services', '/services'],
-  ['About', '/about'],
-  ['Contact', '/contact'],
-] as const
-
-const serviceLinks = [
-  ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
-  ['Product Design', '/services/product-design'],
-  ['UX Design & Audit', '/services/ux-design-audit'],
-  ['Websites & Brand Design', '/services/website-design-development'],
-] as const
-
-/** Footer — one sentence and the same four links as the navigation. */
 export default function Footer() {
   return (
     <footer className="bg-[var(--bg-dark)] text-[var(--on-dark)]">
-      <div className="mx-auto max-w-[1440px] px-5 py-14 md:px-10 md:py-16">
-        <p className="max-w-xl text-base leading-relaxed text-[var(--on-dark-dim)]">
-          Solo product designer for SaaS and enterprise products. Remote-first, working with teams worldwide.
-        </p>
-        <nav className="mt-8" aria-label="Footer">
-          <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold">
-            {links.map(([label, to]) => (
-              <li key={to}>
-                <Link to={to} className="u-link text-[var(--on-dark)]">
-                  {label}
-                </Link>
-              </li>
-            ))}
-            {serviceLinks.map(([label, to]) => (
-              <li key={to}>
-                <Link to={to} className="u-link text-[var(--on-dark-dim)]">
-                  {label}
-                </Link>
-              </li>
-            ))}
-            <li>
-              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link text-[var(--on-dark-dim)]">
+      <div className="mx-auto max-w-[1440px] px-5 pt-16 md:px-10 md:pt-20">
+        {/* Colophon — quiet brand statement */}
+        <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
+          <p className="mt-2 max-w-4xl text-2xl font-semibold tracking-[-0.01em] md:text-3xl">
+            Solo product designer for SaaS and enterprise products.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-x-10 gap-y-12 py-12 sm:grid-cols-2 md:py-14 lg:grid-cols-4">
+          {/* Brand */}
+          <div>
+            <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P, home">
+              <img src="/logo-white.png" alt="Priyankar P logo" className="h-9 w-auto" />
+              <span className="text-[18px] font-semibold tracking-[0.02em]">Priyankar P</span>
+            </Link>
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
+              Solo product designer for SaaS and enterprise products.
+              Remote-first, working with teams worldwide.
+            </p>
+          </div>
+          {/* Explore */}
+          <nav aria-label="Explore">
+            <ul className="space-y-2.5 text-sm font-semibold">
+              {[
+                ['About', '/about'],
+                ['Work', '/work'],
+                ['Services', '/services'],
+                ['Contact', '/contact'],
+              ].map(([label, to]) => (
+                <li key={to}>
+                  <Link to={to} className="u-link text-[var(--on-dark)]">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          {/* Services */}
+          <nav aria-label="Services">
+            <ul className="space-y-2.5 text-sm font-semibold">
+              {[
+                ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
+                ['Product Design', '/services/product-design'],
+                ['UX Design & Audit', '/services/ux-design-audit'],
+                ['Websites & Brand Design', '/services/website-design-development'],
+              ].map(([label, to]) => (
+                <li key={to}>
+                  <Link to={to} className="u-link text-[var(--on-dark)]">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          {/* Direct email */}
+          <div>
+            <address className="not-italic">
+              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
               </a>
-            </li>
-          </ul>
-        </nav>
-        <p className="mt-10 border-t border-[var(--on-dark-line)] pt-6 text-[13px] text-[var(--on-dark-dim)]">
-          © {new Date().getFullYear()} Priyankar P. All rights reserved.{' '}
-          <Link to="/privacy" className="u-link">Privacy</Link>
-        </p>
+            </address>
+            <p className="mt-6 text-sm leading-relaxed text-[var(--on-dark-dim)]">
+              I reply personally, usually within one working day.
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] py-6 text-[13px] text-[var(--on-dark-dim)]">
+          <p>© {new Date().getFullYear()} Priyankar P. All rights reserved.</p>
+          <nav className="flex gap-6" aria-label="Legal">
+            <Link to="/privacy" className="u-link">Privacy</Link>
+          </nav>
+        </div>
       </div>
     </footer>
   )
