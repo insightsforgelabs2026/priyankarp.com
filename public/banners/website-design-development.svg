@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- Websites & Brand: editorial composition — typography, grid, identity -->
   <style>
-    .fr{fill:#0d1440}.fr2{fill:#101a52}.st{stroke:#31439c;stroke-width:1.25}
-    .bar{fill:#1717e8}.dim{fill:#44539f}.dimmer{fill:#33428c}.on{fill:#718aff}.bg{fill:#f7f7f4}
-    .ln{stroke:#3d54b8;stroke-width:1.5}
-    .tag{fill:#9faeff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
-    .disp{fill:#f7f7f4;font-family:Manrope,sans-serif;font-weight:800}
+    .fr{fill:#0c231b}.fr2{fill:#0f2a21}.st{stroke:#24523f;stroke-width:1.25}
+    .bar{fill:#0b6e4f}.dim{fill:#2e6b54}.dimmer{fill:#1e4a3a}.on{fill:#5fcfa3}.bg{fill:#f2f6f3}
+    .ln{stroke:#0e8560;stroke-width:1.5}
+    .tag{fill:#a7dcc4;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .disp{fill:#f2f6f3;font-family:Manrope,sans-serif;font-weight:800}
   </style>
 
   <!-- large typographic anchor -->

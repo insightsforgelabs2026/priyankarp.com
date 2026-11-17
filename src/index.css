@@ -4,37 +4,37 @@
 
 @layer base {
   :root {
-    /* ── Visual-analysis brief palette ───────────────────
-       Cobalt #1717E8 — signature brand
-       Ivory #F7F7F4 — page ground
-       Deep navy #0B1235 — dark surfaces
-       Periwinkle #718AFF — brand text on dark
-       Ink #141410 — near-black neutral */
+    /* Palette — green and white
+       Primary green #0B6E4F — signature brand
+       Dark green #0F2A21 — dark surfaces
+       White #FFFFFF — page ground
+       Surface #F4F6F5 — soft panels
+       Text #1A1F1C — near-black */
 
-    --brand: #1717e8;
-    --brand-hover: #1212b8;    /* cobalt darkened */
-    --brand-tint: #e3e4f8;     /* cobalt 10% on ivory */
-    --brand-on-dark: #718aff;  /* brief accent on deep navy */
+    --brand: #0b6e4f;          /* primary green */
+    --brand-hover: #085c41;    /* green darkened */
+    --brand-tint: #e2efe9;     /* green 10% on white */
+    --brand-on-dark: #5fcfa3;  /* light green accent on dark green */
 
-    --ink: #141410;            /* warm near-black */
-    --text-secondary: #4f4f48; /* 8:1 on ivory */
-    --text-muted: #62625a;     /* 6.1:1 on white — AA at small sizes */
+    --ink: #1a1f1c;            /* near-black green-neutral */
+    --text-secondary: #4a544f; /* 8:1 on white */
+    --text-muted: #5f6a64;     /* AA at small sizes */
 
-    --bg: #f7f7f4;             /* ivory */
-    --surface: #ffffff;
-    --surface-soft: #e9eaef;   /* brief soft grey */
-    --bg-dark: #0b1235;        /* deep navy */
+    --bg: #ffffff;             /* white */
+    --surface: #f4f6f5;        /* surface grey-green */
+    --surface-soft: #e8ecea;
+    --bg-dark: #0f2a21;        /* dark green */
 
-    --border: #e0ded6;         /* warm hairline */
-    --border-strong: #b8b6a9;
+    --border: #dde3e0;         /* green-neutral hairline */
+    --border-strong: #aebab4;
 
-    --on-dark: #f7f7f4;
-    --on-dark-dim: rgba(247, 247, 244, 0.66);
-    --on-dark-line: rgba(247, 247, 244, 0.16);
+    --on-dark: #f2f6f3;
+    --on-dark-dim: rgba(242, 246, 243, 0.66);
+    --on-dark-line: rgba(242, 246, 243, 0.16);
 
-    --focus: #1717e8;
+    --focus: #0b6e4f;
     --danger: #c3362b;         /* site form-error red (outside the shadcn layer) */
-    --danger-on-dark: #f08378; /* form-error red on navy — 7.7:1 vs #030629 */
+    --danger-on-dark: #f08378; /* form-error red on dark green */
 
     --font-text: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     --font-display: 'Manrope', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
@@ -60,7 +60,7 @@
     --card-foreground: 240 10% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 240 10% 3.9%;
-    --primary: 240 82% 50%; /* cobalt #1717E8 */
+    --primary: 158 82% 24%; /* primary green #0B6E4F */
     --primary-foreground: 0 0% 98%;
     --secondary: 240 4.8% 95.9%;
     --secondary-foreground: 240 5.9% 10%;
@@ -80,18 +80,18 @@
      Light-section tokens flip; always-dark navy sections are unchanged.
      Shadcn component tokens use the official dark scheme. */
   .dark {
-    --brand-tint: #222a52;
+    --brand-tint: #14382c;
 
-    --ink: #f1f1ea;
-    --text-secondary: #c0c0b6;
-    --text-muted: #a3a39a;
+    --ink: #eef2ef;
+    --text-secondary: #b9c4be;
+    --text-muted: #9aa8a1;
 
-    --bg: #0d1130;
-    --surface: #141a3e;
-    --surface-soft: #1b2249;
-    --border-strong: #454c75;
+    --bg: #0a1f18;
+    --surface: #10281f;
+    --surface-soft: #153126;
+    --border-strong: #33584a;
 
-    --focus: #718aff;
+    --focus: #5fcfa3;
 
     --background: 240 10% 3.9%;
     --foreground: 0 0% 98%;

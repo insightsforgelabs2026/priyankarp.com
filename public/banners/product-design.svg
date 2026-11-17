@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- Product Design: interface structure, component relationships, flow -->
   <style>
-    .fr{fill:#0d1440}.fr2{fill:#101a52}.st{stroke:#31439c;stroke-width:1.25}
-    .bar{fill:#1717e8}.dim{fill:#44539f}.dimmer{fill:#33428c}.on{fill:#718aff}
-    .ln{stroke:#3d54b8;stroke-width:1.5}
-    .ln2{stroke:#718aff;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
-    .tag{fill:#9faeff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .fr{fill:#0c231b}.fr2{fill:#0f2a21}.st{stroke:#24523f;stroke-width:1.25}
+    .bar{fill:#0b6e4f}.dim{fill:#2e6b54}.dimmer{fill:#1e4a3a}.on{fill:#5fcfa3}
+    .ln{stroke:#0e8560;stroke-width:1.5}
+    .ln2{stroke:#5fcfa3;stroke-width:1.75;stroke-dasharray:2 7;stroke-linecap:round}
+    .tag{fill:#a7dcc4;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
   </style>
 
   <!-- screen A -->
@@ -18,7 +18,7 @@
   </g>
   <!-- arrow A→B -->
   <path class="ln2" d="M188 152 H224"/>
-  <path d="M224 152 l-7 -4 v8 z" fill="#718aff"/>
+  <path d="M224 152 l-7 -4 v8 z" fill="#5fcfa3"/>
 
   <!-- screen B: split with state change -->
   <g>
@@ -34,13 +34,13 @@
   </g>
   <!-- arrow B→C -->
   <path class="ln2" d="M364 152 H400"/>
-  <path d="M400 152 l-7 -4 v8 z" fill="#718aff"/>
+  <path d="M400 152 l-7 -4 v8 z" fill="#5fcfa3"/>
 
   <!-- screen C -->
   <g>
     <rect class="fr st" x="408" y="92" width="96" height="120" rx="10"/>
     <circle class="on" cx="456" cy="126" r="12" opacity=".9"/>
-    <path d="M450 126 l4 4 8 -8" stroke="#0d1440" stroke-width="2" fill="none"/>
+    <path d="M450 126 l4 4 8 -8" stroke="#0c231b" stroke-width="2" fill="none"/>
     <rect class="dim" x="424" y="152" width="64" height="7" rx="3.5"/>
     <rect class="dimmer" x="430" y="166" width="52" height="6" rx="3"/>
     <rect class="bar" x="424" y="186" width="64" height="12" rx="6"/>
@@ -55,9 +55,9 @@
     <rect class="fr2 st" x="356" y="294" width="44" height="14" rx="7"/>
     <rect class="dimmer" x="248" y="322" width="150" height="6" rx="3"/>
     <circle class="on" cx="478" cy="301" r="10"/>
-    <path d="M473 301 h10 M478 296 v10" stroke="#0d1440" stroke-width="1.75"/>
+    <path d="M473 301 h10 M478 296 v10" stroke="#0c231b" stroke-width="1.75"/>
   </g>
   <!-- vertical drop from B into library -->
   <path class="ln2" d="M298 232 V258"/>
-  <path d="M298 258 l-4 -7 h8 z" fill="#718aff"/>
+  <path d="M298 258 l-4 -7 h8 z" fill="#5fcfa3"/>
 </svg>

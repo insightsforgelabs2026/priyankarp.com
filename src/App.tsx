@@ -5,6 +5,8 @@ import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ServicePage from '@/pages/ServicePage'
 import AboutPage from '@/pages/AboutPage'
+import CapabilitiesPage from '@/pages/CapabilitiesPage'
+import InsightsPage from '@/pages/InsightsPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
 import NotFoundPage from '@/pages/NotFoundPage'
@@ -62,11 +64,14 @@ export default function App() {
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
         <Route path="/services" element={<ServicesPage />} />
-        {/* legacy aliases fold to canonical service pages */}
-        <Route path="/services/websites-and-brand-design" element={<Navigate to="/services/website-design-development" replace />} />
-        <Route path="/services/saas-branding" element={<Navigate to="/services/website-design-development" replace />} />
-        <Route path="/services/design-systems" element={<Navigate to="/services/product-design" replace />} />
+        {/* old service URLs fold to the nearest new service */}
+        <Route path="/services/product-design" element={<Navigate to="/services/saas-enterprise-ux" replace />} />
+        <Route path="/services/ux-design-audit" element={<Navigate to="/services/ux-optimisation" replace />} />
+        <Route path="/services/ux-diagnostic" element={<Navigate to="/services/ux-optimisation" replace />} />
+        <Route path="/services/website-design-development" element={<Navigate to="/services/design-systems" replace />} />
         <Route path="/services/:slug" element={<ServicePage />} />
+        <Route path="/capabilities" element={<CapabilitiesPage />} />
+        <Route path="/insights" element={<InsightsPage />} />
         <Route path="/process" element={<Navigate to="/about" replace />} />
         <Route path="/tools" element={<Navigate to="/services" replace />} />
         <Route path="/about" element={<AboutPage />} />

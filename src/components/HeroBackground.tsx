@@ -8,7 +8,7 @@ export default function HeroBackground() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
       {/* base */}
-      <div className="absolute inset-0 bg-[#07071a]" />
+      <div className="absolute inset-0 bg-[#081c15]" />
       {/* fine technical grid, very quiet */}
       <svg className="absolute inset-0 h-full w-full opacity-[0.10]">
         <defs>

@@ -8,12 +8,13 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 
 /** Diagnostic first (recommended starting point), then Product Design,
  *  UX Audit, Websites. One CTA per service block; FAQ at the bottom (5 max). */
-const ORDER = ['ux-diagnostic', 'product-design', 'ux-design-audit', 'website-design-development']
+const ORDER = ['product-strategy', 'saas-enterprise-ux', 'ai-product-design', 'design-systems', 'ux-optimisation']
 const ANCHOR: Record<string, string> = {
-  'ux-diagnostic': 'diagnostic',
-  'product-design': 'product-design',
-  'ux-design-audit': 'ux-audit',
-  'website-design-development': 'websites',
+  'product-strategy': 'product-strategy',
+  'saas-enterprise-ux': 'saas-enterprise-ux',
+  'ai-product-design': 'ai-product-design',
+  'design-systems': 'design-systems',
+  'ux-optimisation': 'ux-optimisation',
 }
 
 const faqs = [
@@ -55,9 +56,9 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">
-              Most clients start with the 2-Week UX Diagnostic, a fixed-scope read on
-              what to fix first. From there, product design, a broader UX audit or a
-              new website, scoped around your stage and team.
+              Five services covering the full product lifecycle, from deciding what to
+              build through designing, systemising and improving it. Most clients start
+              with a free intro call or the fixed two-week UX diagnostic.
             </p>
           </Reveal>
         </div>

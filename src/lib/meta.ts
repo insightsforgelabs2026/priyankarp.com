@@ -10,24 +10,34 @@ export interface RouteMeta {
 
 export const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Priyankar P, Product Designer for SaaS',
+    title: 'PriyankarP.com, Digital Product Design Company for SaaS and AI',
     description:
-      'I design complex SaaS products so people understand them. Product design, UX audits and a fixed two week diagnostic, working directly with you from first conversation to handoff.',
+      'Founder-led digital product design company. We design SaaS products, AI-powered experiences and scalable digital systems for clients in India and internationally.',
   },
   '/services': {
-    title: 'Services, Product Design, UX Audit, Websites, Priyankar P',
+    title: 'Services, Product Strategy, SaaS UX, AI Design, PriyankarP.com',
     description:
-      'Solving complex product and UX problems: product design, UX audits and a fixed two week diagnostic, with website and brand design as complementary services.',
+      'Product strategy, SaaS and enterprise UX, AI product design, design systems and UX optimisation. Senior-led, scoped in writing, built to ship.',
+  },
+  '/capabilities': {
+    title: 'Capabilities, PriyankarP.com',
+    description:
+      'Research, UX architecture, interface design, AI experience design, design systems and frontend development. One senior designer accountable for all of it.',
+  },
+  '/insights': {
+    title: 'Insights, PriyankarP.com',
+    description:
+      'Working notes on product strategy, trustworthy AI experiences and design systems, drawn from real client engagements.',
   },
   '/about': {
-    title: 'About, Priyankar P',
+    title: 'About, PriyankarP.com',
     description:
       'Independent product design, led personally. 20+ years across design, digital and front-end development; 10+ years in UX and product design.',
   },
   '/contact': {
-    title: 'Contact, Priyankar P',
+    title: 'Book a free intro call, PriyankarP.com',
     description:
-      'Have a product problem? Tell me what you’re building, what’s not working and where you need help. You’ll hear back personally.',
+      'Tell us what you’re building and what isn’t working. You’ll hear back personally from the founder, usually within one working day.',
   },
   '/privacy': {
     title: 'Privacy Policy, Priyankar P',
@@ -75,6 +85,8 @@ export const allRoutes: string[] = [
   ...services.map((s) => `/services/${s.slug}`),
   '/about',
   '/contact',
+  '/capabilities',
+  '/insights',
   '/privacy',
   '/terms',
 ]

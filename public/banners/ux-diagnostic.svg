@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-hidden="true">
   <!-- UX Diagnostic: two-week sprint — core workflow under a fixed timeline -->
   <style>
-    .fr{fill:#0d1440}.fr2{fill:#101a52}.st{stroke:#31439c;stroke-width:1.25}
-    .bar{fill:#1717e8}.dim{fill:#44539f}.dimmer{fill:#33428c}.on{fill:#718aff}.bg{fill:#f7f7f4}
-    .ln{stroke:#3d54b8;stroke-width:1.5}
-    .tag{fill:#9faeff;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
-    .day{fill:#718aff;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.1em}
+    .fr{fill:#0c231b}.fr2{fill:#0f2a21}.st{stroke:#24523f;stroke-width:1.25}
+    .bar{fill:#0b6e4f}.dim{fill:#2e6b54}.dimmer{fill:#1e4a3a}.on{fill:#5fcfa3}.bg{fill:#f2f6f3}
+    .ln{stroke:#0e8560;stroke-width:1.5}
+    .tag{fill:#a7dcc4;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em}
+    .day{fill:#5fcfa3;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.1em}
   </style>
   <path class="ln" d="M56 56 H504" opacity=".4"/>
 
@@ -15,7 +15,7 @@
     <circle class="on" cx="72" cy="104" r="4"/>
     <circle class="bg" cx="488" cy="104" r="4"/>
     <!-- progress -->
-    <path d="M72 104 H280" stroke="#1717e8" stroke-width="3"/>
+    <path d="M72 104 H280" stroke="#0b6e4f" stroke-width="3"/>
     <!-- milestone ticks -->
     <rect class="dimmer" x="180" y="99" width="3" height="10"/>
     <rect class="dimmer" x="280" y="97" width="3" height="14"/>
@@ -41,7 +41,7 @@
     <rect class="fr st" x="312" y="156" width="176" height="128" rx="10"/>
     <rect class="bar" x="312" y="156" width="176" height="26" rx="10"/>
     <rect class="bar" x="312" y="170" width="176" height="12"/>
-    <text x="328" y="173" fill="#f7f7f4" font-family="Manrope,sans-serif" font-size="9px" letter-spacing=".12em">PRIORITISED FINDINGS</text>
+    <text x="328" y="173" fill="#f2f6f3" font-family="Manrope,sans-serif" font-size="9px" letter-spacing=".12em">PRIORITISED FINDINGS</text>
     <rect class="dim" x="328" y="196" width="12" height="8" rx="2"/>
     <rect class="dimmer" x="348" y="197" width="120" height="6" rx="3"/>
     <rect class="dim" x="328" y="216" width="12" height="8" rx="2"/>

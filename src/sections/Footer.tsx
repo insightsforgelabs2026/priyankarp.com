@@ -8,7 +8,7 @@ export default function Footer() {
         {/* Colophon — quiet brand statement */}
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
           <p className="mt-2 max-w-4xl text-2xl font-semibold tracking-[-0.01em] md:text-3xl">
-            Solo product designer for SaaS and enterprise products.
+            Founder-led digital product design for SaaS, AI and complex systems.
           </p>
         </div>
 
@@ -20,7 +20,7 @@ export default function Footer() {
               <span className="text-[18px] font-semibold tracking-[0.02em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Solo product designer for SaaS and enterprise products.
+              Founder-led digital product design for SaaS, AI and complex systems.
               Remote-first, working with teams worldwide.
             </p>
           </div>
@@ -28,9 +28,11 @@ export default function Footer() {
           <nav aria-label="Explore">
             <ul className="space-y-2.5 text-sm font-semibold">
               {[
-                ['About', '/about'],
                 ['Work', '/work'],
+                ['Capabilities', '/capabilities'],
                 ['Services', '/services'],
+                ['About', '/about'],
+                ['Insights', '/insights'],
                 ['Contact', '/contact'],
               ].map(([label, to]) => (
                 <li key={to}>
@@ -45,10 +47,11 @@ export default function Footer() {
           <nav aria-label="Services">
             <ul className="space-y-2.5 text-sm font-semibold">
               {[
-                ['2-Week UX Diagnostic', '/services/ux-diagnostic'],
-                ['Product Design', '/services/product-design'],
-                ['UX Design & Audit', '/services/ux-design-audit'],
-                ['Websites & Brand Design', '/services/website-design-development'],
+                ['Product Strategy', '/services/product-strategy'],
+                ['SaaS & Enterprise UX', '/services/saas-enterprise-ux'],
+                ['AI Product Design', '/services/ai-product-design'],
+                ['Design Systems', '/services/design-systems'],
+                ['UX Optimisation', '/services/ux-optimisation'],
               ].map(([label, to]) => (
                 <li key={to}>
                   <Link to={to} className="u-link text-[var(--on-dark)]">

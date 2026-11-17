@@ -162,29 +162,6 @@ export default function ServicePage() {
         </div>
       </section>
 
-      {/* 6.5 — Related tool */}
-      {s.toolNote && (
-        <section className="px-5 pb-14 md:px-10 md:pb-20" aria-labelledby="sp-tool">
-          <div className="mx-auto max-w-[1360px]">
-            <Reveal>
-              <div className="border border-[var(--border)] p-7 md:p-10">
-                <h2 id="sp-tool" className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">
-                  {s.toolNote.heading}
-                </h2>
-                <p className="mt-3 max-w-2xl text-base text-[var(--text-secondary)]">
-                  {s.toolNote.body}
-                </p>
-                <Link
-                  to={s.toolNote.to}
-                  className="mt-5 inline-block font-semibold text-[var(--brand)] underline-offset-4 hover:underline"
-                >
-                  {s.toolNote.label}
-                </Link>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-      )}
 
       {/* 7 — CLOSING CTA is handled by the shared Next Step section in Layout */}
 

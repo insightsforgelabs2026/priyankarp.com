@@ -1,43 +1,36 @@
-# Priyankar P, Product Designer for SaaS
+# PriyankarP.com, Digital Product Design Company
 
-> Independent product designer for SaaS and complex products.
-> Clients work directly with the designer responsible for the work, with no
-> account layer, no junior bench and no handoff loss.
+> Founder-led digital product design company serving clients in India and
+> internationally. We help businesses build better SaaS products, AI-powered
+> experiences and scalable digital systems.
 
-## What the practice does
+## Services
 
-Four services:
+- Product Strategy: decide what to build, in what order, and why
+- SaaS & Enterprise UX: clear experiences for complicated product problems
+- AI Product Design: AI features people understand, trust and control
+- Design Systems: one component language across every team and product
+- UX Optimisation: find what is costing you users, fix what matters first
 
-- Product Design: clear experiences for complicated product problems. UX research, workflows, interfaces, design systems, developer handoff
-- UX Design and Audit: find what is confusing and fix what matters. Written findings, annotated screens, prioritized roadmap
-- 2-Week UX Diagnostic: fixed scope, two weeks, written findings and a clear list of what to fix first
-- Websites and Brand Design: websites designed and built to communicate clearly. Brand identity, website UX/UI and frontend implementation
+## How engagements work
 
-## Who it's for
-
-Startup founders, SaaS businesses, product teams and technology companies,
-including established companies improving complex products, in India and
-internationally. Small by design. Senior by default.
-
-## Approach
-
-Discover, Define, Structure, Design, with a test and refine loop inside
-every stage. Written scope with deliverables, timeline and commercials
-agreed before anything starts. No published pricing.
+Free intro call first, then a written scope with deliverables, timeline and
+commercials agreed before anything starts. No published pricing. Every
+engagement is led personally by the founder.
 
 ## Key pages
 
-- [Home](https://www.priyankarp.com/): positioning, selected work, services, process, FAQ
-- [Work](https://www.priyankarp.com/work): case-study index
-- [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product, brand, website and product design
-- [Framework First case study](https://www.priyankarp.com/work/framework-first): edtech learning platform, brand, site and learning experience
-- [Services](https://www.priyankarp.com/services): the four services, problem-led
-- [Process](https://www.priyankarp.com/process): how an engagement runs
-- [About](https://www.priyankarp.com/about): background and way of working
-- [Contact](https://www.priyankarp.com/contact): project enquiry, hello@priyankarp.com
+- [Home](https://www.priyankarp.com/): positioning, selected work, services
+- [Capabilities](https://www.priyankarp.com/capabilities): what the company can do
+- [Services](https://www.priyankarp.com/services): the five services in detail
+- [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product
+- [Framework First case study](https://www.priyankarp.com/work/framework-first): edtech learning platform
+- [About](https://www.priyankarp.com/about): the company and how it works
+- [Insights](https://www.priyankarp.com/insights): working notes from the practice
+- [Contact](https://www.priyankarp.com/contact): book a free intro call
 
 ## Contact
 
 - Email: hello@priyankarp.com
 - Phone: +91 63041 95801
-- Remote-first, working worldwide
+- Remote-first, working with teams worldwide

@@ -6,26 +6,31 @@ encode gzip
 @apex host priyankarp.com
 redir @apex https://www.priyankarp.com{uri} 301
 
-# removed pages -> nearest matching page or section (301, permanent)
+# removed pages -> nearest matching page (301, permanent)
 redir /process /about 301
 redir /tools /services 301
 redir /sitemap / 301
 redir /terms /privacy 301
-redir /services/websites-and-brand-design /services/website-design-development 301
-redir /services/saas-branding /services/website-design-development 301
-redir /services/design-systems /services/product-design 301
-redir /services/product /services/product-design 301
-redir /services/brand /services/website-design-development 301
-redir /services/digital /services/ux-design-audit 301
-redir /services/creative /services/website-design-development 301
-redir /services/figma-design-prototyping /services/website-design-development 301
+
+# old service URLs -> new service pages
+redir /services/ux-diagnostic /services/ux-optimisation 301
+redir /services/ux-design-audit /services/ux-optimisation 301
+redir /services/product-design /services/saas-enterprise-ux 301
+redir /services/website-design-development /services/design-systems 301
+redir /services/websites-and-brand-design /services/design-systems 301
+redir /services/saas-branding /services/design-systems 301
+redir /services/product /services/saas-enterprise-ux 301
+redir /services/brand /services/design-systems 301
+redir /services/digital /services/saas-enterprise-ux 301
+redir /services/creative /services/design-systems 301
+redir /services/figma-design-prototyping /services/design-systems 301
 redir /services/legacy-modernization /services 301
 
 # legacy/alias page URLs -> canonical pages
 redir /work /work/dawnpulse 301
 redir /work/frameworkfirst /work/framework-first 301
 redir /studio /about 301
-redir /insights /work/dawnpulse 301
+redir /insights-old /insights 301
 redir /faq /services 301
 
 # prerendered routes: /about -> /about/index.html

@@ -6,45 +6,40 @@ export interface ServiceFaq {
 export interface Service {
   n: string
   slug:
-    | 'product-design'
-    | 'ux-design-audit'
-    | 'website-design-development'
-    | 'ux-diagnostic'
-    | 'websites-and-brand-design'
+    | 'product-strategy'
+    | 'saas-enterprise-ux'
+    | 'ai-product-design'
+    | 'design-systems'
+    | 'ux-optimisation'
   title: string
   /** unique page banner headline */
   hero: string
-  /** hero sub-headline — who it's for and what happens next */
+  /** hero sub-headline, who it's for and what happens next */
   sub: string
   tagline: string
-  /** primary CTA label — describes the visitor's next action */
+  /** primary CTA label, describes the visitor's next action */
   cta: string
   /** the client problems this service answers */
   problems: string[]
-  /** what I solve / offer within the service */
+  /** what we solve / offer within the service */
   solve: string[]
   deliverables: string[]
   /** process steps */
   process: string[]
-  /** "Who this is for" — visitor self-qualification */
+  /** who this is for, visitor self-qualification */
   whoFor: string[]
   /** how the engagement works */
   engagement: string
   /** closing CTA line */
   finalCta: string
-  /** optional pointer to a relevant self-serve tool (e.g. the friction calculator) */
-  toolNote?: { heading: string; body: string; to: string; label: string }
   faqs: ServiceFaq[]
   /** step chain for the visual system */
   chain: string[]
   /** small system glyph for navigation/menu visuals */
-  mark: 'layers' | 'cursor' | 'swatch' | 'nodes' | 'palette' | 'grid' | 'search'
+  mark: 'layers' | 'cursor' | 'swatch' | 'nodes' | 'palette' | 'grid' | 'search' | 'chart'
 }
 
-/**
- * Services navigation entries (mega-menu / mobile accordion).
- * The six public-facing services; every link is a real service page.
- */
+/** Services navigation entries (mega-menu / mobile accordion). */
 export type NavMark = 'nodes' | 'chart' | 'layers' | 'cursor' | 'search' | 'grid' | 'org'
 
 export interface NavService {
@@ -56,45 +51,102 @@ export interface NavService {
 
 export const navServices: NavService[] = [
   {
-    title: 'Product Design',
+    title: 'Product Strategy',
+    desc: 'Decide what to build, in what order, and why.',
+    to: '/services/product-strategy',
+    mark: 'chart',
+  },
+  {
+    title: 'SaaS & Enterprise UX',
     desc: 'Complex products, made clear.',
-    to: '/services/product-design',
+    to: '/services/saas-enterprise-ux',
     mark: 'layers',
   },
   {
-    title: 'UX Design & Audit',
-    desc: 'UX research and UX/UI design for complex software, reviewed, prototyped and validated.',
-    to: '/services/ux-design-audit',
-    mark: 'cursor',
+    title: 'AI Product Design',
+    desc: 'AI features people understand, trust and control.',
+    to: '/services/ai-product-design',
+    mark: 'nodes',
   },
   {
-    title: '2-Week UX Diagnostic',
-    desc: 'A fixed two-week diagnostic of your core workflows, with a prioritized roadmap.',
-    to: '/services/ux-diagnostic',
+    title: 'Design Systems',
+    desc: 'One component language across every team and product.',
+    to: '/services/design-systems',
+    mark: 'grid',
+  },
+  {
+    title: 'UX Optimisation',
+    desc: 'Find what is costing you users. Fix what matters first.',
+    to: '/services/ux-optimisation',
     mark: 'search',
-  },
-  {
-    title: 'Websites & Brand Design',
-    desc: 'Brand identity, website UX and UI, and frontend implementation, from structure to launch.',
-    to: '/services/website-design-development',
-    mark: 'layers',
   },
 ]
 
 /**
- * The six services — each one a sales page with its own angle.
+ * The five services, each one a sales page with its own angle.
  * No invented metrics, clients or testimonials.
  */
 export const services: Service[] = [
   {
     n: '01',
-    slug: 'product-design',
-    title: 'Product Design',
+    slug: 'product-strategy',
+    title: 'Product Strategy',
+    mark: 'chart',
+    hero: 'Build the right thing before you build it well.',
+    sub: 'Positioning, roadmap and scope decisions for SaaS products, made with senior product and design judgement before budget goes into development.',
+    tagline: 'Decide what to build, in what order, and why.',
+    cta: 'Book a free intro call',
+    problems: [
+      'A roadmap driven by requests, not evidence',
+      'Features shipped that users never adopt',
+      'Unclear positioning against competitors',
+      'Scope that grows faster than the team',
+      'Investment decisions made without user insight',
+    ],
+    solve: [
+      'Product discovery and opportunity mapping',
+      'User and market research synthesis',
+      'Positioning and value proposition definition',
+      'Roadmap prioritisation by impact and effort',
+      'MVP definition and scope control',
+    ],
+    deliverables: [
+      'Discovery findings report',
+      'Positioning and messaging framework',
+      'Prioritised product roadmap',
+      'MVP or phase-one scope definition',
+      'Success criteria per initiative',
+    ],
+    process: ['Discover', 'Synthesise', 'Position', 'Prioritise', 'Define'],
+    whoFor: [
+      'Founders shaping a product before committing development budget',
+      'Product leaders who need evidence to align stakeholders on direction',
+      'Teams preparing a major build or repositioning and wanting the scope right first',
+    ],
+    engagement:
+      'A defined strategy engagement with a written scope. It runs over two to six weeks depending on the questions at stake: stakeholder and user research, synthesis, then a working session to agree positioning and priorities. The output is a roadmap and scope your team can execute immediately, with us or with your own designers.',
+    finalCta: 'Not sure what to build next?',
+    faqs: [
+      {
+        q: 'How is this different from a UX audit?',
+        a: 'An audit evaluates a product that exists. Strategy decides what should exist: which problems are worth solving, for whom, in what order. Many clients run strategy first, then move into SaaS and Enterprise UX for the design work.',
+      },
+      {
+        q: 'What do we walk away with?',
+        a: 'A written, prioritised roadmap and scope, grounded in research evidence, plus the reasoning behind every decision. It is built to be executed, not presented once and shelved.',
+      },
+    ],
+    chain: ['Research', 'Insight', 'Position', 'Roadmap', 'Scope'],
+  },
+  {
+    n: '02',
+    slug: 'saas-enterprise-ux',
+    title: 'SaaS & Enterprise UX',
     mark: 'layers',
     hero: 'Make your product easier to use.',
-    sub: 'Clarify complex workflows, organise information and create interfaces that help people get things done.',
+    sub: 'Clarify complex workflows, organise information and create interfaces that help people get things done, from MVP to multi-role enterprise platforms.',
     tagline: 'Clear experiences for complicated product problems.',
-    cta: 'Start a project',
+    cta: 'Book a free intro call',
     problems: [
       'Confusing workflows',
       'Poor navigation',
@@ -126,7 +178,7 @@ export const services: Service[] = [
     ],
     engagement:
       'A defined project with a written scope. Deliverables, timeline and commercials are agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
-    finalCta: 'Describe the product problem. I’ll give you an honest read.',
+    finalCta: 'Describe the product problem. We will give you an honest read.',
     faqs: [
       {
         q: 'Do you only design, or also build?',
@@ -134,168 +186,167 @@ export const services: Service[] = [
       },
       {
         q: 'How does an engagement start?',
-        a: 'With a conversation, not a proposal template. You describe the problem, you get an honest read on whether I’m the right fit, and if I am, a written scope.',
+        a: 'With a free intro call, not a proposal template. You describe the problem, you get an honest read on fit, and if it fits, a written scope.',
       },
     ],
     chain: ['Problem', 'Users', 'Structure', 'Design', 'Prototype'],
   },
   {
-    n: '02',
-    slug: 'ux-design-audit',
-    title: 'UX Design & Audit',
+    n: '03',
+    slug: 'ai-product-design',
+    title: 'AI Product Design',
+    mark: 'nodes',
+    hero: 'Make AI products easier to understand and trust.',
+    sub: 'Design AI-powered experiences that communicate clearly, support human judgement and give people control over important decisions.',
+    tagline: 'AI features people understand, trust and control.',
+    cta: 'Book a free intro call',
+    problems: [
+      'Unclear AI behavior',
+      'Low trust in the output',
+      'Poor feedback and correction loops',
+      'AI disconnected from real workflows',
+      'Too much complexity for the user',
+    ],
+    solve: [
+      'AI interaction design',
+      'AI output presentation',
+      'Human review and approval',
+      'AI-assisted workflows',
+      'Error, uncertainty and recovery states',
+      'Human control over AI-assisted actions',
+    ],
+    deliverables: [
+      'AI UX strategy',
+      'Human-AI interaction flows',
+      'AI interfaces',
+      'Trust, feedback and control patterns',
+      'Interactive prototypes',
+      'Design documentation',
+    ],
+    process: ['Understand', 'Define', 'Design', 'Validate'],
+    whoFor: [
+      'Product teams adding AI features to an existing product',
+      'Founders building an AI-first product',
+      'Teams whose AI works technically but confuses users',
+    ],
+    engagement:
+      'A focused sprint to make one AI workflow trustworthy, or folded into a broader product engagement. It starts with a free intro call to understand the product and where AI sits in it.',
+    finalCta: 'Have an AI feature users don’t trust?',
+    faqs: [
+      {
+        q: 'Do you build the AI models?',
+        a: 'No, we design the experience around them. The intent, context, transparency, feedback and control that make an AI feature usable and trustworthy.',
+      },
+      {
+        q: 'Can you work with our existing AI feature?',
+        a: 'Yes. Most engagements start from something that already works technically and needs to become understandable and controllable for the people using it.',
+      },
+    ],
+    chain: ['User', 'AI', 'Response', 'Human Decision'],
+  },
+  {
+    n: '04',
+    slug: 'design-systems',
+    title: 'Design Systems',
+    mark: 'grid',
+    hero: 'One component language across every team and product.',
+    sub: 'A documented, buildable design system that keeps design consistent, speeds up development and stops every team reinventing the same components.',
+    tagline: 'Design once. Ship consistently everywhere.',
+    cta: 'Book a free intro call',
+    problems: [
+      'The same component designed five different ways',
+      'Design and code drifting further apart each release',
+      'Slow, inconsistent feature delivery',
+      'Onboarding new designers and developers takes months',
+      'Accessibility handled ad hoc, or not at all',
+    ],
+    solve: [
+      'UI audit and component inventory',
+      'Design tokens: color, type, spacing, elevation',
+      'Component library design and documentation',
+      'Usage guidelines and governance',
+      'Developer-ready specs aligned with the codebase',
+    ],
+    deliverables: [
+      'Component inventory and audit',
+      'Design token system',
+      'Documented component library',
+      'Usage and contribution guidelines',
+      'Accessibility standards per component',
+      'Adoption roadmap for your teams',
+    ],
+    process: ['Audit', 'Tokenise', 'Design', 'Document', 'Roll out'],
+    whoFor: [
+      'Products with multiple teams shipping inconsistent interfaces',
+      'Companies scaling design beyond one or two designers',
+      'Engineering leaders who want design they can build from directly',
+    ],
+    engagement:
+      'A defined project with a written scope. We audit what exists, define the token and component architecture, design and document the library, and support your teams through adoption. Built to be maintained by your team after handoff.',
+    finalCta: 'Tired of every screen looking slightly different?',
+    faqs: [
+      {
+        q: 'Do you implement the system in code?',
+        a: 'The design system is specified to be buildable directly, with tokens and states documented per component. Where it helps, frontend implementation support is available as part of the scope.',
+      },
+      {
+        q: 'How do we keep it alive after handoff?',
+        a: 'Governance is part of the deliverable: contribution rules, versioning guidance and an adoption roadmap, so the system stays a living tool rather than a one-off artifact.',
+      },
+    ],
+    chain: ['Audit', 'Tokens', 'Components', 'Docs', 'Adoption'],
+  },
+  {
+    n: '05',
+    slug: 'ux-optimisation',
+    title: 'UX Optimisation',
     mark: 'search',
-    hero: 'Find what makes your product harder to use.',
-    sub: 'A focused review of navigation, workflows and interface usability, with practical recommendations to help you prioritise improvements.',
-    tagline: 'Find what’s confusing. Fix what matters.',
-    cta: 'Start a project',
+    hero: 'Find what is costing you users. Fix what matters first.',
+    sub: 'A structured review of your product’s key workflows, with severity-ranked findings and a prioritised roadmap of what to fix first. Available as a fixed two-week diagnostic.',
+    tagline: 'Two weeks. One clear picture of what to fix first.',
+    cta: 'Book a free intro call',
     problems: [
       'Users getting stuck',
+      'Activation or onboarding drop-off you can’t explain',
       'Too many steps in key flows',
       'Confusing navigation',
-      'Poor hierarchy',
       'Inconsistent interactions',
       'Accessibility issues',
     ],
     solve: [
       'UX audit of your product or website',
       'Usability and workflow review',
-      'UX/UI design for the fixes that matter',
-      'Improvement roadmap',
-    ],
-    deliverables: [
-      'UX findings report',
-      'Severity-ranked problems',
-      'Annotated screens',
-      'Recommendations',
-      'Prioritized fix roadmap',
-    ],
-    process: ['Explore', 'Identify', 'Prioritize', 'Recommend', 'Review'],
-    whoFor: [
-      'Teams who know something isn’t working but can’t pinpoint what',
-      'Products about to invest in a redesign that should be evidence-based',
-      'Founders who want a senior read before committing budget',
-    ],
-    engagement:
-      'A fixed-scope, paid engagement, quoted in writing after a short initial consultation, before anything starts. It runs over two to four weeks depending on the size of the product: a review of your key screens and journeys, then a written report with annotated screens, usability findings ranked by severity, and a prioritized roadmap of what to fix first. The report stands on its own. Your team can act on it in-house or continue with me into design work.',
-    finalCta: 'Know something isn’t working? Find out what.',
-    faqs: [
-      {
-        q: 'Is the audit free?',
-        a: 'No, it’s a professional paid service, because the output is real work: findings, prioritized problems, annotated screens and a roadmap. The short initial consultation is simply to understand your project.',
-      },
-      {
-        q: 'What happens after the audit?',
-        a: 'You decide. The roadmap stands on its own. Fix it in-house, or continue with me into design work. Either way, you know what to fix first and why.',
-      },
-    ],
-    chain: ['Explore', 'Find', 'Prioritize', 'Recommend', 'Improve'],
-  },
-  {
-    n: '03',
-    slug: 'ux-diagnostic',
-    title: '2-Week SaaS UX Diagnostic',
-    mark: 'search',
-    hero: 'A senior read on your product, in two weeks.',
-    sub: 'A fixed-scope diagnostic of your SaaS product’s key workflows. Usability findings, prioritized recommendations and an improvement roadmap you can act on immediately.',
-    tagline: 'Two weeks. One clear picture of what to fix first.',
-    cta: 'Start a project',
-    problems: [
-      'Activation or onboarding drop-off you can’t explain',
-      'Users not reaching the product’s core value',
-      'Key workflows taking too many steps',
-      'A redesign being planned without evidence of what’s actually broken',
-      'Conflicting internal opinions about what to fix first',
-    ],
-    solve: [
-      'Workflow review of your core user journeys',
-      'Heuristic and usability evaluation of key screens',
-      'Accessibility and consistency checks',
+      'Heuristic and accessibility evaluation',
       'Prioritized recommendations ranked by impact and effort',
-      'An improvement roadmap your team can execute',
+      'UX/UI design for the fixes that matter',
     ],
     deliverables: [
-      'Written diagnostic report',
+      'Written findings report',
       'Annotated screens of the key workflows',
       'Severity-ranked usability findings',
       'Prioritized recommendations',
       'A phased improvement roadmap',
       'A walkthrough call covering every finding',
     ],
-    process: ['Scope the journeys', 'Review the workflows', 'Rank the findings', 'Roadmap', 'Walkthrough'],
+    process: ['Scope', 'Review', 'Rank', 'Roadmap', 'Walkthrough'],
     whoFor: [
+      'Teams who know something isn’t working but can’t pinpoint what',
       'SaaS founders who want a senior outside read before investing in a redesign',
       'Heads of Product who need evidence to settle what to fix first',
-      'Teams with a working product and an activation or usability problem they can’t pin down',
     ],
     engagement:
-      'A defined two-week engagement. Week one: we agree on the three to five core workflows to review, then I evaluate them against usability, accessibility and consistency standards. Week two: findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed out with a walkthrough call. The commercial proposal is tailored to your product and scope and agreed in writing before anything starts. The report stands on its own. Act on it in-house or continue with me into design work.',
-    finalCta: 'Want to know what to fix first?',
+      'The fixed two-week diagnostic is the usual starting point: week one, we agree the three to five core workflows to review and evaluate them against usability, accessibility and consistency standards; week two, findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed with a walkthrough call. Broader audits for larger products are scoped accordingly. The report stands on its own: act on it in-house or continue with us into design work.',
+    finalCta: 'Know something isn’t working? Find out what.',
     faqs: [
-      {
-        q: 'How is this different from the UX audit?',
-        a: 'The diagnostic is the fixed two-week format: agreed workflows, a defined timeline and a roadmap at the end. The broader audit service covers larger products or ongoing review needs and is scoped accordingly.',
-      },
       {
         q: 'What do you need from us?',
         a: 'Access to the product (a demo account is enough), a short call to agree the workflows in scope, and one stakeholder available for the walkthrough at the end.',
       },
       {
-        q: 'Are the findings tied to business outcomes?',
-        a: 'Findings are tied to the workflows you care about: activation, onboarding, task completion. I don’t invent impact numbers. The report shows what’s blocking users and what to fix first, and your own metrics tell you what that’s worth.',
+        q: 'What happens after the review?',
+        a: 'You decide. The roadmap stands on its own. Fix it in-house, or continue with us into design work. Either way, you know what to fix first and why.',
       },
     ],
     chain: ['Scope', 'Review', 'Rank', 'Roadmap', 'Walkthrough'],
-  },
-  {
-    n: '04',
-    slug: 'website-design-development',
-    title: 'Websites & Brand Design',
-    mark: 'cursor',
-    hero: 'A website and identity that make your value clear.',
-    sub: 'Your offer becomes a clear, well-structured website with a consistent visual identity, so the right people understand your business and take action.',
-    tagline: 'Websites designed and built to communicate clearly.',
-    cta: 'Start a project',
-    problems: [
-      'The site doesn’t explain the product clearly',
-      'Visitors don’t become enquiries',
-      'The website lags behind the business it represents',
-      'Pages are slow, fragile or hard to update',
-      'What gets designed never matches what ships',
-    ],
-    solve: [
-      'Messaging and page structure',
-      'Website UX and high-fidelity UI design',
-      'Responsive frontend development',
-      'Performance and accessibility',
-      'Launch support and handoff',
-    ],
-    deliverables: [
-      'Site architecture',
-      'Wireframes',
-      'High-fidelity UI design',
-      'Responsive frontend build',
-      'Performance & accessibility pass',
-      'Launch & handoff documentation',
-    ],
-    process: ['Discover', 'Structure', 'Design', 'Build', 'Launch'],
-    whoFor: [
-      'Companies whose website should be winning work, not just existing',
-      'Founders launching a new product or repositioning an existing one',
-      'Teams whose site has fallen behind the product it sells',
-    ],
-    engagement:
-      'A defined project with a written scope. Design and frontend development by the same hands, so what gets designed is exactly what ships. Deliverables, timeline and commercials agreed before anything starts.',
-    finalCta: 'Your website should be winning work. Let’s make it.',
-    faqs: [
-      {
-        q: 'Do you only design, or also build?',
-        a: 'Both. This service covers the complete website: structure, design and the frontend build. There is no gap between the approved design and the shipped site. If you have your own developers, the design handoff stands on its own.',
-      },
-      {
-        q: 'How is this different from product design?',
-        a: 'Product design covers your application, the workflows, features and interfaces your users work in. This service covers the website that sells it. Many engagements blend both; the written scope defines exactly which.',
-      },
-    ],
-    chain: ['Message', 'Structure', 'Design', 'Build', 'Launch'],
   },
 ]

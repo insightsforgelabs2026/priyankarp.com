@@ -16,8 +16,10 @@ import {
 
 const links = [
   { label: 'Work', to: '/work' },
+  { label: 'Capabilities', to: '/capabilities' },
   { label: 'Services', to: '/services' },
   { label: 'About', to: '/about' },
+  { label: 'Insights', to: '/insights' },
 ]
 
 const navCls = (active: boolean, onDark: boolean) =>
@@ -156,7 +158,7 @@ export default function Header() {
               {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </Button>
             <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
-              <Link to="/contact">Contact</Link>
+              <Link to="/contact">Book a free intro call</Link>
             </Button>
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
@@ -222,7 +224,7 @@ export default function Header() {
                     <li className="pt-4">
                       <Button asChild size="lg" className="w-full justify-center">
                         <Link to="/contact" onClick={() => setOpen(false)}>
-                          Contact
+                          Book a free intro call
                         </Link>
                       </Button>
                     </li>

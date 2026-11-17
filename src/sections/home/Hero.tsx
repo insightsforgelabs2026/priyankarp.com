@@ -26,22 +26,23 @@ export default function Hero() {
         <div className="pb-14 pt-24 md:pb-20 md:pt-32">
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
-              I design complex SaaS products so people understand them.
+              We design SaaS products and AI-powered experiences people understand.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              I work directly with you from first conversation to developer-ready
-              handoff, with no account managers in between.
+              PriyankarP.com is a founder-led digital product design company. We help
+              businesses build better SaaS products, AI-powered experiences and scalable
+              digital systems, working with clients in India and internationally.
             </p>
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-4">
-              <Link to="/work" className="btn">
-                View my work
+              <Link to="/contact" className="btn">
+                Book a free intro call
               </Link>
-              <Link to="/contact" className="btn-ghost-on-dark">
-                Get in touch
+              <Link to="/work" className="btn-ghost-on-dark">
+                See our work
               </Link>
             </div>
           </Reveal>
