@@ -1,18 +1,12 @@
 import { Routes, Route, Navigate, useLocation } from 'react-router'
 import { useEffect } from 'react'
 import Home from '@/pages/Home'
-import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
-import ServicePage from '@/pages/ServicePage'
 import AboutPage from '@/pages/AboutPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
-import TermsPage from '@/pages/TermsPage'
-import SitemapPage from '@/pages/SitemapPage'
 import NotFoundPage from '@/pages/NotFoundPage'
-import ToolsPage from '@/pages/ToolsPage'
-import ProcessPage from '@/pages/ProcessPage'
 import { SITE, routeMeta } from '@/lib/meta'
 
 function setMeta(name: string, content: string, attr: 'name' | 'property' = 'name') {
@@ -62,23 +56,25 @@ export default function App() {
       <ScrollManager />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/work" element={<WorkPage />} />
+        {/* "Work" in the nav points at the first case study; there is no index page */}
+        <Route path="/work" element={<Navigate to="/work/dawnpulse" replace />} />
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
-        <Route path="/services/websites-and-brand-design" element={<Navigate to="/services/website-design-development" replace />} />
-        <Route path="/services/saas-branding" element={<Navigate to="/services/website-design-development" replace />} />
-        <Route path="/services/design-systems" element={<Navigate to="/services/product-design" replace />} />
         <Route path="/services" element={<ServicesPage />} />
-        {/* specialized services — registered before the generic :slug route */}
-        <Route path="/tools" element={<ToolsPage />} />
-        <Route path="/services/:slug" element={<ServicePage />} />
-        <Route path="/process" element={<ProcessPage />} />
+        {/* removed pages redirect to the nearest section */}
+        <Route path="/services/ux-diagnostic" element={<Navigate to="/services#diagnostic" replace />} />
+        <Route path="/services/product-design" element={<Navigate to="/services#product-design" replace />} />
+        <Route path="/services/ux-design-audit" element={<Navigate to="/services#ux-audit" replace />} />
+        <Route path="/services/website-design-development" element={<Navigate to="/services#websites" replace />} />
+        <Route path="/services/:slug" element={<Navigate to="/services" replace />} />
+        <Route path="/process" element={<Navigate to="/about" replace />} />
+        <Route path="/tools" element={<Navigate to="/services" replace />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
-        <Route path="/terms" element={<TermsPage />} />
-        <Route path="/sitemap" element={<SitemapPage />} />
+        <Route path="/terms" element={<Navigate to="/privacy" replace />} />
+        <Route path="/sitemap" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </>

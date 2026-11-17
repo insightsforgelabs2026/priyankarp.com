@@ -3,34 +3,26 @@ import { Reveal } from '@/components/Reveal'
 
 const services = [
   {
+    title: '2-Week UX Diagnostic',
+    tagline: 'Two weeks. One clear picture of what to fix first.',
+    meta: 'Fixed scope, 2 weeks, written findings',
+  },
+  {
     title: 'Product Design',
     tagline: 'Clear experiences for complicated product problems.',
-    to: '/services/product-design',
   },
   {
     title: 'UX Design & Audit',
     tagline: 'Find what’s confusing. Fix what matters.',
-    to: '/services/ux-design-audit',
-  },
-  {
-    title: '2-Week UX Diagnostic',
-    tagline: 'Two weeks. One clear picture of what to fix first.',
-    to: '/services/ux-diagnostic',
-    meta: 'Fixed scope, 2 weeks, written findings',
   },
   {
     title: 'Websites & Brand Design',
     tagline: 'Websites designed and built to communicate clearly.',
-    to: '/services/website-design-development',
   },
 ]
 
-/**
- * SERVICES — all five services at equal glance value (competitor conversion
- * pattern: the full menu, scannable in one pass). Typographic editorial rows,
- * no cards; the 2-Week Diagnostic carries its fixed-scope tag so the
- * lowest-friction entry product is visible at a glance.
- */
+/** SERVICES SUMMARY — the four services at a glance, diagnostic first.
+ *  One CTA for the whole section, to the Services page. */
 export default function Services() {
   return (
     <section className="border-t border-[var(--on-dark-line)] bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="services-heading">
@@ -44,25 +36,27 @@ export default function Services() {
         <ol className="mt-14 border-t border-[var(--on-dark-line)]">
           {services.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
-              <Link to={s.to} className="group grid grid-cols-1 gap-3 py-7 md:grid-cols-12 md:items-baseline md:gap-8 md:py-9">
+              <div className="grid grid-cols-1 gap-3 py-7 md:grid-cols-12 md:items-baseline md:gap-8 md:py-9">
                 <div className="md:col-span-4">
                   <h3 className="t-sub">{s.title}</h3>
                   {'meta' in s && s.meta && (
                     <p className="t-meta mt-3 text-[var(--brand-on-dark)]">{s.meta}</p>
                   )}
                 </div>
-                <p className="max-w-xl text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-7">
+                <p className="max-w-xl text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-8">
                   {s.tagline}
                 </p>
-                <div className="md:col-span-1 md:justify-self-end">
-                  <span className="u-link inline-block text-sm font-semibold text-[var(--brand-on-dark)]">
-                    More
-                  </span>
-                </div>
-              </Link>
+              </div>
             </Reveal>
           ))}
         </ol>
+        <Reveal delay={120}>
+          <p className="mt-10">
+            <Link to="/services" className="u-link text-sm font-semibold text-[var(--brand-on-dark)]">
+              See services in detail
+            </Link>
+          </p>
+        </Reveal>
       </div>
     </section>
   )

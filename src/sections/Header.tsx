@@ -1,23 +1,12 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { Menu, Moon, Sun } from 'lucide-react'
-import { navServices } from '@/data/services'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
-import {
-  NavigationMenu,
-  NavigationMenuContent,
-  NavigationMenuItem,
-  NavigationMenuLink,
-  NavigationMenuList,
-  NavigationMenuTrigger,
-} from '@/components/ui/navigation-menu'
 
 const links = [
   { label: 'Work', to: '/work' },
   { label: 'Services', to: '/services' },
-  { label: 'Process', to: '/process' },
   { label: 'About', to: '/about' },
 ]
 
@@ -32,7 +21,7 @@ const navCls = (active: boolean, onDark: boolean) =>
         : 'text-[var(--ink)] hover:text-[var(--brand)]'
   }`
 
-/** Header — primary nav with a rich Services mega-menu (desktop) / accordion (mobile).
+/** Header — four nav items (Work, Services, About) plus a Contact button.
  *  On the homepage the header merges with the dark hero until the visitor scrolls. */
 export default function Header() {
   const { pathname } = useLocation()
@@ -61,7 +50,7 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  // close menus on route change (render-time state adjustment — no cascading effect)
+  // close menus on route change (render-time state adjustment, no cascading effect)
   const [prevPath, setPrevPath] = useState(pathname)
   if (prevPath !== pathname) {
     setPrevPath(pathname)
@@ -92,123 +81,59 @@ export default function Header() {
           </span>
         </Link>
 
-        {/* Desktop nav */}
-        {/* Right cluster: nav + CTA aligned to the right */}
         <div className="flex items-center gap-8 justify-self-end">
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
-          <NavigationMenu>
-            <NavigationMenuList className="gap-6">
-              {links.map((l) =>
-                l.to === '/services' ? (
-                  <NavigationMenuItem key={l.to}>
-                    <NavigationMenuTrigger
-                      className={`h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${
-                        onDark
-                          ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)] data-[state=open]:text-[var(--brand-on-dark)]'
-                          : pathname.startsWith('/services')
-                            ? 'text-[var(--brand)]'
-                            : 'text-[var(--ink)] hover:text-[var(--brand)]'
-                      }`}
-                    >
-                      Services
-                    </NavigationMenuTrigger>
-                    <NavigationMenuContent>
-                      <ul className="w-[min(340px,calc(100vw-3rem))] p-1.5">
-                        {navServices.map((s) => (
-                          <li key={s.title}>
-                            <NavigationMenuLink asChild>
-                              <Link
-                                to={s.to}
-                                className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[18px] font-semibold tracking-[-0.01em] text-foreground transition-colors duration-150 hover:text-primary focus-visible:text-primary"
-                              >
-                                {s.title}
-                              </Link>
-                            </NavigationMenuLink>
-                          </li>
-                        ))}
-                      </ul>
-                    </NavigationMenuContent>
-                  </NavigationMenuItem>
-                ) : (
-                  <NavigationMenuItem key={l.to}>
-                    <NavigationMenuLink asChild>
-                      <NavLink to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
-                        {l.label}
-                      </NavLink>
-                    </NavigationMenuLink>
-                  </NavigationMenuItem>
-                ),
-              )}
-            </NavigationMenuList>
-          </NavigationMenu>
-        </nav>
+          <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+            <ul className="flex items-center gap-6">
+              {links.map((l) => (
+                <li key={l.to}>
+                  <NavLink to={l.to} className={navCls(pathname.startsWith(l.to), onDark)}>
+                    {l.label}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
-        <div className="flex items-center gap-3">
-          <Button
-            variant="outline"
-            size="icon"
-            onClick={toggleTheme}
-            className={`h-11 w-11 ${
-              onDark
-                ? 'border-white/30 bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-white'
-                : ''
-            }`}
-            aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-            aria-pressed={isDark}
-          >
-            {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
-          </Button>
-          <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
-            <Link to="/contact">Contact</Link>
-          </Button>
-          <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild>
-              <Button
-                variant="outline"
-                size="icon"
-                className={`h-11 w-11 lg:hidden ${
-                  onDark
-                    ? 'border-white/30 bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-white'
-                    : ''
-                }`}
-                aria-label="Open menu"
-              >
-                <Menu className="h-5 w-5" />
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[min(360px,90vw)] overflow-y-auto p-0">
-              <SheetHeader className="border-b border-[var(--border)] px-6 py-5 text-left">
-                <SheetTitle className="text-[15px] font-semibold text-[var(--ink)]">Menu</SheetTitle>
-              </SheetHeader>
-              <nav className="px-6 py-4" aria-label="Mobile">
-                <ul className="space-y-1">
-                  {links.map((l) =>
-                    l.to === '/services' ? (
-                      <li key={l.to}>
-                        <Accordion type="single" collapsible>
-                          <AccordionItem value="services" className="border-b border-[var(--border)]">
-                            <AccordionTrigger className="py-3.5 text-base font-semibold hover:no-underline">
-                              Services
-                            </AccordionTrigger>
-                            <AccordionContent>
-                              <ul>
-                                {navServices.map((s) => (
-                                  <li key={s.title}>
-                                    <Link
-                                      to={s.to}
-                                      onClick={() => setOpen(false)}
-                                      className="flex min-h-[48px] items-center justify-between gap-3 border-b border-[var(--border)] text-[15px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--brand)]"
-                                    >
-                                      {s.title}
-                                    </Link>
-                                  </li>
-                                ))}
-                              </ul>
-                            </AccordionContent>
-                          </AccordionItem>
-                        </Accordion>
-                      </li>
-                    ) : (
+          <div className="flex items-center gap-3">
+            <Button
+              variant="outline"
+              size="icon"
+              onClick={toggleTheme}
+              className={`h-11 w-11 ${
+                onDark
+                  ? 'border-white/30 bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-white'
+                  : ''
+              }`}
+              aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+              aria-pressed={isDark}
+            >
+              {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+            </Button>
+            <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
+              <Link to="/contact">Contact</Link>
+            </Button>
+            <Sheet open={open} onOpenChange={setOpen}>
+              <SheetTrigger asChild>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className={`h-11 w-11 lg:hidden ${
+                    onDark
+                      ? 'border-white/30 bg-transparent text-[var(--on-dark)] hover:bg-white/10 hover:text-white'
+                      : ''
+                  }`}
+                  aria-label="Open menu"
+                >
+                  <Menu className="h-5 w-5" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-[min(360px,90vw)] overflow-y-auto p-0">
+                <SheetHeader className="border-b border-[var(--border)] px-6 py-5 text-left">
+                  <SheetTitle className="text-[15px] font-semibold text-[var(--ink)]">Menu</SheetTitle>
+                </SheetHeader>
+                <nav className="px-6 py-4" aria-label="Mobile">
+                  <ul className="space-y-1">
+                    {links.map((l) => (
                       <li key={l.to}>
                         <NavLink
                           to={l.to}
@@ -220,20 +145,19 @@ export default function Header() {
                           {l.label}
                         </NavLink>
                       </li>
-                    ),
-                  )}
-                  <li className="pt-4">
-                    <Button asChild size="lg" className="w-full justify-center">
-                      <Link to="/contact" onClick={() => setOpen(false)}>
-                        Contact
-                      </Link>
-                    </Button>
-                  </li>
-                </ul>
-              </nav>
-            </SheetContent>
-          </Sheet>
-        </div>
+                    ))}
+                    <li className="pt-4">
+                      <Button asChild size="lg" className="w-full justify-center">
+                        <Link to="/contact" onClick={() => setOpen(false)}>
+                          Contact
+                        </Link>
+                      </Button>
+                    </li>
+                  </ul>
+                </nav>
+              </SheetContent>
+            </Sheet>
+          </div>
         </div>
       </div>
     </header>

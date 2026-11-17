@@ -14,11 +14,6 @@ export const meta: Record<string, RouteMeta> = {
     description:
       'I design complex SaaS products so people understand them. Product design, UX audits and a fixed two week diagnostic, working directly with you from first conversation to handoff.',
   },
-  '/work': {
-    title: 'Selected Work, Priyankar P',
-    description:
-      'Product and digital design case studies, documented from the original problem to the shipped result.',
-  },
   '/services': {
     title: 'Services, Product Design, UX Audit, Websites, Priyankar P',
     description:
@@ -41,20 +36,6 @@ export const meta: Record<string, RouteMeta> = {
   '/terms': {
     title: 'Terms & Conditions, Priyankar P',
     description: 'The plain-language basis for using this website and working with the studio.',
-  },
-  '/tools': {
-    title: 'Workflow Friction Calculator, Priyankar P',
-    description:
-      'Put a number on the problem: estimate what abandoned workflows and UX friction cost your product each month.',
-  },
-  '/process': {
-    title: 'Process, Discover, Define, Design, Deliver, Priyankar P',
-    description:
-      'How an engagement runs: five clear stages from problem definition to launch and handover, with written scope and sign-off at each step.',
-  },
-  '/sitemap': {
-    title: 'Site Map, Priyankar P',
-    description: 'Every page on priyankarp.com, in one place.',
   },
 }
 
@@ -89,15 +70,11 @@ export function routeMeta(rawPathname: string): RouteMeta {
 /** Every public route — used by the sitemap and the prerender build. */
 export const allRoutes: string[] = [
   '/',
-  '/work',
   ...projects.map((p) => `/work/${p.slug}`),
   '/services',
   ...services.map((s) => `/services/${s.slug}`),
   '/about',
-  '/process',
   '/contact',
   '/privacy',
   '/terms',
-  '/sitemap',
-  '/tools',
 ]

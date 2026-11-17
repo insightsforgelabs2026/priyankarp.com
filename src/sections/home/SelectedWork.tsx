@@ -19,9 +19,6 @@ export default function SelectedWork() {
                 Real products, designed and shipped.
               </h2>
             </div>
-            <Link to="/work" className="u-link text-sm font-semibold text-[var(--brand)]">
-              See all case studies
-            </Link>
           </div>
         </Reveal>
         <div className="mt-14 grid grid-cols-1 gap-14 md:grid-cols-12 md:gap-x-10 md:gap-y-20">
@@ -57,16 +54,13 @@ export default function SelectedWork() {
                   <p className="mt-2 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
                     {p.homeDesc}
                   </p>
-                  <div className="mt-4 flex items-center gap-5">
-                    <Link to={`/work/${p.slug}`} className="u-link text-sm font-semibold text-[var(--brand)]">
-                      Read the case study
-                    </Link>
-                    {p.liveUrl && (
+                  {p.liveUrl && (
+                    <p className="mt-4">
                       <a href={p.liveUrl} target="_blank" rel="noreferrer" className="u-link text-sm font-semibold text-[var(--ink)]">
                         View it live
                       </a>
-                    )}
-                  </div>
+                    </p>
+                  )}
                 </div>
               </article>
             </Reveal>

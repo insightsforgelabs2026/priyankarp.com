@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
+import HowIWork from '@/sections/home/HowIWork'
 import { Reveal } from '@/components/Reveal'
 
 const journey = [
@@ -176,7 +177,10 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 05 — WORKING TOGETHER: make it easy to start */}
+      {/* 05 — PROCESS: the four steps, on About per the site-structure brief */}
+      <HowIWork />
+
+      {/* 06 — WORKING TOGETHER: make it easy to start */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="about-cta-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-7">

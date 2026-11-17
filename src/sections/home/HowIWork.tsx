@@ -1,5 +1,4 @@
 import { Reveal } from '@/components/Reveal'
-import { Link } from 'react-router'
 
 const steps = [
   {
@@ -45,13 +44,6 @@ export default function HowIWork() {
             </Reveal>
           ))}
         </ol>
-        <Reveal delay={200}>
-          <p className="mt-10 text-[15px] text-[var(--text-secondary)]">
-            <Link to="/process" className="u-link font-semibold text-[var(--brand)]">
-              The process in detail
-            </Link>
-          </p>
-        </Reveal>
       </div>
     </section>
   )
