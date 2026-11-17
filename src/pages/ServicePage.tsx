@@ -11,15 +11,6 @@ const bannerFor = (slug: string): string =>
   slug === 'websites-and-brand-design' ? 'website-design-development'
   : slug
 
-/** Process line — quiet text, no decorative chips. */
-function ProcessLine({ steps, dark = false }: { steps: string[]; dark?: boolean }) {
-  return (
-    <p className={`t-meta ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-muted)]'}`}>
-      {steps.join(', ')}
-    </p>
-  )
-}
-
 /**
  * Service detail — a sales page, not an information page:
  * hero → problems → what I solve → who this is for → process →
@@ -38,7 +29,7 @@ export default function ServicePage() {
         <PageBanner name={bannerFor(s.slug)} />
         <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
           <Reveal>
-            <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
+            <nav className="text-[13px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
                 <li>
                   <Link to="/services" className="u-link text-[var(--brand-on-dark)]">
@@ -66,9 +57,6 @@ export default function ServicePage() {
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
           <Reveal>
             <div>
-              <h2 id="sp-problems" className="s-label">
-                The problems this solves
-              </h2>
               <ul className="mt-8 space-y-4">
                 {s.problems.map((p) => (
                   <li
@@ -86,7 +74,6 @@ export default function ServicePage() {
           </Reveal>
           <Reveal delay={100}>
             <div>
-              <h2 className="s-label">What I solve</h2>
               <ul className="mt-8 space-y-4">
                 {s.solve.map((p) => (
                   <li
@@ -108,11 +95,6 @@ export default function ServicePage() {
       {/* 3 — WHO THIS IS FOR */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="sp-who">
         <div className="mx-auto max-w-[1360px]">
-          <Reveal>
-            <h2 id="sp-who" className="s-label !text-[var(--brand-on-dark)]">
-              Who this is for
-            </h2>
-          </Reveal>
           <div className="mt-10 grid grid-cols-1 gap-px bg-[var(--on-dark-dim)]/25 md:grid-cols-3">
             {s.whoFor.map((w, i) => (
               <Reveal key={w} delay={i * 60} className="bg-[var(--bg-dark)] p-7">
@@ -127,14 +109,8 @@ export default function ServicePage() {
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="sp-process">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-7">
-            <Reveal>
-              <h2 id="sp-process" className="s-label">
-                How the engagement works
-              </h2>
-            </Reveal>
             <Reveal delay={60}>
               <div className="mt-8">
-                <ProcessLine steps={s.process} />
               </div>
             </Reveal>
             <Reveal delay={120}>
@@ -144,7 +120,6 @@ export default function ServicePage() {
           <aside className="md:col-span-5">
             <Reveal delay={100}>
               <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7">
-                <h2 className="t-meta text-[var(--text-muted)]">Deliverables</h2>
                 <ul className="mt-4 space-y-2 text-sm font-semibold text-[var(--ink)]">
                   {s.deliverables.map((d) => (
                     <li key={d} className="border-b border-[var(--border)] pb-2 last:border-0">

@@ -5,7 +5,7 @@ import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 import PageBanner from '@/components/PageBanner'
 import EnquiryForm from '@/components/EnquiryForm'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
 export default function ContactPage() {
@@ -15,11 +15,6 @@ export default function ContactPage() {
         <MeshBackground />
         <PageBanner name="contact" />
         <div className="relative mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
-          <Reveal>
-            <p className="t-meta text-[var(--on-dark-dim)]">
-              <span className="text-[var(--brand-on-dark)]">Contact</span>
-            </p>
-          </Reveal>
           <Reveal delay={80}>
             <h1 className="t-page mt-5 max-w-3xl">Tell me what you’re working on.</h1>
           </Reveal>
@@ -43,9 +38,6 @@ export default function ContactPage() {
           <aside className="md:col-span-5" aria-label="Direct contact and next steps">
             <Reveal delay={60}>
               <Card className="border-[var(--brand)]">
-                <CardHeader>
-                  <CardTitle className="t-meta text-[var(--brand)]">Start here</CardTitle>
-                </CardHeader>
                 <CardContent>
                   <p className="text-base font-semibold leading-snug text-[var(--ink)]">
                     The 2-Week UX Diagnostic
@@ -62,14 +54,10 @@ export default function ContactPage() {
             </Reveal>
             <Reveal delay={100}>
               <Card className="mt-6">
-                <CardHeader>
-                  <CardTitle className="t-meta text-[var(--text-secondary)]">Prefer email?</CardTitle>
-                </CardHeader>
                 <CardContent>
                   <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block text-base font-semibold text-[var(--brand)]">
                     {CONTACT_EMAIL}
                   </a>
-                  <h3 className="t-meta mt-8 text-[var(--text-secondary)]">What happens next</h3>
                   <ol className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                     <li>You describe the problem.</li>
                     <li>You get an honest read on fit, within one working day.</li>

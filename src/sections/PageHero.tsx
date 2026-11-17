@@ -21,7 +21,7 @@ export type BannerName =
  * subordinate: decorative, right-weighted, hidden on small screens.
  */
 export default function PageHero({
-  label,
+  label: _label,
   title,
   lede,
   banner,
@@ -38,11 +38,6 @@ export default function PageHero({
       <MeshBackground />
       {banner && <PageBanner name={banner} />}
       <div className="relative mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
-        <Reveal>
-          <p className="t-meta border-[var(--on-dark-line)] pb-5">
-            <span className="text-[var(--brand-on-dark)]">{label}</span>
-          </p>
-        </Reveal>
         <Reveal delay={80}>
           <h1 className="t-page mt-10 max-w-4xl md:mt-14">{title}</h1>
         </Reveal>

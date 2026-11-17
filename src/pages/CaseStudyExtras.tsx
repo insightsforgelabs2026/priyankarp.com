@@ -36,17 +36,13 @@ export function StoryBlocks({ project }: { project: Project }) {
   )
 }
 
-function SectionLabel({ label, dark }: { label: string; dark?: boolean }) {
-  return (
-    <Reveal>
-      <p className={dark ? 's-label s-label-on-dark' : 's-label'}>{label}</p>
-    </Reveal>
-  )
+function SectionLabel(_props: { label: string; dark?: boolean }) {
+  return null
 }
 
 function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context' | 'text' }>; surface?: boolean }) {
   return (
-    <section className={`px-5 py-14 md:px-10 md:py-20 ${surface ? 'bg-[var(--surface)]' : ''}`} aria-labelledby={`cs-${s.n}-${s.label.replace(/\s+/g, '-')}`}>
+    <section className={`px-5 py-14 md:px-10 md:py-20 ${surface ? 'bg-[var(--surface)]' : ''}`} aria-label={s.label}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <SectionLabel label={s.label} />
@@ -68,7 +64,7 @@ function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context
 
 function StatementSection({ s }: { s: Extract<StorySection, { kind: 'statement' }> }) {
   return (
-    <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
+    <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
           <SectionLabel label={s.label} />
@@ -88,7 +84,7 @@ function PointsSection({ s }: { s: Extract<StorySection, { kind: 'points' }> }) 
   return (
     <section
       className={`px-5 py-14 md:px-10 md:py-20 ${dark ? 'bg-[var(--bg-dark)] text-[var(--on-dark)]' : ''}`}
-      aria-labelledby={`cs-${s.n}`}
+      aria-label={s.label}
     >
       <div className="mx-auto max-w-[1360px]">
         <SectionLabel label={s.label} dark={dark} />
@@ -125,7 +121,7 @@ function PointsSection({ s }: { s: Extract<StorySection, { kind: 'points' }> }) 
 
 function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
   return (
-    <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
+    <section className="px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto max-w-[1360px]">
         <SectionLabel label={s.label} />
         <Reveal delay={60}>
@@ -138,9 +134,6 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
           {s.steps.map((step, i) => (
             <Reveal as="li" key={step.title} delay={i * 50} className="border-b border-[var(--border)]">
               <div className="grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:gap-8">
-                <p className="t-meta text-[var(--brand)] md:col-span-2">
-                  {step.title}
-                </p>
                 <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-10">
                   {step.desc}
                 </p>
@@ -156,7 +149,7 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
 function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image' }>; project: Project }) {
   const shot = project.shots[s.shot]
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby={`cs-img-${s.shot}`}>
+    <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto max-w-[1360px]">
         <SectionLabel label={s.label} dark />
         <Reveal delay={60}>
@@ -170,7 +163,7 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
                 loading="lazy"
               />
             </div>
-            <figcaption id={`cs-img-${s.shot}`} className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
+            <figcaption className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
               {s.caption}
             </figcaption>
           </figure>
@@ -179,7 +172,6 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
           <div className="mt-8 grid max-w-3xl grid-cols-1 gap-6 border-t border-[var(--on-dark-line)] pt-6 sm:grid-cols-2">
             {s.notes.map((note) => (
               <Reveal key={note.label} delay={100}>
-                <p className="t-meta text-[var(--brand-on-dark)]">{note.label}</p>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--on-dark-dim)]">{note.text}</p>
               </Reveal>
             ))}
@@ -192,11 +184,8 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
 
 function OutcomesSection({ s, project }: { s: Extract<StorySection, { kind: 'outcomes' }>; project: Project }) {
   return (
-    <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby={`cs-${s.n}`}>
+    <section className="px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto max-w-[1360px]">
-        <Reveal>
-          <h2 id={`cs-${s.n}`} className="s-label">{s.label}</h2>
-        </Reveal>
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(240px,1fr))]">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">

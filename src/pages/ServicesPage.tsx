@@ -48,11 +48,6 @@ export default function ServicesPage() {
         <MeshBackground />
         <PageBanner name="services" />
         <div className="relative mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
-          <Reveal>
-            <p className="t-meta text-[var(--on-dark-dim)]">
-              <span className="text-[var(--brand-on-dark)]">Services</span>
-            </p>
-          </Reveal>
           <Reveal delay={60}>
             <h1 id="svc-hero" className="t-page mt-8 max-w-3xl">
               Design support for your next stage of growth.
@@ -78,15 +73,10 @@ export default function ServicesPage() {
         >
           <div className="mx-auto max-w-[1360px]">
             <Reveal>
-              <div className="flex flex-wrap items-center gap-4">
+              <div>
                 <h2 id={`svc-${ANCHOR[s.slug]}`} className="t-sec text-[var(--ink)]">
                   {s.title}
                 </h2>
-                {s.slug === 'ux-diagnostic' && (
-                  <span className="rounded-full border border-[var(--brand)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--brand)]">
-                    Recommended start
-                  </span>
-                )}
               </div>
             </Reveal>
             <Reveal delay={60}>
@@ -104,7 +94,6 @@ export default function ServicesPage() {
             <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
               <div className="md:col-span-7">
                 <Reveal>
-                  <h3 className="s-label">What you get</h3>
                   <ul className="mt-6 space-y-2.5">
                     {s.deliverables.map((d) => (
                       <li key={d} className="border-b border-[var(--border)] pb-2.5 text-[15px] font-semibold text-[var(--ink)]">
@@ -114,7 +103,6 @@ export default function ServicesPage() {
                   </ul>
                 </Reveal>
                 <Reveal delay={80}>
-                  <h3 className="s-label mt-10">Who this is for</h3>
                   <ul className="mt-6 space-y-3">
                     {s.whoFor.map((w) => (
                       <li key={w} className="max-w-xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
@@ -127,7 +115,6 @@ export default function ServicesPage() {
               <div className="md:col-span-5">
                 <Reveal delay={100}>
                   <div className="rounded-[var(--r-xl)] border border-[var(--border)] bg-[var(--surface)] p-7">
-                    <h3 className="t-meta text-[var(--text-muted)]">How it runs</h3>
                     <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
                   </div>
                 </Reveal>

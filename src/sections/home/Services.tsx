@@ -28,7 +28,6 @@ export default function Services() {
     <section className="border-t border-[var(--on-dark-line)] bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1360px]">
         <Reveal>
-          <p className="s-label s-label-on-dark">Services</p>
           <h2 id="services-heading" className="t-sec mt-6 max-w-2xl">
             Four services. One senior designer, start to finish.
           </h2>
@@ -39,9 +38,6 @@ export default function Services() {
               <div className="grid grid-cols-1 gap-3 py-7 md:grid-cols-12 md:items-baseline md:gap-8 md:py-9">
                 <div className="md:col-span-4">
                   <h3 className="t-sub">{s.title}</h3>
-                  {'meta' in s && s.meta && (
-                    <p className="t-meta mt-3 text-[var(--brand-on-dark)]">{s.meta}</p>
-                  )}
                 </div>
                 <p className="max-w-xl text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-8">
                   {s.tagline}

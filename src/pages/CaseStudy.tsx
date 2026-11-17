@@ -2,7 +2,6 @@ import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
 import { getProject, projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
-import Motif from '@/components/Motif'
 import MeshBackground from '@/components/MeshBackground'
 import { StoryBlocks } from '@/pages/CaseStudyExtras'
 
@@ -26,7 +25,7 @@ export default function CaseStudy() {
         <MeshBackground />
         <div className="relative mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-[72px]">
           <Reveal>
-            <nav className="t-meta text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
+            <nav className="text-[13px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
                 <li><Link to="/work" className="u-link text-[var(--brand-on-dark)]">Work</Link></li>
                 <li aria-hidden><span className="mx-2">/</span></li>
@@ -39,9 +38,6 @@ export default function CaseStudy() {
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{project.overview}</p>
-          </Reveal>
-          <Reveal delay={200}>
-            <Motif onDark className="mt-10" />
           </Reveal>
           <Reveal delay={220}>
             <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
@@ -87,9 +83,8 @@ export default function CaseStudy() {
       <StoryBlocks project={project} />
 
       {/* Next project */}
-      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="cs-next">
+      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-label="Next case study">
         <Reveal className="mx-auto max-w-[1360px]">
-          <h2 id="cs-next" className="t-meta text-[var(--text-muted)]">Next case study</h2>
           <Link to={`/work/${next.slug}`} className="group mt-4 block">
             <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand)]">{next.name}</h3>
             <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{next.result}.</p>

@@ -8,9 +8,6 @@ export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
   return (
     <section className="bg-[#030629] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="final-cta-heading">
       <div className="mx-auto max-w-[1360px]">
-        <Reveal>
-          <p className="t-meta text-[var(--brand-on-dark)]">Next step</p>
-        </Reveal>
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-page mt-8 max-w-4xl">
             Tell me what you’re working on.

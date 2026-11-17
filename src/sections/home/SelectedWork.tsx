@@ -14,7 +14,6 @@ export default function SelectedWork() {
         <Reveal>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="s-label">Selected work</p>
               <h2 id="selected-work-heading" className="t-sec mt-6 max-w-2xl">
                 Real products, designed and shipped.
               </h2>

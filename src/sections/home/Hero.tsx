@@ -24,9 +24,6 @@ export default function Hero() {
       </div>
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-14 pt-24 md:pb-20 md:pt-32">
-          <Reveal>
-            <p className="t-meta text-[var(--brand-on-dark)]">Independent Product Designer for SaaS and complex products</p>
-          </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-4xl">
               I design complex SaaS products so people understand them.
