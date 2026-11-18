@@ -19,7 +19,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-5xl">
-              We design SaaS products and AI-powered experiences people understand.
+              I design complex SaaS products so people understand them.
             </h1>
           </Reveal>
           <Reveal delay={160}>
