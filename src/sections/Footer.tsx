@@ -77,9 +77,12 @@ export default function Footer() {
           </nav>
           {/* Direct email */}
           <div>
-            <ColHeading>Direct</ColHeading>
+            <ColHeading>For Business, Call</ColHeading>
             <address className="mt-5 border-t border-[var(--on-dark-line)] pt-4 not-italic">
-              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
+              <a href="tel:+919618457234" className="u-link inline-block text-sm font-semibold text-[var(--on-dark)]">
+                +91 9618457234
+              </a>
+              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-2 inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
               </a>
             </address>

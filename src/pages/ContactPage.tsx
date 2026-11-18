@@ -51,8 +51,11 @@ export default function ContactPage() {
             </Reveal>
             <Reveal delay={100}>
               <div className="mt-10 border-t border-[var(--border)] pt-6">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">Direct</p>
-                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-3 inline-block break-all text-base font-semibold text-[var(--brand-text)]">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">For Business, Call</p>
+                <a href="tel:+919618457234" className="u-link mt-3 inline-block text-base font-semibold text-[var(--brand-text)]">
+                  +91 9618457234
+                </a>
+                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-2 inline-block break-all text-base font-semibold text-[var(--brand-text)]">
                   {CONTACT_EMAIL}
                 </a>
                 <ol className="mt-4 border-t border-[var(--border)]">
