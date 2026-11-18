@@ -1,6 +1,5 @@
 import { CONTACT_EMAIL } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 import EnquiryForm from '@/components/EnquiryForm'
 
 /** NEXT STEP — deep-forest editorial band: display headline, statement left,
@@ -10,11 +9,8 @@ export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
   return (
     <section className="bg-[var(--bg-dark)] px-5 py-16 text-[var(--on-dark)] md:px-10 md:py-24" aria-labelledby="final-cta-heading">
       <div className="mx-auto max-w-[1360px]">
-        <Reveal>
-          <SectionTag onDark label="Next step" className="max-w-md" />
-        </Reveal>
         <Reveal delay={60}>
-          <h2 id="final-cta-heading" className="t-page mt-8 max-w-4xl">
+          <h2 id="final-cta-heading" className="t-page max-w-4xl">
             Send Enquiry.
           </h2>
         </Reveal>

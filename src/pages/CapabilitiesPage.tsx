@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 
 const capabilities = [
   {
@@ -43,11 +42,8 @@ export default function CapabilitiesPage() {
     <Layout>
       <section className="px-5 md:px-10" aria-labelledby="cap-hero">
         <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
-          <Reveal>
-            <SectionTag label="Capabilities" className="max-w-md" />
-          </Reveal>
           <Reveal delay={60}>
-            <h1 id="cap-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
+            <h1 id="cap-hero" className="t-page max-w-3xl text-[var(--ink)]">
               Research, structure, interface, systems and build. One person for all of it.
             </h1>
           </Reveal>
@@ -89,8 +85,7 @@ export default function CapabilitiesPage() {
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="cap-how">
         <div className="mx-auto max-w-[1360px]">
           <Reveal>
-            <SectionTag onDark label="Working together" className="max-w-md" />
-            <h2 id="cap-how" className="t-sec mt-6 max-w-2xl text-[#e6f4ee]">
+            <h2 id="cap-how" className="t-sec max-w-2xl text-[#e6f4ee]">
               How that translates into working with me.
             </h2>
           </Reveal>

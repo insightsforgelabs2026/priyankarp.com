@@ -1,6 +1,5 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 
 const services = [
   {
@@ -33,8 +32,7 @@ export default function Services() {
     <section className="bg-[var(--pale)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="services-heading">
       <div className="mx-auto max-w-[1360px]">
         <Reveal>
-          <SectionTag label="Services" className="max-w-md" />
-          <h2 id="services-heading" className="t-sec mt-6 max-w-2xl text-[var(--ink)]">
+          <h2 id="services-heading" className="t-sec max-w-2xl text-[var(--ink)]">
             Five services. One senior designer, start to finish.
           </h2>
         </Reveal>

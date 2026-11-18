@@ -2,7 +2,6 @@ import Layout from '@/sections/Layout'
 import { CONTACT_EMAIL } from '@/lib/site'
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 import EnquiryForm from '@/components/EnquiryForm'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
@@ -11,11 +10,8 @@ export default function ContactPage() {
     <Layout>
       <section className="px-5 md:px-10">
         <div className="mx-auto max-w-[1360px] pb-12 pt-14 md:pb-16 md:pt-20">
-          <Reveal>
-            <SectionTag label="Contact" className="max-w-md" />
-          </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">Tell me what you’re working on.</h1>
+            <h1 className="t-page max-w-3xl text-[var(--ink)]">Tell me what you’re working on.</h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">

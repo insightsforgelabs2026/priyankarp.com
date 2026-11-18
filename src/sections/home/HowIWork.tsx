@@ -1,5 +1,4 @@
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 
 const steps = [
   {
@@ -30,8 +29,7 @@ export default function HowIWork() {
     <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="how-heading">
       <div className="mx-auto max-w-[1360px]">
         <Reveal delay={60}>
-          <SectionTag label="Process" className="max-w-md" />
-          <h2 id="how-heading" className="t-sec mt-6 max-w-xl text-[var(--ink)]">
+          <h2 id="how-heading" className="t-sec max-w-xl text-[var(--ink)]">
             A clear process. Direct collaboration.
           </h2>
         </Reveal>

@@ -2,7 +2,6 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
 /** Diagnostic first (recommended starting point), then Product Design,
@@ -46,11 +45,8 @@ export default function ServicesPage() {
       {/* HERO */}
       <section className="px-5 md:px-10" aria-labelledby="svc-hero">
         <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
-          <Reveal>
-            <SectionTag label="Services" className="max-w-md" />
-          </Reveal>
           <Reveal delay={60}>
-            <h1 id="svc-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
+            <h1 id="svc-hero" className="t-page max-w-3xl text-[var(--ink)]">
               Five ways I work on products, from deciding what to build to fixing what's broken.
             </h1>
           </Reveal>
@@ -134,8 +130,7 @@ export default function ServicesPage() {
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
             <Reveal>
-              <SectionTag label="FAQ" />
-              <h2 id="svc-faq" className="t-sec mt-6 text-[var(--ink)]">
+              <h2 id="svc-faq" className="t-sec text-[var(--ink)]">
                 Questions, answered
               </h2>
             </Reveal>

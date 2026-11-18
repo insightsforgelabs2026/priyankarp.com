@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
-import SectionTag from '@/components/SectionTag'
 
 /**
  * 01 — HERO. Compact editorial lead on a deep-forest band: section tag,
@@ -14,11 +13,8 @@ export default function Hero() {
       <HeroBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-16 pt-28 md:pb-24 md:pt-40">
-          <Reveal>
-            <SectionTag onDark label="Independent product design practice" className="max-w-3xl" />
-          </Reveal>
           <Reveal delay={80}>
-            <h1 id="hero-heading" className="t-hero mt-7 max-w-5xl">
+            <h1 id="hero-heading" className="t-hero max-w-5xl">
               I design complex SaaS products so people understand them.
             </h1>
           </Reveal>

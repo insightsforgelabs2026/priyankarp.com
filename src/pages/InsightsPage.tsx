@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 
 const notes = [
   {
@@ -39,11 +38,8 @@ export default function InsightsPage() {
     <Layout>
       <section className="px-5 md:px-10" aria-labelledby="ins-hero">
         <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
-          <Reveal>
-            <SectionTag label="Insights" className="max-w-md" />
-          </Reveal>
           <Reveal delay={60}>
-            <h1 id="ins-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
+            <h1 id="ins-hero" className="t-page max-w-3xl text-[var(--ink)]">
               Notes on building products that work.
             </h1>
           </Reveal>

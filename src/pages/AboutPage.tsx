@@ -2,7 +2,6 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import HowIWork from '@/sections/home/HowIWork'
 import { Reveal } from '@/components/Reveal'
-import SectionTag from '@/components/SectionTag'
 
 const journey = [
   {
@@ -48,11 +47,8 @@ export default function AboutPage() {
       <section className="px-5 md:px-10" aria-labelledby="about-hero">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-14 pt-16 md:grid-cols-12 md:gap-16 md:pb-20 md:pt-24">
           <div className="md:col-span-8">
-            <Reveal>
-              <SectionTag label="About" className="max-w-md" />
-            </Reveal>
             <Reveal delay={60}>
-              <h1 id="about-hero" className="t-page mt-6 max-w-[18ch] text-[var(--ink)]">
+              <h1 id="about-hero" className="t-page max-w-[18ch] text-[var(--ink)]">
                 Twenty years of design experience, applied by the person you actually talk to.
               </h1>
             </Reveal>
@@ -89,11 +85,8 @@ export default function AboutPage() {
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="story-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
-            <Reveal>
-              <SectionTag label="The story" />
-            </Reveal>
             <Reveal delay={60}>
-              <h2 id="story-heading" className="t-sec mt-6 text-[var(--ink)]">
+              <h2 id="story-heading" className="t-sec text-[var(--ink)]">
                 Twenty years of learning how design works across different disciplines.
               </h2>
             </Reveal>
@@ -125,11 +118,8 @@ export default function AboutPage() {
       {/* 03 — THE PROGRESSION: numbered, with what each stage contributed */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="journey-heading">
         <div className="mx-auto max-w-[1360px]">
-          <Reveal>
-            <SectionTag onDark label="The progression" className="max-w-md" />
-          </Reveal>
           <Reveal delay={60}>
-            <h2 id="journey-heading" className="t-sec mt-6 max-w-2xl text-[#e6f4ee]">
+            <h2 id="journey-heading" className="t-sec max-w-2xl text-[#e6f4ee]">
               Four disciplines, learned in order. Each one is still in the work.
             </h2>
           </Reveal>
@@ -160,11 +150,8 @@ export default function AboutPage() {
       {/* 04 — DOMAINS: quiet evidence row */}
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="domains-heading">
         <div className="mx-auto max-w-[1360px]">
-          <Reveal>
-            <SectionTag label="Domains" className="max-w-md" />
-          </Reveal>
           <Reveal delay={60}>
-            <h2 id="domains-heading" className="t-sec mt-6 max-w-3xl text-[var(--ink)]">
+            <h2 id="domains-heading" className="t-sec max-w-3xl text-[var(--ink)]">
               Design experience across different business environments.
             </h2>
           </Reveal>
@@ -190,11 +177,8 @@ export default function AboutPage() {
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="about-cta-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-7">
-            <Reveal>
-              <SectionTag label="Working together" />
-            </Reveal>
             <Reveal delay={60}>
-              <h2 id="about-cta-heading" className="t-sec mt-6 max-w-xl text-[var(--ink)]">
+              <h2 id="about-cta-heading" className="t-sec max-w-xl text-[var(--ink)]">
                 Have a product problem worth solving?
               </h2>
             </Reveal>
