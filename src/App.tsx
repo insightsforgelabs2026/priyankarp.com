@@ -9,6 +9,7 @@ import CapabilitiesPage from '@/pages/CapabilitiesPage'
 import InsightsPage from '@/pages/InsightsPage'
 import ContactPage from '@/pages/ContactPage'
 import PrivacyPage from '@/pages/PrivacyPage'
+import TermsPage from '@/pages/TermsPage'
 import NotFoundPage from '@/pages/NotFoundPage'
 import { SITE, routeMeta } from '@/lib/meta'
 
@@ -78,7 +79,7 @@ export default function App() {
         <Route path="/studio" element={<Navigate to="/about" replace />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
-        <Route path="/terms" element={<Navigate to="/privacy" replace />} />
+        <Route path="/terms" element={<TermsPage />} />
         <Route path="/sitemap" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

@@ -79,22 +79,20 @@ export default function Footer() {
           <div>
             <ColHeading>For Business, Call</ColHeading>
             <address className="mt-5 border-t border-[var(--on-dark-line)] pt-4 not-italic">
-              <a href="tel:+919618457234" className="u-link inline-block text-sm font-semibold text-[var(--on-dark)]">
+              <a href="tel:+919618457234" className="u-link block text-sm font-semibold text-[var(--on-dark)]">
                 +91 9618457234
               </a>
-              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-2 inline-block break-all text-sm font-semibold text-[var(--on-dark)]">
+              <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-2 block break-all text-sm font-semibold text-[var(--on-dark)]">
                 {CONTACT_EMAIL}
               </a>
             </address>
-            <p className="mt-6 text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              I reply personally, usually within one working day.
-            </p>
           </div>
         </div>
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--on-dark-line)] py-6 text-[13px] text-[var(--on-dark-dim)]">
           <p>© {new Date().getFullYear()} Priyankar P. All rights reserved.</p>
           <nav className="flex gap-6" aria-label="Legal">
             <Link to="/privacy" className="u-link">Privacy</Link>
+            <Link to="/terms" className="u-link">Terms</Link>
           </nav>
         </div>
       </div>

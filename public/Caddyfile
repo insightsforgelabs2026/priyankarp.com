@@ -10,7 +10,6 @@ redir @apex https://www.priyankarp.com{uri} 301
 redir /process /about 301
 redir /tools /services 301
 redir /sitemap / 301
-redir /terms /privacy 301
 
 # old service URLs -> new service pages
 redir /services/ux-diagnostic /services/ux-optimisation 301
