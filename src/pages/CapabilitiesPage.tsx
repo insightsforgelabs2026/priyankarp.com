@@ -26,7 +26,7 @@ const capabilities = [
   },
   {
     title: 'Frontend development',
-    desc: 'Responsive, accessible implementation of the designs we create. Design and build by the same hands means what gets designed is what ships.',
+    desc: 'Responsive, accessible implementation of the designs I create. Design and build by the same hands means what gets designed is what ships.',
   },
 ]
 
@@ -37,7 +37,7 @@ const proof = [
   'Clients in India and internationally, working remote-first across time zones.',
 ]
 
-/** Capabilities — what the company can do, as evidence, not adjectives. */
+/** Capabilities — what the practice can do, as evidence, not adjectives. */
 export default function CapabilitiesPage() {
   return (
     <Layout>
@@ -91,7 +91,7 @@ export default function CapabilitiesPage() {
           <Reveal>
             <SectionTag onDark label="Working together" className="max-w-md" />
             <h2 id="cap-how" className="t-sec mt-6 max-w-2xl text-[#e6f4ee]">
-              How that translates into working with us.
+              How that translates into working with me.
             </h2>
           </Reveal>
           <ul className="mt-12 grid grid-cols-1 gap-x-10 gap-y-8 md:grid-cols-2">

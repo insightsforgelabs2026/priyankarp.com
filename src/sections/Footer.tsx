@@ -20,7 +20,7 @@ export default function Footer() {
         {/* Colophon — quiet brand statement */}
         <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
           <p className="mt-2 max-w-4xl text-2xl font-semibold tracking-[-0.02em] md:text-3xl">
-            Founder-led digital product design for SaaS, AI and complex systems.
+            Independent product design for SaaS, AI and complex systems.
           </p>
         </div>
 
@@ -32,7 +32,7 @@ export default function Footer() {
               <span className="text-[18px] font-semibold tracking-[0.02em]">Priyankar P</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--on-dark-dim)]">
-              Founder-led digital product design for SaaS, AI and complex systems.
+              Independent product design for SaaS, AI and complex systems.
               Remote-first, working with teams worldwide.
             </p>
           </div>

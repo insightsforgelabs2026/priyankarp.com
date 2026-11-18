@@ -29,7 +29,7 @@ export interface Project {
   /** live product URL shown on listing cards, only when publicly accessible */
   liveUrl?: string
   tagline: string
-  /** Homepage card description, approved studio copy */
+  /** Homepage card description, approved practice copy */
   homeDesc: string
   result: string
   scope: string[]
@@ -211,7 +211,7 @@ export const projects: Project[] = [
       },
       { kind: 'image', n: '13', label: 'Final solution', shot: 1, alt: 'DawnPulse, the morning briefing experience', caption: 'The briefing is the interface: one plain-English read of the day, designed to be finished in sixty seconds.',
         notes: [
-          { label: 'What we changed', text: 'Replaced the configurable dashboard with a single written briefing. No filters, no chart-junk, nothing to set up before value arrives.' },
+          { label: 'What I changed', text: 'Replaced the configurable dashboard with a single written briefing. No filters, no chart-junk, nothing to set up before value arrives.' },
           { label: 'Why', text: 'Operators trust prose they can finish in sixty seconds more than charts they have to interpret. The design optimizes for being read, not explored.' },
         ] },
       { kind: 'image', n: '13', label: 'Final solution', shot: 2, alt: 'DawnPulse Data Health Score, graded A to F across six layers', caption: 'The Data Health Score grades data reliability layer by layer, attribution honesty, tracking integrity, freshness, completeness, channel efficiency, forecast reliability. Unrated layers are shown, never guessed.' },
@@ -392,7 +392,7 @@ export const projects: Project[] = [
       },
       { kind: 'image', n: '13', label: 'Final solution', shot: 2, alt: 'Framework First, one problem carried through all four stages', caption: 'See it in action: one real problem, returns spiking 34%, carried through Diagnose, Automate, Manage and Deliver on a single thread, no handoffs. The system demonstrates itself.',
         notes: [
-          { label: 'What we changed', text: 'Turned a loose curriculum into a visible four-stage system. Stage navigation, progress and templates share one structure on every page.' },
+          { label: 'What I changed', text: 'Turned a loose curriculum into a visible four-stage system. Stage navigation, progress and templates share one structure on every page.' },
           { label: 'Why', text: 'Learners drop off when they can’t see where they are. Making the method itself the interface keeps orientation free, so attention stays on the content.' },
         ] },
       { kind: 'image', n: '13', label: 'Final solution', shot: 1, alt: 'Framework First, the four stages and the foundation layer', caption: 'The four stages, visible on every page, with the cognition foundation layer underneath: how you decide under bias and pressure.' },

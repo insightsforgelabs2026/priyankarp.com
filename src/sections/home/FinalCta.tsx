@@ -21,8 +21,8 @@ export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
         <div className="mt-10 grid grid-cols-1 gap-12 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12">
           <Reveal delay={120} className="md:col-span-4">
             <p className="max-w-md text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
-              Tell us what you’re building and what isn’t working. You’ll hear back
-              personally from the founder, usually within one working day.
+              Tell me what you’re building and what isn’t working. You’ll hear back
+              from me personally, usually within one working day.
             </p>
             <p className="mt-6 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
               Prefer email?{' '}

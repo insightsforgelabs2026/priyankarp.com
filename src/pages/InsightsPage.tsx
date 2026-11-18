@@ -49,7 +49,7 @@ export default function InsightsPage() {
           </Reveal>
           <Reveal delay={120}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
-              Working notes from the practice: how we think about product decisions,
+              Working notes from the practice: how I think about product decisions,
               AI experiences and design systems, drawn from real engagements.
             </p>
           </Reveal>

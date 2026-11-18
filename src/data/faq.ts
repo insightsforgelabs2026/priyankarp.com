@@ -10,14 +10,14 @@ export interface FaqGroup {
 
 export const faqGroups: FaqGroup[] = [
   {
-    name: 'About the studio',
+    name: 'About the practice',
     items: [
       {
         q: 'Who will actually work on my project?',
-        a: 'The founder, personally, from the first conversation to the final deliverable. That’s the point of working with one senior designer: senior attention on the whole engagement, not just the pitch.',
+        a: 'I do, personally, from the first conversation to the final deliverable. That’s the point of working with one senior designer: senior attention on the whole engagement, not just the pitch.',
       },
       {
-        q: 'What kind of studio is this?',
+        q: 'What kind of practice is this?',
         a: 'An independent product design practice: one senior designer working across product design, UX strategy, SaaS branding and design systems. There’s no account layer and no junior bench: the person you talk to is the person who does the work and stands behind it.',
       },
       {
@@ -30,12 +30,12 @@ export const faqGroups: FaqGroup[] = [
     name: 'Services & scope',
     items: [
       {
-        q: 'What services does the studio offer?',
+        q: 'What services do you offer?',
         a: 'Three categories: Product Design (UX research, workflows, interfaces, design systems, developer handoff), UX Design and Audit, and Websites & Brand Design (brand identity, website UX/UI and frontend implementation). The 2-Week UX Diagnostic is available as a separate, clearly scoped service. Most engagements blend more than one; the scope defines exactly which.',
       },
       {
         q: 'Where should we start?',
-        a: 'Usually with the product audit. It finds what’s actually wrong before anyone spends money fixing it, and its roadmap stands on its own whether or not we work together afterwards. If you already know what needs designing, we can start with a project directly. For a rough sense of the stakes first, the workflow friction calculator on the Tools page estimates what an abandoned workflow costs each month.',
+        a: 'Usually with the product audit. It finds what’s actually wrong before anyone spends money fixing it, and its roadmap stands on its own whether or not we work together afterwards. If you already know what needs designing, you can start with a project directly. For a rough sense of the stakes first, the workflow friction calculator on the Tools page estimates what an abandoned workflow costs each month.',
       },
       {
         q: 'Do you only design, or do you also build?',

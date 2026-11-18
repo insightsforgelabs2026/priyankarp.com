@@ -6,11 +6,11 @@ import { Reveal } from '@/components/Reveal'
 const sections = [
   {
     title: 'What this policy covers',
-    body: 'This privacy policy explains how priyankarp.com, an independent design studio operated by Priyankar P, handles information when you visit this website or get in touch about a project.',
+    body: 'This privacy policy explains how priyankarp.com, the independent product design practice of Priyankar P, handles information when you visit this website or get in touch about a project.',
   },
   {
     title: 'Information you share',
-    body: 'If you contact the studio, by email or through the contact page, you may share your name, email address, company, website and details about your project. This information is used only to respond to your enquiry and, if we proceed, to scope and deliver the engagement. It is never sold, rented or shared with third parties for marketing.',
+    body: 'If you get in touch, by email or through the contact page, you may share your name, email address, company, website and details about your project. This information is used only to respond to your enquiry and, if we proceed, to scope and deliver the engagement. It is never sold, rented or shared with third parties for marketing.',
   },
   {
     title: 'Information collected automatically',
@@ -26,7 +26,7 @@ const sections = [
   },
   {
     title: 'Your rights',
-    body: 'You can ask at any time what information the studio holds about you, request a copy of it, or ask for it to be corrected or deleted. Email the studio and it will be handled promptly.',
+    body: 'You can ask at any time what information I hold about you, request a copy of it, or ask for it to be corrected or deleted. Email me and it will be handled promptly.',
   },
   {
     title: 'Changes to this policy',

@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="pb-16 pt-28 md:pb-24 md:pt-40">
           <Reveal>
-            <SectionTag onDark label="Founder-led digital product design" className="max-w-3xl" />
+            <SectionTag onDark label="Independent product design practice" className="max-w-3xl" />
           </Reveal>
           <Reveal delay={80}>
             <h1 id="hero-heading" className="t-hero mt-7 max-w-5xl">
@@ -24,7 +24,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              PriyankarP.com is a founder-led digital product design company. I help
+              PriyankarP.com is the independent product design practice of Priyankar P. I help
               businesses build better SaaS products, AI-powered experiences and scalable
               digital systems, working with clients in India and internationally.
             </p>
@@ -35,7 +35,7 @@ export default function Hero() {
                 Send Enquiry
               </Link>
               <Link to="/work" className="btn-ghost-on-dark">
-                See our work
+                See my work
               </Link>
             </div>
           </Reveal>

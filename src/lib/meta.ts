@@ -10,9 +10,9 @@ export interface RouteMeta {
 
 export const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'PriyankarP.com, Digital Product Design Company for SaaS and AI',
+    title: 'PriyankarP.com, Independent Product Design for SaaS and AI',
     description:
-      'Founder-led digital product design company. We design SaaS products, AI-powered experiences and scalable digital systems for clients in India and internationally.',
+      'Independent product design practice. I design SaaS products, AI-powered experiences and scalable digital systems for clients in India and internationally.',
   },
   '/services': {
     title: 'Services, Product Strategy, SaaS UX, AI Design, PriyankarP.com',
@@ -37,7 +37,7 @@ export const meta: Record<string, RouteMeta> = {
   '/contact': {
     title: 'Send Enquiry, PriyankarP.com',
     description:
-      'Tell us what you’re building and what isn’t working. You’ll hear back personally from the founder, usually within one working day.',
+      'Tell me what you’re building and what isn’t working. You’ll hear back from me personally, usually within one working day.',
   },
   '/privacy': {
     title: 'Privacy Policy, Priyankar P',
@@ -45,7 +45,7 @@ export const meta: Record<string, RouteMeta> = {
   },
   '/terms': {
     title: 'Terms & Conditions, Priyankar P',
-    description: 'The plain-language basis for using this website and working with the studio.',
+    description: 'The plain-language basis for using this website and working with me.',
   },
 }
 

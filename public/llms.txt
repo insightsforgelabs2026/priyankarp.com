@@ -1,7 +1,7 @@
-# PriyankarP.com, Digital Product Design Company
+# PriyankarP.com, Independent Product Design Practice
 
-> Founder-led digital product design company serving clients in India and
-> internationally. We help businesses build better SaaS products, AI-powered
+> Independent product design practice of Priyankar P, serving clients in India
+> and internationally. I help businesses build better SaaS products, AI-powered
 > experiences and scalable digital systems.
 
 ## Services
@@ -16,16 +16,16 @@
 
 Free intro call first, then a written scope with deliverables, timeline and
 commercials agreed before anything starts. No published pricing. Every
-engagement is led personally by the founder.
+engagement is led personally by me, Priyankar P.
 
 ## Key pages
 
 - [Home](https://www.priyankarp.com/): positioning, selected work, services
-- [Capabilities](https://www.priyankarp.com/capabilities): what the company can do
+- [Capabilities](https://www.priyankarp.com/capabilities): what I can do
 - [Services](https://www.priyankarp.com/services): the five services in detail
 - [DawnPulse case study](https://www.priyankarp.com/work/dawnpulse): marketing analytics product
 - [Framework First case study](https://www.priyankarp.com/work/framework-first): edtech learning platform
-- [About](https://www.priyankarp.com/about): the company and how it works
+- [About](https://www.priyankarp.com/about): who I am and how I work
 - [Insights](https://www.priyankarp.com/insights): working notes from the practice
 - [Contact](https://www.priyankarp.com/contact): book a free intro call
 

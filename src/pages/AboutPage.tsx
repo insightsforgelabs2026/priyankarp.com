@@ -64,7 +64,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={180}>
               <p className="mt-8 border-t border-[var(--border)] pt-5 text-sm font-semibold text-[var(--text-secondary)]">
-                <span className="text-[var(--ink)]">Priyankar P</span>, Founder & Independent Product Designer
+                <span className="text-[var(--ink)]">Priyankar P</span>, Independent Product Designer
               </p>
             </Reveal>
           </div>
@@ -73,7 +73,7 @@ export default function AboutPage() {
               <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-4">
                 <img
                   src="/priyankar-portrait.jpg"
-                  alt="Priyankar P, founder and product designer"
+                  alt="Priyankar P, independent product designer"
                   width="640"
                   height="963"
                   loading="eager"

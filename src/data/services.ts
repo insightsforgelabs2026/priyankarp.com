@@ -124,7 +124,7 @@ export const services: Service[] = [
       'Teams preparing a major build or repositioning and wanting the scope right first',
     ],
     engagement:
-      'A defined strategy engagement with a written scope. It runs over two to six weeks depending on the questions at stake: stakeholder and user research, synthesis, then a working session to agree positioning and priorities. The output is a roadmap and scope your team can execute immediately, with us or with your own designers.',
+      'A defined strategy engagement with a written scope. It runs over two to six weeks depending on the questions at stake: stakeholder and user research, synthesis, then a working session to agree positioning and priorities. The output is a roadmap and scope your team can execute immediately, with me or with your own designers.',
     finalCta: 'Not sure what to build next?',
     faqs: [
       {
@@ -178,7 +178,7 @@ export const services: Service[] = [
     ],
     engagement:
       'A defined project with a written scope. Deliverables, timeline and commercials are agreed before anything starts. The right shape for a redesign, an MVP or a launch.',
-    finalCta: 'Describe the product problem. We will give you an honest read.',
+    finalCta: 'Describe the product problem. I will give you an honest read.',
     faqs: [
       {
         q: 'Do you only design, or also build?',
@@ -235,7 +235,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: 'Do you build the AI models?',
-        a: 'No, we design the experience around them. The intent, context, transparency, feedback and control that make an AI feature usable and trustworthy.',
+        a: 'No, I design the experience around them. The intent, context, transparency, feedback and control that make an AI feature usable and trustworthy.',
       },
       {
         q: 'Can you work with our existing AI feature?',
@@ -282,7 +282,7 @@ export const services: Service[] = [
       'Engineering leaders who want design they can build from directly',
     ],
     engagement:
-      'A defined project with a written scope. We audit what exists, define the token and component architecture, design and document the library, and support your teams through adoption. Built to be maintained by your team after handoff.',
+      'A defined project with a written scope. I audit what exists, define the token and component architecture, design and document the library, and support your teams through adoption. Built to be maintained by your team after handoff.',
     finalCta: 'Tired of every screen looking slightly different?',
     faqs: [
       {
@@ -335,7 +335,7 @@ export const services: Service[] = [
       'Heads of Product who need evidence to settle what to fix first',
     ],
     engagement:
-      'The fixed two-week diagnostic is the usual starting point: week one, we agree the three to five core workflows to review and evaluate them against usability, accessibility and consistency standards; week two, findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed with a walkthrough call. Broader audits for larger products are scoped accordingly. The report stands on its own: act on it in-house or continue with us into design work.',
+      'The fixed two-week diagnostic is the usual starting point: week one, we agree the three to five core workflows to review and evaluate them against usability, accessibility and consistency standards; week two, findings are ranked by impact and effort and turned into a phased roadmap, delivered as a written report with annotated screens and closed with a walkthrough call. Broader audits for larger products are scoped accordingly. The report stands on its own: act on it in-house or continue with me into design work.',
     finalCta: 'Know something isn’t working? Find out what.',
     faqs: [
       {
@@ -344,7 +344,7 @@ export const services: Service[] = [
       },
       {
         q: 'What happens after the review?',
-        a: 'You decide. The roadmap stands on its own. Fix it in-house, or continue with us into design work. Either way, you know what to fix first and why.',
+        a: 'You decide. The roadmap stands on its own. Fix it in-house, or continue with me into design work. Either way, you know what to fix first and why.',
       },
     ],
     chain: ['Scope', 'Review', 'Rank', 'Roadmap', 'Walkthrough'],
