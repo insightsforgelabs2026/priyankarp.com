@@ -24,7 +24,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-7 max-w-[540px] text-[17px] leading-relaxed text-[var(--on-dark-dim)]">
-              PriyankarP.com is a founder-led digital product design company. We help
+              PriyankarP.com is a founder-led digital product design company. I help
               businesses build better SaaS products, AI-powered experiences and scalable
               digital systems, working with clients in India and internationally.
             </p>
