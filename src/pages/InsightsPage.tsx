@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
+import { track } from '@/lib/analytics'
 
 const notes = [
   {
@@ -80,8 +81,8 @@ export default function InsightsPage() {
                 senior read on it is a short conversation.
               </p>
               <div className="mt-6">
-                <Link to="/contact" className="btn">
-                  Send Enquiry
+                <Link to="/contact" className="btn" onClick={() => track('CTA', { type: 'primary', location: 'insights' })}>
+                  Start a project
                 </Link>
               </div>
             </div>

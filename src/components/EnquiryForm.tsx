@@ -1,25 +1,47 @@
-import { useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import { CONTACT_EMAIL, FORM_ENDPOINTS } from '@/lib/site'
+import { track } from '@/lib/analytics'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Label } from '@/components/ui/label'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 
 interface FormState {
   name: string
   email: string
   company: string
   phone: string
+  service: string
+  budget: string
+  timeline: string
   message: string
 }
 
-const initial: FormState = { name: '', email: '', company: '', phone: '', message: '' }
+const initial: FormState = { name: '', email: '', company: '', phone: '', service: '', budget: '', timeline: '', message: '' }
+
+/** The five services from src/data/services.ts, the fixed-scope entry point,
+ *  and an honest "not sure" option. */
+const SERVICE_OPTIONS = [
+  'Product Strategy',
+  'SaaS & Enterprise UX',
+  'AI Product Design',
+  'Design Systems',
+  'UX Optimisation',
+  'Two-week UX diagnostic',
+  'Not sure yet',
+]
+
+const BUDGET_OPTIONS = ['Under $5k', '$5k to $15k', '$15k to $50k', 'Above $50k', 'Prefer to discuss']
+
+const TIMELINE_OPTIONS = ['As soon as possible', 'Within 1 to 3 months', 'Exploring options']
 
 /**
  * EnquiryForm — the shared project-enquiry form, used on /contact and the
- * homepage Next Step section. Fields: Name, Business Email (required),
- * Company Name (required, text), Mobile Number (required) and Additional
- * Comments. Validation, honeypot and delivery endpoints are identical.
+ * homepage Next Step section. Required: Name, Business Email, Company Name,
+ * Service requirement, Project details. Optional: Mobile number, Budget,
+ * Timeline. Honeypot spam protection, loading/success/error states and
+ * FormSubmit delivery are unchanged; every field joins the payload.
  */
 export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: boolean; idPrefix?: string }) {
   const [form, setForm] = useState<FormState>(initial)
@@ -28,6 +50,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
   const [sending, setSending] = useState(false)
   const [sendError, setSendError] = useState(false)
   const [honey, setHoney] = useState('')
+  const startedRef = useRef(false)
 
   const labelCls = `mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`
   const errCls = `mt-1.5 text-sm font-semibold ${dark ? 'text-[var(--danger-on-dark)]' : 'text-[var(--danger)]'}`
@@ -35,13 +58,24 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
   const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setForm({ ...form, [k]: e.target.value })
 
+  const setSelect = (k: keyof FormState) => (v: string) => setForm({ ...form, [k]: v })
+
+  /** Form start: first focus of any field, once per page view. */
+  const onFirstFocus = () => {
+    if (!startedRef.current) {
+      startedRef.current = true
+      track('Form start')
+    }
+  }
+
   const validate = () => {
     const e: Partial<Record<keyof FormState, string>> = {}
     if (!form.name.trim()) e.name = 'Your name, please.'
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) e.email = 'A valid business email address, please.'
     if (!form.company.trim()) e.company = 'Your company name, please.'
-    if (!form.phone.trim()) e.phone = 'Your mobile number, please.'
-    else if (!/^[+()\-.\s\d]{7,18}$/.test(form.phone.trim())) e.phone = 'A valid mobile number, please. Digits, spaces and + only.'
+    if (form.phone.trim() && !/^[+()\-.\s\d]{7,18}$/.test(form.phone.trim()))
+      e.phone = 'A valid mobile number, please. Digits, spaces and + only.'
+    if (!form.service) e.service = 'Pick the closest service, or "Not sure yet".'
     if (form.message.trim().length < 10) e.message = 'A sentence or two about the project, please.'
     setErrors(e)
     return Object.keys(e).length === 0
@@ -59,6 +93,9 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         email: form.email,
         companyName: form.company,
         phone: form.phone,
+        serviceRequirement: form.service,
+        budget: form.budget,
+        timeline: form.timeline,
         message: form.message,
         _subject: `Project enquiry from ${form.name}`,
       }
@@ -74,6 +111,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         ),
       )
       setSent(true)
+      track('Form submit')
     } catch {
       setSendError(true)
     } finally {
@@ -94,38 +132,80 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
   }
 
   return (
-    <form onSubmit={submit} noValidate className={`space-y-7 ${dark ? 'enquiry-dark' : ''}`}>
+    <form onSubmit={submit} noValidate onFocusCapture={onFirstFocus} className={`space-y-7 ${dark ? 'enquiry-dark' : ''}`}>
       <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
         <div>
           <Label htmlFor={`${idPrefix}-name`} className={labelCls}>Name *</Label>
-          <Input id={`${idPrefix}-name`} type="text" value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? `${idPrefix}-e-name` : undefined} autoComplete="name" />
+          <Input name="name" id={`${idPrefix}-name`} type="text" value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? `${idPrefix}-e-name` : undefined} autoComplete="name" />
           {errors.name && <p id={`${idPrefix}-e-name`} role="alert" className={errCls}>{errors.name}</p>}
         </div>
         <div>
           <Label htmlFor={`${idPrefix}-email`} className={labelCls}>Business Email *</Label>
-          <Input id={`${idPrefix}-email`} type="email" value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? `${idPrefix}-e-email` : undefined} autoComplete="email" />
+          <Input name="email" id={`${idPrefix}-email`} type="email" value={form.email} onChange={set('email')} aria-invalid={!!errors.email} aria-describedby={errors.email ? `${idPrefix}-e-email` : undefined} autoComplete="email" />
           {errors.email && <p id={`${idPrefix}-e-email`} role="alert" className={errCls}>{errors.email}</p>}
         </div>
       </div>
       <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
         <div>
           <Label htmlFor={`${idPrefix}-company`} className={labelCls}>Company Name *</Label>
-          <Input id={`${idPrefix}-company`} type="text" value={form.company} onChange={set('company')} aria-invalid={!!errors.company} aria-describedby={errors.company ? `${idPrefix}-e-company` : undefined} autoComplete="organization" />
+          <Input name="company" id={`${idPrefix}-company`} type="text" value={form.company} onChange={set('company')} aria-invalid={!!errors.company} aria-describedby={errors.company ? `${idPrefix}-e-company` : undefined} autoComplete="organization" />
           {errors.company && <p id={`${idPrefix}-e-company`} role="alert" className={errCls}>{errors.company}</p>}
         </div>
         <div>
-          <Label htmlFor={`${idPrefix}-phone`} className={labelCls}>Mobile Number *</Label>
-          <Input id={`${idPrefix}-phone`} type="tel" value={form.phone} onChange={set('phone')} aria-invalid={!!errors.phone} aria-describedby={errors.phone ? `${idPrefix}-e-phone` : undefined} autoComplete="tel" />
+          <Label htmlFor={`${idPrefix}-phone`} className={labelCls}>Mobile Number (optional)</Label>
+          <Input name="phone" id={`${idPrefix}-phone`} type="tel" value={form.phone} onChange={set('phone')} aria-invalid={!!errors.phone} aria-describedby={errors.phone ? `${idPrefix}-e-phone` : undefined} autoComplete="tel" />
           {errors.phone && <p id={`${idPrefix}-e-phone`} role="alert" className={errCls}>{errors.phone}</p>}
         </div>
       </div>
       <div>
-        <Label htmlFor={`${idPrefix}-message`} className={labelCls}>Additional Comments *</Label>
-        <Textarea id={`${idPrefix}-message`} rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? `${idPrefix}-e-message` : undefined} placeholder="What are you building, what’s not working about it, and what would success look like?" />
+        <Label htmlFor={`${idPrefix}-service`} className={labelCls}>Service Requirement *</Label>
+        <Select value={form.service} onValueChange={setSelect('service')}>
+          <SelectTrigger id={`${idPrefix}-service`} aria-invalid={!!errors.service} aria-describedby={errors.service ? `${idPrefix}-e-service` : undefined}>
+            <SelectValue placeholder="What do you need help with?" />
+          </SelectTrigger>
+          <SelectContent>
+            {SERVICE_OPTIONS.map((o) => (
+              <SelectItem key={o} value={o}>{o}</SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
+        {errors.service && <p id={`${idPrefix}-e-service`} role="alert" className={errCls}>{errors.service}</p>}
+      </div>
+      <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
+        <div>
+          <Label htmlFor={`${idPrefix}-budget`} className={labelCls}>Budget (optional)</Label>
+          <Select value={form.budget} onValueChange={setSelect('budget')}>
+            <SelectTrigger id={`${idPrefix}-budget`}>
+              <SelectValue placeholder="A rough range is fine" />
+            </SelectTrigger>
+            <SelectContent>
+              {BUDGET_OPTIONS.map((o) => (
+                <SelectItem key={o} value={o}>{o}</SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+        <div>
+          <Label htmlFor={`${idPrefix}-timeline`} className={labelCls}>Timeline (optional)</Label>
+          <Select value={form.timeline} onValueChange={setSelect('timeline')}>
+            <SelectTrigger id={`${idPrefix}-timeline`}>
+              <SelectValue placeholder="When do you want to start?" />
+            </SelectTrigger>
+            <SelectContent>
+              {TIMELINE_OPTIONS.map((o) => (
+                <SelectItem key={o} value={o}>{o}</SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+      </div>
+      <div>
+        <Label htmlFor={`${idPrefix}-message`} className={labelCls}>Project Details *</Label>
+        <Textarea name="message" id={`${idPrefix}-message`} rows={5} value={form.message} onChange={set('message')} aria-invalid={!!errors.message} aria-describedby={errors.message ? `${idPrefix}-e-message` : undefined} placeholder="What are you building, what’s not working about it, and what would success look like?" />
         {errors.message && <p id={`${idPrefix}-e-message`} role="alert" className={errCls}>{errors.message}</p>}
       </div>
       {/* spam trap — invisible to humans */}
-      <input type="text" value={honey} onChange={(e) => setHoney(e.target.value)} className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input type="text" name="_honey" value={honey} onChange={(e) => setHoney(e.target.value)} className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       {sendError && (
         <p role="alert" className="rounded-md border border-[var(--danger)] bg-[var(--surface)] p-4 text-sm font-semibold text-[var(--danger)]">
           The message couldn’t be sent. Please email{' '}
@@ -133,7 +213,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         </p>
       )}
       <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
-        {sending ? 'Sending…' : 'Send Enquiry'}
+        {sending ? 'Sending…' : 'Start a project'}
       </Button>
     </form>
   )

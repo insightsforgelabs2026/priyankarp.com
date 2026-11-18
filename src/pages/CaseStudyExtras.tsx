@@ -186,6 +186,7 @@ function OutcomesSection({ s, project }: { s: Extract<StorySection, { kind: 'out
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto max-w-[1360px]">
+        <h2 className="t-sec text-[var(--ink)]">{s.label}</h2>
         <ol className="mt-10 grid grid-cols-1 gap-px border border-[var(--border)] bg-[var(--border)] sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(240px,1fr))]">
           {project.outcomes.map((o, i) => (
             <Reveal as="li" key={o.label} delay={i * 70} className="bg-[var(--bg)] p-8 md:p-10">

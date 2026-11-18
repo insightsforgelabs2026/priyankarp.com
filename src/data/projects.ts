@@ -215,7 +215,7 @@ export const projects: Project[] = [
           { label: 'Why', text: 'Operators trust prose they can finish in sixty seconds more than charts they have to interpret. The design optimizes for being read, not explored.' },
         ] },
       { kind: 'image', n: '13', label: 'Final solution', shot: 2, alt: 'DawnPulse Data Health Score, graded A to F across six layers', caption: 'The Data Health Score grades data reliability layer by layer, attribution honesty, tracking integrity, freshness, completeness, channel efficiency, forecast reliability. Unrated layers are shown, never guessed.' },
-      { kind: 'outcomes', n: '14', label: 'Impact & outcomes' },
+      { kind: 'outcomes', n: '14', label: 'What shipped' },
       {
         kind: 'text', n: '15', label: 'Reflection', title: 'What this project confirmed',
         body: [
@@ -396,7 +396,7 @@ export const projects: Project[] = [
           { label: 'Why', text: 'Learners drop off when they can’t see where they are. Making the method itself the interface keeps orientation free, so attention stays on the content.' },
         ] },
       { kind: 'image', n: '13', label: 'Final solution', shot: 1, alt: 'Framework First, the four stages and the foundation layer', caption: 'The four stages, visible on every page, with the cognition foundation layer underneath: how you decide under bias and pressure.' },
-      { kind: 'outcomes', n: '14', label: 'Impact & outcomes' },
+      { kind: 'outcomes', n: '14', label: 'What shipped' },
       {
         kind: 'text', n: '15', label: 'Reflection', title: 'What this project confirmed',
         body: [

@@ -14,6 +14,11 @@ export const meta: Record<string, RouteMeta> = {
     description:
       'Independent product design practice. I design SaaS products, AI-powered experiences and scalable digital systems for clients in India and internationally.',
   },
+  '/work': {
+    title: 'Work, Case Studies, Priyankar P',
+    description:
+      'Two shipped products, designed personally from research to shipped interface: DawnPulse, a client SaaS product, and Framework First, my own venture. Read the full case studies.',
+  },
   '/services': {
     title: 'Services, Product Strategy, SaaS UX, AI Design, PriyankarP.com',
     description:
@@ -32,10 +37,10 @@ export const meta: Record<string, RouteMeta> = {
   '/about': {
     title: 'About, PriyankarP.com',
     description:
-      'Independent product design, led personally. 20+ years across design, digital and front-end development; 10+ years in UX and product design.',
+      'Independent product design, led personally. 18+ years across design, digital and front-end development; 10+ years in UX and product design.',
   },
   '/contact': {
-    title: 'Send Enquiry, PriyankarP.com',
+    title: 'Start a project, Priyankar P',
     description:
       'Tell me what you’re building and what isn’t working. You’ll hear back from me personally, usually within one working day.',
   },
@@ -80,6 +85,7 @@ export function routeMeta(rawPathname: string): RouteMeta {
 /** Every public route — used by the sitemap and the prerender build. */
 export const allRoutes: string[] = [
   '/',
+  '/work',
   ...projects.map((p) => `/work/${p.slug}`),
   '/services',
   ...services.map((s) => `/services/${s.slug}`),

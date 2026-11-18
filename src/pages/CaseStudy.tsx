@@ -4,6 +4,7 @@ import { getProject, projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
 import { StoryBlocks } from '@/pages/CaseStudyExtras'
+import { track } from '@/lib/analytics'
 
 /**
  * Case study — a fifteen-part editorial product story:
@@ -39,6 +40,19 @@ export default function CaseStudy() {
           <Reveal delay={160}>
             <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{project.overview}</p>
           </Reveal>
+          <Reveal delay={200}>
+            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
+              <a
+                href={project.liveUrl ?? project.url}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-pale"
+                onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
+              >
+                Visit the live product
+              </a>
+            </div>
+          </Reveal>
           <Reveal delay={220}>
             <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
               <div>
@@ -52,7 +66,13 @@ export default function CaseStudy() {
               <div>
                 <dt className="font-semibold text-[var(--on-dark-dim)]">Live</dt>
                 <dd className="mt-1">
-                  <a href={project.url} target="_blank" rel="noreferrer" className="u-link font-semibold text-[var(--brand-on-dark)]">
+                  <a
+                    href={project.liveUrl ?? project.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="u-link font-semibold text-[var(--brand-on-dark)]"
+                    onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
+                  >
                     Visit site
                   </a>
                 </dd>
@@ -85,7 +105,11 @@ export default function CaseStudy() {
       {/* Next project */}
       <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-label="Next case study">
         <Reveal className="mx-auto max-w-[1360px]">
-          <Link to={`/work/${next.slug}`} className="group block">
+          <Link
+            to={`/work/${next.slug}`}
+            className="group block"
+            onClick={() => track('Portfolio', { project: next.slug, where: 'case-study-next' })}
+          >
             <h3 className="t-sec text-[var(--ink)] transition-colors group-hover:text-[var(--brand-text)]">{next.name}</h3>
             <p className="mt-2 text-[15px] text-[var(--text-secondary)]">{next.result}.</p>
           </Link>

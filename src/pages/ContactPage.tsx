@@ -40,7 +40,7 @@ export default function ContactPage() {
                   Not sure where to begin? A fixed-scope diagnostic of your key workflows.
                   Findings, prioritised fixes and a roadmap in two weeks. The clearest first step.
                 </p>
-                <Link to="/services/ux-diagnostic" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--brand-text)]">
+                <Link to="/services/ux-optimisation" className="u-link mt-4 inline-block text-sm font-semibold text-[var(--brand-text)]">
                   See how it works
                 </Link>
               </div>

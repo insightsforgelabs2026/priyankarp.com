@@ -57,8 +57,12 @@
 
     <!--
       Analytics (optional): the site ships with NO tracking.
-      To enable Plausible, create a site for priyankarp.com at plausible.io,
-      then uncomment the line below and rebuild. Nothing else is required.
+      The app already sends privacy-friendly custom events (CTA clicks,
+      portfolio clicks, service views, form start/submit) through
+      window.plausible when it is present; no PII is ever sent.
+      To enable Plausible: create a site at plausible.io, uncomment the
+      script tag below, set data-domain to your registered domain, and
+      rebuild. Nothing else is required.
       <script defer data-domain="priyankarp.com" src="https://plausible.io/js/script.js"></script>
     -->
 

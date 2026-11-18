@@ -1,7 +1,9 @@
+import { useEffect } from 'react'
 import { Link, Navigate, useParams } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
+import { track } from '@/lib/analytics'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
 /**
@@ -12,6 +14,11 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 export default function ServicePage() {
   const { slug } = useParams()
   const s = services.find((x) => x.slug === slug)
+
+  useEffect(() => {
+    if (s) track('Service view', { service: s.slug })
+  }, [s])
+
   if (!s) return <Navigate to="/services" replace />
 
   return (
@@ -42,7 +49,7 @@ export default function ServicePage() {
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9">
-              <Link to="/contact" className="btn">
+              <Link to="/contact" className="btn" onClick={() => track('CTA', { type: 'primary', location: 'service' })}>
                 {s.cta}
               </Link>
             </div>

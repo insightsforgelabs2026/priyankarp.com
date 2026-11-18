@@ -4,22 +4,22 @@ const steps = [
   {
     n: '01',
     t: 'Discover',
-    d: 'Understand your business, users and current challenges.',
+    d: 'Understand your business, users and current challenges. You describe the problem; you get an honest read on whether I’m the right fit.',
   },
   {
     n: '02',
     t: 'Define',
-    d: 'Agree on priorities, requirements and what success should look like.',
+    d: 'Agree on priorities, requirements and what success should look like. You get a written scope with deliverables, timeline and commercials before anything starts.',
   },
   {
     n: '03',
     t: 'Structure',
-    d: 'Map the flows, screens and information architecture before pixels.',
+    d: 'Map the flows, screens and information architecture before pixels. Progress is visible weekly, not saved for a big reveal.',
   },
   {
     n: '04',
     t: 'Design',
-    d: 'Develop, test and refine the experience to developer-ready detail.',
+    d: 'Develop, test and refine the experience to developer-ready detail, so your team can build from it directly.',
   },
 ]
 

@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate, useLocation } from 'react-router'
 import { useEffect } from 'react'
 import Home from '@/pages/Home'
+import WorkPage from '@/pages/WorkPage'
 import CaseStudy from '@/pages/CaseStudy'
 import ServicesPage from '@/pages/ServicesPage'
 import ServicePage from '@/pages/ServicePage'
@@ -60,8 +61,7 @@ export default function App() {
       <ScrollManager />
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* "Work" in the nav points at the first case study; there is no index page */}
-        <Route path="/work" element={<Navigate to="/work/dawnpulse" replace />} />
+        <Route path="/work" element={<WorkPage />} />
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/work/frameworkfirst" element={<Navigate to="/work/framework-first" replace />} />
         <Route path="/services" element={<ServicesPage />} />

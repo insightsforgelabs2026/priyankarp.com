@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { Menu, Moon, Sun } from 'lucide-react'
 import { navServices } from '@/data/services'
+import { track } from '@/lib/analytics'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
@@ -158,7 +159,7 @@ export default function Header() {
               {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </Button>
             <Button asChild size="lg" className="hidden rounded-[var(--r-lg)] text-[13px] font-semibold tracking-[0.02em] lg:inline-flex">
-              <Link to="/contact">Send Enquiry</Link>
+              <Link to="/contact" onClick={() => track('CTA', { type: 'primary', location: 'header' })}>Start a project</Link>
             </Button>
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
@@ -223,8 +224,14 @@ export default function Header() {
                     )}
                     <li className="pt-4">
                       <Button asChild size="lg" className="w-full justify-center">
-                        <Link to="/contact" onClick={() => setOpen(false)}>
-                          Send Enquiry
+                        <Link
+                          to="/contact"
+                          onClick={() => {
+                            track('CTA', { type: 'primary', location: 'header' })
+                            setOpen(false)
+                          }}
+                        >
+                          Start a project
                         </Link>
                       </Button>
                     </li>

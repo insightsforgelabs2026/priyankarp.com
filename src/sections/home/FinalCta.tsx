@@ -11,7 +11,7 @@ export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
       <div className="mx-auto max-w-[1360px]">
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-page max-w-4xl">
-            Send Enquiry.
+            Start a project.
           </h2>
         </Reveal>
         <div className="mt-10 grid grid-cols-1 gap-12 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12">

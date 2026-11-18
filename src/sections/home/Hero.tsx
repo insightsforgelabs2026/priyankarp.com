@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
+import { track } from '@/lib/analytics'
 
 /**
  * 01 — HERO. Portfolio-style banner on a deep-forest band: availability chip,
@@ -40,11 +41,11 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={240}>
             <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-4">
-              <Link to="/contact" className="btn-pale">
-                Send Enquiry
+              <Link to="/contact" className="btn-pale" onClick={() => track('CTA', { type: 'primary', location: 'hero' })}>
+                Start a project
               </Link>
-              <Link to="/work" className="btn-ghost-on-dark">
-                See my work
+              <Link to="/work" className="btn-ghost-on-dark" onClick={() => track('CTA', { type: 'secondary', location: 'hero' })}>
+                Explore selected work
               </Link>
             </div>
           </Reveal>

@@ -49,12 +49,12 @@ export default function AboutPage() {
           <div className="md:col-span-8">
             <Reveal delay={60}>
               <h1 id="about-hero" className="t-page max-w-[18ch] text-[var(--ink)]">
-                Twenty years of design experience, applied by the person you actually talk to.
+                18+ years of design experience, applied by the person you actually talk to.
               </h1>
             </Reveal>
             <Reveal delay={120}>
               <p className="t-lede mt-6 max-w-[56ch] text-[var(--text-secondary)]">
-                20 years of experience across design, digital and technology. Independent by choice,
+                18+ years of experience across design, digital and technology. Independent by choice,
                 involved in every decision.
               </p>
             </Reveal>
@@ -87,7 +87,7 @@ export default function AboutPage() {
           <div className="md:col-span-5">
             <Reveal delay={60}>
               <h2 id="story-heading" className="t-sec text-[var(--ink)]">
-                Twenty years of learning how design works across different disciplines.
+                18+ years of learning how design works across different disciplines.
               </h2>
             </Reveal>
           </div>
@@ -95,7 +95,7 @@ export default function AboutPage() {
             <Reveal delay={100}>
               <div className="max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
                 <p>
-                  I’m Priyankar, an independent product designer with 20 years of professional experience
+                  I’m Priyankar, an independent product designer with 18+ years of professional experience
                   spanning graphic design, web design, frontend development and digital product design.
                 </p>
                 <p>

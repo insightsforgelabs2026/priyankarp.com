@@ -26,7 +26,6 @@ redir /services/figma-design-prototyping /services/design-systems 301
 redir /services/legacy-modernization /services 301
 
 # legacy/alias page URLs -> canonical pages
-redir /work /work/dawnpulse 301
 redir /work/frameworkfirst /work/framework-first 301
 redir /studio /about 301
 redir /insights-old /insights 301

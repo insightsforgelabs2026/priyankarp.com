@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
+import { track } from '@/lib/analytics'
 
 const capabilities = [
   {
@@ -30,7 +31,7 @@ const capabilities = [
 ]
 
 const proof = [
-  'Every engagement led personally by a senior designer with 20 years across design and technology.',
+  'Every engagement led personally by a senior designer with 18+ years across design and technology.',
   'Written scope with deliverables, timeline and commercials agreed before anything starts.',
   'Design arrives buildable: specs, states and the reasoning behind each decision.',
   'Clients in India and internationally, working remote-first across time zones.',
@@ -55,8 +56,8 @@ export default function CapabilitiesPage() {
           </Reveal>
           <Reveal delay={180}>
             <div className="mt-9">
-              <Link to="/contact" className="btn">
-                Send Enquiry
+              <Link to="/contact" className="btn" onClick={() => track('CTA', { type: 'primary', location: 'capabilities' })}>
+                Start a project
               </Link>
             </div>
           </Reveal>

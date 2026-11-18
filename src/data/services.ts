@@ -95,7 +95,7 @@ export const services: Service[] = [
     hero: 'Build the right thing before you build it well.',
     sub: 'Positioning, roadmap and scope decisions for SaaS products, made with senior product and design judgement before budget goes into development.',
     tagline: 'Decide what to build, in what order, and why.',
-    cta: 'Send Enquiry',
+    cta: 'Start a project',
     problems: [
       'A roadmap driven by requests, not evidence',
       'Features shipped that users never adopt',
@@ -146,7 +146,7 @@ export const services: Service[] = [
     hero: 'Make your product easier to use.',
     sub: 'Clarify complex workflows, organise information and create interfaces that hold up under real workloads, from MVP to multi-role enterprise platforms.',
     tagline: 'Clear experiences for complicated product problems.',
-    cta: 'Send Enquiry',
+    cta: 'Start a project',
     problems: [
       'Confusing workflows',
       'Poor navigation',
@@ -199,7 +199,7 @@ export const services: Service[] = [
     hero: 'Make AI products easier to understand and trust.',
     sub: 'Design AI-powered experiences that communicate clearly, support human judgement and give people control over important decisions.',
     tagline: 'AI features people understand, trust and control.',
-    cta: 'Send Enquiry',
+    cta: 'Start a project',
     problems: [
       'Unclear AI behavior',
       'Low trust in the output',
@@ -252,7 +252,7 @@ export const services: Service[] = [
     hero: 'One component language across every team and product.',
     sub: 'A documented, buildable design system that keeps design consistent, speeds up development and stops every team reinventing the same components.',
     tagline: 'Design once. Ship consistently everywhere.',
-    cta: 'Send Enquiry',
+    cta: 'Start a project',
     problems: [
       'The same component designed five different ways',
       'Design and code drifting further apart each release',
@@ -304,7 +304,7 @@ export const services: Service[] = [
     hero: 'Find what is costing you users. Fix what matters first.',
     sub: 'A structured review of your product’s key workflows, with severity-ranked findings and a prioritised roadmap of what to fix first. Available as a fixed two-week diagnostic.',
     tagline: 'Two weeks. One clear picture of what to fix first.',
-    cta: 'Send Enquiry',
+    cta: 'Start a project',
     problems: [
       'Users getting stuck',
       'Activation or onboarding drop-off you can’t explain',
