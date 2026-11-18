@@ -3,18 +3,24 @@ import { Reveal } from '@/components/Reveal'
 import HeroBackground from '@/components/HeroBackground'
 
 /**
- * 01 — HERO. Compact editorial lead on a deep-forest band: section tag,
- * large tight-tracked display headline, short standfirst, CTA. Text-led,
- * generous whitespace, no banner artwork.
+ * 01 — HERO. Portfolio-style banner on a deep-forest band: availability chip,
+ * large tight-tracked display headline, info chip row (role, experience,
+ * location), CTA pair. Text-led, generous whitespace, no banner artwork.
  */
 export default function Hero() {
   return (
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <HeroBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="pb-16 pt-28 md:pb-24 md:pt-40">
+        <div className="pb-20 pt-28 md:pb-28 md:pt-40">
+          <Reveal>
+            <p className="inline-flex items-center gap-2.5 rounded-full border border-[var(--on-dark-line)] px-4 py-2 text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-on-dark)]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand-on-dark)]" aria-hidden />
+              Available for new projects
+            </p>
+          </Reveal>
           <Reveal delay={80}>
-            <h1 id="hero-heading" className="t-hero max-w-5xl">
+            <h1 id="hero-heading" className="t-hero mt-8 max-w-5xl">
               I design complex SaaS products so people understand them.
             </h1>
           </Reveal>
@@ -25,7 +31,14 @@ export default function Hero() {
               digital systems, working with clients in India and internationally.
             </p>
           </Reveal>
-          <Reveal delay={220}>
+          <Reveal delay={200}>
+            <ul className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--on-dark-line)] pt-6 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)]" aria-label="Profile facts">
+              <li>Independent Product Designer</li>
+              <li>18+ years of experience</li>
+              <li>India, working worldwide</li>
+            </ul>
+          </Reveal>
+          <Reveal delay={240}>
             <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-4">
               <Link to="/contact" className="btn-pale">
                 Send Enquiry
