@@ -144,7 +144,7 @@ export const services: Service[] = [
     title: 'SaaS & Enterprise UX',
     mark: 'layers',
     hero: 'Make your product easier to use.',
-    sub: 'Clarify complex workflows, organise information and create interfaces that help people get things done, from MVP to multi-role enterprise platforms.',
+    sub: 'Clarify complex workflows, organise information and create interfaces that hold up under real workloads, from MVP to multi-role enterprise platforms.',
     tagline: 'Clear experiences for complicated product problems.',
     cta: 'Send Enquiry',
     problems: [

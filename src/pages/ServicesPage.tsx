@@ -51,7 +51,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="svc-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
-              Design support for your next stage of growth.
+              Five ways I work on products, from deciding what to build to fixing what's broken.
             </h1>
           </Reveal>
           <Reveal delay={120}>
@@ -91,7 +91,7 @@ export default function ServicesPage() {
             <Reveal delay={90}>
               <p className="mt-6">
                 <Link to={`/services/${s.slug}`} className="u-link text-sm font-semibold text-[var(--brand-text)]">
-                  Explore {s.title}
+                  See {s.title}
                 </Link>
               </p>
             </Reveal>

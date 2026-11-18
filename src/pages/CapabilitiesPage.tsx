@@ -48,7 +48,7 @@ export default function CapabilitiesPage() {
           </Reveal>
           <Reveal delay={60}>
             <h1 id="cap-hero" className="t-page mt-8 max-w-3xl text-[var(--ink)]">
-              Everything a product needs, from first decision to shipped interface.
+              Research, structure, interface, systems and build. One person for all of it.
             </h1>
           </Reveal>
           <Reveal delay={120}>

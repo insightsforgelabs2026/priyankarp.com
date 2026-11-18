@@ -23,7 +23,7 @@ const journey = [
   {
     n: '04',
     title: 'Product design',
-    desc: 'Complex workflows, information architecture and enterprise products, where all of it comes together.',
+    desc: 'Complex workflows, information architecture and enterprise products. The discipline the other three were pointing at.',
   },
 ]
 
@@ -53,7 +53,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={60}>
               <h1 id="about-hero" className="t-page mt-6 max-w-[18ch] text-[var(--ink)]">
-                Experienced design thinking, direct from the person doing the work.
+                Twenty years of design experience, applied by the person you actually talk to.
               </h1>
             </Reveal>
             <Reveal delay={120}>
@@ -130,7 +130,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={60}>
             <h2 id="journey-heading" className="t-sec mt-6 max-w-2xl text-[#e6f4ee]">
-              Different disciplines. One continuous design journey.
+              Four disciplines, learned in order. Each one is still in the work.
             </h2>
           </Reveal>
           <ol className="mt-10 border-t border-[var(--on-dark-line)]">
@@ -200,14 +200,13 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={120}>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">
-                Whether you’re building a new product or improving an existing platform,
-                let’s discuss what you need.
+                If your product is hard to use or hard to explain, tell me what it does and where it breaks.
               </p>
             </Reveal>
             <Reveal delay={160}>
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link to="/work" className="u-link inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--ink)]">
-                  Explore my work
+                  See the work
                 </Link>
               </div>
             </Reveal>

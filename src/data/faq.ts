@@ -14,7 +14,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: 'Who will actually work on my project?',
-        a: 'I do, personally, from the first conversation to the final deliverable. That’s the point of working with one senior designer: senior attention on the whole engagement, not just the pitch.',
+        a: 'I do, personally, from the first conversation to the final deliverable. That’s the point of working with one senior designer: senior attention on the whole engagement, the pitch included.',
       },
       {
         q: 'What kind of practice is this?',

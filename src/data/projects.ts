@@ -239,7 +239,7 @@ export const projects: Project[] = [
     url: 'https://www.frameworkfirst.site/',
     category: 'Own venture, EdTech, Learning Platform',
     liveUrl: 'https://www.frameworkfirst.site/',
-    tagline: 'Learn when to use each framework, not just how',
+    tagline: 'Learn when each framework fits, not only how it works.',
     homeDesc: 'Thirty courses, four stages and one question, which framework fits this situation? A text-first learning platform for working professionals, designed from first principle to shipped product.',
     result: '30 courses structured into a four-stage learning system',
     scope: ['Brand Identity', 'UX Architecture', 'Website Design', 'Design System'],
@@ -300,7 +300,7 @@ export const projects: Project[] = [
     shots: ['frameworkfirst-hero', 'frameworkfirst-1', 'frameworkfirst-2', 'frameworkfirst-3'],
     story: [
       {
-        kind: 'context', n: '01', label: 'Project overview', title: 'Learn when to use each framework, not just how',
+        kind: 'context', n: '01', label: 'Project overview', title: 'Judgment first: when, before how',
         body: [
           'Framework First Academy teaches analysts and operators the judgment layer most courses skip: when to use each framework. Thirty courses across four stages, Diagnose, Automate, Manage, Deliver, taught text-first for working professionals.',
           'I designed the brand, the marketing site and the complete learning experience: brand system, information architecture, course UX and the component library behind it.',

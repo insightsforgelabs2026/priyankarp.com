@@ -37,8 +37,8 @@ export default function Footer() {
             </p>
           </div>
           {/* Explore */}
-          <nav aria-label="Explore">
-            <ColHeading>Explore</ColHeading>
+          <nav aria-label="Pages">
+            <ColHeading>Pages</ColHeading>
             <ul className="mt-5 border-t border-[var(--on-dark-line)] text-sm font-semibold">
               {[
                 ['Work', '/work'],
