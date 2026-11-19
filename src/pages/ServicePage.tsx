@@ -127,7 +127,7 @@ export default function ServicePage() {
                 <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">Deliverables</p>
                 <ul className="mt-4 space-y-2 text-sm font-semibold text-[var(--ink)]">
                   {s.deliverables.map((d) => (
-                    <li key={d} className="border-b border-[var(--border-strong)]/40 pb-2 last:border-0">
+                    <li key={d}>
                       {d}
                     </li>
                   ))}

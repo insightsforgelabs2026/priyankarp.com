@@ -26,7 +26,7 @@ export default function CaseStudy() {
         <MeshBackground />
         <div className="relative mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-[72px]">
           <Reveal>
-            <nav className="text-[13px] font-semibold uppercase tracking-[0.1em] text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
+            <nav className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
                 <li><Link to="/work" className="u-link text-[var(--brand-on-dark)]">Work</Link></li>
                 <li aria-hidden><span className="mx-2">/</span></li>

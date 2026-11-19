@@ -47,7 +47,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
           <Reveal delay={60}>
             <h1 id="svc-hero" className="t-page max-w-3xl text-[var(--ink)]">
-              Five ways I work on products, from deciding what to build to fixing what's broken.
+              Five ways I work on products, from deciding what to build to fixing what’s broken.
             </h1>
           </Reveal>
           <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
