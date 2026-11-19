@@ -30,8 +30,8 @@ export default function Footer() {
             </p>
           </div>
           {/* Explore */}
-          <nav aria-label="Pages">
-            <ColHeading>Pages</ColHeading>
+          <nav aria-label="Quick links">
+            <ColHeading>Quick links</ColHeading>
             <ul className="mt-5 border-t border-[var(--on-dark-line)] text-sm font-semibold">
               {[
                 ['Work', '/work'],
