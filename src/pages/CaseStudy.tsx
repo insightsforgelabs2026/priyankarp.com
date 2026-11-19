@@ -43,7 +43,7 @@ export default function CaseStudy() {
                 href={project.liveUrl ?? project.url}
                 target="_blank"
                 rel="noreferrer"
-                className="btn-pale"
+                className="btn-solid"
                 onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
               >
                 Visit the live product
@@ -53,16 +53,16 @@ export default function CaseStudy() {
           <Reveal delay={220}>
             <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
               <div>
-                <dt className="font-semibold text-[var(--on-dark-dim)]">Role</dt>
-                <dd className="mt-1 text-[var(--on-dark)]">{project.role}</dd>
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Role</dt>
+                <dd className="mt-1 text-white">{project.role}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-[var(--on-dark-dim)]">Scope</dt>
-                <dd className="mt-1 text-[var(--on-dark)]">{project.scope.join(', ')}</dd>
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Scope</dt>
+                <dd className="mt-1 text-white">{project.scope.join(', ')}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-[var(--on-dark-dim)]">Live</dt>
-                <dd className="mt-1">
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Live</dt>
+                <dd className="mt-1 text-white">
                   <a
                     href={project.liveUrl ?? project.url}
                     target="_blank"

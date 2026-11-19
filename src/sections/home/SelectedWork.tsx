@@ -34,21 +34,37 @@ export default function SelectedWork() {
                   aria-label={`${p.name} case study`}
                   onClick={() => track('Portfolio', { project: p.slug, where: 'home-case-study' })}
                 >
-                  <div className="overflow-hidden rounded-[var(--r-md)]">
-                    <img
-                      src={`/work/${p.shots[0]}.webp`}
-                      alt={`${p.name}, ${p.tagline}`}
-                      width={p.slug === 'dawnpulse' ? 1920 : 2160}
-                      height={p.slug === 'dawnpulse' ? 1080 : 1350}
-                      loading={i === 0 ? 'eager' : 'lazy'}
-                      fetchPriority={i === 0 ? 'high' : 'auto'}
-                      className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 img-fade group-hover:scale-[1.015]"
-                    />
-                  </div>
+                  {p.slug === 'framework-first' ? (
+                    /* Source shot is wider than 4:3; contain on a neutral plate
+                       so edge text is never cropped. */
+                    <div className="flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-[var(--r-md)] bg-[var(--surface)] p-3 md:p-4">
+                      <img
+                        src={`/work/${p.shots[0]}.webp`}
+                        alt={`${p.name}, ${p.tagline}`}
+                        width={2160}
+                        height={1350}
+                        loading={i === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={i === 0 ? 'high' : 'auto'}
+                        className="h-full w-full object-contain object-top transition-transform duration-700 img-fade group-hover:scale-[1.015]"
+                      />
+                    </div>
+                  ) : (
+                    <div className="overflow-hidden rounded-[var(--r-md)]">
+                      <img
+                        src={`/work/${p.shots[0]}.webp`}
+                        alt={`${p.name}, ${p.tagline}`}
+                        width={p.slug === 'dawnpulse' ? 1920 : 2160}
+                        height={p.slug === 'dawnpulse' ? 1080 : 1350}
+                        loading={i === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={i === 0 ? 'high' : 'auto'}
+                        className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 img-fade group-hover:scale-[1.015]"
+                      />
+                    </div>
+                  )}
                 </Link>
                 <div className="mt-5 border-t border-[var(--border)] pt-4">
                   <div className="flex items-baseline justify-between gap-4">
-                    <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">
                       {p.category}
                     </p>
                   </div>

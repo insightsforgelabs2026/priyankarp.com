@@ -121,7 +121,7 @@ export default function AboutPage() {
             {journey.map((j, i) => (
               <Reveal as="li" key={j.n} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
                 <div className="grid grid-cols-1 gap-1 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <span aria-hidden className="text-sm font-semibold tracking-[0.12em] text-[var(--brand-on-dark)] md:col-span-2">
+                  <span aria-hidden className="text-sm font-semibold tracking-[0.08em] text-[var(--brand-on-dark)] md:col-span-2">
                     {j.n}
                   </span>
                   <div className="md:col-span-4">

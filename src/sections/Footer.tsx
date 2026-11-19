@@ -6,7 +6,7 @@ function ColHeading({ children }: { children: string }) {
   return (
     <p className="flex items-center gap-3">
       <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--brand-on-dark)]" />
-      <span className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-on-dark)]">
+      <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.6)]">
         {children}
       </span>
     </p>

@@ -28,7 +28,7 @@ export default function ContactPage() {
           <aside className="md:col-span-5" aria-label="Direct contact and next steps">
             <Reveal delay={60}>
               <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">
                   The 2-Week UX Diagnostic
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
@@ -42,11 +42,11 @@ export default function ContactPage() {
             </Reveal>
             <Reveal delay={100}>
               <div className="mt-10 border-t border-[var(--border)] pt-6">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">For Business, Call</p>
-                <a href="tel:+919618457234" className="u-link mt-3 inline-block text-base font-semibold text-[var(--brand-text)]">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">For Business, Call</p>
+                <a href="tel:+919618457234" className="u-link mt-3 block w-fit text-base font-semibold text-[var(--brand-text)]">
                   +91 9618457234
                 </a>
-                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-2 inline-block break-all text-base font-semibold text-[var(--brand-text)]">
+                <a href={`mailto:${CONTACT_EMAIL}`} className="u-link mt-2 block w-fit break-all text-base font-semibold text-[var(--brand-text)]">
                   {CONTACT_EMAIL}
                 </a>
                 <ol className="mt-4 border-t border-[var(--border)]">

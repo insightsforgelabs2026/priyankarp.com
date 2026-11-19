@@ -113,13 +113,13 @@ export default function Header() {
                         Services
                       </NavigationMenuTrigger>
                       <NavigationMenuContent>
-                        <ul className="w-[min(340px,calc(100vw-3rem))] p-1.5">
+                        <ul className="w-[min(340px,calc(100vw-3rem))] rounded-[12px] border border-[var(--border)] bg-[var(--bg)] p-1.5 shadow-[0_8px_24px_rgba(0,0,0,0.12)]">
                           {navServices.map((svc) => (
                             <li key={svc.title}>
                               <NavigationMenuLink asChild>
                                 <Link
                                   to={svc.to}
-                                  className="group flex h-[50px] items-center justify-between gap-3 rounded-[6px] px-3.5 text-[18px] font-semibold tracking-[-0.01em] text-foreground transition-colors duration-150 hover:text-primary focus-visible:text-primary"
+                                  className="group flex items-center justify-between gap-3 rounded-[8px] px-4 py-3 text-[16px] font-semibold tracking-[-0.01em] text-[var(--ink)] transition-colors duration-150 hover:bg-[var(--surface)] hover:text-[var(--brand-text)] focus-visible:text-[var(--brand-text)]"
                                 >
                                   {svc.title}
                                 </Link>

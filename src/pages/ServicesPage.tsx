@@ -85,7 +85,7 @@ export default function ServicesPage() {
                 </Link>
               </p>
             </Reveal>
-            <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
+            <div className="mt-10 grid grid-cols-1 items-start gap-12 md:grid-cols-12 md:gap-16">
               <div className="md:col-span-7">
                 <Reveal>
                   <ul className="mt-6 space-y-2.5">
@@ -106,10 +106,10 @@ export default function ServicesPage() {
                   </ul>
                 </Reveal>
               </div>
-              <div className="md:col-span-5">
+              <div className="self-start md:sticky md:top-[100px] md:col-span-5">
                 <Reveal delay={100}>
                   <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
-                    <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">How it runs</p>
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">How it runs</p>
                     <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
                   </div>
                 </Reveal>

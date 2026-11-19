@@ -27,7 +27,7 @@ export default function ServicePage() {
       <section className="px-5 md:px-10">
         <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
           <Reveal>
-            <nav className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]" aria-label="Breadcrumb">
+            <nav className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
                 <li>
                   <Link to="/services" className="u-link text-[var(--brand-text)]">
@@ -102,7 +102,7 @@ export default function ServicePage() {
             {s.whoFor.map((w, i) => (
               <Reveal key={w} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
                 <div className="grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <span aria-hidden className="text-sm font-semibold tracking-[0.12em] text-[var(--brand-on-dark)] md:col-span-2">
+                  <span aria-hidden className="text-sm font-semibold tracking-[0.08em] text-[var(--brand-on-dark)] md:col-span-2">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <h3 className="text-lg font-semibold leading-snug tracking-[-0.01em] md:col-span-10">{w}</h3>
@@ -124,7 +124,7 @@ export default function ServicePage() {
           <aside className="md:col-span-5">
             <Reveal delay={100}>
               <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">Deliverables</p>
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">Deliverables</p>
                 <ul className="mt-4 space-y-2 text-sm font-semibold text-[var(--ink)]">
                   {s.deliverables.map((d) => (
                     <li key={d} className="border-b border-[var(--border-strong)]/40 pb-2 last:border-0">

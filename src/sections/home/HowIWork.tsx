@@ -36,7 +36,7 @@ export default function HowIWork() {
         <ol className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <Reveal as="li" key={s.n} delay={i * 70} className="border-t border-[var(--border)] pt-6">
-              <p aria-hidden className="text-sm font-semibold tracking-[0.12em] text-[var(--brand-text)]">{s.n}</p>
+              <p aria-hidden className="text-sm font-semibold tracking-[0.08em] text-[var(--brand-text)]">{s.n}</p>
               <h3 className="t-sub mt-3 text-[var(--ink)]">{s.t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{s.d}</p>
             </Reveal>

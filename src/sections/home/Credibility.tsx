@@ -46,7 +46,7 @@ export default function Credibility() {
           {facts.map((f, i) => (
             <Reveal key={f.k} delay={i * 50}>
               <div className="grid grid-cols-1 gap-1 border-b border-[var(--border)] py-6 md:grid-cols-12 md:items-baseline md:gap-8">
-                <dt className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)] md:col-span-3">
+                <dt className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)] md:col-span-3">
                   {f.k}
                 </dt>
                 <dd className="text-lg font-semibold tracking-[-0.01em] text-[var(--ink)] md:col-span-9">
@@ -58,10 +58,10 @@ export default function Credibility() {
         </dl>
         <Reveal delay={120}>
           <div className="mt-10 border-t border-[var(--border)] pt-6">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">
               Sectors I have designed for
             </p>
-            <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3 text-[15px] font-semibold text-[var(--ink)]">
+            <ul className="mt-4 grid grid-cols-2 gap-x-8 gap-y-3 text-left text-[15px] font-semibold text-[var(--ink)] sm:flex sm:flex-wrap">
               {domains.map((d) => (
                 <li key={d}>{d}</li>
               ))}

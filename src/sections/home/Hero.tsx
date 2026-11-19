@@ -20,7 +20,7 @@ export default function Hero() {
             </h1>
           </Reveal>
           <Reveal delay={160}>
-            <ul className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--on-dark-line)] pt-5 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)]" aria-label="Profile facts">
+            <ul className="mt-6 flex flex-col gap-1.5 border-t border-[var(--on-dark-line)] pt-5 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)] md:flex-row md:flex-wrap md:items-center md:gap-x-8 md:gap-y-3" aria-label="Profile facts">
               <li>Independent Product Designer</li>
               <li>18+ years of experience</li>
               <li>India, working worldwide</li>

@@ -52,7 +52,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
   const [honey, setHoney] = useState('')
   const startedRef = useRef(false)
 
-  const labelCls = `mb-2 block text-[13px] font-semibold uppercase tracking-[0.08em] ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`
+  const labelCls = `mb-2 block text-[12px] font-semibold uppercase tracking-[0.08em] ${dark ? 'text-[rgba(255,255,255,0.6)]' : 'text-[var(--brand-text)]'}`
   const errCls = `mt-1.5 text-sm font-semibold ${dark ? 'text-[var(--danger-on-dark)]' : 'text-[var(--danger)]'}`
 
   const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
@@ -213,7 +213,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
         </p>
       )}
       <Button type="submit" size="lg" disabled={sending} aria-disabled={sending}>
-        {sending ? 'Sending…' : 'Start a project'}
+        {sending ? 'Sending…' : 'Send inquiry'}
       </Button>
     </form>
   )
