@@ -2,6 +2,7 @@ import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
 import SelectedWork from '@/sections/home/SelectedWork'
 import ProblemsSolved from '@/sections/home/ProblemsSolved'
+import AiUxEra from '@/sections/home/AiUxEra'
 import Services from '@/sections/home/Services'
 import HowIWork from '@/sections/home/HowIWork'
 import AboutPreview from '@/sections/home/AboutPreview'
@@ -18,6 +19,7 @@ export default function Home() {
       <Hero />
       <SelectedWork />
       <ProblemsSolved />
+      <AiUxEra />
       <Services />
       <HowIWork />
       <AboutPreview />
