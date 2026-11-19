@@ -2,13 +2,14 @@ import { CONTACT_EMAIL } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
 import EnquiryForm from '@/components/EnquiryForm'
 
-/** NEXT STEP — pale-green editorial band: display headline, statement left,
- *  enquiry form right, direct email below. Sits above the dark footer, so the
- *  pale background separates the enquiry moment from the footer.
+/** NEXT STEP — tinted-green editorial band: display headline, statement left,
+ *  enquiry form right, direct email below. Darker than the pale sections,
+ *  lighter than the deep-forest footer, so the enquiry moment reads as its
+ *  own step between the two.
  *  Rendered inside Layout on every page (idPrefix is unique per page). */
 export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
   return (
-    <section className="bg-[var(--pale)] px-5 py-16 md:px-10 md:py-24" aria-labelledby="final-cta-heading">
+    <section className="bg-[#cde8db] px-5 py-16 md:px-10 md:py-24" aria-labelledby="final-cta-heading">
       <div className="mx-auto max-w-[1360px]">
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-hero-sm max-w-4xl text-[var(--ink)]">
