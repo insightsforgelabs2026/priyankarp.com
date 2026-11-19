@@ -3,17 +3,26 @@ import { CONTACT_EMAIL } from '@/lib/site'
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
 import EnquiryForm from '@/components/EnquiryForm'
+import Faq from '@/sections/home/Faq'
 
 /** Contact — the enquiry form. Accessible, validated, delivered by email. */
 export default function ContactPage() {
   return (
     <Layout>
-      <section className="px-5 md:px-10">
-        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
-          <Reveal delay={80}>
-            <h1 className="t-page max-w-3xl text-[var(--ink)]">Tell me what you’re working on.</h1>
+      <section className="px-5 md:px-10" aria-labelledby="contact-hero">
+        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+          <Reveal>
+            <p className="t-meta text-[var(--brand-text)]">Contact</p>
           </Reveal>
-          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
+          <Reveal delay={80}>
+            <h1 id="contact-hero" className="t-page mt-5 max-w-3xl text-[var(--ink)]">Tell me what you’re working on.</h1>
+          </Reveal>
+          <Reveal delay={140}>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">
+              Describe the product and what is not working. You get an honest read on fit and,
+              if it fits, a written scope before anything starts.
+            </p>
+          </Reveal>
         </div>
       </section>
 
@@ -62,6 +71,8 @@ export default function ContactPage() {
           </aside>
         </div>
       </section>
+
+      <Faq />
     </Layout>
   )
 }

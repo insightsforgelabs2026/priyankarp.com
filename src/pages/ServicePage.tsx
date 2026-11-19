@@ -23,16 +23,15 @@ export default function ServicePage() {
 
   return (
     <Layout>
-      {/* 1 — HERO: compact editorial lead. What I do, who it's for, what to do next */}
-      <section className="px-5 md:px-10">
-        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
+      {/* 1 — HERO: light typographic banner. Category eyebrow, benefit-led
+          headline, short explanation, one action. */}
+      <section className="px-5 md:px-10" aria-labelledby="svc-detail-hero">
+        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
-            <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">
-              Service {s.n}, {s.title}
-            </p>
+            <p className="t-meta text-[var(--brand-text)]">{s.title}</p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{s.hero}</h1>
+            <h1 id="svc-detail-hero" className="t-page mt-5 max-w-3xl text-[var(--ink)]">{s.hero}</h1>
           </Reveal>
           <Reveal delay={140}>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">{s.sub}</p>
@@ -44,24 +43,21 @@ export default function ServicePage() {
               </Link>
             </div>
           </Reveal>
-          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
         </div>
       </section>
 
       {/* 2 — CLIENT PROBLEM + WHAT I SOLVE */}
-      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="Problems and solutions">
+      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-label="Problems and solutions">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
           <Reveal>
             <div>
-              <ul className="mt-8 space-y-4">
+              <h2 className="t-meta text-[var(--brand-text)]">The problem</h2>
+              <ul className="mt-6 space-y-4">
                 {s.problems.map((p) => (
                   <li
                     key={p}
-                    className="flex items-baseline gap-3 border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
+                    className="border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
                   >
-                    <span className="text-[var(--brand-text)]" aria-hidden>
-                      ×
-                    </span>
                     {p}
                   </li>
                 ))}
@@ -70,15 +66,13 @@ export default function ServicePage() {
           </Reveal>
           <Reveal delay={100}>
             <div>
-              <ul className="mt-8 space-y-4">
+              <h2 className="t-meta text-[var(--brand-text)]">What I do about it</h2>
+              <ul className="mt-6 space-y-4">
                 {s.solve.map((p) => (
                   <li
                     key={p}
-                    className="flex items-baseline gap-3 border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
+                    className="border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
                   >
-                    <span className="text-[var(--brand-text)]" aria-hidden>
-                      ✓
-                    </span>
                     {p}
                   </li>
                 ))}
@@ -89,17 +83,17 @@ export default function ServicePage() {
       </section>
 
       {/* 3 — WHO THIS IS FOR: hairline rows on a deep-forest band */}
-      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-label="Who this is for">
+      <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="svc-who">
         <div className="mx-auto max-w-[1360px]">
+          <Reveal>
+            <h2 id="svc-who" className="t-sec max-w-2xl text-[#e6f4ee]">
+              Who this is for.
+            </h2>
+          </Reveal>
           <div className="mt-10 border-t border-[var(--on-dark-line)]">
             {s.whoFor.map((w, i) => (
               <Reveal key={w} delay={i * 60} className="border-b border-[var(--on-dark-line)]">
-                <div className="grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <span aria-hidden className="text-sm font-semibold tracking-[0.08em] text-[var(--brand-on-dark)] md:col-span-2">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <h3 className="text-lg font-semibold leading-snug tracking-[-0.01em] md:col-span-10">{w}</h3>
-                </div>
+                <p className="max-w-3xl py-7 text-lg font-semibold leading-snug tracking-[-0.01em]">{w}</p>
               </Reveal>
             ))}
           </div>
@@ -107,17 +101,22 @@ export default function ServicePage() {
       </section>
 
       {/* 4 — HOW THE ENGAGEMENT WORKS + DELIVERABLES */}
-      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="Engagement and deliverables">
+      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="svc-engagement">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-7">
+            <Reveal>
+              <h2 id="svc-engagement" className="t-sec max-w-xl text-[var(--ink)]">
+                How the engagement works.
+              </h2>
+            </Reveal>
             <Reveal delay={120}>
-              <p className="mt-8 max-w-xl text-base text-[var(--text-secondary)]">{s.engagement}</p>
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
             </Reveal>
           </div>
           <aside className="md:col-span-5">
             <Reveal delay={100}>
               <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">Deliverables</p>
+                <p className="t-meta text-[var(--brand-text)]">Deliverables</p>
                 <ul className="mt-4 space-y-2 text-sm font-semibold text-[var(--ink)]">
                   {s.deliverables.map((d) => (
                     <li key={d}>

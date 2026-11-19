@@ -42,13 +42,22 @@ export default function CapabilitiesPage() {
   return (
     <Layout>
       <section className="px-5 md:px-10" aria-labelledby="cap-hero">
-        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
-          <Reveal delay={60}>
-            <h1 id="cap-hero" className="t-page max-w-3xl text-[var(--ink)]">
+        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+          <Reveal>
+            <p className="t-meta text-[var(--brand-text)]">Capabilities</p>
+          </Reveal>
+          <Reveal delay={80}>
+            <h1 id="cap-hero" className="t-page mt-5 max-w-3xl text-[var(--ink)]">
               Research, structure, interface, systems and build. One person for all of it.
             </h1>
           </Reveal>
-          <Reveal delay={180}>
+          <Reveal delay={140}>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">
+              The full design process, from evidence to shipped product, without handoffs.
+              What each capability covers and how it translates into working with me.
+            </p>
+          </Reveal>
+          <Reveal delay={200}>
             <div className="mt-9">
               <Link to="/contact" className="btn" onClick={() => track('CTA', { type: 'primary', location: 'capabilities' })}>
                 Start a project

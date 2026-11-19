@@ -5,22 +5,18 @@ import { Reveal } from '@/components/Reveal'
 
 const journey = [
   {
-    n: '01',
     title: 'Graphic design',
     desc: 'Visual communication, typography, composition and brand identity. The fundamentals every later discipline drew on.',
   },
   {
-    n: '02',
     title: 'Web design',
     desc: 'Layout, navigation and content structure, learned by shipping websites people actually used.',
   },
   {
-    n: '03',
     title: 'Frontend development',
     desc: 'HTML, CSS and responsive implementation. A practical understanding of how design becomes a working product.',
   },
   {
-    n: '04',
     title: 'Product design',
     desc: 'Complex workflows, information architecture and enterprise products. The discipline the other three were pointing at.',
   },
@@ -43,23 +39,32 @@ const domains = [
 export default function AboutPage() {
   return (
     <Layout>
-      {/* 01 — HERO: compact editorial lead, portrait right on a pale-green block */}
+      {/* 01 — HERO: light typographic banner, portrait beside a short lede */}
       <section className="px-5 md:px-10" aria-labelledby="about-hero">
-        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-10 pt-12 md:grid-cols-12 md:gap-16 md:pb-12 md:pt-16">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-12 pt-12 md:grid-cols-12 md:gap-16 md:pb-16 md:pt-20">
           <div className="md:col-span-8">
-            <Reveal delay={60}>
-              <h1 id="about-hero" className="t-page max-w-[18ch] text-[var(--ink)]">
+            <Reveal>
+              <p className="t-meta text-[var(--brand-text)]">About</p>
+            </Reveal>
+            <Reveal delay={80}>
+              <h1 id="about-hero" className="t-page mt-5 max-w-[18ch] text-[var(--ink)]">
                 18+ years of design experience, applied by the person you actually talk to.
               </h1>
             </Reveal>
-            <Reveal delay={180}>
+            <Reveal delay={140}>
+              <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">
+                Independent product design across graphic design, web, frontend and product.
+                One senior designer, directly involved from first call to final deliverable.
+              </p>
+            </Reveal>
+            <Reveal delay={200}>
               <p className="mt-8 border-t border-[var(--border)] pt-5 text-sm font-semibold text-[var(--text-secondary)]">
                 <span className="text-[var(--ink)]">Priyankar P</span>, Independent Product Designer
               </p>
             </Reveal>
           </div>
           <div className="md:col-span-4 md:justify-self-end">
-            <Reveal delay={140}>
+            <Reveal delay={160}>
               <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-4">
                 <img
                   src="/priyankar-portrait.jpg"
@@ -76,12 +81,12 @@ export default function AboutPage() {
       </section>
 
       {/* 02 — THE STORY: career as evidence */}
-      <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="story-heading">
+      <section className="border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20" aria-labelledby="story-heading">
         <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal delay={60}>
               <h2 id="story-heading" className="t-sec text-[var(--ink)]">
-                18+ years of learning how design works across different disciplines.
+                Four disciplines, learned by doing.
               </h2>
             </Reveal>
           </div>
@@ -89,7 +94,7 @@ export default function AboutPage() {
             <Reveal delay={100}>
               <div className="max-w-2xl space-y-5 text-base leading-relaxed text-[var(--text-secondary)]">
                 <p>
-                  I’m Priyankar, an independent product designer with 18+ years of professional experience
+                  I am an independent product designer with 18+ years of professional experience
                   spanning graphic design, web design, frontend development and digital product design.
                 </p>
                 <p>
@@ -109,25 +114,22 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 03 — THE PROGRESSION: numbered, with what each stage contributed */}
+      {/* 03 — THE PROGRESSION: what each stage contributed */}
       <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-labelledby="journey-heading">
         <div className="mx-auto max-w-[1360px]">
           <Reveal delay={60}>
             <h2 id="journey-heading" className="t-sec max-w-2xl text-[#e6f4ee]">
-              Four disciplines, learned in order. Each one is still in the work.
+              Learned in order. Each discipline is still in the work.
             </h2>
           </Reveal>
           <ol className="mt-10 border-t border-[var(--on-dark-line)]">
             {journey.map((j, i) => (
-              <Reveal as="li" key={j.n} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
+              <Reveal as="li" key={j.title} delay={i * 50} className="border-b border-[var(--on-dark-line)]">
                 <div className="grid grid-cols-1 gap-1 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
-                  <span aria-hidden className="text-sm font-semibold tracking-[0.08em] text-[var(--brand-on-dark)] md:col-span-2">
-                    {j.n}
-                  </span>
                   <div className="md:col-span-4">
                     <h3 className="text-lg font-semibold tracking-[-0.01em]">{j.title}</h3>
                   </div>
-                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-6">{j.desc}</p>
+                  <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)] md:col-span-8">{j.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -198,8 +200,7 @@ export default function AboutPage() {
                   'A written scope with deliverables, timeline and price, before anything starts.',
                   'Direct work with the person who designed it, start to finish.',
                 ].map((s) => (
-                  <li key={s} className="flex items-baseline gap-3 border-b border-[var(--border)] py-3.5 text-[15px] text-[var(--text-secondary)]">
-                    <span className="text-[var(--brand-text)]" aria-hidden>/</span>
+                  <li key={s} className="border-b border-[var(--border)] py-3.5 text-[15px] text-[var(--text-secondary)]">
                     {s}
                   </li>
                 ))}

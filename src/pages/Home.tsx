@@ -1,32 +1,26 @@
 import Layout from '@/sections/Layout'
 import Hero from '@/sections/home/Hero'
-import Credibility from '@/sections/home/Credibility'
 import SelectedWork from '@/sections/home/SelectedWork'
-import TargetAudience from '@/sections/home/TargetAudience'
+import ProblemsSolved from '@/sections/home/ProblemsSolved'
 import Services from '@/sections/home/Services'
 import HowIWork from '@/sections/home/HowIWork'
-import WhatYouDontGet from '@/sections/home/WhatYouDontGet'
-import Faq from '@/sections/home/Faq'
-import PersonalAuthority from '@/sections/home/PersonalAuthority'
+import AboutPreview from '@/sections/home/AboutPreview'
 import FinalCta from '@/sections/home/FinalCta'
 
 /**
- * Homepage conversion journey: hero, credibility facts, selected work,
- * who I work with, services summary, four-step process, objection-handling
- * FAQ, contact form.
+ * Homepage journey: dark hero with real product shot, selected work,
+ * problems solved, services index, process, short about preview,
+ * enquiry form. The FAQ now lives on the Contact page.
  */
 export default function Home() {
   return (
     <Layout>
       <Hero />
-      <Credibility />
       <SelectedWork />
-      <TargetAudience />
+      <ProblemsSolved />
       <Services />
       <HowIWork />
-      <WhatYouDontGet />
-      <Faq />
-      <PersonalAuthority />
+      <AboutPreview />
       <FinalCta />
     </Layout>
   )

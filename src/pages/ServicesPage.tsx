@@ -42,36 +42,47 @@ export default function ServicesPage() {
   const ordered = ORDER.map((slug) => services.find((s) => s.slug === slug)!).filter(Boolean)
   return (
     <Layout>
-      {/* HERO */}
+      {/* Banner — light, typographic-led, lede plus a single action */}
       <section className="px-5 md:px-10" aria-labelledby="svc-hero">
-        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
-          <Reveal delay={60}>
-            <h1 id="svc-hero" className="t-page max-w-3xl text-[var(--ink)]">
+        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+          <Reveal>
+            <p className="t-meta text-[var(--brand-text)]">Services</p>
+          </Reveal>
+          <Reveal delay={80}>
+            <h1 id="svc-hero" className="t-page mt-5 max-w-3xl text-[var(--ink)]">
               Five ways I work on products, from deciding what to build to fixing what’s broken.
             </h1>
           </Reveal>
-          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
+          <Reveal delay={140}>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">
+              Every engagement is led personally, scoped in writing before it starts and delivered
+              buildable. Read the problem each service answers, then start with the one that fits.
+            </p>
+          </Reveal>
+          <Reveal delay={200}>
+            <div className="mt-9">
+              <Link to="/contact" className="btn">
+                Start a project
+              </Link>
+            </div>
+          </Reveal>
         </div>
       </section>
 
-      {/* SERVICE BLOCKS — diagnostic first, marked recommended */}
-      {ordered.map((s, idx) => (
+      {/* SERVICE BLOCKS — editorial index rows, diagnostic first */}
+      {ordered.map((s) => (
         <section
           key={s.slug}
           id={ANCHOR[s.slug]}
-          className={`scroll-mt-24 px-5 py-14 md:px-10 md:py-20 ${idx % 2 === 1 ? 'border-t border-[var(--border)]' : ''}`}
+          className="scroll-mt-24 border-t border-[var(--border)] px-5 py-14 md:px-10 md:py-20"
           aria-labelledby={`svc-${ANCHOR[s.slug]}`}
         >
           <div className="mx-auto max-w-[1360px]">
             <Reveal>
-              <div className="flex items-baseline gap-5">
-                <span aria-hidden className="font-[var(--font-display)] text-3xl font-bold leading-none tracking-[-0.02em] text-[var(--brand-text)] md:text-4xl">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
-                <h2 id={`svc-${ANCHOR[s.slug]}`} className="t-sec text-[var(--ink)]">
-                  {s.title}
-                </h2>
-              </div>
+              <p className="t-meta text-[var(--brand-text)]">Service</p>
+              <h2 id={`svc-${ANCHOR[s.slug]}`} className="t-sec mt-3 max-w-2xl text-[var(--ink)]">
+                {s.title}
+              </h2>
             </Reveal>
             <Reveal delay={60}>
               <p className="mt-4 max-w-2xl text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]">{s.tagline}</p>
@@ -109,7 +120,7 @@ export default function ServicesPage() {
               <div className="self-start md:sticky md:top-[100px] md:col-span-5">
                 <Reveal delay={100}>
                   <div className="rounded-[var(--r-xl)] bg-[var(--pale)] p-7">
-                    <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">How it runs</p>
+                    <p className="t-meta text-[var(--brand-text)]">How it runs</p>
                     <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)]">{s.engagement}</p>
                   </div>
                 </Reveal>

@@ -38,13 +38,21 @@ export default function InsightsPage() {
   return (
     <Layout>
       <section className="px-5 md:px-10" aria-labelledby="ins-hero">
-        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
-          <Reveal delay={60}>
-            <h1 id="ins-hero" className="t-page max-w-3xl text-[var(--ink)]">
+        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+          <Reveal>
+            <p className="t-meta text-[var(--brand-text)]">Insights</p>
+          </Reveal>
+          <Reveal delay={80}>
+            <h1 id="ins-hero" className="t-page mt-5 max-w-3xl text-[var(--ink)]">
               Notes on building products that work.
             </h1>
           </Reveal>
-          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
+          <Reveal delay={140}>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">
+              Working notes from the practice: diagnostics, trustworthy AI features and design
+              systems that pay back. The reasoning behind how I work.
+            </p>
+          </Reveal>
         </div>
       </section>
 
@@ -52,14 +60,10 @@ export default function InsightsPage() {
         <div className="mx-auto max-w-[1360px]">
           {notes.map((n, i) => (
             <Reveal key={n.id} delay={i * 40}>
-              <article id={n.id} className="scroll-mt-24 grid grid-cols-1 gap-6 border-t border-[var(--border)] py-14 first:border-t-0 first:pt-0 md:grid-cols-12 md:gap-8">
-                <div className="md:col-span-2">
-                  <p aria-hidden className="font-[var(--font-display)] text-4xl font-bold leading-none tracking-[-0.02em] text-[var(--brand-text)]">
-                    {String(i + 1).padStart(2, '0')}
-                  </p>
-                </div>
-                <div className="md:col-span-10">
-                  <h2 className="t-sec max-w-3xl text-[var(--ink)]">{n.title}</h2>
+              <article id={n.id} className="scroll-mt-24 border-t border-[var(--border)] py-14 first:border-t-0 first:pt-0">
+                <div>
+                  <p className="t-meta text-[var(--brand-text)]">Note {i + 1}</p>
+                  <h2 className="t-sec mt-3 max-w-3xl text-[var(--ink)]">{n.title}</h2>
                   <div className="mt-6 max-w-2xl space-y-5">
                     {n.body.map((p, j) => (
                       <p key={j} className="text-base leading-relaxed text-[var(--text-secondary)]">{p}</p>

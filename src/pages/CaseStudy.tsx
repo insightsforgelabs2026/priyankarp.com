@@ -18,90 +18,156 @@ export default function CaseStudy() {
   const idx = projects.findIndex((p) => p.slug === project.slug)
   const next = projects[(idx + 1) % projects.length]
 
+  const theme = project.caseTheme
+  const darkMasthead = theme.masthead === 'dark'
+  const heroImg = (
+    <img
+      src={`/work/${project.shots[0]}.webp`}
+      alt={`${project.name}, ${project.tagline}`}
+      width={project.slug === 'dawnpulse' ? 1920 : 2160}
+      height={project.slug === 'dawnpulse' ? 1080 : 1350}
+      loading="eager"
+      fetchPriority="high"
+      className="w-full img-fade"
+    />
+  )
+
   return (
     <Layout>
-      {/* Masthead */}
-      <section className="relative px-5 text-[var(--on-dark)] md:px-10">
-        <MeshBackground />
-        <div className="relative mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-[72px]">
-          <Reveal>
-            <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-on-dark)]">
-              {project.category}
-            </p>
-          </Reveal>
-          <Reveal delay={80}>
-            <h1 className="t-page mt-5 max-w-3xl">{project.name}</h1>
-          </Reveal>
-          <Reveal delay={140}>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--on-dark-dim)] md:text-lg">
-              {project.lead}
-            </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
-              <a
-                href={project.liveUrl ?? project.url}
-                target="_blank"
-                rel="noreferrer"
-                className="btn-solid"
-                onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
-              >
-                Visit the live product
-              </a>
-              <Link
-                to="/contact"
-                className="btn-ghost-on-dark"
-                onClick={() => track('CTA', { type: 'secondary', location: 'case-study-masthead', project: project.slug })}
-              >
-                Discuss a similar project
-              </Link>
-            </div>
-          </Reveal>
-          <Reveal delay={220}>
-            <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
-              <div>
-                <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Role</dt>
-                <dd className="mt-1 text-white">{project.role}</dd>
+      {darkMasthead ? (
+        /* Client-product masthead: dark band, data-dense product shot on the band */
+        <section className="relative px-5 pb-14 text-[var(--on-dark)] md:px-10 md:pb-20">
+          <MeshBackground />
+          <div className="relative mx-auto max-w-[1360px] pt-12 md:pt-[72px]">
+            <Reveal>
+              <p className="t-meta text-[var(--brand-on-dark)]">{project.category}</p>
+            </Reveal>
+            <Reveal delay={80}>
+              <h1 className="t-page mt-5 max-w-3xl">{project.name}</h1>
+            </Reveal>
+            <Reveal delay={140}>
+              <p className="t-lede mt-5 max-w-2xl text-[var(--on-dark-dim)]">{project.lead}</p>
+            </Reveal>
+            <Reveal delay={200}>
+              <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
+                <a
+                  href={project.liveUrl ?? project.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn-solid"
+                  onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
+                >
+                  Visit the live product
+                </a>
+                <Link
+                  to="/contact"
+                  className="btn-ghost-on-dark"
+                  onClick={() => track('CTA', { type: 'secondary', location: 'case-study-masthead', project: project.slug })}
+                >
+                  Discuss a similar project
+                </Link>
               </div>
-              <div>
-                <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Scope</dt>
-                <dd className="mt-1 text-white">{project.scope.join(', ')}</dd>
+            </Reveal>
+            <Reveal delay={220}>
+              <dl className="mt-9 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Role</dt>
+                  <dd className="mt-1 text-white">{project.role}</dd>
+                </div>
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Scope</dt>
+                  <dd className="mt-1 text-white">{project.scope.join(', ')}</dd>
+                </div>
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Live</dt>
+                  <dd className="mt-1 text-white">
+                    <a
+                      href={project.liveUrl ?? project.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="u-link font-semibold text-[var(--brand-on-dark)]"
+                      onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
+                    >
+                      Visit site
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </Reveal>
+            <Reveal delay={260} className="mt-10 md:mt-12">
+              <div className="shot shot-hover" aria-label={`${project.name} product hero`}>
+                {heroImg}
               </div>
-              <div>
-                <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Live</dt>
-                <dd className="mt-1 text-white">
-                  <a
-                    href={project.liveUrl ?? project.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="u-link font-semibold text-[var(--brand-on-dark)]"
-                    onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
-                  >
-                    Visit site
-                  </a>
-                </dd>
-              </div>
-            </dl>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* Hero shot — the real product, first thing after the masthead */}
-      <section className="px-5 pt-12 md:px-10 md:pt-16" aria-label={`${project.name} product hero`}>
-        <Reveal className="mx-auto max-w-[1360px]">
-          <div className="frame">
-            <img
-              src={`/work/${project.shots[0]}.webp`}
-              alt={`${project.name}, ${project.tagline}`}
-              width={project.slug === 'dawnpulse' ? 1920 : 2160}
-              height={project.slug === 'dawnpulse' ? 1080 : 1350}
-              loading="eager"
-              fetchPriority="high"
-              className="w-full img-fade"
-            />
+            </Reveal>
           </div>
-        </Reveal>
-      </section>
+        </section>
+      ) : (
+        /* Own-venture masthead: light, editorial, hairline meta row */
+        <section className="border-b border-[var(--border)] px-5 pb-12 md:px-10 md:pb-16">
+          <div className="mx-auto max-w-[1360px] pt-12 md:pt-[72px]">
+            <Reveal>
+              <p className="t-meta text-[var(--brand-text)]">{project.category}</p>
+            </Reveal>
+            <Reveal delay={80}>
+              <h1 className="t-page mt-5 max-w-4xl text-[var(--ink)]">{project.name}</h1>
+            </Reveal>
+            <Reveal delay={140}>
+              <p className="t-lede mt-5 max-w-3xl text-[var(--text-secondary)]">{project.lead}</p>
+            </Reveal>
+            <Reveal delay={200}>
+              <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
+                <a
+                  href={project.liveUrl ?? project.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn"
+                  onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
+                >
+                  Visit the live product
+                </a>
+                <Link
+                  to="/contact"
+                  className="btn-ghost"
+                  onClick={() => track('CTA', { type: 'secondary', location: 'case-study-masthead', project: project.slug })}
+                >
+                  Discuss a similar project
+                </Link>
+              </div>
+            </Reveal>
+            <Reveal delay={220}>
+              <dl className="mt-10 grid grid-cols-1 gap-x-8 gap-y-5 border-t border-[var(--border)] pt-6 text-[13px] sm:grid-cols-3">
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">Role</dt>
+                  <dd className="mt-1 text-[var(--ink)]">{project.role}</dd>
+                </div>
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">Scope</dt>
+                  <dd className="mt-1 text-[var(--ink)]">{project.scope.join(', ')}</dd>
+                </div>
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">Live</dt>
+                  <dd className="mt-1 text-[var(--ink)]">
+                    <a
+                      href={project.liveUrl ?? project.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="u-link font-semibold text-[var(--brand-text)]"
+                      onClick={() => track('Portfolio', { project: project.slug, where: 'case-study-live-url' })}
+                    >
+                      Visit site
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </Reveal>
+            <Reveal delay={260} className="mt-10 md:mt-12">
+              <div className="shot shot-hover" aria-label={`${project.name} product hero`}>
+                {heroImg}
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {/* The story, in seven chapters */}
       <StoryBlocks project={project} />

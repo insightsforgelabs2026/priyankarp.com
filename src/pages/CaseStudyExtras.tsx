@@ -32,16 +32,16 @@ export function StoryBlocks({ project }: { project: Project }) {
         let heading = null
         if (ch > currentChapter && ch >= 0) {
           currentChapter = ch
-          heading = <ChapterHeading key={`chapter-${ch}`} c={CHAPTERS[ch]} />
+          heading = <ChapterHeading key={`chapter-${ch}`} c={CHAPTERS[ch]} editorial={project.caseTheme.masthead === 'light'} />
         }
         let body = null
         switch (s.kind) {
           case 'context':
           case 'text':
-            body = <TextSection s={s} surface={i % 2 === 1} />
+            body = <TextSection s={s} project={project} surface={i % 2 === 1} />
             break
           case 'statement':
-            body = <StatementSection s={s} />
+            body = <StatementSection s={s} project={project} />
             break
           case 'points':
             body = <PointsSection s={s} />
@@ -69,11 +69,22 @@ export function StoryBlocks({ project }: { project: Project }) {
   )
 }
 
-function ChapterHeading({ c }: { c: (typeof CHAPTERS)[number] }) {
+function ChapterHeading({ c, editorial }: { c: (typeof CHAPTERS)[number]; editorial?: boolean }) {
+  if (editorial) {
+    /* Own-venture chapter: book-like, centred over a single hairline */
+    return (
+      <div className="border-t border-[var(--border)] px-5 pt-12 md:px-10 md:pt-16">
+        <Reveal className="mx-auto max-w-[1360px] text-center">
+          <p className="t-meta text-[var(--brand-text)]">{c.n}</p>
+          <h2 className="t-sec mx-auto mt-3 max-w-2xl text-[var(--ink)]">{c.title}</h2>
+        </Reveal>
+      </div>
+    )
+  }
   return (
     <div className="border-t border-[var(--border)] px-5 pt-10 md:px-10 md:pt-14">
       <Reveal className="mx-auto max-w-[1360px]">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">{c.n}</p>
+        <p className="t-meta text-[var(--brand-text)]">{c.n}</p>
         <h2 className="t-sec mt-2 text-[var(--ink)]">{c.title}</h2>
       </Reveal>
     </div>
@@ -92,7 +103,8 @@ function SectionLabel({ n, label, dark }: { n: string; label: string; dark?: boo
   )
 }
 
-function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context' | 'text' }>; surface?: boolean }) {
+function TextSection({ s, project, surface }: { s: Extract<StorySection, { kind: 'context' | 'text' }>; project: Project; surface?: boolean }) {
+  const measure = project.caseTheme.measure
   return (
     <section className={`px-5 py-14 md:px-10 md:py-20 ${surface ? 'bg-[var(--surface)]' : ''}`} aria-label={s.label}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
@@ -101,8 +113,8 @@ function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
-            <h2 id={`cs-${s.n}-${s.label.replace(/\s+/g, '-')}`} className="t-sub max-w-2xl text-[var(--ink)]">{s.title}</h2>
-            <div className="mt-5 max-w-2xl space-y-4">
+            <h2 id={`cs-${s.n}-${s.label.replace(/\s+/g, '-')}`} className={`t-sub ${measure} text-[var(--ink)]`}>{s.title}</h2>
+            <div className={`mt-5 ${measure} space-y-4`}>
               {s.body.map((p, i) => (
                 <p key={i} className="text-base leading-relaxed text-[var(--text-secondary)]">{p}</p>
               ))}
@@ -114,7 +126,7 @@ function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context
   )
 }
 
-function StatementSection({ s }: { s: Extract<StorySection, { kind: 'statement' }> }) {
+function StatementSection({ s, project }: { s: Extract<StorySection, { kind: 'statement' }>; project: Project }) {
   return (
     <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
@@ -123,7 +135,7 @@ function StatementSection({ s }: { s: Extract<StorySection, { kind: 'statement' 
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
-            <h2 id={`cs-${s.n}`} className="t-sub max-w-3xl text-[var(--ink)]">{s.text}</h2>
+            <h2 id={`cs-${s.n}`} className={`t-sec ${project.caseTheme.statementMeasure} text-[var(--ink)]`}>{s.text}</h2>
           </Reveal>
         </div>
       </div>
@@ -186,7 +198,11 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
           {s.steps.map((step, i) => (
             <Reveal as="li" key={step.title} delay={i * 50} className="border-b border-[var(--border)]">
               <div className="grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:gap-8">
-                <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-10">
+                <h3 className="text-base font-semibold tracking-[-0.01em] text-[var(--ink)] md:col-span-4">
+                  <span className="t-meta mr-3 text-[var(--brand-text)]">{String(i + 1).padStart(2, '0')}.</span>
+                  {step.title}
+                </h3>
+                <p className="max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:col-span-8">
                   {step.desc}
                 </p>
               </div>
@@ -199,14 +215,19 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
 }
 
 function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image' }>; project: Project }) {
+  const theme = project.caseTheme
+  const dark = theme.plateDark
   const shot = project.shots[s.shot]
   return (
-    <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-label={s.label}>
+    <section
+      className={`px-5 py-14 md:px-10 md:py-20 ${theme.plate} ${dark ? 'text-[var(--on-dark)]' : ''}`}
+      aria-label={s.label}
+    >
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel n={s.n} label={s.label} dark />
+        <SectionLabel n={s.n} label={s.label} dark={dark} />
         <Reveal delay={60}>
           <figure className="mt-8">
-            <div className="frame frame-dark">
+            <div className="shot shot-hover">
               <img
                 src={`/work/${shot}.webp`}
                 alt={s.alt}
@@ -215,16 +236,21 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
                 loading="lazy"
               />
             </div>
-            <figcaption className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--on-dark-dim)]">
+            <figcaption className={`mt-4 max-w-2xl text-sm leading-relaxed ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>
               {s.caption}
             </figcaption>
           </figure>
         </Reveal>
         {s.notes && (
-          <div className="mt-8 grid max-w-3xl grid-cols-1 gap-6 border-t border-[var(--on-dark-line)] pt-6 sm:grid-cols-2">
+          <div
+            className={`mt-8 grid max-w-3xl grid-cols-1 gap-6 border-t pt-6 sm:grid-cols-2 ${
+              dark ? 'border-[var(--on-dark-line)]' : 'border-[var(--border)]'
+            }`}
+          >
             {s.notes.map((note) => (
               <Reveal key={note.label} delay={100}>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--on-dark-dim)]">{note.text}</p>
+                <p className={`t-meta ${dark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand-text)]'}`}>{note.label}</p>
+                <p className={`mt-2 text-sm leading-relaxed ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>{note.text}</p>
               </Reveal>
             ))}
           </div>

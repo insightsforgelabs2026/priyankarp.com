@@ -4,17 +4,17 @@ const steps = [
   {
     n: '01',
     t: 'Discover',
-    d: 'Understand your business, users and current challenges. You describe the problem; you get an honest read on whether I’m the right fit.',
+    d: 'Understand your business, users and current challenges. You get an honest read on whether I am the right fit.',
   },
   {
     n: '02',
     t: 'Define',
-    d: 'Agree on priorities, requirements and what success should look like. You get a written scope with deliverables, timeline and commercials before anything starts.',
+    d: 'Agree priorities and what success looks like. You get a written scope with deliverables, timeline and commercials before anything starts.',
   },
   {
     n: '03',
     t: 'Structure',
-    d: 'Map the flows, screens and information architecture before pixels. Progress is visible weekly, not saved for a big reveal.',
+    d: 'Map the flows, screens and information architecture before pixels. Progress is visible weekly.',
   },
   {
     n: '04',
@@ -23,10 +23,10 @@ const steps = [
   },
 ]
 
-/** PROCESS — master brief §7.4. Four stages, concise, no fixed-timeline claims. */
+/** APPROACH — the four-stage process, tightened. No fixed-timeline claims. */
 export default function HowIWork() {
   return (
-    <section className="px-5 py-16 md:px-10 md:py-24" aria-labelledby="how-heading">
+    <section className="px-5 py-16 md:px-10 md:py-28" aria-labelledby="how-heading">
       <div className="mx-auto max-w-[1360px]">
         <Reveal delay={60}>
           <h2 id="how-heading" className="t-sec max-w-xl text-[var(--ink)]">

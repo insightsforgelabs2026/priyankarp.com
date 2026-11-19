@@ -22,6 +22,25 @@ export type StorySection =
   | { kind: 'outcomes'; n: string; label: string }
   | { kind: 'next'; n: string; label: string; title: string; body: string }
 
+/**
+ * Per-project case-study theming. One brand system, two identities:
+ * DawnPulse reads as precise client-product work (dark masthead, restrained
+ * surface plates, tighter measure); Framework First reads as an editorial
+ * learning product (light masthead, tinted warm plates, generous measure).
+ */
+export interface CaseStudyTheme {
+  /** masthead treatment: dark band (client product) or light editorial (own venture) */
+  masthead: 'dark' | 'light'
+  /** section classes behind screenshot plates */
+  plate: string
+  /** whether plate sections sit on a dark ground (drives text/label colours) */
+  plateDark: boolean
+  /** prose measure (max-width class) for text sections */
+  measure: string
+  /** measure for the big challenge statement */
+  statementMeasure: string
+}
+
 export interface Project {
   slug: string
   name: string
@@ -47,6 +66,7 @@ export interface Project {
   outcomes: { value: string; label: string }[]
   shots: string[]
   story: StorySection[]
+  caseTheme: CaseStudyTheme
   theme: {
     card: string
     ink: string
@@ -229,6 +249,13 @@ export const projects: Project[] = [
       },
       { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
     ],
+    caseTheme: {
+      masthead: 'dark',
+      plate: 'bg-[var(--surface)]',
+      plateDark: false,
+      measure: 'max-w-2xl',
+      statementMeasure: 'max-w-3xl',
+    },
     theme: {
       card: 'bg-[#0b0906]',
       ink: 'text-[#f5efe6]',
@@ -411,6 +438,13 @@ export const projects: Project[] = [
       },
       { kind: 'next', n: '', label: 'Next case study', title: '', body: '' },
     ],
+    caseTheme: {
+      masthead: 'light',
+      plate: 'bg-[var(--pale)]',
+      plateDark: false,
+      measure: 'max-w-3xl',
+      statementMeasure: 'max-w-4xl',
+    },
     theme: {
       card: 'bg-[#f7f9ff]',
       ink: 'text-[#101c3d]',
