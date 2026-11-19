@@ -58,7 +58,7 @@ export default function AboutPage() {
               </p>
             </Reveal>
             <Reveal delay={200}>
-              <p className="mt-8 border-t border-[var(--border)] pt-5 text-sm font-semibold text-[var(--text-secondary)]">
+              <p className="mt-8 text-sm font-semibold text-[var(--text-secondary)]">
                 <span className="text-[var(--ink)]">Priyankar P</span>, Independent Product Designer
               </p>
             </Reveal>

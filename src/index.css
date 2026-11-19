@@ -463,24 +463,6 @@
     transform: none;
   }
 
-  /* Product frame — card plate with caption edge */
-  .frame {
-    border: 1px solid var(--border-strong);
-    background: var(--surface);
-    padding: clamp(8px, 1.1vw, 14px);
-    border-radius: var(--r-xl);
-  }
-  .frame img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: var(--r-md);
-  }
-  .frame-dark {
-    border-color: var(--on-dark-line);
-    background: rgba(245, 243, 238, 0.04);
-  }
-
   /* Product shot — real screenshot with layered soft shadow, fluid radius.
      No device frames, no decorative borders. */
   .shot {

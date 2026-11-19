@@ -32,7 +32,7 @@ export default function WorkPage() {
             </p>
           </Reveal>
           <Reveal delay={200}>
-            <dl className="mt-10 grid max-w-2xl grid-cols-1 gap-4 border-t border-[var(--border)] pt-6 sm:grid-cols-3">
+            <dl className="mt-10 grid max-w-2xl grid-cols-1 gap-4 sm:grid-cols-3">
               {[
                 ['Projects', 'Two, both live'],
                 ['Roles', 'Design and build'],
@@ -110,7 +110,7 @@ export default function WorkPage() {
 
           {/* Secondary project */}
           <Reveal delay={120}>
-            <article className="mt-20 border-t border-[var(--border)] pt-14">
+            <article className="mt-20">
               <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:items-center md:gap-12">
                 <Link
                   to={`/work/${secondary.slug}`}

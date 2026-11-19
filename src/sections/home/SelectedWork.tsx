@@ -82,7 +82,7 @@ export default function SelectedWork() {
 
         {/* Strong secondary project */}
         <Reveal delay={120}>
-          <article className="mt-20 border-t border-[var(--border)] pt-14">
+          <article className="mt-20">
             <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:items-center md:gap-12">
               <Link
                 to={`/work/${secondary.slug}`}

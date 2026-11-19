@@ -64,11 +64,10 @@ export default function CapabilitiesPage() {
               </Link>
             </div>
           </Reveal>
-          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
         </div>
       </section>
 
-      <section className="px-5 py-14 md:px-10 md:py-20" aria-label="Capabilities list">
+      <section className="px-5 pb-14 md:px-10 md:pb-20" aria-label="Capabilities list">
         <div className="mx-auto max-w-[1360px]">
           <ol className="border-t border-[var(--border)]">
             {capabilities.map((c, i) => (
@@ -97,7 +96,7 @@ export default function CapabilitiesPage() {
           <ul className="mt-12 grid grid-cols-1 gap-x-10 gap-y-8 md:grid-cols-2">
             {proof.map((p, i) => (
               <Reveal as="li" key={p} delay={i * 60}>
-                <p className="border-t border-[var(--on-dark-line)] pt-5 text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
+                <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
                   {p}
                 </p>
               </Reveal>

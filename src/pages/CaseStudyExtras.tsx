@@ -243,9 +243,7 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
         </Reveal>
         {s.notes && (
           <div
-            className={`mt-8 grid max-w-3xl grid-cols-1 gap-6 border-t pt-6 sm:grid-cols-2 ${
-              dark ? 'border-[var(--on-dark-line)]' : 'border-[var(--border)]'
-            }`}
+            className="mt-8 grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2"
           >
             {s.notes.map((note) => (
               <Reveal key={note.label} delay={100}>

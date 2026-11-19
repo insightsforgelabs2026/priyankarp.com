@@ -32,7 +32,7 @@ export default function Hero() {
               </p>
             </Reveal>
             <Reveal delay={240}>
-              <ul className="mt-8 flex flex-col gap-1.5 border-t border-[var(--on-dark-line)] pt-5 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)] md:flex-row md:flex-wrap md:items-center md:gap-x-8 md:gap-y-3" aria-label="Profile facts">
+              <ul className="mt-8 flex flex-col gap-1.5 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)] md:flex-row md:flex-wrap md:items-center md:gap-x-8 md:gap-y-3" aria-label="Profile facts">
                 <li>18+ years of experience</li>
                 <li>Two live products designed and shipped</li>
                 <li>India, working worldwide</li>

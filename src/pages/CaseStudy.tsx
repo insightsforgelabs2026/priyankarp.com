@@ -69,7 +69,7 @@ export default function CaseStudy() {
               </div>
             </Reveal>
             <Reveal delay={220}>
-              <dl className="mt-9 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 border-t border-[var(--on-dark-line)] pt-6 text-[13px] sm:grid-cols-3">
+              <dl className="mt-9 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-5 text-[13px] sm:grid-cols-3">
                 <div>
                   <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[rgba(255,255,255,0.55)]">Role</dt>
                   <dd className="mt-1 text-white">{project.role}</dd>
@@ -103,7 +103,7 @@ export default function CaseStudy() {
         </section>
       ) : (
         /* Own-venture masthead: light, editorial, hairline meta row */
-        <section className="border-b border-[var(--border)] px-5 pb-12 md:px-10 md:pb-16">
+        <section className="px-5 pb-12 md:px-10 md:pb-16">
           <div className="mx-auto max-w-[1360px] pt-12 md:pt-[72px]">
             <Reveal>
               <p className="t-meta text-[var(--brand-text)]">{project.category}</p>
@@ -135,7 +135,7 @@ export default function CaseStudy() {
               </div>
             </Reveal>
             <Reveal delay={220}>
-              <dl className="mt-10 grid grid-cols-1 gap-x-8 gap-y-5 border-t border-[var(--border)] pt-6 text-[13px] sm:grid-cols-3">
+              <dl className="mt-10 grid grid-cols-1 gap-x-8 gap-y-5 text-[13px] sm:grid-cols-3">
                 <div>
                   <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">Role</dt>
                   <dd className="mt-1 text-[var(--ink)]">{project.role}</dd>

@@ -20,7 +20,6 @@ export default function PageHero({
         <Reveal delay={80}>
           <h1 className="t-page max-w-4xl text-[var(--ink)]">{title}</h1>
         </Reveal>
-        <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
         {children}
       </div>
     </section>

@@ -14,7 +14,7 @@ export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
             Start a project.
           </h2>
         </Reveal>
-        <div className="mt-10 grid grid-cols-1 gap-12 border-t border-[var(--on-dark-line)] pt-10 md:grid-cols-12">
+        <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-12">
           <Reveal delay={120} className="md:col-span-4">
             <p className="text-[15px] leading-relaxed text-[var(--on-dark-dim)]">
               Tell me what the product does, what is not working, and what success looks like.

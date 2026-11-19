@@ -50,7 +50,7 @@ export default function ContactPage() {
               </div>
             </Reveal>
             <Reveal delay={100}>
-              <div className="mt-10 border-t border-[var(--border)] pt-6">
+              <div className="mt-10">
                 <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">For Business, Call</p>
                 <a href="tel:+919618457234" className="u-link mt-3 block w-fit text-base font-semibold text-[var(--brand-text)]">
                   +91 9618457234

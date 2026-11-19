@@ -127,7 +127,7 @@ export default function EnquiryForm({ dark = false, idPrefix = 'f' }: { dark?: b
 
   if (sent) {
     return (
-      <div className={`rounded-[var(--r-xl)] border p-8 md:p-10 ${dark ? 'border-[var(--on-dark-line)] bg-white/5' : 'border-[var(--border)] bg-[var(--surface)]'}`}>
+      <div className={`rounded-[var(--r-xl)] p-8 md:p-10 ${dark ? 'bg-white/5' : 'bg-[var(--surface)]'}`}>
         <h2 className={`t-sub ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>Message received.</h2>
         <p className={`mt-3 text-base ${dark ? 'text-[var(--on-dark-dim)]' : 'text-[var(--text-secondary)]'}`}>
           Thanks, {form.name.split(' ')[0]}. I will read it and reply personally. If the project looks like a fit,
