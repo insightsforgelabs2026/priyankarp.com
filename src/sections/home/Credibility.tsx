@@ -7,7 +7,7 @@ const facts = [
   },
   {
     k: 'Who does the work',
-    v: 'Independent senior designer. The person you talk to does the work.',
+    v: 'Independent senior designer. You work directly with me, not an account layer or a junior team.',
   },
   {
     k: 'Shipped products',

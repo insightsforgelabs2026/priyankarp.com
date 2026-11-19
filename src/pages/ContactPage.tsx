@@ -54,6 +54,9 @@ export default function ContactPage() {
                   <li className="border-b border-[var(--border)] py-3 text-sm leading-relaxed text-[var(--text-secondary)]">You get an honest read on fit, within one working day.</li>
                   <li className="border-b border-[var(--border)] py-3 text-sm leading-relaxed text-[var(--text-secondary)]">If it fits, a written scope with deliverables, timeline and commercials, before anything starts.</li>
                 </ol>
+                <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  First conversation: 30 minutes. You leave knowing where I would start, whether or not we work together.
+                </p>
               </div>
             </Reveal>
           </aside>

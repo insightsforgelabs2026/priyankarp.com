@@ -5,6 +5,7 @@ import SelectedWork from '@/sections/home/SelectedWork'
 import TargetAudience from '@/sections/home/TargetAudience'
 import Services from '@/sections/home/Services'
 import HowIWork from '@/sections/home/HowIWork'
+import WhatYouDontGet from '@/sections/home/WhatYouDontGet'
 import Faq from '@/sections/home/Faq'
 import FinalCta from '@/sections/home/FinalCta'
 
@@ -22,6 +23,7 @@ export default function Home() {
       <TargetAudience />
       <Services />
       <HowIWork />
+      <WhatYouDontGet />
       <Faq />
       <FinalCta />
     </Layout>
