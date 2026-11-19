@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link, Navigate, useParams } from 'react-router'
+import { CircleAlert, CircleCheck } from 'lucide-react'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
@@ -56,8 +57,9 @@ export default function ServicePage() {
                 {s.problems.map((p) => (
                   <li
                     key={p}
-                    className="border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
+                    className="flex items-start gap-3 border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
                   >
+                    <CircleAlert className="mt-1 size-5 shrink-0 text-[var(--brand-text)]" aria-hidden="true" />
                     {p}
                   </li>
                 ))}
@@ -71,8 +73,9 @@ export default function ServicePage() {
                 {s.solve.map((p) => (
                   <li
                     key={p}
-                    className="border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
+                    className="flex items-start gap-3 border-b border-[var(--border)] pb-4 text-lg font-semibold tracking-[-0.01em] text-[var(--ink)]"
                   >
+                    <CircleCheck className="mt-1 size-5 shrink-0 text-[var(--brand-text)]" aria-hidden="true" />
                     {p}
                   </li>
                 ))}
