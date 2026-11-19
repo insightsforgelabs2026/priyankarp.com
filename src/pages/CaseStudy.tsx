@@ -7,10 +7,9 @@ import { StoryBlocks } from '@/pages/CaseStudyExtras'
 import { track } from '@/lib/analytics'
 
 /**
- * Case study — a fifteen-part editorial product story:
- * Project Overview → Business Context → Challenge → User Problems →
- * Discovery & Research → Key Insights → UX Strategy → IA → User Flows →
- * Wireframes → UI Design → Prototyping → Final Solution → Outcomes → Reflection.
+ * Case study — an editorial product story told in seven chapters:
+ * Project context, The challenge, Research and insights, Product strategy,
+ * UX and interaction design, UI system and delivery, Outcome and reflection.
  */
 export default function CaseStudy() {
   const { slug } = useParams()
@@ -26,16 +25,17 @@ export default function CaseStudy() {
         <MeshBackground />
         <div className="relative mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-[72px]">
           <Reveal>
-            <nav className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--on-dark-dim)]" aria-label="Breadcrumb">
-              <ol className="flex items-center">
-                <li><Link to="/work" className="u-link text-[var(--brand-on-dark)]">Work</Link></li>
-                <li aria-hidden><span className="mx-2">/</span></li>
-                <li aria-current="page">{project.category}</li>
-              </ol>
-            </nav>
+            <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-on-dark)]">
+              {project.category}
+            </p>
           </Reveal>
           <Reveal delay={80}>
             <h1 className="t-page mt-5 max-w-3xl">{project.name}</h1>
+          </Reveal>
+          <Reveal delay={140}>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--on-dark-dim)] md:text-lg">
+              {project.lead}
+            </p>
           </Reveal>
           <Reveal delay={200}>
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
@@ -48,6 +48,13 @@ export default function CaseStudy() {
               >
                 Visit the live product
               </a>
+              <Link
+                to="/contact"
+                className="btn-ghost-on-dark"
+                onClick={() => track('CTA', { type: 'secondary', location: 'case-study-masthead', project: project.slug })}
+              >
+                Discuss a similar project
+              </Link>
             </div>
           </Reveal>
           <Reveal delay={220}>
@@ -96,7 +103,7 @@ export default function CaseStudy() {
         </Reveal>
       </section>
 
-      {/* The fifteen-part story, in order */}
+      {/* The story, in seven chapters */}
       <StoryBlocks project={project} />
 
       {/* Next project */}

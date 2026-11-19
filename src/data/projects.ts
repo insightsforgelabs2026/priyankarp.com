@@ -6,7 +6,8 @@ export interface CaseStep {
 
 /**
  * Case-study storytelling sections. Both projects follow the same fifteen-part
- * product-design structure (Project Overview → Reflection); sections that
+ * product-design structure (Project Overview to Reflection), rendered on the
+ * page as seven chapters; sections that
  * don't apply to a project are omitted rather than padded. Every fact is
  * drawn from the live products (dawnpulse.org, frameworkfirst.site) or from
  * the project's real engagement record, nothing is invented.
@@ -29,6 +30,8 @@ export interface Project {
   /** live product URL shown on listing cards, only when publicly accessible */
   liveUrl?: string
   tagline: string
+  /** Benefit-led one-line project statement for the case-study masthead */
+  lead: string
   /** Homepage card description, approved practice copy */
   homeDesc: string
   result: string
@@ -61,6 +64,7 @@ export const projects: Project[] = [
     category: 'Client product, SaaS, Marketing Analytics',
     liveUrl: 'https://www.dawnpulse.org/',
     tagline: 'The independent audit layer for marketing data',
+    lead: 'Every platform cross-checked overnight, one plain-English briefing each morning: the day’s marketing answer in sixty seconds, with no dashboard to configure.',
     homeDesc: 'Marketing analytics translated into one plain-English briefing every morning, cross-checked nightly across every platform, graded with a Data Health Score, read in sixty seconds.',
     result: 'From dashboards that grade their own homework to an independent audit with a morning briefing read in sixty seconds',
     scope: ['Brand Identity', 'UX Strategy', 'Website Design', 'Product UX'],
@@ -240,6 +244,7 @@ export const projects: Project[] = [
     category: 'Own venture, EdTech, Learning Platform',
     liveUrl: 'https://www.frameworkfirst.site/',
     tagline: 'Learn when each framework fits, not only how it works.',
+    lead: 'Thirty courses structured around the question that decides real work: which framework fits this situation, taught as judgment you can practice.',
     homeDesc: 'Thirty courses, four stages and one question, which framework fits this situation? A text-first learning platform for working professionals, designed from first principle to shipped product.',
     result: '30 courses structured into a four-stage learning system',
     scope: ['Brand Identity', 'UX Architecture', 'Website Design', 'Design System'],

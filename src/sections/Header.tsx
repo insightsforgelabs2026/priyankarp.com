@@ -102,7 +102,7 @@ export default function Header() {
                   l.to === '/services' ? (
                     <NavigationMenuItem key={l.to}>
                       <NavigationMenuTrigger
-                        className={`h-auto bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${
+                        className={`h-auto rounded-sm bg-transparent px-0 py-0 text-[13px] font-semibold tracking-[0.02em] hover:bg-transparent focus:bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus)] data-[state=open]:bg-transparent ${
                           onDark
                             ? 'text-[var(--on-dark)] hover:text-[var(--brand-on-dark)] data-[state=open]:text-[var(--brand-on-dark)]'
                             : pathname.startsWith('/services')

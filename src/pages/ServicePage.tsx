@@ -27,22 +27,15 @@ export default function ServicePage() {
       <section className="px-5 md:px-10">
         <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
           <Reveal>
-            <nav className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]" aria-label="Breadcrumb">
-              <ol className="flex items-center">
-                <li>
-                  <Link to="/services" className="u-link text-[var(--brand-text)]">
-                    Services
-                  </Link>
-                </li>
-                <li aria-hidden>
-                  <span className="mx-2">/</span>
-                </li>
-                <li aria-current="page">{s.title}</li>
-              </ol>
-            </nav>
+            <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">
+              Service {s.n}, {s.title}
+            </p>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="t-page max-w-3xl text-[var(--ink)]">{s.hero}</h1>
+            <h1 className="t-page mt-5 max-w-3xl text-[var(--ink)]">{s.hero}</h1>
+          </Reveal>
+          <Reveal delay={140}>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] md:text-lg">{s.sub}</p>
           </Reveal>
           <Reveal delay={220}>
             <div className="mt-9">

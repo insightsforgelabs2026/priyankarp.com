@@ -68,31 +68,30 @@ export default function SelectedWork() {
                       {p.category}
                     </p>
                   </div>
-                  <h3 className="t-sub mt-3 text-[var(--ink)]">
-                    <Link
-                      to={`/work/${p.slug}`}
-                      className="u-link"
-                      onClick={() => track('Portfolio', { project: p.slug, where: 'home-case-study' })}
-                    >
-                      {p.name}
-                    </Link>
-                  </h3>
+                  <h3 className="t-sub mt-3 text-[var(--ink)]">{p.name}</h3>
                   <p className="mt-2 max-w-md text-[15px] leading-relaxed text-[var(--text-secondary)]">
                     {p.homeDesc}
                   </p>
-                  {p.liveUrl && (
-                    <p className="mt-4">
+                  <div className="mt-4 flex flex-wrap items-baseline gap-x-6 gap-y-2">
+                    <Link
+                      to={`/work/${p.slug}`}
+                      className="u-link text-[15px] font-semibold text-[var(--ink)]"
+                      onClick={() => track('Portfolio', { project: p.slug, where: 'home-case-study' })}
+                    >
+                      Read case study
+                    </Link>
+                    {p.liveUrl && (
                       <a
                         href={p.liveUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="u-link text-sm font-semibold text-[var(--ink)]"
+                        className="text-sm text-[var(--text-secondary)] underline-offset-4 transition-colors hover:text-[var(--ink)] hover:underline"
                         onClick={() => track('Portfolio', { project: p.slug, where: 'home-live-url' })}
                       >
-                        View it live
+                        View live product
                       </a>
-                    </p>
-                  )}
+                    )}
+                  </div>
                 </div>
               </article>
             </Reveal>

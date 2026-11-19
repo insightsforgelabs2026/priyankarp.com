@@ -39,7 +39,7 @@ export default function Credibility() {
       <div className="mx-auto max-w-[1360px]">
         <Reveal>
           <h2 id="credibility-heading" className="t-sec max-w-2xl text-[var(--ink)]">
-            The short version, in plain facts.
+            Senior product design. From strategy to shipped experience.
           </h2>
         </Reveal>
         <dl className="mt-14 border-t border-[var(--border)]">

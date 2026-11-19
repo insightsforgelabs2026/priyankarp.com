@@ -1,43 +1,95 @@
+import { Fragment } from 'react'
 import { Reveal } from '@/components/Reveal'
 import type { Project, StorySection } from '@/data/projects'
 
 /**
- * Renders a project's story sections in order — the fifteen-part case-study
- * structure (01 Project Overview → 15 Reflection). Each section shows its
- * number and label; kinds map to editorial layouts (prose, statement, card
- * grid, numbered flow, framed screenshot with annotations, outcome stats).
+ * Renders a project's story sections in order, grouped into seven chapters:
+ * 1 Project context, 2 The challenge, 3 Research and insights,
+ * 4 Product strategy, 5 UX and interaction design, 6 UI system and delivery,
+ * 7 Outcome and reflection. Each section shows its number and label; kinds
+ * map to editorial layouts (prose, statement, card grid, numbered flow,
+ * framed screenshot with annotations, outcome stats).
  */
 
+/** The seven chapters, by the fifteen-part section numbers both projects share. */
+const CHAPTERS: { n: string; title: string; sections: string[] }[] = [
+  { n: 'Chapter 01', title: 'Project context', sections: ['01', '02'] },
+  { n: 'Chapter 02', title: 'The challenge', sections: ['03', '04'] },
+  { n: 'Chapter 03', title: 'Research and insights', sections: ['05', '06'] },
+  { n: 'Chapter 04', title: 'Product strategy', sections: ['07', '08'] },
+  { n: 'Chapter 05', title: 'UX and interaction design', sections: ['09', '10', '12'] },
+  { n: 'Chapter 06', title: 'UI system and delivery', sections: ['11', '13'] },
+  { n: 'Chapter 07', title: 'Outcome and reflection', sections: ['14', '15'] },
+]
+
 export function StoryBlocks({ project }: { project: Project }) {
+  let currentChapter = -1
   return (
     <>
       {project.story.map((s, i) => {
+        if (s.kind === 'next') return null
+        const ch = CHAPTERS.findIndex((c) => c.sections.includes(s.n))
+        let heading = null
+        if (ch > currentChapter && ch >= 0) {
+          currentChapter = ch
+          heading = <ChapterHeading key={`chapter-${ch}`} c={CHAPTERS[ch]} />
+        }
+        let body = null
         switch (s.kind) {
-          case 'next':
-            return null
           case 'context':
           case 'text':
-            return <TextSection key={s.n + s.label + i} s={s} surface={i % 2 === 1} />
+            body = <TextSection s={s} surface={i % 2 === 1} />
+            break
           case 'statement':
-            return <StatementSection key={s.n + s.label} s={s} />
+            body = <StatementSection s={s} />
+            break
           case 'points':
-            return <PointsSection key={s.n + s.label} s={s} />
+            body = <PointsSection s={s} />
+            break
           case 'flow':
-            return <FlowSection key={s.n + s.label} s={s} />
+            body = <FlowSection s={s} />
+            break
           case 'image':
-            return <ImageSection key={s.n + s.label + s.shot} s={s} project={project} />
+            body = <ImageSection s={s} project={project} />
+            break
           case 'outcomes':
-            return <OutcomesSection key={s.n + s.label} s={s} project={project} />
+            body = <OutcomesSection s={s} project={project} />
+            break
           default:
-            return null
+            return heading
         }
+        return (
+          <Fragment key={s.n + s.label + i}>
+            {heading}
+            {body}
+          </Fragment>
+        )
       })}
     </>
   )
 }
 
-function SectionLabel(_props: { label: string; dark?: boolean }) {
-  return null
+function ChapterHeading({ c }: { c: (typeof CHAPTERS)[number] }) {
+  return (
+    <div className="border-t border-[var(--border)] px-5 pt-10 md:px-10 md:pt-14">
+      <Reveal className="mx-auto max-w-[1360px]">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-[var(--brand-text)]">{c.n}</p>
+        <h2 className="t-sec mt-2 text-[var(--ink)]">{c.title}</h2>
+      </Reveal>
+    </div>
+  )
+}
+
+function SectionLabel({ n, label, dark }: { n: string; label: string; dark?: boolean }) {
+  return (
+    <p
+      className={`text-[12px] font-semibold uppercase tracking-[0.08em] ${
+        dark ? 'text-[var(--brand-on-dark)]' : 'text-[var(--brand-text)]'
+      }`}
+    >
+      {n}. {label}
+    </p>
+  )
 }
 
 function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context' | 'text' }>; surface?: boolean }) {
@@ -45,7 +97,7 @@ function TextSection({ s, surface }: { s: Extract<StorySection, { kind: 'context
     <section className={`px-5 py-14 md:px-10 md:py-20 ${surface ? 'bg-[var(--surface)]' : ''}`} aria-label={s.label}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
-          <SectionLabel label={s.label} />
+          <SectionLabel n={s.n} label={s.label} />
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
@@ -67,7 +119,7 @@ function StatementSection({ s }: { s: Extract<StorySection, { kind: 'statement' 
     <section className="bg-[var(--surface)] px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-8 md:grid-cols-12">
         <div className="md:col-span-4">
-          <SectionLabel label={s.label} />
+          <SectionLabel n={s.n} label={s.label} />
         </div>
         <div className="md:col-span-8">
           <Reveal delay={80}>
@@ -87,7 +139,7 @@ function PointsSection({ s }: { s: Extract<StorySection, { kind: 'points' }> }) 
       aria-label={s.label}
     >
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel label={s.label} dark={dark} />
+        <SectionLabel n={s.n} label={s.label} dark={dark} />
         <Reveal delay={60}>
           <h2 id={`cs-${s.n}`} className={`t-sub mt-6 max-w-2xl ${dark ? 'text-[var(--on-dark)]' : 'text-[var(--ink)]'}`}>{s.title}</h2>
           {s.intro && (
@@ -123,7 +175,7 @@ function FlowSection({ s }: { s: Extract<StorySection, { kind: 'flow' }> }) {
   return (
     <section className="px-5 py-14 md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel label={s.label} />
+        <SectionLabel n={s.n} label={s.label} />
         <Reveal delay={60}>
           <h2 id={`cs-${s.n}`} className="t-sub mt-6 max-w-2xl text-[var(--ink)]">{s.title}</h2>
           {s.intro && (
@@ -151,7 +203,7 @@ function ImageSection({ s, project }: { s: Extract<StorySection, { kind: 'image'
   return (
     <section className="bg-[var(--bg-dark)] px-5 py-14 text-[var(--on-dark)] md:px-10 md:py-20" aria-label={s.label}>
       <div className="mx-auto max-w-[1360px]">
-        <SectionLabel label={s.label} dark />
+        <SectionLabel n={s.n} label={s.label} dark />
         <Reveal delay={60}>
           <figure className="mt-8">
             <div className="frame frame-dark">
