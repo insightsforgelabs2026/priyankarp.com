@@ -25,7 +25,7 @@ export default function ServicePage() {
     <Layout>
       {/* 1 — HERO: compact editorial lead. What I do, who it's for, what to do next */}
       <section className="px-5 md:px-10">
-        <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
           <Reveal>
             <nav className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]" aria-label="Breadcrumb">
               <ol className="flex items-center">
@@ -51,6 +51,7 @@ export default function ServicePage() {
               </Link>
             </div>
           </Reveal>
+          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
         </div>
       </section>
 

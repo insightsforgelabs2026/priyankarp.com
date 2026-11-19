@@ -45,7 +45,7 @@ export default function AboutPage() {
     <Layout>
       {/* 01 — HERO: compact editorial lead, portrait right on a pale-green block */}
       <section className="px-5 md:px-10" aria-labelledby="about-hero">
-        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-14 pt-16 md:grid-cols-12 md:gap-16 md:pb-20 md:pt-24">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-10 pt-12 md:grid-cols-12 md:gap-16 md:pb-12 md:pt-16">
           <div className="md:col-span-8">
             <Reveal delay={60}>
               <h1 id="about-hero" className="t-page max-w-[18ch] text-[var(--ink)]">

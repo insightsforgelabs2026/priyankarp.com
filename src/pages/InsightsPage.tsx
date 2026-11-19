@@ -38,12 +38,13 @@ export default function InsightsPage() {
   return (
     <Layout>
       <section className="px-5 md:px-10" aria-labelledby="ins-hero">
-        <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
           <Reveal delay={60}>
             <h1 id="ins-hero" className="t-page max-w-3xl text-[var(--ink)]">
               Notes on building products that work.
             </h1>
           </Reveal>
+          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
         </div>
       </section>
 

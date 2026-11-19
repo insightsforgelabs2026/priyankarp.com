@@ -13,14 +13,14 @@ export default function Hero() {
     <section className="relative overflow-hidden text-[var(--on-dark)]" aria-labelledby="hero-heading">
       <HeroBackground />
       <div className="relative mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="pb-20 pt-28 md:pb-28 md:pt-40">
+        <div className="pb-14 pt-24 md:pb-20 md:pt-32">
           <Reveal>
             <h1 id="hero-heading" className="t-hero max-w-5xl">
               I design complex SaaS products so people understand them.
             </h1>
           </Reveal>
           <Reveal delay={160}>
-            <ul className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--on-dark-line)] pt-6 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)]" aria-label="Profile facts">
+            <ul className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--on-dark-line)] pt-5 text-[13px] font-semibold tracking-[0.02em] text-[var(--on-dark)]" aria-label="Profile facts">
               <li>Independent Product Designer</li>
               <li>18+ years of experience</li>
               <li>India, working worldwide</li>

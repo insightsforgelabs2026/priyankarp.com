@@ -21,12 +21,11 @@ export default function SelectedWork() {
             </div>
           </div>
         </Reveal>
-        <div className="mt-14 grid grid-cols-1 gap-14 md:grid-cols-12 md:gap-x-10 md:gap-y-20">
+        <div className="mt-12 grid grid-cols-1 gap-14 md:grid-cols-2 md:gap-x-10 md:gap-y-16">
           {projects.map((p, i) => (
             <Reveal
               key={p.slug}
               delay={i * 80}
-              className={i % 2 === 0 ? 'md:col-span-7' : 'md:col-span-5 md:mt-24'}
             >
               <article>
                 <Link
@@ -43,11 +42,11 @@ export default function SelectedWork() {
                       height={p.slug === 'dawnpulse' ? 1080 : 1350}
                       loading={i === 0 ? 'eager' : 'lazy'}
                       fetchPriority={i === 0 ? 'high' : 'auto'}
-                      className="w-full transition-transform duration-700 img-fade group-hover:scale-[1.015]"
+                      className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 img-fade group-hover:scale-[1.015]"
                     />
                   </div>
                 </Link>
-                <div className="mt-6 border-t border-[var(--border)] pt-5">
+                <div className="mt-5 border-t border-[var(--border)] pt-4">
                   <div className="flex items-baseline justify-between gap-4">
                     <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
                       {p.category}

@@ -13,22 +13,22 @@ export default function WorkPage() {
   return (
     <Layout>
       <section className="px-5 md:px-10" aria-labelledby="work-hero">
-        <div className="mx-auto max-w-[1360px] pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="mx-auto max-w-[1360px] pb-10 pt-12 md:pb-12 md:pt-16">
           <Reveal delay={60}>
             <h1 id="work-hero" className="t-page max-w-3xl text-[var(--ink)]">
               Two products, designed and shipped.
             </h1>
           </Reveal>
+          <div aria-hidden className="mt-8 border-t border-[var(--border)]" />
         </div>
       </section>
 
       <section className="px-5 pb-16 md:px-10 md:pb-24" aria-label="Case studies">
-        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-14 md:grid-cols-12 md:gap-x-10 md:gap-y-20">
+        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-14 md:grid-cols-2 md:gap-x-10 md:gap-y-16">
           {projects.map((p, i) => (
             <Reveal
               key={p.slug}
               delay={i * 80}
-              className={i % 2 === 0 ? 'md:col-span-7' : 'md:col-span-5 md:mt-24'}
             >
               <article>
                 <Link
@@ -45,11 +45,11 @@ export default function WorkPage() {
                       height={p.slug === 'dawnpulse' ? 1080 : 1350}
                       loading={i === 0 ? 'eager' : 'lazy'}
                       fetchPriority={i === 0 ? 'high' : 'auto'}
-                      className="w-full transition-transform duration-700 img-fade group-hover:scale-[1.015]"
+                      className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 img-fade group-hover:scale-[1.015]"
                     />
                   </div>
                 </Link>
-                <div className="mt-6 border-t border-[var(--border)] pt-5">
+                <div className="mt-5 border-t border-[var(--border)] pt-4">
                   <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[var(--brand-text)]">
                     {p.category}
                   </p>

@@ -16,15 +16,8 @@ function ColHeading({ children }: { children: string }) {
 export default function Footer() {
   return (
     <footer className="bg-[var(--bg-dark)] text-[var(--on-dark)]">
-      <div className="mx-auto max-w-[1440px] px-5 pt-16 md:px-10 md:pt-20">
-        {/* Colophon — quiet brand statement */}
-        <div className="border-b border-[var(--on-dark-line)] pb-10 md:pb-14">
-          <p className="mt-2 max-w-4xl text-2xl font-semibold tracking-[-0.02em] md:text-3xl">
-            Independent product design for SaaS, AI and complex systems.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 gap-x-10 gap-y-12 py-12 sm:grid-cols-2 md:py-14 lg:grid-cols-4">
+      <div className="mx-auto max-w-[1440px] px-5 pt-12 md:px-10 md:pt-14">
+        <div className="grid grid-cols-1 gap-x-10 gap-y-12 pb-10 sm:grid-cols-2 md:pb-12 lg:grid-cols-4">
           {/* Brand */}
           <div>
             <Link to="/" className="flex items-center gap-3" aria-label="Priyankar P, home">
