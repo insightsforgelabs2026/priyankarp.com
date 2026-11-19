@@ -23,6 +23,14 @@ const faqs = [
     a: 'Usually with the two-week UX diagnostic. It finds what is actually wrong before anyone spends money fixing it, and the roadmap stands on its own whether or not we work together afterwards.',
   },
   {
+    q: 'Can you work alongside our engineering team, and remotely?',
+    a: 'Yes. I am based in India and work with teams worldwide. Deliverables are developer-ready screens and flows, and I collaborate directly with product and engineering throughout, so decisions account for what things cost to build.',
+  },
+  {
+    q: 'What happens after I send an enquiry?',
+    a: 'I read it and reply personally. You get an honest read on whether I am the right fit, and if it fits, a written scope with deliverables, timeline and commercials before anything starts.',
+  },
+  {
     q: 'What do you need from us?',
     a: 'Access to the product (a demo account is enough), a short call to agree the workflows in scope, and one stakeholder available for the walkthrough at the end.',
   },

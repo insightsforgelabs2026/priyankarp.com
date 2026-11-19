@@ -10,51 +10,60 @@ export interface RouteMeta {
 
 export const meta: Record<string, RouteMeta> = {
   '/': {
-    title: 'PriyankarP.com, Independent Product Design for SaaS and AI',
+    title: 'Independent Product Designer for SaaS, Enterprise & AI | Priyankar P',
     description:
       'Independent product design practice. I design SaaS products, AI-powered experiences and scalable digital systems for clients in India and internationally.',
   },
   '/work': {
-    title: 'Work, Case Studies, Priyankar P',
+    title: 'Work: Case Studies | Priyankar P',
     description:
       'Two shipped products, designed personally from research to shipped interface: DawnPulse, a client SaaS product, and Framework First, my own venture. Read the full case studies.',
   },
   '/services': {
-    title: 'Services, Product Strategy, SaaS UX, AI Design, PriyankarP.com',
+    title: 'Services: Product Strategy, SaaS UX, AI Design | Priyankar P',
     description:
       'Product strategy, SaaS and enterprise UX, AI product design, design systems and UX optimisation. Senior-led, scoped in writing, built to ship.',
   },
   '/capabilities': {
-    title: 'Capabilities, PriyankarP.com',
+    title: 'Design Capabilities: Research, UX Architecture, Design Systems | Priyankar P',
     description:
       'Research, UX architecture, interface design, AI experience design, design systems and frontend development. One senior designer accountable for all of it.',
   },
   '/insights': {
-    title: 'Insights, PriyankarP.com',
+    title: 'Insights | Priyankar P',
     description:
       'Working notes on product strategy, trustworthy AI experiences and design systems, drawn from real client engagements.',
   },
   '/about': {
-    title: 'About, PriyankarP.com',
+    title: 'About: Senior Product Designer, 18+ Years | Priyankar P',
     description:
       'Independent product design, led personally. 18+ years across design, digital and front-end development; 10+ years in UX and product design.',
   },
   '/contact': {
-    title: 'Start a project, Priyankar P',
+    title: 'Start a Project | Priyankar P',
     description:
-      'Tell me what you’re building and what isn’t working. You’ll hear back from me personally, usually within one working day.',
+      'Tell me what you’re building and what isn’t working. I read every enquiry and reply personally with an honest read on fit.',
   },
   '/privacy': {
-    title: 'Privacy Policy, Priyankar P',
+    title: 'Privacy Policy | Priyankar P',
     description: 'How priyankarp.com handles your information, in plain language.',
   },
   '/terms': {
-    title: 'Terms & Conditions, Priyankar P',
+    title: 'Terms & Conditions | Priyankar P',
     description: 'The plain-language basis for using this website and working with me.',
   },
 }
 
 const fallback: RouteMeta = meta['/']
+
+/** Keyword-targeted titles for service pages (Part D of the conversion strategy). */
+const SERVICE_TITLE: Record<string, string> = {
+  'product-strategy': 'Product Strategy',
+  'saas-enterprise-ux': 'SaaS & Enterprise UX Design',
+  'ai-product-design': 'AI Product Design',
+  'design-systems': 'Design Systems',
+  'ux-optimisation': 'UX Optimisation & UX Audit',
+}
 
 export function routeMeta(rawPathname: string): RouteMeta {
   // normalise: strip trailing slashes (except root) so /work and /work/ resolve identically
@@ -65,7 +74,7 @@ export function routeMeta(rawPathname: string): RouteMeta {
     const s = services.find((x) => x.slug === pathname.split('/')[2])
     if (s) {
       return {
-        title: `${s.title}, Services, Priyankar P`,
+        title: `${SERVICE_TITLE[s.slug] ?? s.title} | Services | Priyankar P`,
         description: `${s.hero} ${s.tagline}`,
       }
     }
@@ -74,12 +83,12 @@ export function routeMeta(rawPathname: string): RouteMeta {
     const p = getProject(pathname.split('/')[2])
     if (p) {
       return {
-        title: `${p.name}, Case Study, Priyankar P`,
+        title: `${p.name}: Case Study | Priyankar P`,
         description: `${p.tagline}. ${p.category} case study: ${p.result}.`,
       }
     }
   }
-  return { title: 'Page not found, Priyankar P', description: fallback.description }
+  return { title: 'Page not found | Priyankar P', description: fallback.description }
 }
 
 /** Every public route — used by the sitemap and the prerender build. */

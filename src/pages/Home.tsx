@@ -7,6 +7,7 @@ import Services from '@/sections/home/Services'
 import HowIWork from '@/sections/home/HowIWork'
 import WhatYouDontGet from '@/sections/home/WhatYouDontGet'
 import Faq from '@/sections/home/Faq'
+import PersonalAuthority from '@/sections/home/PersonalAuthority'
 import FinalCta from '@/sections/home/FinalCta'
 
 /**
@@ -25,6 +26,7 @@ export default function Home() {
       <HowIWork />
       <WhatYouDontGet />
       <Faq />
+      <PersonalAuthority />
       <FinalCta />
     </Layout>
   )

@@ -5,22 +5,27 @@ const services = [
   {
     title: 'Product Strategy',
     tagline: 'Decide what to build, in what order, and why.',
+    slug: 'product-strategy',
   },
   {
     title: 'SaaS & Enterprise UX',
     tagline: 'Clear experiences for complicated product problems.',
+    slug: 'saas-enterprise-ux',
   },
   {
     title: 'AI Product Design',
     tagline: 'AI features people understand, trust and control.',
+    slug: 'ai-product-design',
   },
   {
     title: 'Design Systems',
     tagline: 'Design once. Ship consistently everywhere.',
+    slug: 'design-systems',
   },
   {
     title: 'UX Optimisation',
     tagline: 'Find what is costing you users. Fix what matters first.',
+    slug: 'ux-optimisation',
   },
 ]
 
@@ -40,7 +45,7 @@ export default function Services() {
           {services.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 50} className="border-b border-[var(--border-strong)]/40">
               <Link
-                to="/services"
+                to={`/services/${s.slug}`}
                 className="group grid grid-cols-1 gap-2 py-7 md:grid-cols-12 md:items-baseline md:gap-8 md:py-9"
                 aria-label={`${s.title}, services`}
               >
