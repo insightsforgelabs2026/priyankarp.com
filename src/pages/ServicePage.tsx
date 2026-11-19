@@ -44,9 +44,6 @@ export default function ServicePage() {
           <Reveal delay={80}>
             <h1 className="t-page max-w-3xl text-[var(--ink)]">{s.hero}</h1>
           </Reveal>
-          <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{s.sub}</p>
-          </Reveal>
           <Reveal delay={220}>
             <div className="mt-9">
               <Link to="/contact" className="btn" onClick={() => track('CTA', { type: 'primary', location: 'service' })}>

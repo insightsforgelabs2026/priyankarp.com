@@ -50,13 +50,6 @@ export default function ServicesPage() {
               Five ways I work on products, from deciding what to build to fixing what's broken.
             </h1>
           </Reveal>
-          <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
-              Five services covering the full product lifecycle, from deciding what to
-              build through designing, systemising and improving it. Most clients start
-              with an enquiry or the fixed two-week UX diagnostic.
-            </p>
-          </Reveal>
         </div>
       </section>
 

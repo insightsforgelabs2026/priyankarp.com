@@ -13,12 +13,6 @@ export default function ContactPage() {
           <Reveal delay={80}>
             <h1 className="t-page max-w-3xl text-[var(--ink)]">Tell me what you’re working on.</h1>
           </Reveal>
-          <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
-              Share your goals, challenges and what you need help with. I reply personally,
-              usually within one working day.
-            </p>
-          </Reveal>
         </div>
       </section>
 

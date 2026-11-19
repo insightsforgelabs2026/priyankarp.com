@@ -48,12 +48,6 @@ export default function CapabilitiesPage() {
               Research, structure, interface, systems and build. One person for all of it.
             </h1>
           </Reveal>
-          <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
-              Six capabilities, one senior designer accountable for all of them. No handoffs
-              between strategy, design and build, so nothing gets lost in translation.
-            </p>
-          </Reveal>
           <Reveal delay={180}>
             <div className="mt-9">
               <Link to="/contact" className="btn" onClick={() => track('CTA', { type: 'primary', location: 'capabilities' })}>

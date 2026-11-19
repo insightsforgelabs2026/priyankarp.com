@@ -44,12 +44,6 @@ export default function InsightsPage() {
               Notes on building products that work.
             </h1>
           </Reveal>
-          <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
-              Working notes from the practice: how I think about product decisions,
-              AI experiences and design systems, drawn from real engagements.
-            </p>
-          </Reveal>
         </div>
       </section>
 

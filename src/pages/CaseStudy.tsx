@@ -37,9 +37,6 @@ export default function CaseStudy() {
           <Reveal delay={80}>
             <h1 className="t-page mt-5 max-w-3xl">{project.name}</h1>
           </Reveal>
-          <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--on-dark-dim)]">{project.overview}</p>
-          </Reveal>
           <Reveal delay={200}>
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
               <a

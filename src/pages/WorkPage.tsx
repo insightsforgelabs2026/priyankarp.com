@@ -19,13 +19,6 @@ export default function WorkPage() {
               Two products, designed and shipped.
             </h1>
           </Reveal>
-          <Reveal delay={120}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">
-              Real work, live on the web. One client product, one venture of my own.
-              Each case study walks through the full design process, from research to
-              the shipped interface.
-            </p>
-          </Reveal>
         </div>
       </section>
 

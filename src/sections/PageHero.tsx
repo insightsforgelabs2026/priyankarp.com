@@ -7,12 +7,10 @@ import { Reveal } from '@/components/Reveal'
  */
 export default function PageHero({
   title,
-  lede,
   children,
 }: {
   label: string
   title: ReactNode
-  lede?: string
   banner?: string
   children?: ReactNode
 }) {
@@ -22,11 +20,6 @@ export default function PageHero({
         <Reveal delay={80}>
           <h1 className="t-page max-w-4xl text-[var(--ink)]">{title}</h1>
         </Reveal>
-        {lede && (
-          <Reveal delay={160}>
-            <p className="t-lede mt-6 max-w-2xl text-[var(--text-secondary)]">{lede}</p>
-          </Reveal>
-        )}
         {children}
       </div>
     </section>

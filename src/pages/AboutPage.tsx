@@ -52,12 +52,6 @@ export default function AboutPage() {
                 18+ years of design experience, applied by the person you actually talk to.
               </h1>
             </Reveal>
-            <Reveal delay={120}>
-              <p className="t-lede mt-6 max-w-[56ch] text-[var(--text-secondary)]">
-                18+ years of experience across design, digital and technology. Independent by choice,
-                involved in every decision.
-              </p>
-            </Reveal>
             <Reveal delay={180}>
               <p className="mt-8 border-t border-[var(--border)] pt-5 text-sm font-semibold text-[var(--text-secondary)]">
                 <span className="text-[var(--ink)]">Priyankar P</span>, Independent Product Designer

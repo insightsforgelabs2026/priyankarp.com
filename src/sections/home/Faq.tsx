@@ -38,11 +38,6 @@ export default function Faq() {
               Questions, answered
             </h2>
           </Reveal>
-          <Reveal delay={60}>
-            <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-[var(--text-secondary)]">
-              Anything else, ask directly through the form below. I reply personally.
-            </p>
-          </Reveal>
         </div>
         <div className="md:col-span-8">
           <Reveal>

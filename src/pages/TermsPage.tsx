@@ -57,7 +57,7 @@ const sections = [
 export default function TermsPage() {
   return (
     <Layout>
-      <PageHero label="Terms" title="Terms & conditions" lede="The plain-language basis for using this website and working with me." />
+      <PageHero label="Terms" title="Terms & conditions" />
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="terms-sections">
         <h2 id="terms-sections" className="sr-only">Terms sections</h2>
         <div className="mx-auto max-w-[780px] space-y-10">

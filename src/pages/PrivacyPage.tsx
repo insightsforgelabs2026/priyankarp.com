@@ -41,7 +41,7 @@ const sections = [
 export default function PrivacyPage() {
   return (
     <Layout>
-      <PageHero label="Privacy" title="Privacy policy" lede="How priyankarp.com handles your information, in plain language." />
+      <PageHero label="Privacy" title="Privacy policy" />
       <section className="px-5 py-14 md:px-10 md:py-20" aria-labelledby="privacy-sections">
         <h2 id="privacy-sections" className="sr-only">Policy sections</h2>
         <div className="mx-auto max-w-[780px] space-y-10">
