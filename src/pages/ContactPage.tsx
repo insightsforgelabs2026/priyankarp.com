@@ -2,6 +2,7 @@ import Layout from '@/sections/Layout'
 import { CONTACT_EMAIL } from '@/lib/site'
 import { Link } from 'react-router'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 import EnquiryForm from '@/components/EnquiryForm'
 import Faq from '@/sections/home/Faq'
 
@@ -9,8 +10,10 @@ import Faq from '@/sections/home/Faq'
 export default function ContactPage() {
   return (
     <Layout>
-      <section className="px-5 md:px-10" aria-labelledby="contact-hero">
-        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="contact-hero">
+        {/* sparse geometric scatter, top-right corner */}
+        <BannerArt variant="scatter" tone="onLight" opacity={0.11} className="right-0 top-0 hidden h-[240px] w-[360px] md:block" />
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--brand-text)]">Contact</p>
           </Reveal>

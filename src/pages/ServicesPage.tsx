@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
 /** Diagnostic first (recommended starting point), then Product Design,
@@ -43,8 +44,10 @@ export default function ServicesPage() {
   return (
     <Layout>
       {/* Banner — light, typographic-led, lede plus a single action */}
-      <section className="px-5 md:px-10" aria-labelledby="svc-hero">
-        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="svc-hero">
+        {/* diagonal stripe field anchored bottom-right, clear of the text column */}
+        <BannerArt variant="stripes" tone="onLight" opacity={0.14} className="bottom-0 right-0 hidden h-[280px] w-[420px] md:block" />
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--brand-text)]">Services</p>
           </Reveal>

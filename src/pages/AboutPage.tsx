@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import HowIWork from '@/sections/home/HowIWork'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 
 const journey = [
   {
@@ -40,8 +41,10 @@ export default function AboutPage() {
   return (
     <Layout>
       {/* 01 — HERO: light typographic banner, portrait beside a short lede */}
-      <section className="px-5 md:px-10" aria-labelledby="about-hero">
-        <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-12 pt-12 md:grid-cols-12 md:gap-16 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="about-hero">
+        {/* horizontal line field with varying weight, anchored right above the portrait column */}
+        <BannerArt variant="lines" tone="onLight" opacity={0.09} className="right-0 top-0 hidden h-[220px] w-[380px] lg:block" />
+        <div className="relative mx-auto grid max-w-[1360px] grid-cols-1 gap-10 pb-12 pt-12 md:grid-cols-12 md:gap-16 md:pb-16 md:pt-20">
           <div className="md:col-span-8">
             <Reveal>
               <p className="t-meta text-[var(--brand-text)]">About</p>

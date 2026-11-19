@@ -4,6 +4,7 @@ import { CircleAlert, CircleCheck } from 'lucide-react'
 import Layout from '@/sections/Layout'
 import { services } from '@/data/services'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 import { track } from '@/lib/analytics'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
@@ -26,8 +27,10 @@ export default function ServicePage() {
     <Layout>
       {/* 1 — HERO: light typographic banner. Category eyebrow, benefit-led
           headline, short explanation, one action. */}
-      <section className="px-5 md:px-10" aria-labelledby="svc-detail-hero">
-        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="svc-detail-hero">
+        {/* diagonal stripe field anchored top-right, clear of the text column */}
+        <BannerArt variant="stripes" tone="onLight" opacity={0.13} className="right-0 top-0 hidden h-[260px] w-[400px] md:block" />
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--brand-text)]">{s.title}</p>
           </Reveal>

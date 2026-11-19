@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 import { track } from '@/lib/analytics'
 
 const notes = [
@@ -37,8 +38,10 @@ const notes = [
 export default function InsightsPage() {
   return (
     <Layout>
-      <section className="px-5 md:px-10" aria-labelledby="ins-hero">
-        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="ins-hero">
+        {/* square grid with registration frame, right side */}
+        <BannerArt variant="grid" tone="onLight" opacity={0.12} className="bottom-0 right-0 hidden h-full w-[360px] md:block" />
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--brand-text)]">Insights</p>
           </Reveal>

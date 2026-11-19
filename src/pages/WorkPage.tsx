@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 import { track } from '@/lib/analytics'
 
 /**
@@ -15,8 +16,10 @@ export default function WorkPage() {
   return (
     <Layout>
       {/* Banner — light, left-aligned headline with a quiet meta row */}
-      <section className="px-5 md:px-10" aria-labelledby="work-hero">
-        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="work-hero">
+        {/* contour field anchored to the top-right corner, clear of the text column */}
+        <BannerArt variant="contour" tone="onLight" opacity={0.1} className="right-0 top-0 hidden h-full w-[380px] md:block lg:w-[440px]" />
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--brand-text)]">Work</p>
           </Reveal>

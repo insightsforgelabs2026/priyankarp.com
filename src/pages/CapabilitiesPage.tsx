@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import Layout from '@/sections/Layout'
 import { Reveal } from '@/components/Reveal'
+import BannerArt from '@/components/BannerArt'
 import { track } from '@/lib/analytics'
 
 const capabilities = [
@@ -41,8 +42,10 @@ const proof = [
 export default function CapabilitiesPage() {
   return (
     <Layout>
-      <section className="px-5 md:px-10" aria-labelledby="cap-hero">
-        <div className="mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
+      <section className="relative overflow-hidden px-5 md:px-10" aria-labelledby="cap-hero">
+        {/* dot grid anchored bottom-right, a compact block distinct from the home hero field */}
+        <BannerArt variant="dots" tone="onLight" opacity={0.12} className="bottom-0 right-0 hidden h-[240px] w-[340px] md:block" />
+        <div className="relative mx-auto max-w-[1360px] pb-12 pt-12 md:pb-16 md:pt-20">
           <Reveal>
             <p className="t-meta text-[var(--brand-text)]">Capabilities</p>
           </Reveal>

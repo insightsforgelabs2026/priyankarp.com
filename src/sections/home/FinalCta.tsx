@@ -1,6 +1,7 @@
 import { CONTACT_EMAIL } from '@/lib/site'
 import { Reveal } from '@/components/Reveal'
 import EnquiryForm from '@/components/EnquiryForm'
+import BannerArt from '@/components/BannerArt'
 
 /** NEXT STEP — tinted-green editorial band: display headline, statement left,
  *  enquiry form right, direct email below. Darker than the pale sections,
@@ -9,8 +10,10 @@ import EnquiryForm from '@/components/EnquiryForm'
  *  Rendered inside Layout on every page (idPrefix is unique per page). */
 export default function FinalCta({ idPrefix = 'home' }: { idPrefix?: string }) {
   return (
-    <section className="bg-[#cde8db] px-5 py-16 md:px-10 md:py-24" aria-labelledby="final-cta-heading">
-      <div className="mx-auto max-w-[1360px]">
+    <section className="relative overflow-hidden bg-[#cde8db] px-5 py-16 md:px-10 md:py-24" aria-labelledby="final-cta-heading">
+      {/* very quiet scatter in the bottom-left corner, well clear of the form */}
+      <BannerArt variant="scatter" tone="onLight" opacity={0.07} className="bottom-0 left-0 hidden h-[180px] w-[280px] lg:block" />
+      <div className="relative mx-auto max-w-[1360px]">
         <Reveal delay={60}>
           <h2 id="final-cta-heading" className="t-hero-sm max-w-4xl text-[var(--ink)]">
             Tell me about your project.

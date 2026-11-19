@@ -3,6 +3,7 @@ import Layout from '@/sections/Layout'
 import { getProject, projects } from '@/data/projects'
 import { Reveal } from '@/components/Reveal'
 import MeshBackground from '@/components/MeshBackground'
+import BannerArt from '@/components/BannerArt'
 import { StoryBlocks } from '@/pages/CaseStudyExtras'
 import { track } from '@/lib/analytics'
 
@@ -103,8 +104,10 @@ export default function CaseStudy() {
         </section>
       ) : (
         /* Own-venture masthead: light, editorial, hairline meta row */
-        <section className="px-5 pb-12 md:px-10 md:pb-16">
-          <div className="mx-auto max-w-[1360px] pt-12 md:pt-[72px]">
+        <section className="relative overflow-hidden px-5 pb-12 md:px-10 md:pb-16">
+          {/* editorial contour field, top-right, clear of the headline block */}
+          <BannerArt variant="contour" tone="onLight" opacity={0.09} className="right-0 top-0 hidden h-[300px] w-[400px] md:block" />
+          <div className="relative mx-auto max-w-[1360px] pt-12 md:pt-[72px]">
             <Reveal>
               <p className="t-meta text-[var(--brand-text)]">{project.category}</p>
             </Reveal>
