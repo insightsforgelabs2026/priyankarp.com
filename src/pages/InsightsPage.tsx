@@ -65,8 +65,7 @@ export default function InsightsPage() {
             <Reveal key={n.id} delay={i * 40}>
               <article id={n.id} className="scroll-mt-24 border-t border-[var(--border)] py-14 first:border-t-0 first:pt-0">
                 <div>
-                  <p className="t-meta text-[var(--brand-text)]">Note {i + 1}</p>
-                  <h2 className="t-sec mt-3 max-w-3xl text-[var(--ink)]">{n.title}</h2>
+                  <h2 className="t-sec max-w-3xl text-[var(--ink)]">{n.title}</h2>
                   <div className="mt-6 max-w-2xl space-y-5">
                     {n.body.map((p, j) => (
                       <p key={j} className="text-base leading-relaxed text-[var(--text-secondary)]">{p}</p>

@@ -2,22 +2,18 @@ import { Reveal } from '@/components/Reveal'
 
 const steps = [
   {
-    n: '01',
     t: 'Discover',
     d: 'Understand your business, users and current challenges. You get an honest read on whether I am the right fit.',
   },
   {
-    n: '02',
     t: 'Define',
     d: 'Agree priorities and what success looks like. You get a written scope with deliverables, timeline and commercials before anything starts.',
   },
   {
-    n: '03',
     t: 'Structure',
     d: 'Map the flows, screens and information architecture before pixels. Progress is visible weekly.',
   },
   {
-    n: '04',
     t: 'Design',
     d: 'Develop, test and refine the experience to developer-ready detail, so your team can build from it directly.',
   },
@@ -35,9 +31,8 @@ export default function HowIWork() {
         </Reveal>
         <ol className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
-            <Reveal as="li" key={s.n} delay={i * 70}>
-              <p aria-hidden className="text-sm font-semibold tracking-[0.08em] text-[var(--brand-text)]">{s.n}</p>
-              <h3 className="t-sub mt-3 text-[var(--ink)]">{s.t}</h3>
+            <Reveal as="li" key={s.t} delay={i * 70}>
+              <h3 className="t-sub text-[var(--ink)]">{s.t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{s.d}</p>
             </Reveal>
           ))}
